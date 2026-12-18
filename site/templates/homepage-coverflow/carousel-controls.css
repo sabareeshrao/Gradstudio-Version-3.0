@@ -1,0 +1,28 @@
+/* GradStudio shared carousel navigation standard. Applies only to carousel controls. */
+button[data-gs-carousel-arrow] {
+  appearance:none!important;-webkit-appearance:none!important;box-sizing:border-box!important;
+  display:inline-grid!important;place-items:center!important;flex:0 0 36px!important;
+  width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;
+  max-width:36px!important;max-height:36px!important;padding:0!important;margin:0;
+  border:0!important;border-radius:50%!important;background:#dedee2!important;color:#626267!important;
+  box-shadow:none!important;line-height:0!important;cursor:pointer;vertical-align:middle;
+  transition:background-color .15s ease,color .15s ease;
+}
+button[data-gs-carousel-arrow] > svg {
+  display:block!important;width:16px!important;height:16px!important;min-width:16px!important;
+  flex:none!important;margin:0!important;padding:0!important;overflow:visible!important;
+  fill:none!important;stroke:currentColor!important;pointer-events:none;
+  transform:none!important;
+}
+button[data-gs-carousel-arrow] > svg > path {
+  fill:none!important;stroke:currentColor!important;stroke-width:2.4!important;
+  stroke-linecap:round!important;stroke-linejoin:round!important;
+}
+button[data-gs-carousel-arrow]:not(:disabled):not([aria-disabled="true"]):hover {
+  background:#d2d2d7!important;color:#353538!important;
+}
+button[data-gs-carousel-arrow]:focus {outline:none!important;}
+button[data-gs-carousel-arrow]:focus-visible {outline:2px solid #77777d!important;outline-offset:3px!important;}
+button[data-gs-carousel-arrow]:disabled,button[data-gs-carousel-arrow][aria-disabled="true"] {
+  background:#eaeaec!important;color:#b3b3b8!important;opacity:1!important;cursor:default!important;box-shadow:none!important;
+}

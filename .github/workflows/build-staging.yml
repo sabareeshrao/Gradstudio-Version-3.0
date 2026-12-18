@@ -1,0 +1,37 @@
+name: Build GradStudio staging
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Read the pinned content release
+        id: content
+        run: |
+          ref="$(jq -r .commit content-release.json)"
+          [[ "$ref" =~ ^[a-f0-9]{40}$ ]]
+          printf 'ref=%s\n' "$ref" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: sabareeshrao/Gradstudio-Content
+          ref: ${{ steps.content.outputs.ref }}
+          path: content-source
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build from the pinned content release
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gradstudio-v3-staging
+          path: dist/
+          if-no-files-found: error

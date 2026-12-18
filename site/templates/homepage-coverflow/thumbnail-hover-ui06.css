@@ -1,0 +1,61 @@
+/* UI-06: playground thumbnail microinteractions. No geometry, typography or carousel transforms. */
+body[data-gs-ui06]{
+  --gs-hover-shadow:0 5px 15px rgba(20,25,35,.13);
+  --gs-hover-ring:#e66b24;
+  --gs-hover-ease:cubic-bezier(.22,.72,.25,1);
+}
+/* Keep the existing transform transitions on cards that already lift. */
+body[data-gs-ui06="explore"] :is(.eng-art,.subject):not(svg *){
+  transition:transform .2s,box-shadow .2s;
+}
+body[data-gs-ui06="explore"] :is(.fw-poster,.fw-detail-card,.eng-full-card,.eng-cloud-card,.hw22-card):not(svg *){
+  transition:box-shadow .2s var(--gs-hover-ease),translate .2s var(--gs-hover-ease);
+}
+body[data-gs-ui06="workspace"] .section-card .art{
+  transition:box-shadow .2s var(--gs-hover-ease);
+}
+body[data-gs-ui06="home"] #explore-now .explore-panel{
+  transition:box-shadow .2s var(--gs-hover-ease),border-color .2s;
+}
+/* Stack geometry belongs to the original carousel engine. Only change the artwork's paint. */
+body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card)>img{
+  transition:filter .18s var(--gs-hover-ease);
+}
+@media(hover:hover) and (pointer:fine){
+  body[data-gs-ui06="explore"] :is(.fw-poster,.fw-detail-card,.eng-full-card,.eng-cloud-card,.hw22-card):hover{
+    translate:0 -2px;box-shadow:var(--gs-hover-shadow);
+  }
+  body[data-gs-ui06="explore"] .eng-card:hover .eng-art,
+  body[data-gs-ui06="explore"] .subject:hover,
+  body[data-gs-ui06="workspace"] .section-card:hover .art{
+    box-shadow:var(--gs-hover-shadow);
+  }
+  body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card):hover>img{
+    filter:brightness(1.025);
+  }
+  body[data-gs-ui06="home"] #explore-now .explore-panel:has(.explore-panel-link:hover){
+    box-shadow:0 5px 18px rgba(20,25,35,.16);
+  }
+  body[data-gs-ui06="home"] #id-30 .gs-depth-card:hover,
+  body[data-gs-ui06="legacy"] :is(.poster-card,.mosaic-card,.four-card,.discovery-card,.collection-tile,.glass-card):hover{
+    outline:1px solid rgba(120,120,128,.4);outline-offset:-1px;
+  }
+}
+/* Visible keyboard focus, kept inside clipped horizontal rails. */
+body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card,.subject,.eng-card,.eng-full-card,.eng-cloud-card,.fw-detail-card,.fw-poster,.hw22-card):focus-visible,
+body[data-gs-ui06="workspace"] .section-card:focus-visible,
+body[data-gs-ui06="home"] :is(.explore-panel-link,.gs-depth-card):focus-visible,
+body[data-gs-ui06="legacy"] :is(.poster-card,.mosaic-card,.four-card,.discovery-card,.collection-tile,.glass-card,.depth-card,.fan32-card):focus-visible{
+  outline:2px solid var(--gs-hover-ring);outline-offset:-3px;
+}
+body[data-gs-ui06="workspace"] .section-card:focus-visible .art,
+body[data-gs-ui06="explore"] .eng-card:focus-visible .eng-art{
+  box-shadow:inset 0 0 0 2px var(--gs-hover-ring);
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-gs-ui06="explore"] :is(.eng-art,.subject,.fw-poster,.fw-detail-card,.eng-full-card,.eng-cloud-card,.hw22-card),
+  body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card)>img,
+  body[data-gs-ui06="workspace"] .section-card .art,
+  body[data-gs-ui06="home"] #explore-now .explore-panel{transition:none}
+  body[data-gs-ui06="explore"] :is(.fw-poster,.fw-detail-card,.eng-full-card,.eng-cloud-card,.hw22-card):hover{translate:none}
+}

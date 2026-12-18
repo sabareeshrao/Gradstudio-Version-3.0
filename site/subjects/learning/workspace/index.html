@@ -1,0 +1,396 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#121212"><title>Learning Workspace · GradStudio</title><style>
+:root{color-scheme:light;--ink:#1d1d1f;--muted:#66666b;--line:#e7e7eb;--soft:#f5f5f7;--accent:#b84935}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}button,input{font:inherit}nav{max-width:1320px;margin:auto;padding:20px 32px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:700;font-size:21px;letter-spacing:-.045em}.back{color:var(--muted);font-size:14px;display:inline-flex;align-items:center;gap:8px}.back:hover{color:var(--ink)}main{max-width:1320px;margin:auto;padding:0 32px 70px}.crumb{font-size:13px;color:var(--muted);margin:24px 0 30px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.crumb a:hover{text-decoration:underline}.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding:6px 0 42px}.hero h1{font-size:clamp(42px,6.1vw,82px);letter-spacing:-.065em;line-height:1.04;margin:10px 0 16px;font-weight:670}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}.hero p{font-size:clamp(16px,1.65vw,21px);color:var(--muted);max-width:540px;margin:0}.hero .cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:20px}.stats{display:flex;gap:clamp(15px,3vw,34px);margin-top:26px;flex-wrap:wrap}.stat strong{font-size:clamp(24px,3vw,35px);letter-spacing:-.045em;line-height:1.1;display:block}.stat span{font-size:12px;color:var(--muted)}.rule{border:0;border-top:1px solid var(--line);margin:0}.toolbar{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:40px 0 25px}.toolbar h2{font-size:clamp(26px,3.4vw,42px);letter-spacing:-.045em;line-height:1.15;margin:0}.toolbar p{font-size:14px;color:var(--muted);margin:6px 0 0}.search{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:12px;padding:12px 15px;width:min(320px,100%);color:var(--muted)}.search input{border:0;outline:none;background:transparent;width:100%;min-width:0;color:var(--ink);font-size:14px}.search:focus-within{outline:2px solid #aaa}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 20px;align-items:start}.section-card{display:block;min-width:0;transition:transform .2s}.section-card .art{border-radius:15px;overflow:hidden;aspect-ratio:16/9;background:var(--soft);border:1px solid #00000009}.section-card img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}.section-card:hover{transform:translateY(-3px)}.section-card:hover .art{box-shadow:0 8px 20px #00000012}.meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);padding:11px 2px 0}.sep{padding:0 3px;color:#999}.go{width:31px;height:31px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--ink);flex:none}.section-card:hover .go{background:var(--ink);color:white;border-color:var(--ink)}.foot{margin-top:55px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted)}.foot a:hover{text-decoration:underline}.empty{padding:30px 0;color:var(--muted)}[hidden]{display:none!important}.detail-head{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin:36px 0}.detail-head h1{font-size:clamp(30px,4.4vw,58px);line-height:1.1;letter-spacing:-.045em;margin:10px 0 15px}.detail-head p{color:var(--muted)}.detail-head img{width:100%;height:auto;border-radius:16px}.chapter-list{border-top:1px solid var(--line);margin-top:24px}.chapter{display:grid;grid-template-columns:65px 1fr auto;gap:14px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line)}.chapter-id{font-size:12px;color:var(--muted)}.chapter-title{font-size:17px;font-weight:600;line-height:1.4}.chapter-count{font-size:13px;color:var(--muted);white-space:nowrap}.detail-title{font-size:30px;letter-spacing:-.035em;margin:32px 0 0}.detail-nav{margin-top:30px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.pill{display:inline-flex;align-items:center;gap:7px;padding:10px 17px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:550}.pill:hover{background:#e9e9ed}.notice{color:var(--muted);font-size:13px;margin-top:15px}
+@media(max-width:850px){nav{padding:16px 20px}main{padding:0 20px 48px}.hero{grid-template-columns:1fr 1fr;gap:24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 15px}.detail-head{gap:20px}}
+@media(max-width:580px){.hero,.detail-head{grid-template-columns:1fr}.hero{padding-bottom:28px}.hero h1{font-size:48px}.hero .cover{max-width:100%}.toolbar{align-items:start;flex-direction:column;gap:16px;margin-top:30px}.search{width:100%}.grid{grid-template-columns:1fr;gap:24px}.crumb{margin:18px 0 22px}.chapter{grid-template-columns:48px minmax(0,1fr);gap:5px 10px;padding:16px 0}.chapter-count{grid-column:2}.chapter-title{font-size:16px}.meta{font-size:13px}.detail-head{margin-top:22px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Learning workspace: selected section accordion + independent HTML lesson pane. */
+body.learning{background:#000;color:#ececec;color-scheme:dark;overflow:hidden}
+body.learning>nav,body.learning .foot{display:none}
+body.learning>main{max-width:none;width:100%;padding:0;margin:0}
+body.learning #detail{height:100vh;height:100dvh;display:flex;flex-direction:column;min-height:0}
+.learn-top{height:64px;flex:none;display:flex;align-items:center;gap:16px;padding:0 20px;border-bottom:1px solid #303030;background:#000;z-index:5}
+.learn-top .learn-brand{font-weight:650;font-size:17px;letter-spacing:-.03em;white-space:nowrap}
+.learn-top .learn-crumb{min-width:0;flex:1;color:#b4b4b4;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.learn-top .learn-back,.learn-top .learn-toggle{border:1px solid #424242;border-radius:8px;background:#212121;color:#ececec;font:inherit;font-size:13px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.learn-top .learn-toggle{display:none}
+.learn-layout{display:grid;grid-template-columns:clamp(280px,25vw,340px) minmax(0,1fr);flex:1;min-height:0}
+.learn-side{display:flex;flex-direction:column;min-height:0;background:#171717;border-right:1px solid #303030}
+.learn-sidehead{padding:20px 18px 14px;border-bottom:1px solid #303030;flex:none}
+.learn-sidehead h2{margin:0;font-size:18px;letter-spacing:-.02em}
+.learn-sidehead p{font-size:12px;color:#b4b4b4;margin:5px 0 0}
+.learn-scroll{max-width:none;margin:0;border:0;display:block;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#424242 transparent;padding:10px 8px 24px;min-height:0}
+.learn-group{margin-bottom:4px}
+.learn-section{width:100%;border:0;background:transparent;color:#ececec;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) 15px;gap:9px;padding:11px 10px;border-radius:8px;align-items:center;cursor:pointer}
+.learn-section:hover{background:#262626}
+.learn-section[aria-expanded=true]{background:#2b2b2b}
+.learn-section-name{display:block;font-size:13px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.learn-section-meta{display:block;font-size:10px;color:#a3a3a3;margin-top:4px}
+.learn-chevron{font-size:14px;color:#b4b4b4;transition:transform .15s}
+.learn-section[aria-expanded=true] .learn-chevron{transform:rotate(90deg)}
+.learn-children{border-left:1px solid #424242;margin:7px 0 8px 13px;padding:0 0 0 8px}
+.learn-chapter{width:100%;padding:10px 9px;display:flex;flex-direction:column;gap:3px;text-align:left;color:#d5d5d5;background:transparent;border:0;border-radius:7px;cursor:pointer;line-height:1.4;font-size:12.5px;overflow-wrap:anywhere}
+.learn-chapter:hover{background:#262626}
+.learn-chapter[aria-current=true]{background:#303030;color:#fff;box-shadow:inset 3px 0 #ececec}
+.learn-chapter small{font-size:10px;color:#a3a3a3}
+.learn-main{display:flex;flex-direction:column;min-width:0;min-height:0;background:#000}
+.learn-contentbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 22px;border-bottom:1px solid #303030;flex:none}
+.learn-contentbar .learn-location{font-size:12px;color:#b4b4b4;line-height:1.35;overflow-wrap:anywhere}
+.learn-contentbar .learn-status{font-size:11px;color:#b4b4b4;text-align:right;flex:none}
+.learn-frame{display:block;width:100%;height:100%;flex:1;min-height:0;border:0;background:#000}
+.learn-overlay{display:none}
+@media(max-width:760px){.learn-top{height:58px;padding:0 12px;gap:9px}.learn-top .learn-brand{font-size:15px}.learn-top .learn-toggle{display:block}.learn-top .learn-crumb{display:none}.learn-top .learn-back{margin-left:auto;font-size:12px}.learn-layout{grid-template-columns:minmax(0,1fr)}.learn-side{display:none;position:fixed;top:58px;bottom:0;left:0;width:min(340px,87vw);z-index:10;box-shadow:12px 0 40px #0008}.learn-layout.drawer-open .learn-side{display:flex}.learn-layout.drawer-open .learn-overlay{display:block;position:fixed;inset:58px 0 0;background:#0009;z-index:9;border:0;cursor:pointer}.learn-contentbar{padding:12px 14px}.learn-contentbar .learn-status{max-width:36%;white-space:normal}}
+@media(prefers-reduced-motion:reduce){.learn-chevron{transition:none}}
+
+/* Studio workspace v3 — graphite navigation, editorial content, restrained chrome. */
+body.learning{--studio-line:#292929;--studio-muted:#a3a3a3;background:#000}
+.learn-top{height:58px;padding:0 24px;gap:18px;border-color:var(--studio-line)}
+.learn-top .learn-brand{font-size:19px;letter-spacing:-.055em;font-weight:680}
+.learn-top .learn-crumb{font-size:13px;color:#a3a3a3;border-left:1px solid #333;padding-left:18px}
+.learn-top .learn-back,.learn-top .learn-toggle{background:transparent;border-color:#383838;border-radius:999px;font-size:12px;padding:8px 14px}
+.learn-top .learn-back:hover,.learn-top .learn-toggle:hover{background:#212121}
+.learn-top .learn-toggle{display:block}
+.learn-layout{grid-template-columns:310px minmax(0,1fr)}
+.learn-layout.sidebar-hidden{grid-template-columns:0 minmax(0,1fr)}
+.learn-layout.sidebar-hidden .learn-side{visibility:hidden;overflow:hidden}
+.learn-side{background:#111;border-color:var(--studio-line);overflow:hidden}
+.learn-sidehead{padding:23px 21px 17px;border-color:var(--studio-line)}
+.learn-sidehead .studio-overline{font-size:10px;letter-spacing:.12em;color:#8e8e8e;font-weight:650;margin:0 0 9px}
+.learn-sidehead h2{font-size:22px;font-weight:650;letter-spacing:-.05em}
+.learn-sidehead p{font-size:12px;color:#969696;margin-top:4px}
+.studio-filter{display:flex;align-items:center;gap:8px;margin-top:18px;border:1px solid #303030;border-radius:9px;background:#191919;padding:9px 10px;color:#a5a5a5}
+.studio-filter input{font:inherit;font-size:12px;color:#eee;border:0;outline:0;background:transparent;width:100%;min-width:0}
+.studio-filter:focus-within{border-color:#777}
+.learn-scroll{padding:12px 12px 28px;scrollbar-width:none}.learn-scroll::-webkit-scrollbar{display:none}
+.learn-group{margin:0 0 3px}
+.learn-section{grid-template-columns:28px minmax(0,1fr) 12px;gap:10px;padding:12px 9px;border-radius:9px;align-items:start}
+.studio-num{font:500 11px/24px ui-monospace,monospace;color:#9b9b9b;text-align:center;border:1px solid #353535;border-radius:6px;display:block}
+.learn-section[aria-expanded=true]{background:#202020}
+.learn-section[aria-expanded=true] .studio-num{background:#eee;color:#191919;border-color:#eee}
+.learn-section-name{font-size:13px;font-weight:550;line-height:1.45}
+.learn-section-meta{font-size:11px;letter-spacing:0;color:#929292;margin-top:3px}
+.learn-chevron{font-size:18px;line-height:22px;color:#929292}
+.learn-children{margin:8px 0 13px 22px;border-color:#353535;padding-left:11px}
+.learn-chapter{position:relative;display:grid;grid-template-columns:10px minmax(0,1fr);gap:8px;align-items:start;padding:11px 8px;font-size:13px;color:#bdbdbd;line-height:1.45;border-radius:7px}
+.learn-chapter:before{content:"";width:6px;height:6px;border:1px solid #777;border-radius:50%;margin-top:6px}
+.learn-chapter[aria-current=true]{background:#282828;box-shadow:none;color:#fff}
+.learn-chapter[aria-current=true]:before{background:#e8e8e8;border-color:#e8e8e8}
+.learn-chapter small{display:none}
+.learn-contentbar{padding:10px 24px;border-color:var(--studio-line);min-height:51px;gap:14px}
+.learn-contentbar .learn-location{font-size:12px;color:#a7a7a7;flex:1;min-width:0}
+.learn-contentbar .learn-status{font-size:11px;white-space:nowrap;color:#aaa}
+.studio-controls{display:flex;gap:7px;align-items:center}
+.studio-controls button{background:transparent;color:#ddd;border:1px solid #333;border-radius:7px;width:30px;height:30px;display:grid;place-items:center;font-size:18px;cursor:pointer}
+.studio-controls button:hover{background:#272727}.studio-controls button:disabled{opacity:.3;cursor:default}
+@media(min-width:1450px){.learn-layout{grid-template-columns:340px minmax(0,1fr)}.learn-layout.sidebar-hidden{grid-template-columns:0 minmax(0,1fr)}}
+@media(max-width:760px){.learn-top{height:56px;padding:0 12px;gap:10px}.learn-top .learn-brand{font-size:17px}.learn-top .learn-toggle{padding:7px 10px}.learn-layout,.learn-layout.sidebar-hidden{grid-template-columns:minmax(0,1fr)}.learn-layout.drawer-open .learn-side{visibility:visible;top:56px}.learn-layout.drawer-open .learn-overlay{inset:56px 0 0}.learn-contentbar{padding:9px 12px;gap:8px}.learn-contentbar .learn-status{display:none}.learn-sidehead{padding-top:18px}}
+
+/* Workspace v4: light by default; a single persistent theme control. */
+body.learning{--studio-bg:#fff;--studio-side:#f7f7f8;--studio-text:#1d1d1f;--studio-muted:#68686f;--studio-line:#e5e5e8;--studio-hover:#eeeeef;--studio-active:#e5e5e9;--studio-border:#dcdce1;--studio-inverse:#fff;background:var(--studio-bg);color:var(--studio-text);color-scheme:light}
+body.learning[data-theme=dark]{--studio-bg:#000;--studio-side:#111;--studio-text:#ececec;--studio-muted:#a3a3a3;--studio-line:#292929;--studio-hover:#212121;--studio-active:#303030;--studio-border:#424242;--studio-inverse:#171717;color-scheme:dark}
+.learn-top,.learn-main,.learn-frame{background:var(--studio-bg);color:var(--studio-text)}
+.learn-top,.learn-contentbar,.learn-side,.learn-sidehead{border-color:var(--studio-line)}
+.learn-top .learn-crumb{display:flex;align-items:center;gap:10px;color:var(--studio-muted);border-color:var(--studio-line);overflow:visible;min-width:0}
+.learn-crumb a{white-space:nowrap;color:var(--studio-muted)}.learn-crumb a:hover{color:var(--studio-text);text-decoration:underline;text-underline-offset:3px}
+.learn-top .learn-toggle,.learn-top .learn-back,.studio-theme{background:transparent;color:var(--studio-text);border:1px solid var(--studio-border)}
+.learn-top .learn-toggle,.studio-theme{display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;flex:none;cursor:pointer}
+.learn-top .learn-toggle:hover,.learn-top .learn-back:hover,.studio-theme:hover{background:var(--studio-hover)}
+.studio-theme svg,.learn-toggle svg{display:block;width:17px;height:17px}
+.learn-top .learn-brand{color:var(--studio-text)}
+.learn-side{background:var(--studio-side);color:var(--studio-text)}
+.learn-sidehead .studio-overline,.learn-sidehead p,.learn-section-meta,.learn-chevron,.learn-contentbar .learn-location,.learn-contentbar .learn-status{color:var(--studio-muted)}
+.studio-filter{background:var(--studio-bg);color:var(--studio-muted);border-color:var(--studio-border)}
+.studio-filter input{color:var(--studio-text)}
+.learn-section,.learn-chapter{color:var(--studio-text)}
+.learn-section:hover,.learn-chapter:hover{background:var(--studio-hover)}
+.learn-section[aria-expanded=true],.learn-chapter[aria-current=true]{background:var(--studio-active);color:var(--studio-text)}
+.studio-num{border-color:var(--studio-border);color:var(--studio-muted)}
+.learn-section[aria-expanded=true] .studio-num{background:var(--studio-text);color:var(--studio-inverse);border-color:var(--studio-text)}
+.learn-children{border-color:var(--studio-border)}
+.learn-chapter[aria-current=true]:before{background:var(--studio-text);border-color:var(--studio-text)}
+.studio-controls button{color:var(--studio-text);border-color:var(--studio-border)}
+.studio-controls button:hover{background:var(--studio-hover)}
+body.learning :focus-visible{outline:2px solid var(--studio-muted);outline-offset:2px}
+@media(max-width:760px){.learn-top .learn-crumb{display:none}.learn-top .learn-back{margin-left:auto}.learn-top{gap:9px}.studio-theme,.learn-top .learn-toggle{width:32px;height:32px}}
+
+/* Content-only theme and reading scale. Navigation always remains light. */
+body.learning{--studio-accent:#e66b24;--studio-accent-ink:#a74713;--studio-active:#fff0e5;--studio-hover:#f1f1f3;--studio-bg:#fff;--studio-side:#f7f7f8;--studio-text:#1d1d1f;--studio-muted:#68686f;--studio-line:#e5e5e8;--studio-border:#dcdce1;color-scheme:light}
+.learn-section[aria-expanded=true] .studio-num{background:var(--studio-accent);border-color:var(--studio-accent);color:#fff}
+.learn-chapter[aria-current=true]{color:var(--studio-accent-ink);box-shadow:inset 2px 0 var(--studio-accent)}
+.learn-chapter[aria-current=true]:before{background:var(--studio-accent);border-color:var(--studio-accent)}
+.studio-theme{color:var(--studio-accent-ink)}
+.studio-theme[aria-pressed=true]{background:#fff0e5;border-color:#f3c6a7}
+body.learning :focus-visible{outline-color:var(--studio-accent)}
+.learn-main[data-content-theme=dark] .learn-frame{background:#000;color-scheme:dark}
+.studio-zoom{display:inline-flex;align-items:center;gap:0;border:1px solid var(--studio-border);border-radius:999px;height:34px;flex:none;background:#fff;overflow:hidden}
+.studio-zoom button{width:31px;height:32px;padding:0;border:0;background:transparent;color:var(--studio-text);font:500 19px/1 system-ui,sans-serif;cursor:pointer}
+.studio-zoom button:hover{background:#fff0e5;color:var(--studio-accent-ink)}
+.studio-zoom button:disabled{opacity:.35;cursor:default}
+.studio-zoom .zoom-value{font-size:11px;font-weight:600;min-width:45px;color:var(--studio-accent-ink);font-variant-numeric:tabular-nums;border-left:1px solid var(--studio-line);border-right:1px solid var(--studio-line);width:auto;padding:0 5px}
+@media(max-width:760px){.learn-top{gap:7px}.learn-top .learn-back{display:none}.learn-top .learn-brand{flex:1}.studio-zoom{height:32px}.studio-zoom button{width:28px;height:30px}.studio-zoom .zoom-value{min-width:42px;width:auto}}
+@media(max-width:350px){.learn-top .learn-brand{font-size:14px}.studio-zoom button{width:25px}.studio-zoom .zoom-value{min-width:38px;width:auto}}
+
+/* Fullscreen reading: hide application chrome, retain a small exit affordance. */
+.studio-fullscreen,.studio-fullscreen-exit{display:grid;place-items:center;width:34px;height:34px;padding:0;border:1px solid var(--studio-border,#ddd);border-radius:50%;background:#fff;color:var(--studio-accent-ink,#a74713);flex:none;cursor:pointer}
+.studio-fullscreen svg,.studio-fullscreen-exit svg{width:17px;height:17px;display:block}
+.studio-fullscreen:hover,.studio-fullscreen-exit:hover{background:#fff0e5}
+.studio-fullscreen-exit{display:none;position:absolute;top:12px;right:20px;z-index:20;box-shadow:0 2px 10px #0002}
+.learn-main:fullscreen,.learn-main.studio-focus{width:100%;height:100%;background:#fff;position:relative}
+.learn-main:fullscreen .learn-contentbar,.learn-main.studio-focus .learn-contentbar{display:none}
+.learn-main:fullscreen .studio-fullscreen-exit,.learn-main.studio-focus .studio-fullscreen-exit{display:grid}
+.learn-main:fullscreen .learn-frame,.learn-main.studio-focus .learn-frame{width:100%;height:100%;flex:1;min-height:0}
+.learn-main.studio-focus{position:fixed;inset:0;z-index:9999;width:100vw;height:100dvh}
+.learn-main[data-content-theme=dark]:fullscreen,.learn-main[data-content-theme=dark].studio-focus{background:#000}
+.learn-main[data-content-theme=dark] .studio-fullscreen-exit{background:#212121;color:#fb923c;border-color:#424242}
+@media(max-width:760px){.studio-fullscreen,.studio-fullscreen-exit{width:32px;height:32px}.studio-fullscreen-exit{right:12px}.learn-top{gap:6px}}
+@media(max-width:380px){.learn-top .learn-brand{font-size:13px}.studio-zoom button{width:25px}.studio-zoom .zoom-value{min-width:38px;width:auto}}
+
+/* Single toolbar: chapter navigation moved above the lesson, no duplicate bar. */
+.learn-top .studio-controls{flex:none;gap:4px}
+.learn-top .studio-controls button{width:32px;height:32px;border-radius:50%;font-size:20px;line-height:1;padding:0}
+.studio-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.learn-contentbar{display:none!important}
+@media(max-width:760px){.learn-top .studio-controls{gap:3px}.learn-top .studio-controls button{width:28px;height:28px}.learn-top{gap:5px}.learn-top .learn-brand{min-width:0;overflow:hidden;text-overflow:ellipsis}.learn-top .learn-back{display:none}}
+@media(max-width:400px){.learn-top{padding:0 8px;gap:4px}.learn-top .studio-controls button{width:25px;height:28px}.learn-top .learn-brand{font-size:12px;white-space:nowrap}.learn-top .learn-toggle,.studio-theme,.studio-fullscreen{width:28px;height:28px}.studio-zoom{height:30px}.studio-zoom button{width:23px;height:28px}.studio-zoom .zoom-value{min-width:38px;width:auto}}
+
+/* Isolated development preview — no changes to the approved workspace. */
+.dev-label{display:inline-flex;align-items:center;gap:6px;font:650 10px/1.2 system-ui,sans-serif;letter-spacing:.05em;color:#98400d;background:#fff0e5;border:1px solid #f1cfb6;border-radius:6px;padding:5px 8px;white-space:nowrap}
+
+
+
+@media(max-width:760px){.learn-top .dev-label{font-size:8px;padding:4px}.learn-top .learn-brand{font-size:12px}.learn-top .learn-crumb{display:none}}
+@media(max-width:420px){.learn-top .dev-label{display:none}}
+</style><link rel="stylesheet" href="../../../templates/homepage-coverflow/thumbnail-hover-ui06.css?v=ui06"><style id="gs-dev-sidebar-active-visibility">
+.learn-scroll .learn-group{--section-tint:#eef1f6;--section-border:#dfe4ec;--number-tint:#e2e7ef;margin:0 0 8px}
+.learn-scroll .learn-group:nth-child(4n+2){--section-tint:#edf4ee;--section-border:#dbe8dd;--number-tint:#dfece2}
+.learn-scroll .learn-group:nth-child(4n+3){--section-tint:#f2eef7;--section-border:#e6deee;--number-tint:#e9e0f1}
+.learn-scroll .learn-group:nth-child(4n+4){--section-tint:#f5f3eb;--section-border:#e9e4d6;--number-tint:#ede8d9}
+.learn-scroll .learn-group .learn-section{background:var(--section-tint);border:1px solid var(--section-border);border-radius:10px;padding:10px 9px;box-sizing:border-box;transition:background .15s,border-color .15s}
+.learn-scroll .learn-group .learn-section .studio-num{background:var(--number-tint);border-color:var(--section-border);color:#515761}
+.learn-scroll .learn-group .learn-section:hover{filter:brightness(.98)}
+.learn-scroll .learn-group .learn-section[aria-expanded=true]:not([data-current-section=true]){border-color:#aeb7c3}
+.learn-scroll .learn-group .learn-section[data-current-section=true]{background:#fff4eb;border:1px solid #e5a16e;color:#292321;box-shadow:none;padding:12px 10px;align-items:center;border-radius:12px;filter:none}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .studio-num{background:#d66a20;border:1px solid #d66a20;color:#fff;font-weight:500;border-radius:7px}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-name{color:#302b28;font-size:13px;font-weight:500;line-height:1.5}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-meta{color:#77716d;font-weight:400}
+.learn-scroll .learn-group .learn-section[data-current-section=true] .learn-chevron{color:#bc6a36}
+.learn-scroll .learn-group .learn-children{margin:8px 0 12px 22px;padding-left:10px;border-left:1px solid #e0e0e0}
+.learn-scroll .learn-group .learn-children:has(.learn-chapter[aria-current=true]){border-left-color:transparent}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]{display:block;position:relative;background:#fff3e8;color:#302b28;box-shadow:none;border:0;border-radius:9px;padding:12px 13px;font-size:13px;font-weight:500;line-height:1.55;overflow-wrap:break-word;filter:none}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]>span{display:block;font-weight:500;color:inherit}
+.learn-scroll .learn-group .learn-chapter[aria-current=true]:before{content:"";position:absolute;left:-11px;top:0;bottom:0;width:2px;height:auto;margin:0;border:0;border-radius:2px;background:#e28a45}
+.learn-scroll .learn-group .learn-section:focus-visible,.learn-scroll .learn-group .learn-chapter:focus-visible{outline:1px solid #dc884d;outline-offset:2px}
+.learn-scroll .learn-group .learn-section:focus:not(:focus-visible),.learn-scroll .learn-group .learn-chapter:focus:not(:focus-visible){outline:none}
+@media(prefers-reduced-motion:reduce){.learn-scroll .learn-group .learn-section{transition:none}}
+</style><style>.section-card .gs-section-caption,.gs-subject-art-card .gs-section-caption,.frontend-roadmap-grid .gs-section-caption{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:9px;padding:10px 2px 0;color:var(--ink,#1d1d1f);font-size:15px;font-weight:600;line-height:1.4;text-align:left;overflow-wrap:anywhere}.gs-section-caption .gs-section-number{font-size:12px;font-weight:650;letter-spacing:.025em;font-variant-numeric:tabular-nums;color:var(--muted,#66666b);white-space:nowrap}</style><style id="gs-mobile-rail">
+.gs-mobile-rail{display:none}
+@media(max-width:760px){
+body.learning .learn-layout,body.learning .learn-layout.sidebar-hidden{grid-template-columns:44px minmax(0,1fr)}
+body.learning .gs-mobile-rail{display:flex;grid-column:1;grid-row:1;flex-direction:column;align-items:center;gap:10px;padding:10px 3px;background:#121212;color:#ededed;border-right:1px solid #333;z-index:12;min-height:0;overflow-y:auto}
+.gs-mobile-rail button,.gs-mobile-rail a{display:grid;place-items:center;width:36px;height:36px;flex:none;padding:0;border:0;border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.gs-mobile-rail button:hover,.gs-mobile-rail a:hover,.gs-mobile-rail button[aria-expanded=true]{background:#343434}
+.gs-mobile-rail button:disabled{opacity:.35;cursor:default}
+.gs-mobile-rail svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+body.learning .learn-main{grid-column:2;grid-row:1;min-width:0}
+body.learning .learn-layout.drawer-open .learn-side{left:44px;width:min(340px,calc(100vw - 44px));visibility:visible}
+body.learning .learn-layout.drawer-open .learn-overlay{left:44px}
+body.learning .learn-top .learn-toggle,body.learning .learn-top .learn-back,body.learning .learn-top .studio-controls,body.learning .learn-top .studio-fullscreen{display:none!important}
+}
+</style><style id="gs-dark-lesson-chrome">
+/* Dark-only learning chrome; original lesson and SVG assets remain untouched. */
+html:has(body.learning){background:#000;color-scheme:dark}
+body.learning[data-theme=dark],body.learning{--studio-bg:#000;--studio-side:#121212;--studio-text:#ededed;--studio-muted:#aaa;--studio-line:#303030;--studio-hover:#242424;--studio-active:#2d2d2d;--studio-border:#424242;--studio-inverse:#171717;--studio-accent:#f0a36b;--studio-accent-ink:#f0a36b;--gs-rail-width:44px;background:#000;color:#ededed;color-scheme:dark}
+body.learning .learn-top,body.learning .learn-side,body.learning .learn-sidehead,body.learning .learn-scroll{background:#121212;color:#ededed;border-color:#303030}
+body.learning .learn-main,body.learning .learn-frame{background:#000;color:#ededed;color-scheme:dark}
+body.learning .studio-zoom{background:#191919;border-color:#424242}
+body.learning .studio-zoom button,body.learning .studio-zoom .zoom-value{color:#ededed;border-color:#424242}
+body.learning .studio-zoom button:hover{background:#2d2d2d;color:#fff}
+body.learning .dev-label{color:#bbb;background:#232323;border-color:#424242}
+body.learning .studio-fullscreen-exit{background:#1f1f1f;color:#ededed;border-color:#424242}
+body.learning .studio-fullscreen-exit:hover{background:#333}
+body.learning .learn-scroll .learn-group:nth-child(n){--section-tint:#1d1d1d;--section-border:#343434;--number-tint:#292929}
+body.learning .learn-scroll .learn-group .learn-section{color:#ededed;background:var(--section-tint);border-color:var(--section-border)}
+body.learning .learn-scroll .learn-group .learn-section .studio-num{color:#c4c4c4;background:var(--number-tint);border-color:#424242}
+body.learning .learn-scroll .learn-group .learn-section:hover{background:#292929;filter:none}
+body.learning .learn-scroll .learn-group .learn-section[aria-expanded=true]:not([data-current-section=true]){border-color:#555}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true]{background:#30271f;border-color:#9f6a43;color:#f7eee7}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true] .studio-num{background:#9f5424;border-color:#b66f40;color:#fff}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-name{color:#f7eee7}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true] .learn-section-meta{color:#c5b5a7}
+body.learning .learn-scroll .learn-group .learn-section[data-current-section=true] .learn-chevron{color:#f0a36b}
+body.learning .learn-scroll .learn-group .learn-children{border-color:#3a3a3a}
+body.learning .learn-scroll .learn-group .learn-chapter{color:#dedede}
+body.learning .learn-scroll .learn-group .learn-chapter[aria-current=true]{background:#30271f;color:#f7eee7}
+body.learning .learn-scroll .learn-group .learn-chapter[aria-current=true]:before{background:#f0a36b}
+body.learning .learn-layout{grid-template-columns:var(--gs-rail-width) clamp(280px,25vw,340px) minmax(0,1fr)}
+body.learning .learn-layout.sidebar-hidden{grid-template-columns:var(--gs-rail-width) 0 minmax(0,1fr)}
+body.learning .gs-mobile-rail{display:flex;grid-column:1;grid-row:1;flex-direction:column;align-items:center;gap:3px;padding:6px 2px;background:#121212;color:#ededed;border-right:1px solid #303030;z-index:12;min-height:0;overflow-y:auto;scrollbar-width:none}
+body.learning .gs-mobile-rail button{display:grid;place-items:center;width:38px;height:40px;flex:none;padding:0;border:0;border-radius:8px;background:transparent;color:#ededed;cursor:pointer}
+body.learning .gs-mobile-rail button:hover,body.learning .gs-mobile-rail button[aria-expanded=true]{background:#2b2b2b}
+body.learning .gs-mobile-rail button:disabled{opacity:.35;cursor:default}
+body.learning .gs-mobile-rail svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+body.learning .learn-side{grid-column:2;grid-row:1}
+body.learning .learn-main{grid-column:3;grid-row:1}
+body.learning .learn-top .learn-toggle,body.learning .learn-top .learn-back,body.learning .learn-top .studio-controls,body.learning .learn-top .studio-fullscreen,body.learning .studio-theme{display:none!important}
+body.learning .learn-top .learn-brand{flex:none}
+body.learning .learn-top .studio-zoom{margin-left:auto}
+@media(max-width:760px){body.learning .learn-layout,body.learning .learn-layout.sidebar-hidden{grid-template-columns:var(--gs-rail-width) minmax(0,1fr)}body.learning .learn-main{grid-column:2;grid-row:1}body.learning .learn-layout.drawer-open .learn-side{left:var(--gs-rail-width);width:min(340px,calc(100vw - var(--gs-rail-width)));visibility:visible}body.learning .learn-layout.drawer-open .learn-overlay{left:var(--gs-rail-width)}body.learning .learn-top{padding:0 12px;gap:8px}body.learning .learn-top .learn-brand{flex:1}body.learning #detail{padding-bottom:env(safe-area-inset-bottom,0px);background:#000}}
+</style><style id="gs-rail-bookmark-zoom">
+/* Keep the bookmark in the permanent rail, not in the expanded curriculum. */
+body.learning .gs-mobile-rail #gs-ui13-save-lesson,.rail #gs-ui13-save-lesson{display:grid;place-items:center;width:38px;height:40px;flex:none;margin:0;padding:0;border:0;border-radius:8px;background:transparent;color:#ededed;cursor:pointer;gap:0}
+body.learning .gs-mobile-rail #gs-ui13-save-lesson[aria-pressed=true],.rail #gs-ui13-save-lesson[aria-pressed=true]{color:#f0a36b}
+body.learning .gs-mobile-rail #gs-ui13-save-lesson[aria-pressed=true] svg,.rail #gs-ui13-save-lesson[aria-pressed=true] svg{fill:currentColor}
+body.learning .gs-mobile-rail #gs-ui13-save-lesson:hover,.rail #gs-ui13-save-lesson:hover{background:#2b2b2b}
+body.learning .gs-mobile-rail #gs-ui13-save-lesson:disabled,.rail #gs-ui13-save-lesson:disabled{opacity:.35;cursor:default}
+body.learning .gs-mobile-rail #gs-ui13-save-lesson svg,.rail #gs-ui13-save-lesson svg{width:19px;height:19px}
+@media(max-width:760px){
+body.learning .gs-mobile-rail .studio-zoom,.rail .studio-zoom{margin-top:auto;flex:none;display:flex;flex-direction:column-reverse;width:38px;height:auto;min-height:0;gap:0;padding:0;border:1px solid #424242;border-radius:10px;background:#191919;overflow:hidden}
+body.learning .gs-mobile-rail .studio-zoom button,.rail .studio-zoom button{width:36px;height:36px;min-width:0;padding:0;border:0;border-radius:0;font-size:19px;line-height:1;color:#ededed}
+body.learning .gs-mobile-rail .studio-zoom .zoom-value,.rail .studio-zoom .zoom-value{width:36px;min-width:0;height:30px;border:0;border-top:1px solid #424242;border-bottom:1px solid #424242;font-size:10px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+body.learning .gs-mobile-rail .studio-zoom button:disabled,.rail .studio-zoom button:disabled{opacity:.35}
+}
+</style><script src="../../../templates/homepage-coverflow/lesson-header.js?v=nlp-1"></script><script src="../../../templates/homepage-coverflow/lesson-transition.js?v=1"></script><script>if(new URLSearchParams(location.search).has("section")||new URLSearchParams(location.search).has("chapter"))document.documentElement.classList.add("gs-opening-lesson");</script><style>html.gs-opening-lesson:not(:has(body.learning)){background:#000;color-scheme:dark}html.gs-opening-lesson body:not(.learning){background:#000}html.gs-opening-lesson body:not(.learning) #overview,html.gs-opening-lesson body:not(.learning) #workspace-loading,html.gs-opening-lesson body:not(.learning)>nav,html.gs-opening-lesson body:not(.learning) .foot{visibility:hidden}</style><link rel="stylesheet" href="../../../templates/homepage-coverflow/mobile-compact.css"></head><body data-gs-ui06="workspace"><nav><a class="brand" href="../../explore-engineering/">GradStudio</a><a class="back" href="https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/subjects/explore-intelligence/">← Explore Intelligence</a></nav><main><div id="overview" hidden><div class="crumb"><a href="https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/subjects/explore-intelligence/">Explore Intelligence</a><span aria-hidden="true">/</span><span id="crumb-subject"></span></div><header class="hero"><div><div class="eyebrow" id="subject-id"></div><h1 id="subject-title"></h1><p id="subject-description">Choose a section to see its lessons.</p><div class="stats"><div class="stat"><strong>15</strong><span>Sections</span></div><div class="stat"><strong>120</strong><span>Chapters</span></div></div></div><img class="cover" alt="" width="640" height="360"></header><hr class="rule"><div class="toolbar"><div><h2>Sections</h2><p id="result-count" aria-live="polite">15 sections · Choose any topic</p></div><label class="search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><input id="search" type="search" placeholder="Find a section" aria-label="Search Machine Learning sections"></label></div><section class="grid" aria-label="Subject sections"></section><p id="empty" class="empty" hidden>No matching sections.</p></div><div id="detail" hidden></div><p id="workspace-loading" role="status" style="padding:24px 0;color:#666">Loading subject…</p><footer class="foot"><a href="https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/subjects/explore-intelligence/">← Explore Intelligence</a><a id="syllabus-link" href="#">Full syllabus ↗</a></footer></main><script>
+
+const supported={"linux":{"domain":"non-artificial-intelligence","ids":[]}};
+(async function initWorkspace(){
+ const requestParams=new URLSearchParams(location.search),slug=requestParams.get("subject")||"linux";
+ if(!Object.prototype.hasOwnProperty.call(supported,slug)){location.replace("https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/subjects/learning/workspace/"+location.search);return;}
+ const config=supported[slug],subjectBase="../../"+config.domain+"/"+slug+"/",catalogURL=config.domain==="artificial-intelligence"?"../../explore-intelligence/":"../../explore-engineering/",catalogName=config.domain==="artificial-intelligence"?"Explore Intelligence":"Explore Engineering",overviewURL="?subject="+encodeURIComponent(slug);
+ let publishedManifest=null,publishedSubject=null;
+ if(["linux","ai-engineering","full-stack-development","backend-development","sql","python","java","spring-boot","pytorch","machine-learning","large-language-models","aws","deep-learning","generative-ai","natural-language-processing"].includes(slug)){const r=await fetch("../../../templates/homepage-coverflow/published-learning-lessons.json?v=nlp-1");if(!r.ok)throw Error("Unable to load published lesson index.");publishedManifest=await r.json();publishedSubject=publishedManifest.subjects[slug];}
+ let syllabus;
+ if(slug==="backend-development"){syllabus={id:"BACKEND",title:"Backend Development",sections:publishedSubject.sections.map(x=>({id:"BE-SECTION-"+x.number,title:x.title,chapters:[],plannedIdeaCards:0}))};}
+ else if(slug==="full-stack-development"){syllabus={id:"FULL-STACK",title:"Full Stack Development",sections:publishedSubject.sections.map(x=>({id:"FS-SECTION-"+x.number,title:x.title,chapters:[],plannedIdeaCards:0}))};}
+ else{const response=await fetch(subjectBase+"syllabus.json");if(!response.ok)throw Error("Unable to load the subject syllabus.");syllabus=await response.json();}
+ const subjectTitle=syllabus.title;
+ const normTitle=x=>String(x).normalize("NFKC").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9]+/g," ").trim();
+ const sections=syllabus.sections.filter(x=>!config.ids.length||config.ids.includes(x.id)).map(x=>({id:x.id,title:x.title,count:Number(x.plannedIdeaCards)||0,cover:{src:subjectBase+"thumbnails/sections/"+(x.cover||x.id)+".svg"+(slug==="linux"?"?v=terminal-dark-2":slug==="full-stack-development"?"?v=fullstack-26":""),alt:x.title},chapters:(x.chapters||[]).length?x.chapters.map(c=>({id:c.id,title:c.title,count:Number(c.plannedIdeaCards)||0})): [{id:"DEMO-"+x.id,title:"Preview demo lesson",count:0,demo:true}]}));
+ if(publishedSubject){for(const section of sections){const match=publishedSubject.sections.find(x=>normTitle(x.title)===normTitle(section.title));if(!match)throw Error("Published syllabus section mismatch: "+section.title);section.chapters=match.topics.map(t=>({id:t.id,title:t.title,file:t.file,count:0}));}}
+ if(!sections.length)throw Error("No section artwork is available for this subject.");
+ const realChapters=sections.reduce((n,x)=>n+x.chapters.filter(c=>!c.demo).length,0);
+ document.title=subjectTitle+" · GradStudio";
+ document.getElementById("subject-id").textContent=subjectTitle+" · "+syllabus.id;
+ document.getElementById("subject-title").textContent=subjectTitle;
+ document.getElementById("crumb-subject").textContent=subjectTitle;
+ document.querySelectorAll('a[href="https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/subjects/explore-intelligence/"]').forEach(a=>{a.href=catalogURL;a.textContent=(a.textContent.startsWith("←")?"← ":"")+catalogName});
+ document.getElementById("syllabus-link").href=slug==="full-stack-development"?"https://github.com/sabareeshrao/Gradstudio-Syllabus-Only/blob/1f92a9ab49d419c7c38c0acd64655aa24770c4eb/Non%20AI%20Completed/Engineering%20Career%20Roadmaps/Full%20Stack%20Development.md":"https://github.com/sabareeshrao/AST-Syllabus/blob/main/AI/AST%20Syllabus/Linux.md";
+ document.getElementById("syllabus-link").textContent="Full "+subjectTitle+" syllabus ↗";
+ const cover=document.querySelector(".hero .cover");cover.src=subjectBase+(slug==="quantum-computing"?"thumbnails/sections/SEC-2302.svg":"thumbnails/domain-cover.svg");cover.alt=subjectTitle+(slug==="quantum-computing"?" first approved section thumbnail":" original subject cover");
+ const stats=document.querySelectorAll(".stat strong");[sections.length,realChapters].forEach((v,i)=>stats[i].textContent=v.toLocaleString("en-US"));
+ document.getElementById("result-count").textContent=sections.length+" sections · Choose any topic";
+ document.getElementById("search").setAttribute("aria-label","Search "+subjectTitle+" sections");
+ const grid=document.querySelector(".grid");grid.setAttribute("aria-label",subjectTitle+" sections");
+ for(const [index,section] of sections.entries()){
+ const number=String(index+1).padStart(2,"0");
+ const card=document.createElement("a");card.className="section-card";card.href=overviewURL+"&section="+encodeURIComponent(section.id);card.setAttribute("aria-label","Open section "+number+" "+section.title);card.dataset.search=section.id+" "+section.title;
+ const art=document.createElement("div");art.className="art";const img=document.createElement("img");img.src=section.cover.src;img.alt=section.title;img.width=720;img.height=405;img.loading="lazy";art.append(img);
+ const meta=document.createElement("div");meta.className="meta";const label=document.createElement("span");const allocated=section.chapters.filter(c=>!c.demo).length;label.textContent=publishedSubject?allocated+" published topics":allocated?allocated+" chapters · "+section.count+" planned idea cards":"Demo available · Chapters not yet allocated";const arrow=document.createElement("span");arrow.className="go";arrow.textContent="↗";arrow.setAttribute("aria-hidden","true");meta.append(label,arrow);const caption=document.createElement("div");caption.className="gs-section-caption";const seq=document.createElement("span");seq.className="gs-section-number";seq.textContent=number;const name=document.createElement("span");name.className="gs-section-title";name.textContent=section.title;caption.append(seq,name);if(slug==="backend-development"){card.append(art,caption,meta)}else card.append(art,caption,meta);grid.append(card);
+ }
+ document.getElementById("workspace-loading").hidden=true;document.getElementById("overview").hidden=false;
+const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};const link=(txt,url,cls)=>{const a=el("a",cls,txt);a.href=url;return a};const q=document.getElementById("search"),cards=[...document.querySelectorAll(".section-card")];q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();let count=0;cards.forEach(a=>{a.hidden=!a.dataset.search.toLowerCase().includes(v);if(!a.hidden)count++});document.getElementById("result-count").textContent=count+" of "+sections.length+" sections";document.getElementById("empty").hidden=count!==0});const personalSubject={id:"subject:"+config.domain+"/"+slug,title:subjectTitle,href:new URL(overviewURL,location.href).href,image:new URL(subjectBase+(slug==="quantum-computing"?"thumbnails/sections/SEC-2302.svg":"thumbnails/domain-cover.svg"),location.href).href};window.gsPersonalLibrary?.recordSubject(personalSubject);
+ const params=new URLSearchParams(location.search),initial=(params.get("chapter")?sections.find(s=>s.chapters.some(c=>c.id===params.get("chapter"))):null)||sections.find(s=>s.id===params.get("section"));
+document.documentElement.classList.remove("gs-opening-lesson");
+if(initial){
+ document.body.classList.add("learning");document.getElementById("overview").hidden=true;
+ const root=document.getElementById("detail");root.hidden=false;
+ const top=el("header","learn-top"),toggle=el("button","learn-toggle","☰"),brand=link("GradStudio","../../../templates/homepage-coverflow/","learn-brand"),crumb=el("div","learn-crumb",subjectTitle),back=link("← All sections",overviewURL,"learn-back");
+ toggle.type="button";toggle.setAttribute("aria-label","Toggle section navigation");toggle.setAttribute("aria-expanded",String(!matchMedia("(max-width:760px)").matches));toggle.setAttribute("aria-controls","lesson-sidebar");const themeBtn=el("button","studio-theme");themeBtn.type="button";const icons={menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14"/></svg>',moon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.7 15.4A9 9 0 0 1 8.6 3.3 9 9 0 1 0 20.7 15.4Z"/></svg>',sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>'};toggle.innerHTML=icons.menu;crumb.replaceChildren(link(catalogName,catalogURL),el("span","","/"),link(subjectTitle,overviewURL));const zoomGroup=el("div","studio-zoom"),zoomOut=el("button","","−"),zoomValue=el("button","zoom-value","100%"),zoomIn=el("button","","+");zoomGroup.setAttribute("role","group");zoomGroup.setAttribute("aria-label","Lesson content size");for(const b of [zoomOut,zoomValue,zoomIn])b.type="button";zoomOut.setAttribute("aria-label","Decrease lesson size");zoomIn.setAttribute("aria-label","Increase lesson size");zoomValue.setAttribute("aria-label","Reset lesson size to 100 percent");zoomValue.title="Reset to 100%";zoomGroup.append(zoomOut,zoomValue,zoomIn);const fullscreenBtn=el("button","studio-fullscreen"),exitFullscreenBtn=el("button","studio-fullscreen-exit");fullscreenBtn.type=exitFullscreenBtn.type="button";const expandIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg>',collapseIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h6V3m12 6h-6V3M9 21v-6H3m12 6v-6h6"/></svg>';fullscreenBtn.innerHTML=expandIcon;exitFullscreenBtn.innerHTML=collapseIcon;fullscreenBtn.title="Fullscreen lesson";fullscreenBtn.setAttribute("aria-label","Enter lesson fullscreen");exitFullscreenBtn.title="Exit fullscreen";exitFullscreenBtn.setAttribute("aria-label","Exit lesson fullscreen");const devBadge=el("span","dev-label","DEV");devBadge.title="Development playground — experimental changes only";brand.href="./";top.append(toggle,brand,devBadge,crumb,back,zoomGroup,fullscreenBtn);
+ const layout=el("div","learn-layout"),side=el("aside","learn-side"),sidehead=el("div","learn-sidehead"),scroll=el("nav","learn-scroll");side.id="lesson-sidebar";scroll.setAttribute("aria-label",subjectTitle+" sections and chapters");const filter=el("label","studio-filter"),filterInput=el("input");filterInput.type="search";filterInput.placeholder="Find a section or chapter";filterInput.setAttribute("aria-label","Find a section or chapter");filter.append(el("span","","⌕"),filterInput);sidehead.append(el("div","studio-overline","YOUR LEARNING SPACE"),el("h2","",subjectTitle),el("p","",sections.length+" sections · "+realChapters+" chapters"),filter);side.append(sidehead,scroll);
+ const main=el("div","learn-main"),bar=el("div","learn-contentbar"),locationLabel=el("span","learn-location"),status=el("span","learn-status");let frame=el("iframe","learn-frame");status.setAttribute("role","status");frame.title="Selected chapter HTML";const arrows=el("div","studio-controls"),previous=el("button","","‹"),next=el("button","","›");previous.type=next.type="button";previous.setAttribute("aria-label","Previous chapter");next.setAttribute("aria-label","Next chapter");arrows.append(previous,next);top.insertBefore(arrows,zoomGroup);status.className="studio-sr-only";main.append(status,frame);
+ main.append(exitFullscreenBtn);
+ const activeFullscreen=()=>document.fullscreenElement===main||main.classList.contains("studio-focus");
+ function syncFullscreen(){const active=activeFullscreen();fullscreenBtn.innerHTML=active?collapseIcon:expandIcon;fullscreenBtn.setAttribute("aria-pressed",String(active));fullscreenBtn.setAttribute("aria-label",active?"Exit lesson fullscreen":"Enter lesson fullscreen");fullscreenBtn.title=active?"Exit fullscreen":"Fullscreen lesson"}
+ async function leaveFullscreen(){main.classList.remove("studio-focus");if(document.fullscreenElement===main&&document.exitFullscreen){try{await document.exitFullscreen()}catch{}}syncFullscreen()}
+ async function toggleFullscreen(){if(activeFullscreen()){await leaveFullscreen();return}if(main.requestFullscreen){try{await main.requestFullscreen();syncFullscreen();return}catch{}}main.classList.add("studio-focus");syncFullscreen()}
+ fullscreenBtn.onclick=toggleFullscreen;exitFullscreenBtn.onclick=leaveFullscreen;document.addEventListener("fullscreenchange",syncFullscreen);document.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeFullscreen())leaveFullscreen()});frame.addEventListener("load",()=>{try{frame.contentDocument.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeFullscreen())leaveFullscreen()})}catch{}});syncFullscreen();
+
+ const overlay=el("button","learn-overlay");overlay.type="button";overlay.setAttribute("aria-label","Close section navigation");layout.append(side,overlay,main);root.append(top,layout);
+ const rail=el("div","gs-mobile-rail");rail.setAttribute("role","group");rail.setAttribute("aria-label","Learning controls");
+ const railIcons={"menu":"<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M10 3v18\"/>","home":"<path d=\"m3 10 9-7 9 7v9a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z\"/>","fullscreen":"<path d=\"M15 3h6v6M9 21H3v-6\"/>","sections":"<circle cx=\"7\" cy=\"7\" r=\"3\"/><circle cx=\"17\" cy=\"7\" r=\"3\"/><circle cx=\"7\" cy=\"17\" r=\"3\"/><circle cx=\"17\" cy=\"17\" r=\"3\"/>","next":"<path d=\"m9 5 7 7-7 7\"/>","previous":"<path d=\"m15 5-7 7 7 7\"/>"};
+ function railControl(name,label,action){const b=el("button","");b.type="button";b.title=label;b.setAttribute("aria-label",label);b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+railIcons[name]+'</svg>';b.onclick=action;rail.append(b);return b}
+ const railToggle=railControl("menu","Toggle sidebar",()=>toggle.click());railToggle.setAttribute("aria-controls","lesson-sidebar");
+ railControl("home","Home",()=>location.assign(new URL("../../../templates/homepage-coverflow/",location.href)));
+ const railFullscreen=railControl("fullscreen","Fullscreen",()=>fullscreenBtn.click());
+ railControl("sections","All sections",()=>location.assign(back.href));
+ const railNext=railControl("next","Next lesson",()=>next.click()),railPrev=railControl("previous","Previous lesson",()=>previous.click());
+ window.gsPersonalLibrary?.mountButton(rail,"lesson",true);
+ layout.prepend(rail);
+ const syncRail=()=>{railToggle.setAttribute("aria-expanded",toggle.getAttribute("aria-expanded")||"false");railPrev.disabled=previous.disabled;railNext.disabled=next.disabled;railFullscreen.setAttribute("aria-pressed",fullscreenBtn.getAttribute("aria-pressed")||"false");};
+ const railObserver=new MutationObserver(syncRail);for(const control of [toggle,previous,next,fullscreenBtn])railObserver.observe(control,{attributes:true,attributeFilter:["aria-expanded","aria-pressed","disabled"]});syncRail();
+
+ const mobile=matchMedia("(max-width:760px)");function placeZoom(){if(mobile.matches){rail.append(zoomGroup);}else{top.insertBefore(zoomGroup,fullscreenBtn);}}placeZoom();mobile.addEventListener("change",placeZoom);function syncSidebar(){const visible=mobile.matches?layout.classList.contains("drawer-open"):!layout.classList.contains("sidebar-hidden");toggle.setAttribute("aria-expanded",String(visible));toggle.title=visible?"Hide sidebar":"Show sidebar"}function drawer(open){if(mobile.matches)layout.classList.toggle("drawer-open",open);syncSidebar()}mobile.addEventListener("change",()=>{layout.classList.remove("drawer-open","sidebar-hidden");syncSidebar()});syncSidebar();
+ toggle.onclick=()=>{if(matchMedia("(max-width:760px)").matches){drawer(!layout.classList.contains("drawer-open"))}else{layout.classList.toggle("sidebar-hidden");syncSidebar()}};overlay.onclick=()=>drawer(false);document.addEventListener("keydown",e=>{if(e.key==="Escape")drawer(false)});
+ let selectedSection=initial,selectedChapter=initial.chapters.find(c=>c.id===params.get("chapter"))||(!window.gsViewportMode?.isMobileDevice?initial.chapters[0]:null)||null,expanded=initial.id,request=0;
+ const refs=new Map(),chapterRefs=new Map();
+ for(const section of sections){
+  const group=el("div","learn-group"),head=el("button","learn-section"),label=el("span"),name=el("span","learn-section-name",section.title),meta=el("span","learn-section-meta",section.chapters[0]?.demo?"Chapters pending":section.chapters.length+" chapters"),chevron=el("span","learn-chevron","›"),children=el("div","learn-children");
+  head.type="button";children.id="chapters-"+section.id;head.setAttribute("aria-controls",children.id);chevron.setAttribute("aria-hidden","true");label.append(name,meta);head.append(el("span","studio-num",String(sections.indexOf(section)+1).padStart(2,"0")),label,chevron);
+  head.onclick=()=>{expanded=expanded===section.id?null:section.id;if(filterInput.value){filterInput.value="";filterInput.dispatchEvent(new Event("input"))}paint()};
+  for(const chapter of section.chapters){const b=el("button","learn-chapter");b.type="button";b.append(el("span","",chapter.title),el("small","",chapter.demo?"Demo content":chapter.file?chapter.id+" · Published":chapter.id+" · "+chapter.count+" planned cards"));b.onclick=()=>choose(section,chapter,true,true);chapterRefs.set(chapter.id,b);children.append(b)}
+  group.append(head,children);scroll.append(group);refs.set(section.id,{head,children,group})
+ }
+ function paint(){for(const [id,ref] of refs){const open=id===expanded,current=id===selectedSection?.id;ref.head.setAttribute("aria-expanded",String(open));ref.head.dataset.currentSection=String(current);if(current)ref.head.setAttribute("aria-current","location");else ref.head.removeAttribute("aria-current");ref.children.hidden=!open}for(const [id,b] of chapterRefs)b.setAttribute("aria-current",String(id===selectedChapter?.id));const i=flat.findIndex(x=>x.chapter.id===selectedChapter?.id);previous.disabled=i<=0;next.disabled=i<0||i>=flat.length-1}
+ let revealFrame=0;
+ function revealReadingPosition(){if(revealFrame)cancelAnimationFrame(revealFrame);revealFrame=requestAnimationFrame(()=>{revealFrame=0;if(toggle.getAttribute("aria-expanded")!=="true"||!scroll.clientHeight)return;const ref=refs.get(selectedSection?.id);if(!ref||ref.group.hidden)return;const lesson=chapterRefs.get(selectedChapter?.id),target=lesson&&!lesson.hidden&&!ref.children.hidden?lesson:ref.head;if(!target.getClientRects().length)return;const viewport=scroll.getBoundingClientRect(),head=ref.head.getBoundingClientRect(),rect=target.getBoundingClientRect(),pad=12,available=scroll.clientHeight-2*pad;const first=target!==ref.head&&rect.bottom-head.top<=available?head.top:rect.top;const top=viewport.top+scroll.clientTop+pad,bottom=viewport.top+scroll.clientTop+scroll.clientHeight-pad;if(first<top||rect.bottom>bottom){const span=rect.bottom-first;const offset=span<=available?(first-top+rect.bottom-bottom)/2:first-top;scroll.scrollTop=Math.max(0,Math.min(scroll.scrollHeight-scroll.clientHeight,scroll.scrollTop+offset))}})}
+ function restoreReadingPosition(){if(filterInput.value)return;if(selectedSection){expanded=selectedSection.id;paint();revealReadingPosition()}}
+ toggle.addEventListener("click",()=>{if(toggle.getAttribute("aria-expanded")==="true")restoreReadingPosition()});
+ mobile.addEventListener("change",()=>{if(toggle.getAttribute("aria-expanded")==="true")restoreReadingPosition()});
+ let theme="dark",zoom=100;try{const saved=Number(localStorage.getItem("gradstudio-playground-zoom"));if(saved>=50&&saved<=200)zoom=saved}catch{}
+ function applyFrameTheme(target=frame){try{if(target.dataset.publishedSource==="true"){target.contentWindow?.postMessage({kind:"gs-lesson-style",theme,zoom},"*");return;}const doc=target.contentDocument;if(!doc||!doc.documentElement||!doc.head)return;doc.documentElement.dataset.theme=theme;let st=doc.getElementById("studio-theme-bridge");if(!st){st=doc.createElement("style");st.id="studio-theme-bridge";doc.head.append(st)}const dark=theme==="dark";st.textContent=(dark?':root{color-scheme:dark;--bg:#000;--card:#212121;--soft:#2b2b2b;--line:#424242;--text:#ececec;--muted:#b4b4b4;--accent:#fb923c;--green:#4ade80}html,body{background:#000!important;color:#ececec!important}.top{background:#000!important;border-color:#303030!important}':':root{color-scheme:light;--bg:#fff;--card:#f5f5f7;--soft:#eeeef1;--line:#dedee3;--text:#1d1d1f;--muted:#66666b;--accent:#c65a1a;--green:#28754c}html,body{background:#fff!important;color:#1d1d1f!important}.top{background:#fff!important;border-color:#dedee3!important}.card,.card-picker{background:var(--card)!important;border-color:var(--line)!important}.picker-list a{color:var(--text)!important;border-color:var(--line)!important}.picker-list a[aria-current="location"]{background:var(--soft)!important}')+'footer,.bottom-nav,.lesson-nav,.chapter-nav,.pagination,.navigation-bar,.bottom-navigation{background:#121212!important;color:#ededed!important;border-color:#333!important;color-scheme:dark}a{color:var(--accent)}.picker-list a[aria-current="location"]{box-shadow:inset 3px 0 var(--accent)!important}.picker-list,.card-picker summary{border-color:var(--line)!important}';doc.documentElement.style.zoom=String(zoom/100)}catch{}}
+ function setTheme(){theme="dark";main.dataset.contentTheme=theme;document.body.dataset.theme="dark";document.documentElement.style.colorScheme="dark";document.querySelector('meta[name="color-scheme"]').content="dark";themeBtn.innerHTML=theme==="light"?icons.moon:icons.sun;const label=theme==="light"?"Switch lesson content to dark theme":"Switch lesson content to light theme";themeBtn.title=label;themeBtn.setAttribute("aria-label",label);themeBtn.setAttribute("aria-pressed",String(theme==="dark"));try{localStorage.setItem("gradstudio-playground-theme",theme)}catch{}applyFrameTheme()}
+ function setZoom(n){zoom=Math.max(50,Math.min(200,Math.round(n/10)*10));zoomValue.textContent=zoom+"%";zoomValue.setAttribute("aria-label","Lesson size "+zoom+" percent. Reset to 100 percent");zoomOut.disabled=zoom<=50;zoomIn.disabled=zoom>=200;try{localStorage.setItem("gradstudio-playground-zoom",String(zoom))}catch{}applyFrameTheme()}
+ zoomOut.onclick=()=>setZoom(zoom-10);zoomIn.onclick=()=>setZoom(zoom+10);zoomValue.onclick=()=>setZoom(100);frame.addEventListener("load",()=>applyFrameTheme());setTheme(theme);setZoom(zoom);
+ const flat=sections.flatMap(section=>section.chapters.map(chapter=>({section,chapter})));function move(n){if(!selectedChapter)return;const i=flat.findIndex(x=>x.chapter.id===selectedChapter.id),x=flat[i+n];if(x)choose(x.section,x.chapter,true,false)}previous.onclick=()=>move(-1);next.onclick=()=>move(1);filterInput.addEventListener("input",()=>{const q=filterInput.value.trim().toLowerCase();for(const section of sections){const ref=refs.get(section.id);const whole=(section.title+" "+section.id).toLowerCase().includes(q);let found=false;for(const chapter of section.chapters){const b=chapterRefs.get(chapter.id);const hit=!q||whole||(chapter.title+" "+chapter.id).toLowerCase().includes(q);b.hidden=!hit;found=found||hit}ref.group.hidden=!!q&&!found;ref.children.hidden=q?!found:section.id!==expanded;ref.head.setAttribute("aria-expanded",String(q?found:section.id===expanded))}});
+ const escapeHtml=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+ const page=(heading,body)=>"<!doctype html><html lang='en' data-theme='"+theme+"'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><style>"+":root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#000;color:#ededed;font:16px/1.6 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}main{max-width:1120px;margin:auto;padding:clamp(24px,4.4vw,64px) clamp(18px,4vw,56px) 72px}h1,h2,p{margin:0}h1{font-size:clamp(32px,4.5vw,62px);letter-spacing:-.055em;line-height:1.07;font-weight:650;margin:12px 0 16px}h2{font-size:clamp(20px,2.4vw,29px);letter-spacing:-.035em;font-weight:600;line-height:1.2}p{color:#aaa}.eyebrow{font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.1em;color:#a3a3a3}.lesson-hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(20px,3.5vw,45px);padding:0 0 32px;border-bottom:1px solid #292929}.lesson-hero img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;object-fit:contain}.lesson-stat{font-size:14px;color:#a3a3a3}.lesson-stat b{font-size:27px;letter-spacing:-.04em;color:#eee;font-weight:600;margin-right:7px}.outline-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:32px 0 18px}.outline-head p{font-size:12px;text-align:right}.notice{font-size:13px;color:#aaa;padding:14px 0 0;max-width:650px;line-height:1.5}ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}li{display:flex;align-items:flex-start;gap:14px;min-height:86px;background:#151515;border:1px solid #292929;border-radius:12px;padding:17px 15px;color:#e5e5e5;font-size:14px;line-height:1.45}li .id{flex:0 0 auto;min-width:42px;font:11px/1.5 ui-monospace,monospace;color:#999;padding-top:3px}.outline-title{display:block;min-width:0;overflow-wrap:anywhere}.outline-label{display:block;color:#858585;font-size:10px;letter-spacing:.05em;margin-top:7px}a{color:#ddd}@media(max-width:650px){.lesson-hero{grid-template-columns:1fr;gap:24px}.lesson-hero img{max-width:460px}.outline-head{align-items:start}ol{grid-template-columns:1fr}li{min-height:0;padding:15px}.outline-head p{max-width:120px}}"+":root{color-scheme:light;--pbg:#fff;--ptext:#1d1d1f;--pmuted:#68686f;--pline:#e5e5e8;--pcard:#f5f5f7;--ptitle:#1d1d1f}:root[data-theme=dark]{color-scheme:dark;--pbg:#000;--ptext:#ededed;--pmuted:#a3a3a3;--pline:#292929;--pcard:#151515;--ptitle:#eee}body{background:var(--pbg)!important;color:var(--ptext)!important}p,.eyebrow,.lesson-stat,.notice,li .id,.outline-label{color:var(--pmuted)!important}.lesson-hero{border-color:var(--pline)!important}.lesson-stat b{color:var(--ptitle)!important}li{background:var(--pcard)!important;border-color:var(--pline)!important;color:var(--ptext)!important}a{color:var(--ptext)!important}"+"</style><title>"+escapeHtml(heading)+"</title></head><body><main>"+body+"</main></body></html>";
+ let syllabusPromise;function syllabusDoc(){if(!syllabusPromise)syllabusPromise=fetch(subjectBase+"index.html").then(r=>{if(!r.ok)throw Error("Syllabus unavailable");return r.text()}).then(html=>new DOMParser().parseFromString(html,"text/html")).catch(()=>null);return syllabusPromise}
+ function stageLesson(ticket,options){
+  return window.gsLessonTransition.stage(frame,{...options,current:()=>ticket===request,prepare:async next=>{
+   if(options.metadata){try{const doc=next.contentDocument;if(doc)await window.gsLessonHeader?.apply(doc,options.metadata);}catch{}}
+   applyFrameTheme(next);
+  },commit:next=>{
+   frame=next;
+   frame.addEventListener("load",()=>applyFrameTheme());
+   try{frame.contentDocument?.addEventListener("keydown",e=>{if(e.key==="Escape"&&activeFullscreen())leaveFullscreen()});}catch{}
+   applyFrameTheme();
+  }});
+ }
+ async function load(section,chapter){
+  const ticket=++request;window.gsLessonTransition.cancel(frame);status.textContent="Loading lesson…";locationLabel.textContent=section.title+" / "+(chapter.demo?"Demo preview":chapter.id);document.title=chapter.title+" · GradStudio";frame.title=chapter.title+" — chapter content";
+
+  if(chapter.file&&publishedManifest){
+   try{
+    const url=new URL("../../../"+chapter.file.split("/").map(encodeURIComponent).join("/"),location.href).href;
+    const response=await fetch(url);if(!response.ok)throw Error("Source lesson unavailable");
+    let html=await response.text(),doc=new DOMParser().parseFromString(html,"text/html");
+    const compressed=doc.getElementById("cge-document-gzip");
+    if(compressed){const bytes=Uint8Array.from(atob(compressed.textContent.trim()),x=>x.charCodeAt(0));html=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();doc=new DOMParser().parseFromString(html,"text/html");}
+    if(ticket!==request)return;
+    await window.gsLessonHeader?.apply(doc,{id:chapter.id,title:chapter.title,subject:subjectTitle,sectionTitle:section.title}).catch(()=>{});
+    if(ticket!==request)return;
+    const baseTag=doc.createElement("base");baseTag.href=new URL(".",url).href;doc.head.prepend(baseTag);
+    const bridge=doc.createElement("script");bridge.textContent='(()=>{function apply(t,z){document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;document.documentElement.style.zoom=String(z/100);let s=document.getElementById("gs-source-theme");if(!s){s=document.createElement("style");s.id="gs-source-theme";document.head.append(s)}s.textContent=t==="dark"?":root{color-scheme:dark;--bg:#000;--fg:#eee;--text:#eee;--card:#212121;--muted:#b4b4b4;--line:#424242}html,body{background:#000!important;color:#eee!important}footer,.bottom-nav,.lesson-nav,.chapter-nav,.pagination,.navigation-bar,.bottom-navigation{background:#121212!important;color:#ededed!important;border-color:#333!important;color-scheme:dark}":":root{color-scheme:light;--bg:#fff;--fg:#202124;--text:#202124;--card:#f5f5f7;--muted:#666;--line:#dedee3}html,body{background:#fff!important;color:#202124!important}"}window.addEventListener("message",e=>{if(e.source===parent&&e.data?.kind==="gs-lesson-style")apply("dark",e.data.zoom)});apply('+JSON.stringify(theme)+','+zoom+')})();';doc.head.append(bridge);
+    if(await stageLesson(ticket,{html:"<!doctype html>"+doc.documentElement.outerHTML,title:chapter.title,sandbox:"allow-scripts allow-popups allow-popups-to-escape-sandbox",publishedSource:true}))status.textContent="Published lesson · "+chapter.id;return;
+   }catch(error){if(ticket!==request)return;delete frame.dataset.publishedSource;frame.removeAttribute("sandbox");frame.removeAttribute("src");frame.srcdoc=page(chapter.title,"<h1>"+escapeHtml(chapter.title)+"</h1><p>Unable to open the published lesson. Reload to try again.</p>");status.textContent="Published lesson could not be loaded";return;}
+  }
+  // Keep the current lesson visible until the requested lesson route is resolved.
+  const url="../../../content/"+config.domain+"/"+slug+"/chapters/"+encodeURIComponent(chapter.id)+"/index.html";
+  let published=false;try{if(chapter.demo)throw Error("Demo only");const res=await fetch(url,{method:"GET",cache:"no-cache"});published=res.ok&&/text\/html/i.test(res.headers.get("content-type")||"");if(published){const html=await res.text();published=/<html[\s>]/i.test(html)&&!/<title>\s*(?:404|Page not found)/i.test(html)}}catch{}
+  if(ticket!==request)return;
+  if(published){try{if(await stageLesson(ticket,{url,title:chapter.title,metadata:{id:chapter.id,title:chapter.title,subject:subjectTitle,sectionTitle:section.title}}))status.textContent="Published lesson";}catch{if(ticket===request){status.textContent="Published lesson could not be loaded";frame.title="Lesson unavailable";}}return}
+  // Demo only: reuse the existing published HTML chapters without copying or modifying them.
+  const demoLessons=["../../../content/artificial-intelligence/deep-learning/chapters/CH-121/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-122/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-123/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-124/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-125/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-126/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-127/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-128/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-129/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-130/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-131/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-132/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-133/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-134/index.html","../../../content/artificial-intelligence/deep-learning/chapters/CH-135/index.html"];
+  const demoIndex=flat.findIndex(x=>x.chapter.id===chapter.id)%demoLessons.length;
+  const demoUrl=demoLessons[demoIndex];
+  try{if(!await stageLesson(ticket,{url:demoUrl,title:"Demo lesson HTML — "+demoUrl.match(/CH-\d+/)[0]}))return;}catch{if(ticket===request)status.textContent="Demo lesson could not be loaded";return;}
+  status.textContent="Demo · Deep Learning "+demoUrl.match(/CH-\d+/)[0];
+  status.title="Existing published Deep Learning lesson used to demonstrate the workspace; not the selected subject chapter.";
+
+ }
+ function choose(section,chapter,push,close){window.gsViewportMode?.setReading(true);selectedSection=section;selectedChapter=chapter;expanded=section.id;if(filterInput.value){filterInput.value="";filterInput.dispatchEvent(new Event("input"))}paint();if(push){const url=new URL(location.href);url.searchParams.set("section",section.id);url.searchParams.set("chapter",chapter.id);history.pushState(null,"",url)}const personalLessonURL=new URL(personalSubject.href);personalLessonURL.searchParams.set("section",section.id);personalLessonURL.searchParams.set("chapter",chapter.id);window.gsPersonalLibrary?.recordLesson({id:personalSubject.id+":lesson:"+chapter.id,title:chapter.title,subject:personalSubject.title,section:section.title,chapter:chapter.id,href:personalLessonURL.href,image:personalSubject.image,demo:!!chapter.demo});if(close&&mobile.matches)drawer(false);revealReadingPosition();load(section,chapter)}
+ function showSectionPrompt(section){window.gsViewportMode?.setReading(false);++request;window.gsLessonTransition.cancel(frame);delete frame.dataset.publishedSource;frame.removeAttribute("sandbox");window.gsPersonalLibrary?.clearLesson();status.textContent="Choose a lesson";frame.title="Select a lesson";frame.removeAttribute("src");frame.srcdoc=page(section.title,"<div style='min-height:65vh;display:grid;place-content:center;text-align:center;justify-items:center;gap:12px'><img src='"+escapeHtml(new URL(section.cover.src,location.href).href)+"' alt='"+escapeHtml(section.title)+"' style='width:min(360px,80vw);height:auto;border-radius:14px'><h1 style='font-size:clamp(25px,3.2vw,39px);margin:10px 0 0'>"+escapeHtml(section.title)+"</h1><p>Choose a lesson from the section navigation to begin.</p></div>");document.title=section.title+" · GradStudio"} 
+ if(selectedChapter){choose(initial,selectedChapter,false,false);const url=new URL(location.href);url.searchParams.set("section",initial.id);url.searchParams.set("chapter",selectedChapter.id);history.replaceState(null,"",url)}else{paint();showSectionPrompt(initial);drawer(true)}
+ window.addEventListener("popstate",()=>{const p=new URLSearchParams(location.search),s=sections.find(x=>x.id===p.get("section"));if(!s){location.reload();return}const chapter=s.chapters.find(c=>c.id===p.get("chapter"))||(!window.gsViewportMode?.isMobileDevice?s.chapters[0]:null);if(chapter){choose(s,chapter,false,false)}else{selectedSection=s;selectedChapter=null;expanded=s.id;paint();showSectionPrompt(s);drawer(true);revealReadingPosition()}});
+ /* Initial deep link: show active lesson. */ revealReadingPosition();
+}else if(params.has("section")){document.getElementById("result-count").textContent="Section not found · All available sections shown";}
+})().catch(err=>{document.documentElement.classList.remove("gs-opening-lesson");const loading=document.getElementById("workspace-loading");loading.hidden=false;loading.textContent=err.message||"Subject could not be loaded.";document.getElementById("overview").hidden=true;});
+</script></body></html>

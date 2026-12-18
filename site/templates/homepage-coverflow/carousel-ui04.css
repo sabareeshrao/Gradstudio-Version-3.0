@@ -1,0 +1,24 @@
+/* GradStudio Developer Playground — UI-04 only. */
+body.gs-ui04{--gs-carousel-gap:16px;--gs-carousel-control-gap:8px;--gs-carousel-control-size:34px;--gs-carousel-motion:cubic-bezier(.22,.72,.25,1)}
+body.gs-ui04 button[data-gs-carousel-arrow]{width:var(--gs-carousel-control-size)!important;height:var(--gs-carousel-control-size)!important;min-width:var(--gs-carousel-control-size)!important;min-height:var(--gs-carousel-control-size)!important;max-width:var(--gs-carousel-control-size)!important;max-height:var(--gs-carousel-control-size)!important;flex:0 0 var(--gs-carousel-control-size)!important;background:#e9e9ed!important;color:#535358!important;position:static!important;inset:auto!important;transform:none!important;transition:background-color .18s ease,color .18s ease,scale .18s var(--gs-carousel-motion)!important}
+body.gs-ui04 button[data-gs-carousel-arrow]>svg{width:15px!important;height:15px!important;min-width:15px!important}
+body.gs-ui04 button[data-gs-carousel-arrow]>svg>path{stroke-width:2.1!important}
+body.gs-ui04 button[data-gs-carousel-arrow]:not(:disabled):not([aria-disabled=true]):hover{background:#d9d9de!important;color:#202024!important}
+body.gs-ui04 button[data-gs-carousel-arrow]:not(:disabled):not([aria-disabled=true]):active{scale:.93}
+body.gs-ui04 button[data-gs-carousel-arrow]:disabled,body.gs-ui04 button[data-gs-carousel-arrow][aria-disabled=true]{background:#f0f0f2!important;color:#b5b5ba!important;visibility:visible!important}
+body.gs-ui04 button[data-gs-carousel-arrow]:focus-visible{outline:2px solid #e66b24!important;outline-offset:3px!important}
+body.gs-ui04 :is(#id-30 .gs-depth-controls,.collection .controls,.collection .rail-controls,.row5 .fw-controls,.eng-railbox .eng-controls,.eng-fan .eng-controls,#row-11 .hw22-controls){display:flex;align-items:center;justify-content:flex-end;gap:var(--gs-carousel-control-gap);padding:0;margin:14px 0 0;min-width:0;width:100%;position:relative}
+body.gs-ui04 :is(.gs-depth-controls,.collection .controls) :is(.gs-depth-dots,.dots){order:-1;margin-right:auto;display:flex;align-items:center;gap:7px;min-width:0}
+body.gs-ui04 :is(.gs-depth-controls,.collection .controls) :is(.gs-depth-dots,.dots) button{flex:none}
+body.gs-ui04 :is(.row3 .rail,.row5 .framework-carousel,.row5 .fw-track,.eng-rail,#row-11 .hw22-rail){gap:var(--gs-carousel-gap);padding-block:6px 8px;scrollbar-width:none;-ms-overflow-style:none;overscroll-behavior-inline:contain;scroll-padding-inline:0}
+body.gs-ui04 :is(.row3 .rail,.row5 .framework-carousel,.row5 .fw-track,.eng-rail,#row-11 .hw22-rail)::-webkit-scrollbar{display:none;width:0;height:0}
+body.gs-ui04 .row3 .rail{--gap:var(--gs-carousel-gap)}
+body.gs-ui04 :is(.row3 .rail,.row5 .framework-carousel,.row5 .fw-track,.eng-rail,#row-11 .hw22-rail)>a{scroll-snap-align:start}
+body.gs-ui04 :is(.row3 .rail,.row5 .framework-carousel,.row5 .fw-track,.eng-rail,#row-11 .hw22-rail):focus-visible{outline:2px solid #e66b24;outline-offset:3px;border-radius:8px}
+body.gs-ui04 :is(#id-30 .gs-depth-card,.row1 .fan-card,.eng-fan-card){transition:transform .48s var(--gs-carousel-motion),opacity .34s ease}
+body.gs-ui04 :is(#row-2,#row-10) .cinema-motion-card{transition-timing-function:var(--gs-carousel-motion),ease}
+body.gs-ui04 .row5 .fw-essential>.fw-controls{margin:14px 0 0}
+body.gs-ui04 .row5 .fw-essential-head{margin-bottom:10px}
+body.gs-ui04 :is(.ai-jump,.eng-jump) .jump-arrow{background:#e9e9ed;color:#535358;transition:background .18s ease,color .18s ease}
+@media(max-width:600px){body.gs-ui04{--gs-carousel-gap:12px;--gs-carousel-control-size:32px}body.gs-ui04 :is(#id-30 .gs-depth-controls,.collection .controls,.collection .rail-controls,.row5 .fw-controls,.eng-railbox .eng-controls,.eng-fan .eng-controls,#row-11 .hw22-controls){margin-top:12px}body.gs-ui04 :is(.gs-depth-controls,.collection .controls) :is(.gs-depth-dots,.dots){gap:5px}}
+@media(prefers-reduced-motion:reduce){body.gs-ui04 button[data-gs-carousel-arrow],body.gs-ui04 :is(#id-30 .gs-depth-card,.row1 .fan-card,.eng-fan-card,.cinema-motion-card){transition:none!important}}

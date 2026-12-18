@@ -1,0 +1,8 @@
+{
+  "repository": "sabareeshrao/Gradstudio-Version-2.0",
+  "commit": "e10a1cc6fa9cf2ae84b46189fefddffaef07c095",
+  "routes": [
+    "subjects/explore-engineering/index.html",
+    "subjects/learning/workspace/index.html"
+  ]
+}
