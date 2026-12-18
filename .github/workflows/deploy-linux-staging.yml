@@ -1,4 +1,4 @@
-name: Build and deploy Linux staging
+name: Build and deploy GradStudio staging
 
 on:
   workflow_call:
@@ -25,14 +25,14 @@ jobs:
           path: website
           persist-credentials: false
 
-      - name: Check out the current Linux content on main
+      - name: Check out the current content on main
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: main
           path: content-source
           sparse-checkout: |
-            content/ai/linux
-            reference/ast-syllabus/AI/AST Syllabus
+            content
+            reference/ast-syllabus
           persist-credentials: false
 
       - name: Record the exact content commit
@@ -52,7 +52,7 @@ jobs:
       - name: Package the static assets and Worker configuration
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: gradstudio-linux-staging
+          name: gradstudio-staging-assets
           path: |
             website/dist/
             website/wrangler.jsonc
@@ -74,7 +74,7 @@ jobs:
 
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
-          name: gradstudio-linux-staging
+          name: gradstudio-staging-assets
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
@@ -95,11 +95,12 @@ jobs:
           url="https://gradstudio-v3-staging.gradstudio-non-production.workers.dev/content-release.json?commit=$SOURCE_COMMIT"
           for attempt in {1..12}; do
             if curl --fail --silent --show-error --max-time 10 "$url" |
-              jq -e --arg commit "$SOURCE_COMMIT" '.commit == $commit and .sections > 0 and .lessons > 0' > /dev/null; then
-              echo "Staging is serving Linux content from $SOURCE_COMMIT"
+              jq -e --arg commit "$SOURCE_COMMIT" --slurpfile expected dist/content-release.json \
+                '.commit == $commit and .subjects == $expected[0].subjects' > /dev/null; then
+              echo "Staging is serving content from $SOURCE_COMMIT"
               exit 0
             fi
             sleep 5
           done
-          echo "::error::Staging did not serve the expected Linux content commit $SOURCE_COMMIT."
+          echo "::error::Staging did not serve the expected content commit $SOURCE_COMMIT."
           exit 1

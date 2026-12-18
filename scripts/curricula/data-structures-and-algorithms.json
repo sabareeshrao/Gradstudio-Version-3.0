@@ -1,0 +1,30 @@
+{
+  "directory": "non-ai/data-structures-and-algorithms",
+  "source": "Non AI Completed/Computer Science and Engineering/Data Structures and Algorithms.md",
+  "sections": [
+    {"number": 1, "title": "Algorithmic Thinking, Problem Decomposition and Correctness", "chapters": [["DSA-1", "Pick a Language"], ["DSA-2", "C#"], ["DSA-3", "JavaScript"], ["DSA-4", "C++"], ["DSA-5", "Java"], ["DSA-6", "Python"], ["DSA-7", "Go"], ["DSA-8", "Rust"], ["DSA-9", "Ruby"], ["DSA-10", "Language Syntax"], ["DSA-11", "Control Structures"], ["DSA-12", "Pseudocode"], ["DSA-13", "Functions"], ["DSA-14", "OOP Basics"], ["DSA-15", "What Are Data Structures?"], ["DSA-16", "Why Are Data Structures Important?"], ["DSA-78", "Brute Force"], ["DSA-96", "Algorithm Correctness, Invariants and Proof"]]},
+    {"number": 2, "title": "Time Complexity, Space Complexity and Asymptotic Analysis", "chapters": [["DSA-22", "Time vs Space Complexity"], ["DSA-23", "How to Calculate Complexity?"], ["DSA-24", "Asymptotic Notation"], ["DSA-25", "Big-O Notation"], ["DSA-26", "Big-Theta Notation"], ["DSA-27", "Big-Omega Notation"], ["DSA-28", "Common Runtimes"], ["DSA-29", "Constant Runtime"], ["DSA-30", "Logarithmic Runtime"], ["DSA-31", "Linear Runtime"], ["DSA-32", "Polynomial Runtime"], ["DSA-33", "Exponential Runtime"], ["DSA-34", "Factorial Runtime"]]},
+    {"number": 3, "title": "Arrays, Strings and Sequential Data Structures", "chapters": [["DSA-17", "Arrays"], ["DSA-97", "Strings, Character Sequences and Text Algorithms"], ["DSA-89", "Two Pointer Technique"], ["DSA-91", "Sliding Window Technique"]]},
+    {"number": 4, "title": "Linked Lists and Pointer-Based Structures", "chapters": [["DSA-18", "Linked Lists"], ["DSA-90", "Fast and Slow Pointers"]]},
+    {"number": 5, "title": "Stacks, Queues and Deques", "chapters": [["DSA-19", "Queues"], ["DSA-20", "Stacks"], ["DSA-98", "Deques and Monotonic Queue Patterns"]]},
+    {"number": 6, "title": "Hash Tables, Hashing and Collision Resolution", "chapters": [["DSA-21", "Hash Tables"]]},
+    {"number": 7, "title": "Recursion, Recurrence Relations and Backtracking", "chapters": [["DSA-79", "Recursion"], ["DSA-80", "Backtracking"]]},
+    {"number": 8, "title": "Searching and Binary Search Patterns", "chapters": [["DSA-42", "Search Algorithms"], ["DSA-43", "Linear Search"], ["DSA-44", "Binary Search"]]},
+    {"number": 9, "title": "Sorting Algorithms and Order Statistics", "chapters": [["DSA-35", "Sorting Algorithms"], ["DSA-36", "Bubble Sort"], ["DSA-37", "Insertion Sort"], ["DSA-38", "Selection Sort"], ["DSA-39", "Merge Sort"], ["DSA-40", "Quick Sort"], ["DSA-41", "Heap Sort"], ["DSA-88", "Cyclic Sort"]]},
+    {"number": 10, "title": "Trees, Binary Search Trees and Balanced Trees", "chapters": [["DSA-45", "Tree Data Structures"], ["DSA-46", "Binary Trees"], ["DSA-47", "Binary Search Trees"], ["DSA-48", "AVL Trees"], ["DSA-49", "B-Trees"], ["DSA-51", "In-Order Traversal"], ["DSA-52", "Pre-Order Traversal"], ["DSA-53", "Post-Order Traversal"], ["DSA-54", "Breadth-First Search in Trees"], ["DSA-55", "Depth-First Search in Trees"], ["DSA-72", "2-3 Trees"], ["DSA-73", "B/B+ Trees"]]},
+    {"number": 11, "title": "Heaps, Priority Queues and Selection Algorithms", "chapters": [["DSA-50", "Heap"], ["DSA-85", "Kth Element"], ["DSA-86", "Two Heaps"]]},
+    {"number": 12, "title": "Tries and String Matching Algorithms", "chapters": [["DSA-67", "Trie"], ["DSA-71", "Suffix Trees and Arrays"], ["DSA-99", "Linear-Time String Matching with KMP"]]},
+    {"number": 13, "title": "Graphs, Representations and Traversal", "chapters": [["DSA-56", "Graph Data Structures"], ["DSA-57", "Directed Graph"], ["DSA-58", "Undirected Graph"], ["DSA-59", "Breadth-First Search in Graphs"], ["DSA-60", "Depth-First Search in Graphs"], ["DSA-92", "Island Traversal"]]},
+    {"number": 14, "title": "Shortest Paths, Minimum Spanning Trees and Connectivity", "chapters": [["DSA-61", "Shortest Path Algorithms"], ["DSA-62", "Dijkstra's Algorithm"], ["DSA-63", "Bellman-Ford Algorithm"], ["DSA-64", "A* Algorithm"], ["DSA-65", "Prim's Algorithm"], ["DSA-66", "Kruskal's Algorithm"]]},
+    {"number": 15, "title": "Disjoint Set Union and Dynamic Connectivity", "chapters": [["DSA-70", "Disjoint Set (Union-Find)"]]},
+    {"number": 16, "title": "Greedy Algorithms and Exchange Arguments", "chapters": [["DSA-81", "Greedy Algorithms"], ["DSA-87", "Merge Intervals"]]},
+    {"number": 17, "title": "Dynamic Programming and State-Space Design", "chapters": [["DSA-84", "Dynamic Programming"]]},
+    {"number": 18, "title": "Divide and Conquer and Recursive Optimization", "chapters": [["DSA-83", "Divide and Conquer"]]},
+    {"number": 19, "title": "Range Queries, Segment Trees and Fenwick Trees", "chapters": [["DSA-68", "Segment Trees"], ["DSA-69", "Fenwick Trees"], ["DSA-74", "Skip List"], ["DSA-75", "ISAM"], ["DSA-76", "Linear Indexing"], ["DSA-77", "Tree-Based Indexing"]]},
+    {"number": 20, "title": "Bit Manipulation and Combinatorial Algorithms", "chapters": [["DSA-100", "Bit Manipulation and Bitmask Representations"], ["DSA-101", "Combinatorial Enumeration and Counting"]]},
+    {"number": 21, "title": "Advanced Graph Algorithms and Network Flow", "chapters": [["DSA-102", "Advanced Graph Algorithms and Maximum Flow"]]},
+    {"number": 22, "title": "Amortized Analysis, Randomized Algorithms and Lower Bounds", "chapters": [["DSA-82", "Randomized Algorithms"], ["DSA-103", "Amortized Analysis and Aggregate Cost"]]},
+    {"number": 23, "title": "Algorithm Testing, Benchmarking and Problem-Solving Patterns", "chapters": [["DSA-93", "Multi-Threaded Problem Solving"], ["DSA-94", "LeetCode"], ["DSA-95", "Edabit"], ["DSA-104", "Algorithm Testing, Benchmarking and Debugging"]]},
+    {"number": 24, "title": "End-to-End Algorithmic Design Projects", "chapters": [["DSA-105", "End-to-End Algorithmic Design Project"]]}
+  ]
+}

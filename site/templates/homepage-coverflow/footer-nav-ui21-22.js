@@ -6,7 +6,7 @@ const routes={home:"templates/homepage-coverflow/",ai:"subjects/explore-intellig
 const current=Object.keys(routes).find(k=>rel===routes[k]||rel===routes[k]+"index.html");
 if(!current)return;window.__gsFooterNav=true;
 const prototype=new URL("https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/");
-const url=p=>new URL(p,p.startsWith(routes.eng)?root:prototype).href;
+const url=p=>new URL(p,[routes.eng,routes.ai,routes.library].some(route=>p.startsWith(route))?root:prototype).href;
 const home=routes.home;
 const account=home+"?account=1";
 const groups=[

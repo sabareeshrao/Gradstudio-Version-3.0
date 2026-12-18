@@ -1,0 +1,30 @@
+{
+  "directory": "ai/linux",
+  "ast": "reference/ast-syllabus/AI/AST Syllabus/Linux.md",
+  "artwork": [
+    "SEC-1119",
+    "SEC-1125",
+    "SEC-1120",
+    "SEC-1121",
+    "SEC-1121",
+    "SEC-1123",
+    "SEC-1122",
+    "SEC-1122",
+    "SEC-1124",
+    "SEC-1126",
+    "SEC-1127",
+    "SEC-1127",
+    "SEC-1129",
+    "SEC-1130",
+    "SEC-1125",
+    "SEC-1132",
+    "SEC-1131",
+    "SEC-1140",
+    "SEC-1133",
+    "SEC-1136",
+    "SEC-1135",
+    "SEC-1137",
+    "SEC-1138",
+    "SEC-1141"
+  ]
+}

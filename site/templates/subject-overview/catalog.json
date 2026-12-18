@@ -1,14 +1,196 @@
 {
   "subjects": {
+    "agentic-ai": {
+      "title": "Agentic AI",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/agentic-ai/thumbnails/domain-cover.svg",
+      "description": "Agentic AI focuses on systems that pursue goals through planning, tool use, feedback and successive actions, rather than producing only a single response.",
+      "canonical": "artificial-intelligence/agentic-ai/syllabus.json"
+    },
+    "c": {
+      "title": "C",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/c/thumbnails/domain-cover.svg",
+      "description": "C is a systems programming language that gives developers direct control over memory and low-level operations. It is fundamental to operating systems, embedded software and many runtime libraries.",
+      "canonical": "non-artificial-intelligence/c/syllabus.json"
+    },
+    "computational-intelligence": {
+      "title": "Computational Intelligence",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/computational-intelligence/thumbnails/domain-cover.svg",
+      "description": "Computational intelligence explores adaptive approaches to difficult problems, including neural networks, fuzzy systems and evolutionary optimization.",
+      "canonical": "artificial-intelligence/computational-intelligence/syllabus.json"
+    },
+    "computer-architecture": {
+      "title": "Computer Architecture",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/computer-architecture/thumbnails/domain-cover.svg",
+      "description": "Computer architecture studies how processors, memory and instruction sets work together to execute programs, balancing performance, cost and power.",
+      "canonical": "non-artificial-intelligence/computer-architecture/syllabus.json"
+    },
+    "cpp": {
+      "title": "C++",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/cpp/thumbnails/domain-cover.svg",
+      "description": "C++ combines low-level control with high-level abstractions, including classes, templates and generic programming. It is used where performance and resource management matter.",
+      "canonical": "non-artificial-intelligence/cpp/syllabus.json"
+    },
+    "csharp": {
+      "title": "C#",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/csharp/thumbnails/domain-cover.svg",
+      "description": "C# is a statically typed programming language in the .NET ecosystem. It supports application development, web services, games and asynchronous programming.",
+      "canonical": "non-artificial-intelligence/csharp/syllabus.json"
+    },
+    "data-analytics": {
+      "title": "Data Analytics",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/data-analytics/thumbnails/domain-cover.svg",
+      "description": "Data analytics uses data processing, statistics and visualization to answer questions and support decisions. It turns raw information into interpretable evidence.",
+      "canonical": "non-artificial-intelligence/data-analytics/syllabus.json"
+    },
+    "data-engineering": {
+      "title": "Data Engineering",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/data-engineering/thumbnails/domain-cover.svg",
+      "description": "Data engineering builds reliable systems for collecting, transforming, storing and delivering data. It supports analytics, machine learning and operational applications.",
+      "canonical": "non-artificial-intelligence/data-engineering/syllabus.json"
+    },
+    "data-structures-and-algorithms": {
+      "title": "Data Structures and Algorithms",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/data-structures-and-algorithms/thumbnails/domain-cover.svg",
+      "description": "Data structures organize information, while algorithms specify steps for solving problems. Together they help developers reason about correctness, efficiency and resource use.",
+      "canonical": "non-artificial-intelligence/data-structures-and-algorithms/syllabus.json"
+    },
+    "devops": {
+      "title": "DevOps",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/devops/thumbnails/domain-cover.svg",
+      "description": "DevOps integrates software development and operations through automation, collaboration and continuous delivery. It aims to make software changes safer and more reliable.",
+      "canonical": "non-artificial-intelligence/devops/syllabus.json"
+    },
+    "django": {
+      "title": "Django",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/django/thumbnails/domain-cover.svg",
+      "description": "Django is a Python web framework that provides routing, database models, templates, authentication and other components for building web applications.",
+      "canonical": "non-artificial-intelligence/django/syllabus.json"
+    },
+    "fastapi": {
+      "title": "FastAPI",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/fastapi/thumbnails/domain-cover.svg",
+      "description": "FastAPI is a Python web framework for building APIs using type annotations, validation and automatic API documentation. It supports synchronous and asynchronous code.",
+      "canonical": "non-artificial-intelligence/fastapi/syllabus.json"
+    },
+    "fuzzy-logic": {
+      "title": "Fuzzy Logic",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/fuzzy-logic/thumbnails/domain-cover.svg",
+      "description": "Fuzzy logic represents degrees of truth rather than only true or false values. It is useful when categories and decision boundaries are gradual or imprecise.",
+      "canonical": "artificial-intelligence/fuzzy-logic/syllabus.json"
+    },
+    "go": {
+      "title": "Go",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/go/thumbnails/domain-cover.svg",
+      "description": "Go is a compiled programming language designed for simplicity, concurrency and practical software engineering. It is popular for cloud services, networking and command-line tools.",
+      "canonical": "non-artificial-intelligence/go/syllabus.json"
+    },
+    "javascript": {
+      "title": "JavaScript",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/javascript/thumbnails/domain-cover.svg",
+      "description": "JavaScript is the programming language of interactive web pages and also runs outside the browser. It supports event-driven applications, asynchronous operations and server-side development.",
+      "canonical": "non-artificial-intelligence/javascript/syllabus.json"
+    },
+    "json": {
+      "title": "JSON",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/json/thumbnails/domain-cover.svg",
+      "description": "JSON is a lightweight text format for exchanging structured data using objects, arrays and primitive values. It is widely used in APIs and configuration.",
+      "canonical": "non-artificial-intelligence/json/syllabus.json"
+    },
     "linux": {
       "title": "Linux",
       "domain": "non-artificial-intelligence",
       "category": "DevOps, Reliability & Testing",
       "cover": "subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg",
       "description": "Linux is an open-source operating system kernel used in many distributions. Its ecosystem supports servers, desktops, embedded devices and cloud infrastructure.",
-      "availability": "published",
-      "canonical": "non-artificial-intelligence/linux/syllabus.json",
-      "route": "chapter"
+      "canonical": "non-artificial-intelligence/linux/syllabus.json"
+    },
+    "nodejs": {
+      "title": "Node.js",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/nodejs/thumbnails/domain-cover.svg",
+      "description": "Node.js is a JavaScript runtime that executes code outside the browser. Its event-driven architecture is useful for servers, network applications and development tools.",
+      "canonical": "non-artificial-intelligence/nodejs/syllabus.json"
+    },
+    "operating-systems": {
+      "title": "Operating Systems",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/operating-systems/thumbnails/domain-cover.svg",
+      "description": "Operating systems manage hardware resources and provide services to programs. They handle processes, memory, storage, scheduling and device access.",
+      "canonical": "non-artificial-intelligence/operating-systems/syllabus.json"
+    },
+    "php": {
+      "title": "PHP",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/php/thumbnails/domain-cover.svg",
+      "description": "PHP is a server-side scripting language widely used to generate dynamic websites and build web applications. It integrates with databases and web servers.",
+      "canonical": "non-artificial-intelligence/php/syllabus.json"
+    },
+    "probabilistic-ai": {
+      "title": "Probabilistic AI",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/probabilistic-ai/thumbnails/domain-cover.svg",
+      "description": "Probabilistic AI models uncertainty explicitly using probability distributions and inference. It supports reasoning and prediction when observations are incomplete or noisy.",
+      "canonical": "artificial-intelligence/probabilistic-ai/syllabus.json"
+    },
+    "r": {
+      "title": "R",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/r/thumbnails/domain-cover.svg",
+      "description": "R is a programming language and environment for statistical computing, data analysis and visualization. Its package ecosystem supports research and applied statistics.",
+      "canonical": "non-artificial-intelligence/r/syllabus.json"
+    },
+    "rust": {
+      "title": "Rust",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/rust/thumbnails/domain-cover.svg",
+      "description": "Rust is a systems programming language designed for performance and memory safety. Its ownership model helps prevent many memory errors without a garbage collector.",
+      "canonical": "non-artificial-intelligence/rust/syllabus.json"
+    },
+    "typescript": {
+      "title": "TypeScript",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/typescript/thumbnails/domain-cover.svg",
+      "description": "TypeScript extends JavaScript with static type checking. It helps developers model data, detect mistakes earlier and maintain larger applications while compiling to JavaScript.",
+      "canonical": "non-artificial-intelligence/typescript/syllabus.json"
     }
   }
 }

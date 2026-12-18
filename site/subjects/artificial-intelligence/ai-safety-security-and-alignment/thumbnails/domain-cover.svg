@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="cover-title">
+<title id="cover-title">AI Safety, Security and Alignment — Assurance Boundary Architecture</title>
+<defs>
+<linearGradient id="aisafetybg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fcfaf5"/><stop offset="1" stop-color="#eae9e2"/></linearGradient>
+<linearGradient id="aisafetyouter" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6ebe2"/><stop offset="1" stop-color="#d2ded5"/></linearGradient>
+<linearGradient id="aisafetyinner" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0e8d8"/><stop offset="1" stop-color="#d6c6a4"/></linearGradient>
+</defs>
+<rect width="640" height="360" fill="url(#aisafetybg)"/>
+<g font-family="Arial,sans-serif">
+<text x="320" y="27" text-anchor="middle" font-size="10" letter-spacing="2.8" fill="#7e8276">GRADSTUDIO / ARTIFICIAL INTELLIGENCE</text>
+<g text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#3d524c"><text x="320" y="73">AI Safety, Security</text><text x="320" y="113">and Alignment</text></g>
+<g transform="translate(320 229)">
+<circle r="94" fill="none" stroke="#a5b6aa" stroke-width=".8" stroke-dasharray="3 5"/>
+<polygon points="0,-86 74,-43 74,43 0,86 -74,43 -74,-43" fill="url(#aisafetyouter)" stroke="#83a092" stroke-width="1.3"/>
+<polygon points="0,-65 56,-32 56,32 0,65 -56,32 -56,-32" fill="#f1f4eb" stroke="#a3b8a5" stroke-width="1"/>
+<polygon points="0,-45 39,-22 39,22 0,45 -39,22 -39,-22" fill="url(#aisafetyinner)" stroke="#baa986"/>
+<polygon points="0,-32 28,-16 28,16 0,32 -28,16 -28,-16" fill="#f7f3e9" stroke="#b4a78c"/>
+<g stroke="#91a497" stroke-width=".8" opacity=".65" fill="none"><path d="M0 -86V-65" transform="rotate(0)"/><path d="M0 -86V-65" transform="rotate(60)"/><path d="M0 -86V-65" transform="rotate(120)"/><path d="M0 -86V-65" transform="rotate(180)"/><path d="M0 -86V-65" transform="rotate(240)"/><path d="M0 -86V-65" transform="rotate(300)"/></g>
+<g stroke="#8ea498" stroke-width=".9" fill="none"><path d="M-15 -14L0 -9 15 -14"/><path d="M-15 -14L0 9 15 -14"/><path d="M-15 0L0 -9 15 0"/><path d="M-15 0L0 9 15 0"/><path d="M-15 14L0 -9 15 14"/><path d="M-15 14L0 9 15 14"/></g>
+<circle cx="-15" cy="-14" r="3.2" fill="#8ba99b"/><circle cx="15" cy="-14" r="3.2" fill="#bcab85"/><circle cx="-15" cy="0" r="3.2" fill="#8ba99b"/><circle cx="15" cy="0" r="3.2" fill="#bcab85"/><circle cx="-15" cy="14" r="3.2" fill="#8ba99b"/><circle cx="15" cy="14" r="3.2" fill="#bcab85"/>
+<circle cy="-9" r="3.8" fill="#587f71" stroke="#edf3e7"/><circle cy="9" r="3.8" fill="#587f71" stroke="#edf3e7"/>
+<g transform="rotate(30) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g><g transform="rotate(90) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g><g transform="rotate(150) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g><g transform="rotate(210) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g><g transform="rotate(270) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g><g transform="rotate(330) translate(0 -76)"><rect x="-5" y="-2" width="10" height="4" rx="1" fill="#88a496"/></g>
+</g>
+<g transform="translate(46 162)"><text font-size="10" letter-spacing="1.4" fill="#97796e">ADVERSARIAL INPUT</text>
+<g transform="translate(0 16)"><path d="M0 0H22L30 8 22 16H0Z" fill="#e8d5cc" stroke="#c5a499" stroke-width=".8"/><path d="M9 4L17 12M17 4L9 12" stroke="#ab7b70" stroke-width="1.4"/><path d="M35 8H109" stroke="#c4a296" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M117 2V14" stroke="#a97e72" stroke-width="2.3" stroke-linecap="round"/></g><g transform="translate(0 44)"><path d="M0 0H22L30 8 22 16H0Z" fill="#e8d5cc" stroke="#c5a499" stroke-width=".8"/><path d="M9 4L17 12M17 4L9 12" stroke="#ab7b70" stroke-width="1.4"/><path d="M35 8H121" stroke="#c4a296" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M129 2V14" stroke="#a97e72" stroke-width="2.3" stroke-linecap="round"/></g><g transform="translate(0 72)"><path d="M0 0H22L30 8 22 16H0Z" fill="#e8d5cc" stroke="#c5a499" stroke-width=".8"/><path d="M9 4L17 12M17 4L9 12" stroke="#ab7b70" stroke-width="1.4"/><path d="M35 8H133" stroke="#c4a296" stroke-width="1.4" stroke-dasharray="3 3"/><path d="M141 2V14" stroke="#a97e72" stroke-width="2.3" stroke-linecap="round"/></g>
+<text x="0" y="112" font-size="10" letter-spacing="1" fill="#97796e">UNTRUSTED REQUESTS</text></g>
+<g transform="translate(449 162)"><text font-size="10" letter-spacing="1.4" fill="#678479">VERIFIED OUTPUT</text>
+<g transform="translate(0 16)"><path d="M-20 8H10" stroke="#88a798" stroke-width="1.4"/><rect x="10" width="124" height="16" rx="2" fill="#e0e9de" stroke="#aec4b1" stroke-width=".7"/><circle cx="20" cy="8" r="4.6" fill="#a1bca8"/><path d="M17 8L19 10 23 6" stroke="#f6f7ef" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M30 5H112M30 10H84" stroke="#abc0b0" stroke-width="1.6" stroke-linecap="round"/></g><g transform="translate(0 44)"><path d="M-20 8H10" stroke="#88a798" stroke-width="1.4"/><rect x="10" width="124" height="16" rx="2" fill="#e0e9de" stroke="#aec4b1" stroke-width=".7"/><circle cx="20" cy="8" r="4.6" fill="#a1bca8"/><path d="M17 8L19 10 23 6" stroke="#f6f7ef" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M30 5H112M30 10H84" stroke="#abc0b0" stroke-width="1.6" stroke-linecap="round"/></g><g transform="translate(0 72)"><path d="M-20 8H10" stroke="#88a798" stroke-width="1.4"/><rect x="10" width="124" height="16" rx="2" fill="#e0e9de" stroke="#aec4b1" stroke-width=".7"/><circle cx="20" cy="8" r="4.6" fill="#a1bca8"/><path d="M17 8L19 10 23 6" stroke="#f6f7ef" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M30 5H112M30 10H84" stroke="#abc0b0" stroke-width="1.6" stroke-linecap="round"/></g>
+<text x="10" y="112" font-size="10" letter-spacing="1" fill="#678479">EVALUATED RESPONSES</text></g>
+<g font-size="10" fill="#6e8175" text-anchor="middle"><text x="320" y="329" letter-spacing="1.5">DEFENSE IN DEPTH</text></g>
+<g font-size="10" fill="#737a70"><rect x="37" y="341" width="9" height="9" rx="1" fill="#a5b6aa"/><text x="53" y="349">Security boundaries</text><rect x="243" y="341" width="9" height="9" rx="1" fill="#d6c6a4"/><text x="259" y="349">Safety controls</text><rect x="457" y="341" width="9" height="9" rx="1" fill="#587f71"/><text x="473" y="349">Model alignment</text></g>
+</g></svg>

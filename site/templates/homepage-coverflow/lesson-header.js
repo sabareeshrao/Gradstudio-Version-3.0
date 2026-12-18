@@ -112,11 +112,12 @@ async function apply(doc,lesson){
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
  if(h.getAttribute("data-gs-header-clean")==="v10")return true;
- const all=await registry();
+ const verified=lesson.id&&lesson.title&&lesson.subject&&lesson.sectionTitle;
+ const all=verified?{}:await registry();
  if(h.getAttribute("data-gs-header-clean")==="v10")return true;
- const r=match(all,lesson)||((lesson.id&&lesson.title&&lesson.subject)?lesson:null);if(!r)return false;
+ const r=verified?lesson:match(all,lesson);if(!r)return false;
  const original=clean(h.textContent);
- if(!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
+ if(!verified&&!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
  // The registry, syllabus IDs, navigation, and original HTML remain intact.
  doc.getElementById("gs-standard-lesson-metadata")?.remove();
  const nodes=getMeta(h,r,lesson);

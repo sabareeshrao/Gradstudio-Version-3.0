@@ -8,7 +8,9 @@
     "commit": "dcdbd682b1c8e46bbfd895b6526ddf7b801703ef",
     "routes": [
       "subjects/explore-engineering/index.html",
-      "templates/subject-overview/index.html"
+      "templates/subject-overview/index.html",
+      "subjects/explore-intelligence/index.html",
+      "subjects/library/index.html"
     ]
   }
 }
