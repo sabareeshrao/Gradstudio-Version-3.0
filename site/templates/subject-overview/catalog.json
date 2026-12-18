@@ -1,0 +1,14 @@
+{
+  "subjects": {
+    "linux": {
+      "title": "Linux",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg",
+      "description": "Linux is an open-source operating system kernel used in many distributions. Its ecosystem supports servers, desktops, embedded devices and cloud infrastructure.",
+      "availability": "published",
+      "canonical": "non-artificial-intelligence/linux/syllabus.json",
+      "route": "chapter"
+    }
+  }
+}

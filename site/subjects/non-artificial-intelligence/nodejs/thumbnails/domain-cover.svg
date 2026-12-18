@@ -1,0 +1,58 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Node.js — Verdant Signal Architecture</title>
+<defs><linearGradient id="nodecore" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3EED8"/><stop offset="1" stop-color="#BDD2AC"/></linearGradient>
+<pattern id="nodegrid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#A4B29D" opacity=".45"/></pattern></defs>
+<rect width="720" height="405" fill="#F5F7EF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="24" width="12" height="10" fill="#539E43"/>
+<text x="52" y="33" font-size="9" font-weight="700" letter-spacing="1.9" fill="#4A5C48">GRADSTUDIO / SERVER-SIDE RUNTIME</text>
+<text x="690" y="33" font-size="9" font-weight="700" letter-spacing="1.7" text-anchor="end" fill="#4A5C48">NODE / 47</text>
+<path d="M30 47H690" stroke="#B8C6B0" stroke-width=".8"/>
+<g transform="translate(30 67)"><rect width="78" height="78" rx="9" fill="#E8EEE0"/>
+<g transform="translate(9 9) scale(2.5)"><path fill="#539E43" d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></g></g>
+<text x="132" y="128" font-size="67" font-weight="700" letter-spacing="-3" fill="#263B30">Node<tspan fill="#539E43">.js</tspan></text>
+<path d="M443 73V143" stroke="#BAC7B3" stroke-width=".8"/>
+<g transform="translate(467 78)">
+<text font-size="9" font-weight="700" letter-spacing="1.4" fill="#539E43">BEYOND THE BROWSER</text>
+<text y="21" font-size="13" font-weight="700" fill="#334B38">Event-driven execution.</text>
+<text y="39" font-size="11" fill="#697C64">Non-blocking I/O.</text>
+<text y="57" font-size="11" fill="#697C64">Network applications.</text>
+</g>
+<rect x="30" y="165" width="660" height="194" fill="#E9EEE2"/>
+<rect x="30" y="165" width="660" height="194" fill="url(#nodegrid)"/>
+<rect x="30" y="165" width="660" height="25" fill="#354E39"/>
+<text x="43" y="181" font-size="8.5" font-weight="700" letter-spacing="1.5" fill="#F5F7EF">ASYNCHRONOUS SIGNAL ROUTING</text>
+<text x="677" y="181" text-anchor="end" font-family="monospace" font-size="8" fill="#C5DBB9">RUNTIME / FIG. 01</text>
+<g transform="translate(43 201)">
+<text x="0" y="7" font-size="8" font-weight="700" letter-spacing="1.1" fill="#697C64">INCOMING REQUESTS</text>
+<rect x="0" y="25" width="102" height="23" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><circle cx="11" cy="36.5" r="3" fill="#539E43"/><text x="22" y="40" font-family="monospace" font-size="9" fill="#354E39">GET /api</text><rect x="0" y="57" width="102" height="23" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><circle cx="11" cy="68.5" r="3" fill="#7D9F69"/><text x="22" y="72" font-family="monospace" font-size="9" fill="#354E39">POST /data</text><rect x="0" y="89" width="102" height="23" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><circle cx="11" cy="100.5" r="3" fill="#B79756"/><text x="22" y="104" font-family="monospace" font-size="9" fill="#354E39">GET /file</text>
+<path d="M102 36.5H130Q137 36.5 137 44V58H172" stroke="#539E43" stroke-width="1.6" fill="none"/>
+<path d="M102 68.5H172" stroke="#7D9F69" stroke-width="1.6" fill="none"/>
+<path d="M102 100.5H130Q137 100.5 137 93V79H172" stroke="#B79756" stroke-width="1.6" fill="none"/>
+<g fill="#E9EEE2" stroke-width="1.4"><circle cx="126" cy="36.5" r="3" stroke="#539E43"/><circle cx="150" cy="68.5" r="3" stroke="#7D9F69"/><circle cx="126" cy="100.5" r="3" stroke="#B79756"/></g>
+</g>
+<g transform="translate(215 218)">
+<rect width="186" height="103" rx="6" fill="url(#nodecore)" stroke="#819D77" stroke-width="1"/>
+<text x="93" y="14" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="1.5" fill="#425F3C">NODE.JS PROCESS</text>
+<rect x="10" y="23" width="166" height="69" rx="3" fill="#F8FBF5"/>
+<g transform="translate(18 35)"><rect width="39" height="39" rx="3" fill="#354E39"/><text x="19.5" y="24" font-size="13" font-weight="700" text-anchor="middle" fill="#D7E6CD">V8</text></g>
+<path d="M66 31V84" stroke="#C8D5C1" stroke-width=".7"/>
+<g transform="translate(77 33)"><circle cx="21" cy="21" r="19" fill="#E7F0DF" stroke="#539E43" stroke-width="1"/><path d="M21 8A13 13 0 0 1 34 21M21 34A13 13 0 0 1 8 21" stroke="#539E43" stroke-width="1.8" fill="none"/><path d="M30 17L34 22 38 17M4 25L8 20 12 25" fill="#539E43"/><circle cx="21" cy="21" r="4" fill="#539E43"/></g>
+<text x="124" y="48" font-size="8" font-weight="700" fill="#425F3C">EVENT</text><text x="124" y="59" font-size="8" font-weight="700" fill="#425F3C">LOOP</text><text x="124" y="75" font-size="8" font-family="monospace" fill="#697C64">libuv</text>
+</g>
+<g fill="none" stroke-width="1.5"><path d="M401 244H428Q436 244 436 236V225H466" stroke="#539E43"/><path d="M401 269H466" stroke="#7D9F69"/><path d="M401 294H428Q436 294 436 302V313H466" stroke="#B79756"/></g>
+<g transform="translate(466 201)">
+<text x="0" y="7" font-size="8" font-weight="700" letter-spacing="1" fill="#697C64">I/O OPERATIONS</text>
+<g transform="translate(0 13)"><rect width="102" height="27" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><ellipse cx="14" cy="8" rx="7" ry="3" fill="#539E43"/><path d="M7 8V19Q14 25 21 19V8" fill="#539E43"/><path d="M7 13Q14 19 21 13" stroke="#E8EEE0" stroke-width=".6" fill="none"/><text x="29" y="17" font-size="9" font-weight="700" fill="#354E39">DATABASE</text></g>
+<g transform="translate(0 54)"><rect width="102" height="27" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><circle cx="14" cy="13.5" r="8" stroke="#7D9F69" stroke-width="1.2" fill="none"/><path d="M6 13.5H22M14 5.5Q7 13.5 14 21.5M14 5.5Q21 13.5 14 21.5" stroke="#7D9F69" stroke-width=".7" fill="none"/><text x="29" y="17" font-size="9" font-weight="700" fill="#354E39">NETWORK</text></g>
+<g transform="translate(0 98)"><rect width="102" height="27" rx="2" fill="#F9FBF6" stroke="#BCC9B3" stroke-width=".7"/><path d="M6 8H13L16 11H23V21H6Z" fill="#B79756"/><text x="29" y="17" font-size="9" font-weight="700" fill="#354E39">FILE SYSTEM</text></g>
+</g>
+<g transform="translate(587 215)"><text x="43" y="-7" text-anchor="middle" font-size="7.5" font-weight="700" letter-spacing=".7" fill="#697C64">COMPLETIONS</text><rect width="86" height="111" rx="3" fill="#D7E3CF" stroke="#A8BDA0" stroke-width=".7"/><g transform="translate(10 13)"><rect width="66" height="23" rx="2" fill="#F8FBF5"/><circle cx="10" cy="11.5" r="5.5" fill="#539E43"/><path d="M7 11L9 14 13 9" stroke="#FFFFFF" stroke-width="1.2" fill="none"/><text x="21" y="15" font-size="8" font-family="monospace" fill="#354E39">ready</text></g><g transform="translate(10 44)"><rect width="66" height="23" rx="2" fill="#F8FBF5"/><circle cx="10" cy="11.5" r="5.5" fill="#7D9F69"/><path d="M7 11L9 14 13 9" stroke="#FFFFFF" stroke-width="1.2" fill="none"/><text x="21" y="15" font-size="8" font-family="monospace" fill="#354E39">ready</text></g><g transform="translate(10 75)"><rect width="66" height="23" rx="2" fill="#F8FBF5"/><circle cx="10" cy="11.5" r="5.5" fill="#B79756"/><path d="M7 11L9 14 13 9" stroke="#FFFFFF" stroke-width="1.2" fill="none"/><text x="21" y="15" font-size="8" font-family="monospace" fill="#354E39">ready</text></g></g>
+<path d="M568 228H587M568 269H587M568 312H587" stroke="#8FA884" stroke-width="1.1" stroke-dasharray="3 2"/>
+<path d="M630 326V342H308V323" fill="none" stroke="#6D8964" stroke-width="1.3" stroke-dasharray="4 3" stroke-linejoin="round"/>
+<path d="M304 329L308 322 312 329" stroke="#6D8964" stroke-width="1.3" fill="none"/>
+<rect x="419" y="335" width="104" height="14" fill="#E9EEE2"/>
+<text x="471" y="345" text-anchor="middle" font-size="7.5" font-weight="700" letter-spacing=".8" fill="#587551">COMPLETION EVENTS</text>
+<path d="M30 374H690" stroke="#B8C6B0" stroke-width=".8"/>
+<text x="30" y="390" font-size="8" font-weight="700" letter-spacing="1.35" fill="#4A5C48">EVENT LOOP / STREAMS / NON-BLOCKING I/O</text>
+<text x="690" y="390" text-anchor="end" font-size="8" font-weight="700" letter-spacing="1.4" fill="#4A5C48">VERDANT SIGNAL ARCHITECTURE</text>
+</g></svg>

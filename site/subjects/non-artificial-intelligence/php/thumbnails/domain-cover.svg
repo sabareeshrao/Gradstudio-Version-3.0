@@ -1,0 +1,91 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">PHP — Indigo Publishing House</title>
+<defs><pattern id="phprevgrain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".35" fill="#8E8371" opacity=".17"/></pattern>
+<linearGradient id="phprevpaper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFDF8"/><stop offset="1" stop-color="#E9E4DA"/></linearGradient></defs>
+<rect width="720" height="405" fill="#F6F2E9"/><rect width="720" height="405" fill="url(#phprevgrain)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="29" font-size="9" font-weight="700" letter-spacing="2" fill="#54536A">GRADSTUDIO / SERVER-SIDE ENGINEERING</text>
+<text x="690" y="29" text-anchor="end" font-size="9" font-weight="700" letter-spacing="2" fill="#54536A">PHP / 45</text>
+<path d="M30 43H690" stroke="#B8B2AA" stroke-width=".8"/>
+<g transform="translate(31 50) scale(4)"><path fill="#777BB3" d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></g>
+<g transform="translate(148 85)">
+<text font-size="8" font-weight="700" letter-spacing="1.1" fill="#777BB3">HYPERTEXT PREPROCESSOR</text>
+<text y="19" font-family="Georgia,serif" font-style="italic" font-size="13" fill="#626175">The web, generated.</text>
+</g>
+<text x="30" y="236" font-family="Georgia, Times New Roman, serif" font-size="118" font-weight="700" letter-spacing="-5" fill="#393951">PHP</text>
+<text x="32" y="270" font-size="10" font-weight="700" letter-spacing="1.6" fill="#777BB3">DYNAMIC WEB APPLICATIONS</text>
+<path d="M32 292H286" stroke="#B8B2AA" stroke-width=".8"/>
+<g transform="translate(32 309)">
+<rect width="254" height="47" fill="#E8E5EA"/>
+<text x="11" y="16" font-size="10" font-family="monospace" font-weight="700" fill="#777BB3">&lt;?php</text>
+<text x="11" y="34" font-size="11" font-family="monospace" fill="#393951">echo "Hello, Web!";</text>
+<rect x="240" y="0" width="14" height="47" fill="#777BB3"/>
+</g>
+<g transform="translate(324 61)">
+<rect width="366" height="295" fill="#EDE8DE"/>
+<text x="16" y="19" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#686476">THE DYNAMIC DOCUMENT</text>
+<path d="M16 30H350" stroke="#BDB6AC" stroke-width=".7"/>
+<g transform="translate(18 44)">
+<rect width="106" height="153" fill="#D8D0C5" transform="translate(5 5)"/>
+<rect width="106" height="153" fill="url(#phprevpaper)" stroke="#BAB1A8" stroke-width=".8"/>
+<rect width="106" height="22" fill="#777BB3"/>
+<text x="9" y="14" font-size="8" font-weight="700" letter-spacing=".8" fill="#FFFFFF">01 / SOURCE</text>
+<g font-family="monospace" font-size="9">
+<text x="9" y="40" fill="#777BB3">&lt;?php</text>
+<text x="9" y="56" fill="#45455C">$title =</text>
+<text x="9" y="70" fill="#A16D45">"Journal";</text>
+<text x="9" y="91" fill="#777BB3">echo</text>
+<text x="9" y="105" fill="#45455C">$title;</text>
+<text x="9" y="124" fill="#777BB3">?&gt;</text>
+</g>
+<path d="M9 137H95" stroke="#C9C1B7" stroke-width=".6"/>
+<text x="9" y="147" font-size="7" font-family="monospace" fill="#8C8793">index.php</text>
+</g>
+<g transform="translate(140 88)">
+<circle cx="30" cy="30" r="29" fill="#DAD7E3" stroke="#A5A2BC" stroke-width=".8"/>
+<circle cx="30" cy="30" r="21" fill="#777BB3"/>
+<rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(0 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(30 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(60 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(90 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(120 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(150 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(180 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(210 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(240 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(270 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(300 30 30)"/><rect x="27" y="5" width="6" height="7" rx="1" fill="#777BB3" transform="rotate(330 30 30)"/>
+<circle cx="30" cy="30" r="13" fill="#EDE8DE"/>
+<path d="M22 30H38M30 22V38" stroke="#777BB3" stroke-width="1.5"/>
+<text x="30" y="75" text-anchor="middle" font-size="8" font-weight="700" letter-spacing=".8" fill="#686476">PHP ENGINE</text>
+</g>
+<path d="M127 118H138" stroke="#777BB3" stroke-width="1.4"/>
+<path d="M134 114L139 118 134 122" stroke="#777BB3" stroke-width="1.4" fill="none"/>
+<path d="M201 118H218" stroke="#777BB3" stroke-width="1.4"/>
+<path d="M213 114L219 118 213 122" stroke="#777BB3" stroke-width="1.4" fill="none"/>
+<g transform="translate(222 44)">
+<rect x="5" y="5" width="125" height="153" fill="#D8D0C5"/>
+<rect width="125" height="153" fill="#FEFCF6" stroke="#BAB1A8" stroke-width=".8"/>
+<rect width="125" height="22" fill="#C7A175"/>
+<text x="9" y="14" font-size="8" font-weight="700" letter-spacing=".8" fill="#393951">02 / RESPONSE</text>
+<path d="M9 32H116" stroke="#C9C1B7" stroke-width=".7"/>
+<text x="62.5" y="53" text-anchor="middle" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#393951">Journal</text>
+<path d="M9 61H116" stroke="#C9C1B7" stroke-width=".7"/>
+<rect x="9" y="69" width="49" height="43" fill="#B6B5D0"/>
+<circle cx="33.5" cy="83" r="8" fill="#E5DFCF"/>
+<path d="M9 112L33 88 58 112Z" fill="#777BB3"/>
+<g stroke="#B8B1B9" stroke-width="2"><path d="M66 72H116"/><path d="M66 79H116"/><path d="M66 86H116"/><path d="M66 93H116"/><path d="M66 100H116"/><path d="M66 107H101"/></g>
+<path d="M9 122H116M9 129H116M9 136H98" stroke="#B8B1B9" stroke-width="1.6"/>
+<text x="116" y="147" text-anchor="end" font-size="7" font-family="monospace" fill="#8C8793">HTML</text>
+</g>
+<g transform="translate(17 220)">
+<rect width="332" height="58" fill="#E1DCD3"/>
+<g transform="translate(12 9)">
+<ellipse cx="17" cy="7" rx="16" ry="6" fill="#777BB3"/>
+<path d="M1 7V29C1 37 33 37 33 29V7" fill="#777BB3"/>
+<path d="M1 15C1 23 33 23 33 15M1 23C1 31 33 31 33 23" stroke="#DDDDED" stroke-width=".8" fill="none"/>
+</g>
+<text x="57" y="23" font-size="9" font-weight="700" letter-spacing=".6" fill="#54536A">DATA &amp; STATE</text>
+<text x="57" y="37" font-size="8" fill="#777381">Databases · Sessions</text>
+<path d="M171 9V49" stroke="#C4BDB2" stroke-width=".7"/>
+<g transform="translate(185 13)">
+<rect width="28" height="30" rx="2" fill="#F6F2E9" stroke="#777BB3" stroke-width=".9"/>
+<path d="M6 8H22M6 14H22M6 20H17" stroke="#777BB3" stroke-width="1.2"/>
+</g>
+<text x="224" y="23" font-size="9" font-weight="700" letter-spacing=".6" fill="#54536A">WEB LOGIC</text>
+<text x="224" y="37" font-size="8" fill="#777381">Requests · Responses</text>
+</g>
+</g>
+<path d="M30 373H690" stroke="#B8B2AA" stroke-width=".8"/>
+<text x="30" y="390" font-size="8" font-weight="700" letter-spacing="1.4" fill="#54536A">SERVER / EXECUTION / DOCUMENT GENERATION</text>
+<text x="690" y="390" text-anchor="end" font-size="8" font-weight="700" letter-spacing="1.4" fill="#54536A">INDIGO PUBLISHING HOUSE</text>
+</g></svg>

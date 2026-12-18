@@ -1,0 +1,79 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Angular — Red Swiss International</title>
+<defs><linearGradient id="angular-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F31B37"/><stop offset="1" stop-color="#B50024"/></linearGradient></defs>
+<rect width="720" height="405" fill="#FAF9F6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="12" height="405" fill="#D50027"/>
+<text x="34" y="30" font-size="9" font-weight="700" letter-spacing="1.8" fill="#292929">GRADSTUDIO / FRONTEND FRAMEWORKS</text>
+<text x="688" y="30" font-size="9" font-weight="700" text-anchor="end" letter-spacing="1.8" fill="#D50027">ANG / WEB</text>
+<path d="M34 45H690" stroke="#292929" stroke-width="1"/>
+<g transform="translate(36 64)">
+<path d="M34 0L66 12 61 52 34 68 7 52 2 12Z" fill="#DD0031"/>
+<path d="M34 0L66 12 61 52 34 68Z" fill="#C3002F"/>
+<path d="M34 8L12 56H21L25.5 45H42.5L47 56H56L34 8ZM34 24L39.5 37H28.5Z" fill="#FFFFFF" fill-rule="evenodd"/>
+</g>
+<text x="117" y="77" font-size="9" font-weight="700" letter-spacing="1.3" fill="#D50027">APPLICATION</text>
+<text x="117" y="91" font-size="9" font-weight="700" letter-spacing="1.3" fill="#D50027">ENGINEERING</text>
+<text x="31" y="210" font-size="91" font-weight="700" letter-spacing="-6.4" fill="#191919">Angular</text>
+<text x="36" y="233" font-size="10" font-weight="700" letter-spacing="1.8" fill="#D50027">STRUCTURED WEB APPLICATIONS</text>
+<path d="M36 251H343" stroke="#292929" stroke-width=".8"/>
+<g transform="translate(36 265)">
+<rect width="307" height="88" fill="#F0EEEA"/>
+<rect width="4" height="88" fill="#D50027"/>
+<g font-family="monospace" font-size="10">
+<text x="14" y="17" fill="#D50027" font-weight="700">@Component</text>
+<text x="79" y="17" fill="#343434">({</text>
+<text x="23" y="33" fill="#77736F">selector:</text>
+<text x="84" y="33" fill="#A90024">'app-root',</text>
+<text x="23" y="49" fill="#77736F">template:</text>
+<text x="84" y="49" fill="#A90024">'&lt;h1&gt;Hello&lt;/h1&gt;'</text>
+<text x="14" y="65" fill="#343434">})</text>
+<text x="14" y="80" fill="#D50027" font-weight="700">export class</text>
+<text x="94" y="80" fill="#343434">AppComponent {}</text>
+</g></g>
+<path d="M366 62V353" stroke="#C7C3BF" stroke-width=".8"/>
+<g transform="translate(386 62)">
+<rect width="304" height="291" fill="#F0EEEA"/>
+<g stroke="#DCD8D3" stroke-width=".6">
+<path d="M0 0V291"/><path d="M20 0V291"/><path d="M40 0V291"/><path d="M60 0V291"/><path d="M80 0V291"/><path d="M100 0V291"/><path d="M120 0V291"/><path d="M140 0V291"/><path d="M160 0V291"/><path d="M180 0V291"/><path d="M200 0V291"/><path d="M220 0V291"/><path d="M240 0V291"/><path d="M260 0V291"/><path d="M280 0V291"/>
+<path d="M0 0H304"/><path d="M0 20H304"/><path d="M0 40H304"/><path d="M0 60H304"/><path d="M0 80H304"/><path d="M0 100H304"/><path d="M0 120H304"/><path d="M0 140H304"/><path d="M0 160H304"/><path d="M0 180H304"/><path d="M0 200H304"/><path d="M0 220H304"/><path d="M0 240H304"/><path d="M0 260H304"/><path d="M0 280H304"/>
+</g>
+<rect width="304" height="24" fill="#D50027"/>
+<text x="11" y="15.5" font-size="8" font-weight="700" letter-spacing="1.4" fill="#FFFFFF">01 / COMPONENT ARCHITECTURE</text>
+<g transform="translate(87 40)">
+<rect x="4" y="4" width="130" height="45" fill="#D4CEC8"/>
+<rect width="130" height="45" fill="#FFFFFF" stroke="#A9A39E" stroke-width=".8"/>
+<rect width="31" height="45" fill="#D50027"/>
+<path d="M15.5 10L25 15 23 29 15.5 35 8 29 6 15Z" fill="none" stroke="white" stroke-width="1"/>
+<path d="M10 27L15.5 15 21 27M12 23H19" stroke="white" stroke-width="1.5" fill="none"/>
+<text x="40" y="18" font-size="9" font-weight="700" fill="#232323">AppComponent</text>
+<text x="40" y="32" font-size="8" fill="#817873">Root component</text>
+</g>
+<g stroke="#D50027" stroke-width="1.3" fill="none"><path d="M152 89V104H53V118M152 104H251V118M152 104V118"/></g>
+<circle cx="152" cy="104" r="3" fill="#D50027"/>
+<g transform="translate(12 118)"><rect x="3" y="3" width="82" height="71" fill="#D7D1CC"/><rect width="82" height="71" fill="#FFFFFF" stroke="#BEB7B2" stroke-width=".7"/><rect width="82" height="17" fill="#2B2B2B"/><text x="7" y="11.5" font-size="8" font-weight="700" fill="#FFFFFF">Header</text><rect x="8" y="26" width="66" height="12" fill="#F2E0E1"/><rect x="11" y="29" width="12" height="6" fill="#D50027"/><path d="M31 32H41M47 32H57M63 32H70" stroke="#BBA5A7" stroke-width="2"/><path d="M9 45H61M9 51H49" stroke="#CCC6C2" stroke-width="2.4"/><text x="41" y="64" text-anchor="middle" font-size="7" fill="#746D68">Navigation</text></g><g transform="translate(111 118)"><rect x="3" y="3" width="82" height="71" fill="#D7D1CC"/><rect width="82" height="71" fill="#FFFFFF" stroke="#BEB7B2" stroke-width=".7"/><rect width="82" height="17" fill="#2B2B2B"/><text x="7" y="11.5" font-size="8" font-weight="700" fill="#FFFFFF">Dashboard</text><path d="M10 51V26M10 51H73" stroke="#C5BDB8" stroke-width=".7"/><rect x="18" y="39" width="10" height="12" fill="#EAB0B9"/><rect x="34" y="33" width="10" height="18" fill="#E25770"/><rect x="50" y="24" width="10" height="27" fill="#D50027"/><text x="41" y="64" text-anchor="middle" font-size="7" fill="#746D68">Content</text></g><g transform="translate(210 118)"><rect x="3" y="3" width="82" height="71" fill="#D7D1CC"/><rect width="82" height="71" fill="#FFFFFF" stroke="#BEB7B2" stroke-width=".7"/><rect width="82" height="17" fill="#2B2B2B"/><text x="7" y="11.5" font-size="8" font-weight="700" fill="#FFFFFF">Profile</text><circle cx="41" cy="30" r="9" fill="#F0D8DD"/><circle cx="41" cy="28" r="3.6" fill="#D50027"/><path d="M34 36Q41 28 48 36" fill="#D50027"/><path d="M17 45H65M24 51H58" stroke="#C5BCB8" stroke-width="2.4"/><text x="41" y="64" text-anchor="middle" font-size="7" fill="#746D68">User view</text></g>
+<path d="M53 192V206H251V192M152 192V218" stroke="#A09791" stroke-width="1.2" stroke-dasharray="3 3" fill="none"/>
+<circle cx="152" cy="206" r="3" fill="#D50027"/>
+<g transform="translate(12 218)">
+<rect width="280" height="40" fill="#FFFFFF" stroke="#BEB7B2" stroke-width=".7"/>
+<rect width="38" height="40" fill="#D50027"/>
+<g stroke="white" stroke-width="1.3" fill="none">
+<rect x="10" y="9" width="18" height="8" rx="1"/>
+<rect x="10" y="23" width="18" height="8" rx="1"/>
+<circle cx="14" cy="13" r=".8" fill="white"/>
+<circle cx="14" cy="27" r=".8" fill="white"/>
+<path d="M19 13H24M19 27H24"/>
+</g>
+<text x="48" y="16" font-size="9" font-weight="700" fill="#292929">Shared services</text>
+<text x="48" y="29" font-size="8" fill="#827771">Dependency injection</text>
+<path d="M153 8V32" stroke="#D4CFCA" stroke-width=".7"/>
+<text x="164" y="16" font-size="9" font-weight="700" fill="#292929">Application state</text>
+<text x="164" y="29" font-size="8" fill="#827771">Reactive data flow</text>
+</g>
+<path d="M12 270H292" stroke="#B8AEA7" stroke-width=".7"/>
+<text x="12" y="282" font-size="7" font-weight="700" letter-spacing="1" fill="#D50027">02 / COMPOSITION</text>
+<text x="292" y="282" text-anchor="end" font-size="7" font-weight="700" letter-spacing="1" fill="#59534F">03 / SERVICES</text>
+</g>
+<path d="M34 369H690" stroke="#292929" stroke-width="1"/>
+<text x="34" y="389" font-size="8" font-weight="700" letter-spacing="1.3" fill="#292929">COMPONENTS / REACTIVITY / ARCHITECTURE</text>
+<text x="690" y="389" font-size="8" font-weight="700" letter-spacing="1.3" text-anchor="end" fill="#D50027">RED SWISS INTERNATIONAL</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f6f5f1"><title>Subject · GradStudio</title>
+<link rel="stylesheet" href="subject-overview.css?v=brand-4">
+<script defer src="subject-data.js?v=2"></script>
+<script defer src="subject-theme.js?v=1"></script>
+<script defer src="subject-overview.js?v=2"></script>
+</head>
+<body>
+<header class="top"><div class="shell"><a class="brand" href="https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/templates/homepage-coverflow/" aria-label="GradStudio home"><svg class="brand-mark" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#db6529" d="M4 5 18 13 24 11 30 13 44 5 40 28 24 43 8 28Z"/><path fill="#b7471b" d="M4 5 18 13 24 26 8 28ZM44 5 30 13 24 26 40 28Z"/><path fill="#ffb064" d="M9 11 17 16 12 21ZM39 11 31 16 36 21Z"/><path fill="#fff0d9" d="m8 28 7-5 9 10 9-10 7 5-16 15Z"/><path fill="#27221f" d="m15 22 5 3-6 1ZM33 22l-5 3 6 1ZM21 33h6l-3 4Z"/></svg><span class="brand-wordmark">GradStudio</span></a><nav aria-label="Main navigation" class="top-nav"><a id="explore-top" href="../../subjects/explore-intelligence/">Explore Intelligence</a></nav></div></header>
+<main class="shell">
+<div id="loading" class="loading" role="status">Loading subject curriculum…</div>
+<div class="empty" id="load-error" hidden><strong>Unable to load this subject</strong><p id="error-message">Reload to try again.</p><button class="quiet-button" id="retry" type="button">Try again</button></div>
+<div id="subject-page" hidden>
+<nav class="crumb" aria-label="Breadcrumb"><a id="explore-crumb" href="../../subjects/explore-intelligence/">Explore Intelligence</a><span aria-hidden="true" class="slash">/</span><span class="crumb-current" id="crumb-subject" aria-current="page"></span></nav>
+<div class="layout">
+<aside class="overview" aria-labelledby="subject-title">
+  <figure class="course-cover"><img id="cover" alt="" width="640" height="360" hidden><div id="cover-fallback" hidden>Subject cover not yet available</div></figure>
+  <div class="course-tag"><span aria-hidden="true"></span><span id="category" style="width:auto;height:auto;background:none"></span></div>
+  <h1 id="subject-title"></h1>
+  <p class="description" id="description" hidden></p>
+  <div class="course-meta"><div class="stat"><strong id="section-count">—</strong><small>Sections</small></div><div class="stat"><strong id="chapter-count">—</strong><small id="chapter-label">Chapters</small></div></div>
+  <a class="primary" id="start" href="#curriculum"><span class="play" aria-hidden="true"></span><span id="start-label">Start learning</span></a>
+  <button class="syllabus-link" type="button" id="syllabus">View full syllabus</button>
+  <p class="availability" id="availability" hidden></p><a class="source-link" id="source-link" hidden target="_blank" rel="noopener noreferrer">View original AST syllabus</a>
+</aside>
+<section class="curriculum" id="curriculum" aria-labelledby="curriculum-title">
+  <div class="curriculum-top"><div><h2 id="curriculum-title">Curriculum</h2><p id="curriculum-caption"></p></div></div>
+  <div class="toolbar"><label class="search" for="search"><input type="search" id="search" autocomplete="off" placeholder="Search sections or chapters" aria-label="Search sections or chapters"></label><button class="quiet-button" id="expand" type="button">Expand all</button></div>
+  <div class="result-status" aria-live="polite" id="status"></div>
+  <div class="section-list" id="sections" aria-label="Curriculum sections"></div>
+  <div class="empty" hidden id="empty"><strong id="empty-title"></strong><span id="empty-description"></span></div>
+</section>
+</div>
+</div>
+</main>
+</body>
+</html>

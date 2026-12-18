@@ -1,12 +1,12 @@
 /* GradStudio playground — UI-21 footer and UI-22 mobile navigation. */
 (()=>{"use strict";
 if(window.top!==window.self||window.__gsFooterNav)return;
-const marker="/subjects/learning/playground/site/",i=location.pathname.indexOf(marker);
-if(i<0)return;const root=new URL(location.pathname.slice(0,i)+marker,location.origin),rel=location.pathname.slice(root.pathname.length);
+const root=new URL("../../",document.currentScript.src),rel=location.pathname.slice(root.pathname.length);
 const routes={home:"templates/homepage-coverflow/",ai:"subjects/explore-intelligence/",eng:"subjects/explore-engineering/",library:"subjects/library/"};
 const current=Object.keys(routes).find(k=>rel===routes[k]||rel===routes[k]+"index.html");
 if(!current)return;window.__gsFooterNav=true;
-const url=p=>new URL(p,root).href;
+const prototype=new URL("https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/");
+const url=p=>new URL(p,p.startsWith(routes.eng)?root:prototype).href;
 const home=routes.home;
 const account=home+"?account=1";
 const groups=[

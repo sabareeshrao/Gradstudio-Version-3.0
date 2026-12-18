@@ -1,0 +1,113 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">SQL — Relational Swiss Modernism</title>
+<rect width="720" height="405" fill="#F5F4EE"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="25" width="11" height="11" fill="#B88B43"/>
+<text x="51" y="34" font-size="9" font-weight="700" letter-spacing="2" fill="#303B50">GRADSTUDIO / DATA &amp; COMPUTATION</text>
+<text x="690" y="34" font-size="10" letter-spacing="2" text-anchor="end" fill="#303B50">SQL / 28</text>
+<path d="M30 49H690" stroke="#303B50" stroke-width=".8"/>
+<g transform="translate(31 68)">
+<rect width="66" height="51" fill="#303B50"/>
+<path d="M10 11H56V41H10Z M10 21H56M10 31H56M25 11V41M41 11V41" stroke="#E6E8EB" stroke-width=".9" fill="none"/>
+<rect x="26" y="22" width="14" height="8" fill="#D4AD65"/>
+<circle cx="62" cy="47" r="12" fill="#B88B43" stroke="#F5F4EE" stroke-width="3"/>
+<path d="M57 47H67M62 42V52" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<text x="24" y="228" font-size="130" font-weight="800" letter-spacing="-8" fill="#27364C">SQL</text>
+<text x="31" y="250" font-size="12" font-weight="600" letter-spacing="1.8" fill="#596779">STRUCTURED QUERY LANGUAGE</text>
+<path d="M31 264H313" stroke="#B88B43" stroke-width="2"/>
+<rect x="31" y="278" width="282" height="78" fill="#E8EAE6"/>
+<rect x="31" y="278" width="3" height="78" fill="#B88B43"/>
+<g font-family="monospace" font-size="10.5">
+<text x="44" y="294" fill="#344C70" font-weight="700">SELECT</text>
+<text x="92" y="294" fill="#303B50">c.name, o.total</text>
+<text x="44" y="310" fill="#344C70" font-weight="700">FROM</text>
+<text x="78" y="310" fill="#303B50">customers c</text>
+<text x="44" y="326" fill="#344C70" font-weight="700">JOIN</text>
+<text x="78" y="326" fill="#303B50">orders o</text>
+<text x="44" y="342" fill="#344C70" font-weight="700">ON</text>
+<text x="65" y="342" fill="#303B50">c.id = o.customer_id;</text>
+</g>
+<path d="M337 67V356" stroke="#C5CAD0" stroke-width=".8"/>
+<g transform="translate(355 68)">
+<rect width="335" height="288" fill="#E6E9EB"/>
+<g stroke="#D0D5D9" stroke-width=".55">
+<path d="M0 0V288"/><path d="M20 0V288"/><path d="M40 0V288"/><path d="M60 0V288"/><path d="M80 0V288"/><path d="M100 0V288"/><path d="M120 0V288"/><path d="M140 0V288"/><path d="M160 0V288"/><path d="M180 0V288"/><path d="M200 0V288"/><path d="M220 0V288"/><path d="M240 0V288"/><path d="M260 0V288"/><path d="M280 0V288"/><path d="M300 0V288"/><path d="M320 0V288"/>
+<path d="M0 0H335"/><path d="M0 20H335"/><path d="M0 40H335"/><path d="M0 60H335"/><path d="M0 80H335"/><path d="M0 100H335"/><path d="M0 120H335"/><path d="M0 140H335"/><path d="M0 160H335"/><path d="M0 180H335"/><path d="M0 200H335"/><path d="M0 220H335"/><path d="M0 240H335"/><path d="M0 260H335"/><path d="M0 280H335"/>
+</g>
+<text x="15" y="19" font-size="8" font-weight="700" letter-spacing="1.5" fill="#596779">01 / RELATIONAL STRUCTURE</text>
+<g transform="translate(14 34)">
+<rect x="3" y="4" width="130" height="111" fill="#C3CCD4"/>
+<rect width="130" height="111" fill="#FFFFFF" stroke="#A5AFBB" stroke-width=".8"/>
+<rect width="130" height="25" fill="#344762"/>
+<text x="10" y="16" font-size="10" font-weight="700" fill="#FFFFFF">customers</text>
+<rect y="25" width="130" height="20" fill="#E7EBEF"/>
+<rect y="45" width="130" height="22" fill="#F1E7D3"/>
+<g stroke="#CDD3DA" stroke-width=".75">
+<path d="M42 25V111M0 45H130M0 67H130M0 89H130"/>
+</g>
+<g font-size="8.5" fill="#596779" font-weight="700">
+<text x="8" y="38">id</text><text x="51" y="38">name</text>
+</g>
+<g font-size="10" fill="#303B50">
+<text x="12" y="59" font-weight="700">101</text><text x="51" y="59">Maya</text>
+<text x="12" y="81">102</text><text x="51" y="81">Leo</text>
+<text x="12" y="103">103</text><text x="51" y="103">Nora</text>
+</g>
+<g transform="translate(24 34)" stroke="#B88B43" stroke-width="1.2" fill="none">
+<circle cx="0" cy="0" r="2.8"/><path d="M3 0H11M7 0V3M10 0V2"/>
+</g>
+</g>
+<g transform="translate(183 34)">
+<rect x="3" y="4" width="138" height="111" fill="#C3CCD4"/>
+<rect width="138" height="111" fill="#FFFFFF" stroke="#A5AFBB" stroke-width=".8"/>
+<rect width="138" height="25" fill="#344762"/>
+<text x="10" y="16" font-size="10" font-weight="700" fill="#FFFFFF">orders</text>
+<rect y="25" width="138" height="20" fill="#E7EBEF"/>
+<rect y="45" width="138" height="22" fill="#F1E7D3"/>
+<g stroke="#CDD3DA" stroke-width=".75">
+<path d="M75 25V111M0 45H138M0 67H138M0 89H138"/>
+</g>
+<g font-size="8.5" fill="#596779" font-weight="700">
+<text x="7" y="38">customer_id</text><text x="84" y="38">total</text>
+</g>
+<g font-size="10" fill="#303B50">
+<text x="10" y="59" font-weight="700">101</text><text x="84" y="59">250.00</text>
+<text x="10" y="81">101</text><text x="84" y="81">120.00</text>
+<text x="10" y="103">103</text><text x="84" y="103">480.00</text>
+</g>
+</g>
+<path d="M144 90H183" stroke="#B88B43" stroke-width="1.7"/>
+<circle cx="147" cy="90" r="3" fill="#B88B43"/>
+<path d="M172 90L180 85M172 90L180 95" stroke="#B88B43" stroke-width="1.4" fill="none"/>
+<text x="154" y="82" font-size="8" font-weight="700" fill="#8B672E">1</text>
+<text x="173" y="82" font-size="8" font-weight="700" fill="#8B672E">N</text>
+<path d="M79 150V164H167V178M252 150V164H167" stroke="#788CA2" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<path d="M163 173L167 179 171 173" stroke="#788CA2" stroke-width="1.2" fill="none"/>
+<circle cx="167" cy="164" r="3" fill="#B88B43" stroke="#E6E9EB"/>
+<rect x="15" y="160" width="48" height="12" fill="#E6E9EB"/>
+<text x="16" y="169" font-size="7" font-weight="700" letter-spacing=".8" fill="#596779">MATCH</text>
+<g transform="translate(55 184)">
+<rect x="4" y="4" width="224" height="90" fill="#C3CCD4"/>
+<rect width="224" height="90" fill="#FFFFFF" stroke="#A5AFBB" stroke-width=".8"/>
+<rect width="224" height="21" fill="#B88B43"/>
+<text x="11" y="14" font-size="9" letter-spacing="1.2" font-weight="700" fill="#FFFFFF">02 / QUERY RESULT</text>
+<rect y="21" width="224" height="18" fill="#E7EBEF"/>
+<g stroke="#CDD3DA" stroke-width=".7">
+<path d="M113 21V90M0 39H224M0 56H224M0 73H224"/>
+</g>
+<g fill="#596779" font-size="8.5" font-weight="700">
+<text x="12" y="33">name</text><text x="126" y="33">total</text>
+</g>
+<g font-size="10" fill="#303B50">
+<text x="12" y="51">Maya</text><text x="126" y="51">250.00</text>
+<text x="12" y="68">Maya</text><text x="126" y="68">120.00</text>
+<text x="12" y="85">Nora</text><text x="126" y="85">480.00</text>
+</g>
+<path d="M198 46H211M198 63H204M198 80H216" stroke="#B88B43" stroke-width="3"/>
+</g>
+</g>
+<path d="M30 372H690" stroke="#303B50" stroke-width=".8"/>
+<text x="30" y="390" font-size="8" font-weight="700" letter-spacing="1.5" fill="#303B50">STRUCTURE / RELATION / QUERY</text>
+<text x="690" y="390" font-size="8" letter-spacing="1.3" text-anchor="end" fill="#303B50">RELATIONAL SWISS MODERNISM</text>
+</g>
+</svg>

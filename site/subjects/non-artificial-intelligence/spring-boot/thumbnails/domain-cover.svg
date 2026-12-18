@@ -1,0 +1,120 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Spring Boot — Botanical Systems Architecture</title>
+<defs><pattern id="sb-grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#C9D7C4" stroke-width=".5"/></pattern><linearGradient id="sb-green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#89C74A"/><stop offset="1" stop-color="#5B9E34"/></linearGradient></defs>
+<rect width="720" height="405" fill="#F7F8F1"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="28" y="25" width="11" height="11" rx="5.5" fill="#6DB33F"/>
+<text x="49" y="34" font-size="8.5" letter-spacing="1.8" font-weight="700" fill="#34513B">GRADSTUDIO / APPLICATION FRAMEWORKS</text>
+<text x="691" y="34" font-size="9" letter-spacing="2" fill="#34513B" text-anchor="end">FRAMEWORK / SB</text>
+<path d="M28 48H692" stroke="#9EB39B" stroke-width=".8"/>
+<g transform="translate(30 67)">
+<path d="M34 0L64 17V51L34 68 4 51V17Z" fill="#6DB33F"/>
+<circle cx="34" cy="34" r="19" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="101 19" transform="rotate(-61 34 34)"/>
+<path d="M34 10V30" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+</g>
+<text x="116" y="110" font-size="51" letter-spacing="-2.8" font-weight="700" fill="#203C2A">Spring Boot</text>
+<text x="120" y="133" font-size="10" font-weight="600" letter-spacing="2.2" fill="#658263">PRODUCTION-READY APPLICATIONS</text>
+<path d="M30 151H690" stroke="#C1D0BB" stroke-width=".8"/>
+<g transform="translate(30 171)">
+<text x="0" y="0" font-size="8.5" letter-spacing="1.7" font-weight="700" fill="#62815B">01 / START WITH LESS</text>
+<rect x="0" y="17" width="169" height="124" fill="#EBF0E4" stroke="#C8D5C1" stroke-width=".7"/>
+<rect x="0" y="17" width="169" height="20" fill="#D9E5D2"/>
+<circle cx="10" cy="27" r="2.5" fill="#72A55D"/><circle cx="19" cy="27" r="2.5" fill="#A5B99D"/><circle cx="28" cy="27" r="2.5" fill="#A5B99D"/>
+<text x="158" y="30" font-size="7" text-anchor="end" fill="#4C6946">Application.java</text>
+<g font-family="monospace" font-size="8.2">
+<text x="8" y="53" fill="#47802E" font-weight="700">@SpringBootApplication</text>
+<text x="8" y="67" fill="#34513B">public class Application</text>
+<text x="8" y="81" fill="#34513B">{</text>
+<text x="16" y="95" fill="#34513B">  public static void</text>
+<text x="16" y="109" fill="#34513B">  main(String[] args)</text>
+<text x="16" y="123" fill="#47802E">  { /* launch */ }</text>
+<text x="8" y="137" fill="#34513B">}</text>
+</g>
+<rect x="0" y="143" width="169" height="30" fill="#284A31"/>
+<path d="M11 155L15 159 11 163M20 163H28" stroke="#91C96E" stroke-width="1.4" fill="none"/>
+<text x="37" y="161" font-family="monospace" font-size="8" fill="#E4F0DA">mvn spring-boot:run</text>
+</g>
+<g transform="translate(218 163)">
+<rect width="300" height="189" rx="2" fill="url(#sb-grid)"/>
+<g transform="translate(150 80) scale(.84)">
+<ellipse cx="0" cy="84" rx="115" ry="12" fill="#D5E2CC" opacity=".65"/>
+<path d="M-123 47L0 -12 123 47 0 106Z" fill="#A8C79B"/>
+<path d="M-123 47V59L0 118V106Z" fill="#648B59"/>
+<path d="M0 106V118L123 59V47Z" fill="#86A879"/>
+<path d="M-110 43L0 -10 110 43 0 96Z" fill="#EDF3E7" stroke="#A9C39D" stroke-width=".8"/>
+<path d="M-98 29L0 -18 98 29 0 76Z" fill="#B6D2AA"/>
+<path d="M-98 29V41L0 88V76Z" fill="#688D5D"/>
+<path d="M0 76V88L98 41V29Z" fill="#8FB583"/>
+<path d="M-83 23L0 -17 83 23 0 63Z" fill="#DCEAD4"/>
+<g transform="translate(-57 -9)">
+<path d="M-23 -12L0 -23 23 -12 0 -1Z" fill="#D6E8CD" stroke="#87AC79" stroke-width=".6"/>
+<path d="M-23 -12V22L0 33V-1Z" fill="#90B881"/>
+<path d="M0 -1V33L23 22V-12Z" fill="#679E51"/>
+<path d="M-15 2L-5 7M-15 9L-5 14M-15 16L-5 21" stroke="#F7F8F1" stroke-width="1.5"/>
+<path d="M7 5L16 1M7 12L16 8M7 19L16 15" stroke="#BDE0B0" stroke-width="1.2"/>
+</g>
+<g transform="translate(57 -9)">
+<path d="M-23 -12L0 -23 23 -12 0 -1Z" fill="#E3EDD9" stroke="#87AC79" stroke-width=".6"/>
+<path d="M-23 -12V22L0 33V-1Z" fill="#A1C492"/>
+<path d="M0 -1V33L23 22V-12Z" fill="#76A661"/>
+<path d="M-15 3L-9 0 -3 6 -9 9Z M-15 13L-9 10 -3 16 -9 19Z" fill="#F6F8EF"/>
+<path d="M7 7L16 3M7 16L16 12" stroke="#F5F8F1" stroke-width="1.3"/>
+</g>
+<g transform="translate(0 40)">
+<path d="M-24 -11L0 -23 24 -11 0 1Z" fill="#D0E1C3"/>
+<path d="M-24 -11V4L0 16V1Z" fill="#8AAF78"/>
+<path d="M0 1V16L24 4V-11Z" fill="#648C50"/>
+<ellipse cx="0" cy="-11" rx="14" ry="7" fill="#7EA76B"/>
+<path d="M-14 -11V-23H14V-11" fill="#7EA76B"/>
+<ellipse cx="0" cy="-23" rx="14" ry="7" fill="#DCEAD4" stroke="#628B51" stroke-width="1"/>
+<path d="M-14 -17Q0 -5 14 -17" stroke="#D5E8CB" stroke-width="1" fill="none"/>
+</g>
+<path d="M-45 26L-29 34M45 26L29 34" stroke="#548A45" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/>
+<g transform="translate(0 -45)">
+<path d="M-32 -14L0 -30 32 -14 0 2Z" fill="#A2D37D"/>
+<path d="M-32 -14V20L0 36V2Z" fill="#6DB33F"/>
+<path d="M0 2V36L32 20V-14Z" fill="#508C34"/>
+<path d="M-18 0L-8 5V16L-18 11Z" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M9 9L22 2M9 16L22 9M9 23L22 16" stroke="#B7DFA3" stroke-width="1.2"/>
+<ellipse cx="0" cy="-14" rx="11" ry="6" fill="none" stroke="#F7F8F1" stroke-width="1.8"/>
+<path d="M0 -23V-14" stroke="#F7F8F1" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M-32 -25L-57 -13M32 -25L57 -13" stroke="#548A45" stroke-width="1.4" stroke-dasharray="3 3"/>
+</g>
+<g fill="#385938" font-size="7.5" font-weight="700" letter-spacing=".7">
+<text x="150" y="10" text-anchor="middle">AUTO-CONFIGURATION</text>
+<text x="7" y="40">WEB</text>
+<text x="264" y="40">API</text>
+<text x="150" y="186" text-anchor="middle">EMBEDDED RUNTIME</text>
+</g>
+<path d="M150 15V17M28 42H61L83 57M272 44H243L217 57" fill="none" stroke="#6F9962" stroke-width=".9"/>
+</g>
+<g transform="translate(541 171)">
+<text x="0" y="0" font-size="8.5" letter-spacing="1.4" font-weight="700" fill="#62815B">02 / BUILD &amp; RUN</text>
+<g transform="translate(0 17)">
+<rect width="149" height="47" fill="#E7EFE0"/>
+<circle cx="23" cy="23.5" r="13" fill="#C9E0BA"/>
+<path d="M17 23L21 27 29 19" stroke="#568D3B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="19" font-size="10" font-weight="700" fill="#284A31">Configure</text>
+<text x="43" y="32" font-size="8" fill="#63815E">Starter dependencies</text>
+</g>
+<path d="M23 65V74" stroke="#93B586" stroke-width="1.2"/>
+<g transform="translate(0 75)">
+<rect width="149" height="47" fill="#E7EFE0"/>
+<circle cx="23" cy="23.5" r="13" fill="#C9E0BA"/>
+<path d="M21 17L29 23 21 30Z" fill="#568D3B"/>
+<text x="43" y="19" font-size="10" font-weight="700" fill="#284A31">Launch</text>
+<text x="43" y="32" font-size="8" fill="#63815E">Embedded web server</text>
+</g>
+<path d="M23 123V132" stroke="#93B586" stroke-width="1.2"/>
+<g transform="translate(0 133)">
+<rect width="149" height="40" fill="#D8E9CD"/>
+<circle cx="23" cy="20" r="12" fill="#6DB33F"/>
+<path d="M15 20H19L22 13 25 27 28 20H31" fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="43" y="16" font-size="10" font-weight="700" fill="#284A31">Monitor</text>
+<text x="43" y="29" font-size="8" fill="#63815E">Actuator &amp; health</text>
+</g>
+</g>
+<path d="M28 369H692" stroke="#9EB39B" stroke-width=".8"/>
+<text x="28" y="389" font-size="8" letter-spacing="1.4" font-weight="700" fill="#34513B">CONFIGURATION / APPLICATION / PRODUCTION</text>
+<text x="692" y="389" font-size="8" letter-spacing="1.1" text-anchor="end" fill="#34513B">BOTANICAL SYSTEMS ARCHITECTURE</text>
+</g></svg>

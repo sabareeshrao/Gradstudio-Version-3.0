@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Bash — Modern Developer Terminal</title>
+<defs><clipPath id="bashdevcover"><rect width="720" height="405" rx="21"/></clipPath></defs>
+<g clip-path="url(#bashdevcover)" font-family="monospace">
+<rect width="720" height="405" fill="#111219"/>
+<text x="30" y="34" font-size="11" fill="#8C95A6">~/bash/foundations</text>
+<text x="690" y="34" text-anchor="end" font-size="10" fill="#8C95A6">SHELL / AUTOMATION</text>
+<text x="24" y="143" font-size="121" font-weight="700" letter-spacing="-6" fill="#E8EBF4">Bash</text>
+<rect x="389" y="130" width="63" height="12" fill="#9BBAFA"/>
+<text x="32" y="177" font-size="13" fill="#A0A8B8">Turn commands into powerful workflows.</text>
+<g transform="translate(30 201)">
+<rect width="660" height="160" rx="7" fill="#181B23" stroke="#343945"/>
+<path d="M0 30H660M374 30V160" stroke="#343945" stroke-width="1"/>
+<circle cx="15" cy="15" r="3.5" fill="#DC8875"/>
+<circle cx="29" cy="15" r="3.5" fill="#DCC14B"/>
+<circle cx="43" cy="15" r="3.5" fill="#8BD74C"/>
+<text x="330" y="19" text-anchor="middle" font-size="10" fill="#8993A3">dev@linux:~/workspace — bash</text>
+<g font-size="11.5">
+<text x="14" y="49" fill="#8BD74C">$ mkdir project</text>
+<text x="14" y="67" fill="#8BD74C">$ cd project</text>
+<text x="14" y="85" fill="#8BD74C">$ touch build.sh</text>
+<text x="14" y="103" fill="#8BD74C">$ chmod +x build.sh</text>
+<text x="14" y="121" fill="#9BBAFA">$ ls</text>
+<text x="14" y="137" fill="#E8EBF4">build.sh</text>
+<text x="14" y="151" fill="#8BD74C">$</text>
+<rect x="28" y="142" width="8" height="12" fill="#8BD74C"/>
+</g>
+<text x="389" y="49" font-size="8.5" letter-spacing=".5" fill="#8993A3">WORKING DIRECTORY</text>
+<g transform="translate(390 62)">
+<path d="M0 0H15L21 6H44V23H0Z" fill="#9BBAFA"/>
+<path d="M0 6H44V23H0Z" fill="#8FADEB"/>
+<text x="55" y="16" font-size="12" fill="#E8EBF4">project/</text>
+<path d="M21 27V47H44" fill="none" stroke="#505664" stroke-width="1.1"/>
+<path d="M46 39H58L65 46V61H46Z" fill="#252432" stroke="#C8A4F1" stroke-width="1"/>
+<path d="M58 39V46H65" fill="none" stroke="#C8A4F1" stroke-width=".8"/>
+<text x="75" y="54" font-size="11" fill="#C8A4F1">build.sh</text>
+</g>
+<rect x="389" y="135" width="255" height="16" rx="3" fill="#203322"/>
+<circle cx="398" cy="143" r="3" fill="#8BD74C"/>
+<text x="408" y="146" font-size="8.5" fill="#A9DB92">Script ready for execution</text>
+</g>
+<text x="31" y="387" font-size="10" letter-spacing="2.1" fill="#8993A3">COMMANDS / PIPES / SCRIPTING</text>
+<text x="690" y="387" text-anchor="end" font-size="11" fill="#9BBAFA">GRADSTUDIO</text>
+</g></svg>

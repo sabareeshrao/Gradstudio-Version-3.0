@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">C++ — Titanium Precision Mechanics</title>
+<defs>
+<linearGradient id="cppmetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FDFEFC"/><stop offset=".28" stop-color="#D8DDD8"/><stop offset=".52" stop-color="#F5F6F2"/><stop offset=".78" stop-color="#B7C1BD"/><stop offset="1" stop-color="#E7EAE5"/></linearGradient>
+<radialGradient id="cppcore"><stop stop-color="#FBFCF9"/><stop offset=".78" stop-color="#E4E8E3"/><stop offset="1" stop-color="#BFC8C2"/></radialGradient>
+<pattern id="cppgrain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1H5" stroke="#9AA6A0" stroke-width=".25" opacity=".2"/></pattern>
+</defs>
+<rect width="720" height="405" fill="#F0F1ED"/><rect width="720" height="405" fill="url(#cppgrain)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M28 25H45" stroke="#BE6335" stroke-width="5"/>
+<text x="55" y="29" font-size="9" font-weight="700" letter-spacing="1.9" fill="#46534F">GRADSTUDIO / SYSTEMS ENGINEERING</text>
+<text x="692" y="29" font-size="9" font-weight="700" letter-spacing="1.7" text-anchor="end" fill="#46534F">C++ / 41</text>
+<path d="M28 44H692" stroke="#A7B1AC" stroke-width=".8"/>
+<g transform="translate(360 205)">
+<circle r="139" fill="none" stroke="#B8C1BA" stroke-width=".7" stroke-dasharray="2 4"/>
+<circle r="127" fill="none" stroke="#98A69E" stroke-width=".7"/>
+<path transform="rotate(0)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(5)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(10)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(15)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(20)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(25)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(30)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(35)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(40)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(45)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(50)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(55)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(60)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(65)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(70)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(75)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(80)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(85)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(90)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(95)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(100)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(105)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(110)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(115)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(120)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(125)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(130)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(135)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(140)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(145)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(150)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(155)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(160)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(165)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(170)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(175)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(180)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(185)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(190)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(195)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(200)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(205)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(210)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(215)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(220)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(225)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(230)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(235)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(240)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(245)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(250)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(255)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(260)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(265)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(270)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(275)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(280)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(285)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(290)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(295)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(300)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(305)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(310)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(315)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(320)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(325)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(330)" d="M0 -127V-115" stroke="#53665C" stroke-width="1.25"/><path transform="rotate(335)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(340)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(345)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(350)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/><path transform="rotate(355)" d="M0 -127V-121" stroke="#A3AFA7" stroke-width="0.65"/>
+<circle r="111" fill="url(#cppmetal)" stroke="#89978F" stroke-width="1.2"/>
+<circle r="102" fill="none" stroke="#FDFEFC" stroke-width="2"/>
+<circle r="94" fill="#D5DBD5" stroke="#9BA89E" stroke-width=".8"/>
+<g transform="rotate(0)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g><g transform="rotate(60)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g><g transform="rotate(120)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g><g transform="rotate(180)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g><g transform="rotate(240)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g><g transform="rotate(300)"><path d="M-16 -92L-9 -108H9L16 -92Z" fill="#87968B" stroke="#66786C" stroke-width=".7"/><circle cy="-82" r="3.8" fill="#F4F6F2" stroke="#819186" stroke-width="1"/></g>
+<path d="M-70.7 -70.7A100 100 0 0 1 70.7 -70.7" fill="none" stroke="#BE6335" stroke-width="5.5"/>
+<path d="M96.6 25.9A100 100 0 0 1 25.9 96.6" fill="none" stroke="#557868" stroke-width="5.5"/>
+<path d="M-25.9 96.6A100 100 0 0 1 -96.6 25.9" fill="none" stroke="#536778" stroke-width="5.5"/>
+<circle r="70" fill="url(#cppcore)" stroke="#92A096" stroke-width=".9"/>
+<circle r="64" fill="#F8F9F6" stroke="#FFFFFF" stroke-width="1.1"/>
+<g transform="translate(-51 -51) scale(.8)"><path fill="#00599c" d="M118.766 95.82c.89-1.543 1.441-3.28 1.441-4.843V36.78c0-1.558-.55-3.297-1.441-4.84l-55.32 31.94Zm0 0"/><path fill="#004482" d="m68.36 126.586 46.933-27.094c1.352-.781 2.582-2.129 3.473-3.672l-55.32-31.94L8.12 95.82c.89 1.543 2.121 2.89 3.473 3.672l46.933 27.094c2.703 1.562 7.13 1.562 9.832 0Zm0 0"/><path fill="#659ad2" d="M118.766 31.941c-.891-1.546-2.121-2.894-3.473-3.671L68.359 1.172c-2.703-1.563-7.129-1.563-9.832 0L11.594 28.27C8.89 29.828 6.68 33.66 6.68 36.78v54.196c0 1.562.55 3.3 1.441 4.843L63.445 63.88Zm0 0"/><path fill="#fff" d="M63.445 26.035c-20.867 0-37.843 16.977-37.843 37.844s16.976 37.844 37.843 37.844c13.465 0 26.024-7.247 32.77-18.91L79.84 73.335c-3.38 5.84-9.66 9.465-16.395 9.465-10.433 0-18.922-8.488-18.922-18.922 0-10.434 8.49-18.922 18.922-18.922 6.73 0 13.017 3.629 16.39 9.465l16.38-9.477c-6.75-11.664-19.305-18.91-32.77-18.91zM92.88 57.57v4.207h-4.207v4.203h4.207v4.207h4.203V65.98h4.203v-4.203h-4.203V57.57H92.88zm15.766 0v4.207h-4.204v4.203h4.204v4.207h4.207V65.98h4.203v-4.203h-4.203V57.57h-4.207z"/></g>
+<circle cx="0" cy="-139" r="3" fill="#BE6335"/><circle cx="120.4" cy="69.5" r="3" fill="#557868"/><circle cx="-120.4" cy="69.5" r="3" fill="#536778"/>
+</g>
+<text x="28" y="117" font-size="71" font-weight="800" letter-spacing="-3.8" fill="#2D3E37">C++</text>
+<text x="31" y="137" font-size="9" font-weight="700" letter-spacing="1.3" fill="#586960">ABSTRACTION &amp; CONTROL</text>
+<path d="M31 153H194" stroke="#A5B0A8" stroke-width=".7"/>
+<g transform="translate(31 169)">
+<text x="0" y="0" font-size="9" font-weight="700" letter-spacing="1.3" fill="#BE6335">01 / GENERIC DESIGN</text>
+<g transform="translate(0 13)">
+<path d="M0 0H160V37H0Z" fill="#E1E5DF" stroke="#AEBAB0" stroke-width=".7"/>
+<text x="11" y="15" font-size="10" font-family="monospace" fill="#52645A">template&lt;class T&gt;</text>
+<text x="11" y="28" font-size="10" font-family="monospace" font-weight="700" fill="#2D3E37">class Buffer;</text>
+</g>
+<path d="M80 50V61M30 61H130M30 61V70M130 61V70" stroke="#899A90" stroke-width="1" fill="none"/>
+<rect x="0" y="71" width="61" height="23" fill="#F9FAF7" stroke="#AEBAB0" stroke-width=".7"/>
+<rect x="99" y="71" width="61" height="23" fill="#F9FAF7" stroke="#AEBAB0" stroke-width=".7"/>
+<text x="30.5" y="86" text-anchor="middle" font-size="10" font-family="monospace" fill="#46534F">int</text>
+<text x="129.5" y="86" text-anchor="middle" font-size="10" font-family="monospace" fill="#46534F">float</text>
+</g>
+<path d="M194 204H220L238 185" stroke="#BE6335" stroke-width="1" fill="none"/>
+<circle cx="238" cy="185" r="2.5" fill="#BE6335"/>
+<g transform="translate(530 65)">
+<text x="0" y="12" font-size="9" font-weight="700" letter-spacing="1.4" fill="#557868">02 / OBJECT LIFETIME</text>
+<path d="M9 34H9V117" stroke="#A0ADA4" stroke-width="1"/>
+<g><circle cx="9" cy="36" r="5" fill="#557868"/><circle cx="9" cy="75" r="5" fill="#F0F1ED" stroke="#557868" stroke-width="1.5"/><circle cx="9" cy="115" r="5" fill="#BE6335"/>
+<text x="23" y="39" font-size="11" font-family="monospace" font-weight="700" fill="#344A3F">Resource()</text>
+<text x="23" y="51" font-size="8" fill="#63746A">Acquire</text>
+<text x="23" y="78" font-size="11" font-family="monospace" font-weight="700" fill="#344A3F">use()</text>
+<text x="23" y="90" font-size="8" fill="#63746A">Active scope</text>
+<text x="23" y="118" font-size="11" font-family="monospace" font-weight="700" fill="#344A3F">~Resource()</text>
+<text x="23" y="130" font-size="8" fill="#63746A">Release</text></g>
+</g>
+<path d="M480 143L501 123H521" stroke="#557868" stroke-width="1" fill="none"/>
+<circle cx="480" cy="143" r="2.5" fill="#557868"/>
+<path d="M530 211H690" stroke="#A5B0A8" stroke-width=".7"/>
+<g transform="translate(530 229)">
+<text x="0" y="0" font-size="9" font-weight="700" letter-spacing="1.4" fill="#536778">03 / NATIVE EXECUTION</text>
+<g transform="translate(13 21)">
+<rect width="51" height="51" rx="3" fill="#687D70" stroke="#4B6455"/>
+<rect x="10" y="10" width="31" height="31" rx="2" fill="#BFCBC0" stroke="#E8EEE6"/>
+<path d="M15 15H36V36H15Z" stroke="#8C9F90" fill="none" stroke-width=".8"/>
+<path d="M5 -5V0M5 51V56M-5 5H0M51 5H56" stroke="#65796B" stroke-width="1.6"/><path d="M12 -5V0M12 51V56M-5 12H0M51 12H56" stroke="#65796B" stroke-width="1.6"/><path d="M19 -5V0M19 51V56M-5 19H0M51 19H56" stroke="#65796B" stroke-width="1.6"/><path d="M26 -5V0M26 51V56M-5 26H0M51 26H56" stroke="#65796B" stroke-width="1.6"/><path d="M33 -5V0M33 51V56M-5 33H0M51 33H56" stroke="#65796B" stroke-width="1.6"/><path d="M40 -5V0M40 51V56M-5 40H0M51 40H56" stroke="#65796B" stroke-width="1.6"/><path d="M47 -5V0M47 51V56M-5 47H0M51 47H56" stroke="#65796B" stroke-width="1.6"/>
+<text x="25.5" y="29" text-anchor="middle" font-size="9" font-weight="800" fill="#344A3F">CPU</text></g>
+<g font-family="monospace" font-size="9" fill="#536778"><text x="85" y="31">MOV</text><text x="85" y="45">ADD</text><text x="85" y="59">RET</text></g>
+<path d="M74 40H80" stroke="#899A90" stroke-width="1.2"/>
+</g>
+<path d="M480 265L499 282H520" stroke="#536778" stroke-width="1" fill="none"/>
+<circle cx="480" cy="265" r="2.5" fill="#536778"/>
+<g transform="translate(31 301)">
+<rect width="164" height="42" fill="#E0E5DF"/>
+<text x="10" y="13" font-size="8" font-weight="700" letter-spacing="1.1" fill="#586960">DESIGN PHILOSOPHY</text>
+<text x="10" y="29" font-size="10" font-weight="700" fill="#2D3E37">Zero-overhead abstraction</text>
+</g>
+<text x="360" y="358" text-anchor="middle" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#52645A">LANGUAGE / MACHINE / PERFORMANCE</text>
+<path d="M28 374H692" stroke="#A7B1AC" stroke-width=".8"/>
+<text x="28" y="390" font-size="8" font-weight="700" letter-spacing="1.4" fill="#46534F">TEMPLATES / RAII / NATIVE CODE</text>
+<text x="692" y="390" text-anchor="end" font-size="8" font-weight="700" letter-spacing="1.4" fill="#46534F">TITANIUM PRECISION MECHANICS</text>
+</g></svg>

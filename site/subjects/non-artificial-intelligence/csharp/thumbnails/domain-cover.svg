@@ -1,0 +1,101 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">C# — Amethyst Computational Modernism</title>
+<defs>
+<linearGradient id="csface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B7DD3"/><stop offset="1" stop-color="#65389F"/></linearGradient>
+<linearGradient id="csplate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9E2F4"/><stop offset="1" stop-color="#C6B5E4"/></linearGradient>
+</defs>
+<rect width="720" height="405" fill="#F8F7FA"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="28" y="25" width="11" height="11" fill="#7849B8" transform="rotate(45 33.5 30.5)"/>
+<text x="49" y="34" font-size="9" font-weight="700" letter-spacing="1.8" fill="#49345F">GRADSTUDIO / PROGRAMMING LANGUAGES</text>
+<text x="690" y="34" font-size="9" letter-spacing="2" text-anchor="end" fill="#49345F">LANG / CS</text>
+<path d="M28 49H692" stroke="#BBAACF" stroke-width=".8"/>
+<g transform="translate(30 69)">
+<path d="M30 0L60 17V51L30 68 0 51V17Z" fill="#8754C5"/>
+<path d="M30 34L60 17V51L30 68Z" fill="#552B91"/>
+<path d="M0 17L30 0 60 17 30 34Z" fill="#AC88DE"/>
+<path d="M33 21A15 15 0 1 0 33 47" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+<g stroke="#FFFFFF" stroke-width="2"><path d="M43 27L40 42M50 27L47 42M38 32H53M37 37H52"/></g>
+</g>
+<text x="22" y="253" font-size="150" font-weight="800" letter-spacing="-10" fill="#45236E">C#</text>
+<text x="32" y="278" font-size="11" font-weight="700" letter-spacing="2.1" fill="#786591">MODERN MANAGED CODE</text>
+<path d="M31 294H270" stroke="#8754C5" stroke-width="2"/>
+<g transform="translate(31 309)">
+<rect width="76" height="44" fill="#E9E3F1"/>
+<text x="9" y="14" font-size="7" font-weight="700" letter-spacing="1" fill="#775D96">PARADIGM</text>
+<text x="6" y="31" font-size="9" font-weight="700" fill="#45236E">Object-oriented</text>
+<rect x="84" width="76" height="44" fill="#E9E3F1"/>
+<text x="91" y="14" font-size="6.5" font-weight="700" letter-spacing="1" fill="#775D96">TYPE SYSTEM</text>
+<text x="93" y="31" font-size="10" font-weight="700" fill="#45236E">Static typing</text>
+<rect x="168" width="71" height="44" fill="#DED3EE"/>
+<text x="177" y="14" font-size="7" font-weight="700" letter-spacing="1" fill="#775D96">PLATFORM</text>
+<text x="177" y="31" font-size="11" font-weight="700" fill="#45236E">.NET</text>
+</g>
+<path d="M294 66V353" stroke="#D2C6E1" stroke-width=".8"/>
+<g transform="translate(309 65)">
+<rect width="381" height="288" fill="#EFEBF5"/>
+<g stroke="#DAD1E8" stroke-width=".5" opacity=".85">
+<path d="M0 0V288"/><path d="M20 0V288"/><path d="M40 0V288"/><path d="M60 0V288"/><path d="M80 0V288"/><path d="M100 0V288"/><path d="M120 0V288"/><path d="M140 0V288"/><path d="M160 0V288"/><path d="M180 0V288"/><path d="M200 0V288"/><path d="M220 0V288"/><path d="M240 0V288"/><path d="M260 0V288"/><path d="M280 0V288"/><path d="M300 0V288"/><path d="M320 0V288"/><path d="M340 0V288"/><path d="M360 0V288"/>
+<path d="M0 0H381"/><path d="M0 20H381"/><path d="M0 40H381"/><path d="M0 60H381"/><path d="M0 80H381"/><path d="M0 100H381"/><path d="M0 120H381"/><path d="M0 140H381"/><path d="M0 160H381"/><path d="M0 180H381"/><path d="M0 200H381"/><path d="M0 220H381"/><path d="M0 240H381"/><path d="M0 260H381"/><path d="M0 280H381"/>
+</g>
+<text x="14" y="18" font-size="8" font-weight="700" letter-spacing="1.7" fill="#725A90">MANAGED EXECUTION / ANATOMY</text>
+<g transform="translate(128 26)">
+<path d="M0 30L68 0 152 33 84 64Z" fill="#CBC0DF" opacity=".55"/>
+<path d="M0 23L68 -7 152 26 84 57Z" fill="#FAF8FD" stroke="#A995C7" stroke-width=".8"/>
+<path d="M0 23V30L84 64V57Z" fill="#B5A1D1"/>
+<path d="M84 57V64L152 33V26Z" fill="#9578BF"/>
+<path d="M9 23L68 -3 141 26 82 52Z" fill="#E9E1F4"/>
+<g transform="matrix(1 .4 -1 .45 49 10)" font-family="monospace" font-size="8">
+<text x="0" y="0" fill="#64379C" font-weight="700">class App</text>
+<text x="0" y="12" fill="#49345F">{ ... }</text>
+<text x="0" y="24" fill="#64379C">int Main()</text>
+</g></g>
+<g transform="translate(204 91)">
+<path d="M0 0V22" stroke="#997CC1" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M-4 17L0 23 4 17" fill="none" stroke="#997CC1" stroke-width="1.2"/>
+</g>
+<g transform="translate(108 112)">
+<path d="M0 32L86 0 174 35 88 69Z" fill="#AA92D3"/>
+<path d="M0 32V42L88 79V69Z" fill="#7653AB"/>
+<path d="M88 69V79L174 45V35Z" fill="#5F3798"/>
+<path d="M11 32L86 5 163 35 88 63Z" fill="#DCD0EF"/>
+<g transform="translate(87 34)">
+<path d="M-45 -1L-23 -11 0 -1 -22 9Z" fill="#946CC7"/>
+<path d="M-45 -1V7L-22 17V9Z" fill="#7651AD"/>
+<path d="M-22 9V17L0 7V-1Z" fill="#633A9F"/>
+<path d="M-18 -13L4 -23 27 -13 5 -3Z" fill="#A485D3"/>
+<path d="M-18 -13V-5L5 5V-3Z" fill="#7651AD"/>
+<path d="M5 -3V5L27 -5V-13Z" fill="#633A9F"/>
+<path d="M4 10L26 0 49 10 27 20Z" fill="#946CC7"/>
+<path d="M4 10V18L27 28V20Z" fill="#7651AD"/>
+<path d="M27 20V28L49 18V10Z" fill="#633A9F"/>
+</g></g>
+<path d="M204 193V211" stroke="#997CC1" stroke-dasharray="3 3" stroke-width="1.2"/>
+<path d="M200 206L204 212 208 206" stroke="#997CC1" stroke-width="1.2" fill="none"/>
+<g transform="translate(91 212) scale(1 .94)">
+<path d="M0 29L99 -8 202 33 104 71Z" fill="#BAAAD9"/>
+<path d="M0 29V36L104 78V71Z" fill="#7B5CA9"/>
+<path d="M104 71V78L202 40V33Z" fill="#68459E"/>
+<path d="M13 29L99 -3 189 33 104 65Z" fill="#F7F4FC"/>
+<g transform="translate(101 29)">
+<path d="M-25 -12L0 -22 25 -12 0 -2Z" fill="#A588D4"/>
+<path d="M-25 -12V8L0 19V-2Z" fill="#8759C0"/>
+<path d="M0 -2V19L25 8V-12Z" fill="#62379B"/>
+<path d="M-15 -12L0 -18 15 -12 0 -6Z" fill="#F3EBFC"/>
+<g stroke="#967CB9" stroke-width="1.3" fill="none"><path d="M-27 -5L-47 -13 -65 -6M-27 3L-46 11 -66 3M28 -6L48 -14 64 -7M28 3L48 11 65 4"/></g>
+<g fill="#AD96CE"><circle cx="-65" cy="-6" r="2.5"/><circle cx="-66" cy="3" r="2.5"/><circle cx="64" cy="-7" r="2.5"/><circle cx="65" cy="4" r="2.5"/></g>
+</g></g>
+<g font-weight="700" fill="#5F4182" font-size="8.5">
+<text x="14" y="58">01 / SOURCE</text>
+<text x="14" y="70" font-size="8" font-weight="400" fill="#8C779F">C# program</text>
+<text x="291" y="134">02 / CIL</text>
+<text x="291" y="146" font-size="8" font-weight="400" fill="#8C779F">Compiled IL</text>
+<text x="14" y="230">03 / CLR</text>
+<text x="14" y="242" font-size="8" font-weight="400" fill="#8C779F">Managed runtime</text>
+</g>
+<g stroke="#AD9AC9" stroke-width=".9" fill="none"><path d="M14 79H82L130 57"/><path d="M291 153H307V171H276"/><path d="M14 250H60L96 244"/></g>
+<g fill="#8862BA"><circle cx="130" cy="57" r="2"/><circle cx="276" cy="171" r="2"/><circle cx="96" cy="244" r="2"/></g>
+</g>
+<path d="M28 369H692" stroke="#BBAACF" stroke-width=".8"/>
+<text x="28" y="389" font-size="8" letter-spacing="1.4" font-weight="700" fill="#49345F">LANGUAGE / COMPILER / RUNTIME</text>
+<text x="692" y="389" font-size="8" letter-spacing="1.3" text-anchor="end" fill="#49345F">AMETHYST COMPUTATIONAL MODERNISM</text>
+</g></svg>

@@ -1,0 +1,83 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Kotlin — Prism Editorial Modernism</title>
+<defs>
+<linearGradient id="ktnewlogo" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse"><stop offset=".003" stop-color="#E44857"/><stop offset=".469" stop-color="#C711E1"/><stop offset="1" stop-color="#7F52FF"/></linearGradient>
+<linearGradient id="ktprism1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5A675"/><stop offset="1" stop-color="#DC647A"/></linearGradient>
+<linearGradient id="ktprism2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C7AEDC"/><stop offset="1" stop-color="#896AC3"/></linearGradient>
+<linearGradient id="ktprism3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E8DEF1"/><stop offset="1" stop-color="#BDA6DC"/></linearGradient>
+</defs>
+<rect width="720" height="405" fill="#F7F5F0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="31" font-size="9" font-weight="700" letter-spacing="2" fill="#665C69">GRADSTUDIO / PROGRAMMING LANGUAGES</text>
+<text x="688" y="31" text-anchor="end" font-size="9" font-weight="700" letter-spacing="2" fill="#665C69">KT / 43</text>
+<path d="M32 46H688" stroke="#D1CAD0" stroke-width=".8"/>
+<rect x="32" y="66" width="72" height="72" rx="9" fill="#EFEBE9"/>
+<g transform="translate(35 69) scale(.515)"><path fill="url(#ktnewlogo)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/></g>
+<text x="124" y="95" font-size="9" font-weight="700" letter-spacing="1.9" fill="#836A8C">MODERN LANGUAGE</text>
+<text x="124" y="114" font-size="10" fill="#665C69">Expressive by design.</text>
+<text x="28" y="234" font-size="93" font-weight="700" letter-spacing="-5" fill="#29252D">Kotlin</text>
+<text x="33" y="258" font-size="9" font-weight="700" letter-spacing="2" fill="#836A8C">SIMPLICITY WITH SUBSTANCE</text>
+<path d="M33 278H299" stroke="#D1CAD0" stroke-width=".8"/>
+<g transform="translate(33 293)">
+<text x="0" y="9" font-size="8" font-weight="700" letter-spacing="1.3" fill="#917399">LANGUAGE EXPRESSION</text>
+<rect y="20" width="266" height="46" rx="4" fill="#EBE6EB"/>
+<g font-family="monospace" font-size="12">
+<text x="13" y="38" fill="#9463B4">val</text>
+<text x="41" y="38" fill="#403644">length = name?.length</text>
+<text x="13" y="55" fill="#9463B4">?:</text>
+<text x="36" y="55" fill="#BB6E50">0</text>
+</g>
+</g>
+<g transform="translate(338 63)">
+<rect width="350" height="296" fill="#F0ECF1"/>
+<g stroke="#DAD2E0" stroke-width=".6" fill="none">
+<circle cx="175" cy="136" r="110"/>
+<circle cx="175" cy="136" r="91" stroke-dasharray="2 4"/>
+<path d="M175 20V252M59 136H291" stroke-dasharray="3 4"/>
+</g>
+<g fill="#B3A4C1" font-size="7.5" font-weight="700" letter-spacing="1">
+<text x="16" y="19">FORM / 01</text>
+<text x="334" y="19" text-anchor="end">LANGUAGE GEOMETRY</text>
+</g>
+<path d="M90 84L185 37 265 81 169 129Z" fill="#E8DDEB"/>
+<path d="M90 84L169 129V222L90 176Z" fill="#C0AFD4"/>
+<path d="M169 129L265 81V173L169 222Z" fill="#8B70B2"/>
+<path d="M90 84L185 37 169 129Z" fill="url(#ktprism3)"/>
+<path d="M185 37L265 81 169 129Z" fill="url(#ktprism2)"/>
+<path d="M90 84L169 129 90 176Z" fill="#C6B3DD"/>
+<path d="M169 129V222L90 176Z" fill="#AA94C9"/>
+<path d="M169 129L265 81 222 151Z" fill="#D6B9DE"/>
+<path d="M169 129L222 151 169 222Z" fill="#9D80C0"/>
+<path d="M222 151L265 81V173Z" fill="#886AAE"/>
+<path d="M169 129L185 37M90 84L169 129 265 81M169 129V222" stroke="#FAF8F5" stroke-width="1" fill="none"/>
+<path d="M49 114L90 94 131 118 90 139Z" fill="#F7C7A5"/>
+<path d="M49 114L90 139V187L49 162Z" fill="url(#ktprism1)"/>
+<path d="M90 139L131 118V166L90 187Z" fill="#C9657C"/>
+<path d="M49 114L90 139 131 118" stroke="#FFF0E2" stroke-width=".9" fill="none"/>
+<path d="M226 193L269 172 310 195 267 217Z" fill="#F2D4C5"/>
+<path d="M226 193L267 217V245L226 222Z" fill="#D99191"/>
+<path d="M267 217L310 195V222L267 245Z" fill="#BB758F"/>
+<path d="M226 193L267 217 310 195" stroke="#F8E9E3" stroke-width=".8" fill="none"/>
+<g fill="none" stroke="#AA9CB5" stroke-width=".75">
+<path d="M185 37V28H243"/>
+<path d="M49 162H25V189"/>
+<path d="M310 222H328V234"/>
+</g>
+<g font-size="8" font-weight="700" fill="#716079" letter-spacing=".7">
+<text x="249" y="31">COMPOSITION</text>
+<text x="16" y="201">SAFETY</text>
+<text x="330" y="246" text-anchor="end">REUSE</text>
+</g>
+<path d="M16 259H334" stroke="#D1C6D9" stroke-width=".8"/>
+<g transform="translate(16 271)">
+<circle cx="4" cy="3" r="3" fill="#DB856D"/>
+<text x="13" y="6" font-size="8" letter-spacing=".7" font-weight="700" fill="#716079">NULL SAFETY</text>
+<circle cx="122" cy="3" r="3" fill="#A68AC8"/>
+<text x="131" y="6" font-size="8" letter-spacing=".7" font-weight="700" fill="#716079">DATA TYPES</text>
+<circle cx="239" cy="3" r="3" fill="#BD809C"/>
+<text x="248" y="6" font-size="8" letter-spacing=".7" font-weight="700" fill="#716079">COROUTINES</text>
+</g>
+</g>
+<path d="M32 375H688" stroke="#D1CAD0" stroke-width=".8"/>
+<text x="32" y="391" font-size="8" font-weight="700" letter-spacing="1.5" fill="#665C69">CONCISE / SAFE / MULTIPLATFORM</text>
+<text x="688" y="391" text-anchor="end" font-size="8" font-weight="700" letter-spacing="1.5" fill="#836A8C">PRISM EDITORIAL MODERNISM</text>
+</g></svg>

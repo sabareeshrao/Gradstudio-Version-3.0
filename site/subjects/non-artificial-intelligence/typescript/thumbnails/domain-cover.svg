@@ -1,0 +1,91 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">TypeScript — Cobalt Type Architecture</title>
+<defs>
+<linearGradient id="tsrevbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FCFDFE"/><stop offset="1" stop-color="#E6EDF5"/></linearGradient>
+<linearGradient id="tsrevglass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F8FBFF"/><stop offset="1" stop-color="#C9DDF1"/></linearGradient>
+</defs>
+<rect width="720" height="405" fill="url(#tsrevbg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="25" width="11" height="11" fill="#007ACC"/>
+<text x="51" y="34" font-size="9" font-weight="700" letter-spacing="1.8" fill="#29476B">GRADSTUDIO / PROGRAMMING LANGUAGES</text>
+<text x="690" y="34" font-size="10" letter-spacing="2" text-anchor="end" fill="#29476B">TS / 34</text>
+<path d="M30 49H690" stroke="#8CA5C0" stroke-width=".8"/>
+<g transform="translate(31 70) scale(.49)"><path fill="#fff" d="M22.67 47h99.67v73.67H22.67z"/><path data-name="original" fill="#007acc" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 017.82 4.5 20.58 20.58 0 013 4c0 .16-5.4 3.81-8.69 5.85-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 00-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.58 4.58 0 00.54 2.34c.83 1.73 2.38 2.76 7.24 4.86 8.95 3.85 12.78 6.39 15.16 10 2.66 4 3.25 10.46 1.45 15.24-2 5.2-6.9 8.73-13.83 9.9a38.32 38.32 0 01-9.52-.1 23 23 0 01-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34 9.34 0 011.15-.73L82 101l3.59-2.08.75 1.11a16.78 16.78 0 004.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 00.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48 16.48 0 01-3.43-6.25 25 25 0 01-.22-8c1.33-6.23 6-10.58 12.82-11.87a31.66 31.66 0 019.49.26zm-29.34 5.24v5.12H56.66v46.23H45.15V69.26H28.88v-5a49.19 49.19 0 01.12-5.17C29.08 59 39 59 51 59h21.83z"/></g>
+<g transform="translate(112 86)">
+<text x="0" y="0" font-size="9" font-weight="700" letter-spacing="1.5" fill="#647E9B">STATIC TYPE SYSTEM</text>
+<text x="0" y="24" font-family="monospace" font-size="16" fill="#007ACC">T : Shape</text>
+</g>
+<text x="26" y="203" font-size="84" font-weight="700" letter-spacing="-4.5" fill="#213A5A">Type</text>
+<text x="26" y="277" font-size="78" font-weight="700" letter-spacing="-4" fill="#007ACC">Script</text>
+<text x="31" y="308" font-size="10" font-weight="600" letter-spacing="1.4" fill="#526F91">JAVASCRIPT WITH STATIC TYPES</text>
+<path d="M31 325H300" stroke="#95ABC4" stroke-width=".8"/>
+<g fill="#29476B" font-size="8.5" font-weight="700" letter-spacing=".65">
+<circle cx="35" cy="344" r="4" fill="#007ACC"/><text x="47" y="347">CONTRACT</text>
+<circle cx="133" cy="344" r="4" fill="#4D75A8"/><text x="145" y="347">VALIDATE</text>
+<circle cx="227" cy="344" r="4" fill="#C3A15A"/><text x="239" y="347">COMPILE</text>
+</g>
+<g transform="translate(324 66)">
+<rect width="366" height="292" fill="#E7EEF6"/>
+<g stroke="#CCD9E7" stroke-width=".5"><path d="M0 0V292"/><path d="M20 0V292"/><path d="M40 0V292"/><path d="M60 0V292"/><path d="M80 0V292"/><path d="M100 0V292"/><path d="M120 0V292"/><path d="M140 0V292"/><path d="M160 0V292"/><path d="M180 0V292"/><path d="M200 0V292"/><path d="M220 0V292"/><path d="M240 0V292"/><path d="M260 0V292"/><path d="M280 0V292"/><path d="M300 0V292"/><path d="M320 0V292"/><path d="M340 0V292"/><path d="M360 0V292"/><path d="M0 0H366"/><path d="M0 20H366"/><path d="M0 40H366"/><path d="M0 60H366"/><path d="M0 80H366"/><path d="M0 100H366"/><path d="M0 120H366"/><path d="M0 140H366"/><path d="M0 160H366"/><path d="M0 180H366"/><path d="M0 200H366"/><path d="M0 220H366"/><path d="M0 240H366"/><path d="M0 260H366"/><path d="M0 280H366"/></g>
+<text x="16" y="20" font-size="9" font-weight="700" letter-spacing="1.4" fill="#526F91">TYPE ARCHITECTURE</text>
+<path d="M16 31H350" stroke="#A8BDD4" stroke-width=".7"/>
+<g stroke="#95ADC9" stroke-width=".8" stroke-dasharray="3 4">
+<path d="M26 91V242M94 110V261M175 54V205M243 73V224"/>
+</g>
+<g transform="translate(0 151)">
+<path d="M26 91L175 54 243 73 94 110Z" fill="#D4E3F1" stroke="#7699C0" stroke-width="1"/>
+<path d="M26 91V99L94 118 243 81V73L94 110Z" fill="#9CB7D5"/>
+<path d="M43 90L175 58 226 72 94 104Z" fill="#F5F9FD" stroke="#ADC2D9" stroke-width=".7"/>
+<g fill="#7F9AB9">
+<path d="M60 85L163 60 167 61 64 86Z"/>
+<path d="M76 91L183 65 187 66 80 92Z"/>
+<path d="M91 97L158 81 162 82 95 98Z"/>
+</g>
+<path d="M184 78L205 73 219 77 198 82Z" fill="#E4C55D"/>
+<path d="M184 78V84L198 88 219 83V77L198 82Z" fill="#C4A348"/>
+</g>
+<g transform="translate(0 76)">
+<path d="M26 91L175 54 243 73 94 110Z" fill="url(#tsrevglass)" stroke="#7699C0" stroke-width="1"/>
+<path d="M26 91V98L94 117 243 80V73L94 110Z" fill="#88A9CC"/>
+<path d="M44 90L175 58 226 72 94 104Z" fill="none" stroke="#7297C0" stroke-width=".8"/>
+<g stroke="#8DA9C8" stroke-width=".8"><path d="M75 82L125 96M108 74L158 88M141 66L191 80"/></g>
+<circle cx="133" cy="84" r="18" fill="#F8FBFE" stroke="#007ACC" stroke-width="1.5"/>
+<path d="M125 84L131 90 142 77" stroke="#007ACC" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g>
+<path d="M26 91L175 54 243 73 94 110Z" fill="#F8FBFF" stroke="#6C96C4" stroke-width="1"/>
+<path d="M26 91V98L94 117 243 80V73L94 110Z" fill="#9DBDDE"/>
+<path d="M43 90L175 58 226 72 94 104Z" fill="#E7EFF8" stroke="#ADC2D9" stroke-width=".7"/>
+<g stroke="#7296BE" stroke-width="1.1" fill="none">
+<path d="M59 85L108 73 123 77 74 89Z"/>
+<path d="M89 93L138 81 153 85 104 97Z"/>
+<path d="M119 78L168 66 183 70 134 82Z"/>
+</g>
+<path d="M149 86L198 74 213 78 164 90Z" fill="#007ACC" opacity=".8"/>
+<circle cx="26" cy="91" r="2.5" fill="#007ACC"/>
+<circle cx="175" cy="54" r="2.5" fill="#007ACC"/>
+</g>
+<g fill="none" stroke="#7494B8" stroke-width=".9">
+<path d="M243 75H255V63H269"/>
+<path d="M243 151H255V139H269"/>
+<path d="M243 226H255V214H269"/>
+</g>
+<g font-size="9" font-weight="700">
+<text x="273" y="58" fill="#007ACC">01</text>
+<text x="273" y="74" fill="#29476B">CONTRACT</text>
+<text x="273" y="91" font-size="8" font-family="monospace" font-weight="400" fill="#526F91">interface</text>
+<text x="273" y="103" font-size="8" font-family="monospace" font-weight="400" fill="#526F91">User</text>
+<text x="273" y="134" fill="#007ACC">02</text>
+<text x="273" y="150" fill="#29476B">CHECKING</text>
+<text x="273" y="167" font-size="8" font-family="monospace" font-weight="400" fill="#526F91">id: number</text>
+<text x="273" y="179" font-size="8" font-family="monospace" font-weight="400" fill="#526F91">name: string</text>
+<text x="273" y="209" fill="#9A7933">03</text>
+<text x="273" y="225" fill="#29476B">OUTPUT</text>
+<text x="273" y="242" font-size="8" font-family="monospace" font-weight="400" fill="#526F91">user.js</text>
+</g>
+<path d="M16 274H350" stroke="#9BB3CF" stroke-width=".7"/>
+<text x="183" y="285" text-anchor="middle" font-size="7.5" letter-spacing="1.1" font-weight="600" fill="#526F91">STATIC ANALYSIS / TYPE ERASURE / JAVASCRIPT</text>
+</g>
+<path d="M30 372H690" stroke="#8CA5C0" stroke-width=".8"/>
+<text x="30" y="390" font-size="8" letter-spacing="1.5" font-weight="700" fill="#29476B">TYPES / CONTRACTS / COMPILATION</text>
+<text x="690" y="390" font-size="8" letter-spacing="1.4" text-anchor="end" fill="#29476B">COBALT TYPE ARCHITECTURE</text>
+</g></svg>
