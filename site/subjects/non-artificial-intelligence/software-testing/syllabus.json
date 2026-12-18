@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-87",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "software-testing",
+  "title": "Software Testing",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1598",
+      "order": 1,
+      "title": "Software Testing Foundations and Quality Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1599",
+      "order": 2,
+      "title": "Requirements Analysis, Acceptance Criteria and Test Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1600",
+      "order": 3,
+      "title": "Test Design Techniques, Equivalence Classes and Boundary Values",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1601",
+      "order": 4,
+      "title": "Unit Testing, Assertions and Test Fixtures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1602",
+      "order": 5,
+      "title": "Test Doubles, Mocking and Dependency Isolation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1603",
+      "order": 6,
+      "title": "Integration Testing and Component Interactions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1604",
+      "order": 7,
+      "title": "API Testing and Contract Verification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1605",
+      "order": 8,
+      "title": "Database Testing and Data Integrity Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1606",
+      "order": 9,
+      "title": "User Interface Testing and Browser Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1607",
+      "order": 10,
+      "title": "End-to-End Testing and User Journey Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1608",
+      "order": 11,
+      "title": "Regression Testing, Smoke Tests and Sanity Checks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1609",
+      "order": 12,
+      "title": "Exploratory Testing and Risk-Based Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1610",
+      "order": 13,
+      "title": "Property-Based Testing, Fuzzing and Mutation Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1611",
+      "order": 14,
+      "title": "Performance, Load and Stress Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1612",
+      "order": 15,
+      "title": "Accessibility, Compatibility and Cross-Platform Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1613",
+      "order": 16,
+      "title": "Security Testing and Safe Vulnerability Assessment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1614",
+      "order": 17,
+      "title": "Test Data Management and Environment Isolation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1615",
+      "order": 18,
+      "title": "Test Automation Architecture and Maintainable Test Suites",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1616",
+      "order": 19,
+      "title": "CI/CD Quality Gates, Reporting and Flaky Test Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1617",
+      "order": 20,
+      "title": "Defect Lifecycle, Metrics and Continuous Quality Improvement",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1618",
+      "order": 21,
+      "title": "End-to-End Software Testing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

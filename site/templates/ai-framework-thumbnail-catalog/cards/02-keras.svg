@@ -1,0 +1,48 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Keras neural network architecture poster">
+<rect width="360" height="480" fill="#F4F1EB"/>
+<rect width="360" height="172" fill="#C51D2C"/>
+<text x="25" y="31" fill="#FFFFFF" font-size="10" font-weight="600" letter-spacing="2">DEEP LEARNING / API</text>
+<text x="335" y="31" text-anchor="end" fill="#FFFFFF" font-size="11">02</text>
+<text x="22" y="117" fill="#FFFFFF" font-size="83" font-weight="800" letter-spacing="-5">Keras</text>
+<text x="26" y="147" fill="#FFFFFF" font-size="12" letter-spacing=".6">Neural networks, simplified.</text>
+<g fill="#242323" font-size="9" font-weight="700" letter-spacing="1.2"><text x="26" y="199">MODEL ARCHITECTURE</text><text x="334" y="199" text-anchor="end">01—03</text></g>
+<path d="M26 210H334" stroke="#B9B5AD"/>
+<g stroke="#A9A49A" stroke-width="1" opacity=".8">
+<path d="M59 242L151 224"/>
+<path d="M59 242L151 260"/>
+<path d="M59 242L151 296"/>
+<path d="M59 242L151 332"/>
+<path d="M59 278L151 224"/>
+<path d="M59 278L151 260"/>
+<path d="M59 278L151 296"/>
+<path d="M59 278L151 332"/>
+<path d="M59 314L151 224"/>
+<path d="M59 314L151 260"/>
+<path d="M59 314L151 296"/>
+<path d="M59 314L151 332"/>
+<path d="M173 224L289 260"/>
+<path d="M173 224L289 296"/>
+<path d="M173 260L289 260"/>
+<path d="M173 260L289 296"/>
+<path d="M173 296L289 260"/>
+<path d="M173 296L289 296"/>
+<path d="M173 332L289 260"/>
+<path d="M173 332L289 296"/>
+</g>
+<circle cx="59" cy="242" r="10" fill="#F4F1EB" stroke="#282626" stroke-width="2"/>
+<circle cx="59" cy="278" r="10" fill="#F4F1EB" stroke="#282626" stroke-width="2"/>
+<circle cx="59" cy="314" r="10" fill="#F4F1EB" stroke="#282626" stroke-width="2"/>
+<rect x="151" y="213" width="22" height="22" rx="3" fill="#C51D2C"/>
+<rect x="151" y="249" width="22" height="22" rx="3" fill="#C51D2C"/>
+<rect x="151" y="285" width="22" height="22" rx="3" fill="#C51D2C"/>
+<rect x="151" y="321" width="22" height="22" rx="3" fill="#C51D2C"/>
+<circle cx="289" cy="260" r="12" fill="#282626"/><circle cx="289" cy="260" r="4" fill="#F4F1EB"/>
+<circle cx="289" cy="296" r="12" fill="#282626"/><circle cx="289" cy="296" r="4" fill="#F4F1EB"/>
+<g fill="#514D48" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1"><text x="59" y="360">INPUT</text><text x="162" y="360">DENSE</text><text x="289" y="360">OUTPUT</text></g>
+<path d="M26 381H334" stroke="#282626"/>
+<g fill="#282626" font-size="11" font-weight="700"><text x="26" y="403">01  BUILD</text><text x="132" y="403">02  TRAIN</text><text x="238" y="403">03  PREDICT</text></g>
+<path d="M26 419H334" stroke="#B9B5AD"/>
+<text x="26" y="448" font-size="16" font-weight="700" fill="#282626">One API. Multiple backends.</text>
+<text x="26" y="465" font-size="10" fill="#716C65">TensorFlow / JAX / PyTorch</text>
+<rect x="320" y="444" width="14" height="14" fill="#C51D2C"/>
+</svg>

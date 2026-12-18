@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-70",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "redis",
+  "title": "Redis",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1248",
+      "order": 1,
+      "title": "Redis Foundations and In-Memory Data Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1249",
+      "order": 2,
+      "title": "Server Setup, CLI, Commands and Key Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1250",
+      "order": 3,
+      "title": "Strings, Counters and Atomic Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1251",
+      "order": 4,
+      "title": "Hashes, Lists and Sets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1252",
+      "order": 5,
+      "title": "Sorted Sets, Rankings and Time-Ordered Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1253",
+      "order": 6,
+      "title": "Bitmaps, HyperLogLog and Geospatial Data Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1254",
+      "order": 7,
+      "title": "Streams, Consumer Groups and Event Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1255",
+      "order": 8,
+      "title": "Pub/Sub and Real-Time Messaging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1256",
+      "order": 9,
+      "title": "Expiration, TTL and Key Eviction Policies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1257",
+      "order": 10,
+      "title": "Cache-Aside, Write-Through and Cache Invalidation Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1258",
+      "order": 11,
+      "title": "Pipelining, Transactions and Optimistic Concurrency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1259",
+      "order": 12,
+      "title": "Lua Scripting, Functions and Atomic Server-Side Logic",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1260",
+      "order": 13,
+      "title": "Persistence, RDB Snapshots and Append-Only Files",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1261",
+      "order": 14,
+      "title": "Replication, Sentinel and High Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1262",
+      "order": 15,
+      "title": "Redis Cluster, Hash Slots and Distributed Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1263",
+      "order": 16,
+      "title": "Memory Management, Latency and Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1264",
+      "order": 17,
+      "title": "Client Libraries, Connection Pools and Application Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1265",
+      "order": 18,
+      "title": "Authentication, ACLs, TLS and Secure Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1266",
+      "order": 19,
+      "title": "Monitoring, Backup, Recovery and Production Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1267",
+      "order": 20,
+      "title": "End-to-End Redis Caching and Real-Time Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

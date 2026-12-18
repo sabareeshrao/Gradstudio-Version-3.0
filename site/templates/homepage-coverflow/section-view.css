@@ -1,0 +1,52 @@
+/* Compact section view control, with one-card-per-row vertical mode. */
+.gs-section-view-controls{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:10px;min-width:0}
+.toolbar:has(>.gs-section-view-controls),.gs-subject-toolbar:has(>.gs-section-view-controls){flex-wrap:wrap}
+.gs-section-view-controls>.search,.gs-section-view-controls>.gs-subject-search{width:min(300px,100%);flex:1 1 220px;min-width:0}
+.gs-section-view-toggle{display:inline-flex;align-items:center;gap:3px;background:#f1f1f3;border:1px solid #e5e5e8;border-radius:10px;padding:3px;flex:none;white-space:nowrap}
+.gs-section-view-toggle .gs-section-view-button,body.gs-subject-overview .gs-section-view-toggle .gs-section-view-button:not(.gs-personal-bookmark){display:inline-flex;align-items:center;justify-content:center;gap:7px;font:600 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;padding:8px 11px;border:1px solid transparent;border-radius:7px;background:transparent;color:#64646a;cursor:pointer;white-space:nowrap}
+.gs-section-view-toggle .gs-section-view-button[aria-pressed="true"],body.gs-subject-overview .gs-section-view-toggle .gs-section-view-button[aria-pressed="true"]:not(.gs-personal-bookmark){background:#fff;color:#1d1d1f;border-color:#dedee3;box-shadow:0 1px 2px #0000000c}
+.gs-section-view-button:focus-visible{outline:2px solid #666;outline-offset:2px}
+.gs-section-view-icon{display:grid;width:14px;height:14px;gap:2px;flex:none}
+.gs-section-view-icon-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr)}
+.gs-section-view-icon-vertical{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr)}
+.gs-section-view-icon i{display:block;border:1px solid currentColor;border-radius:1px}
+.gs-section-view-standalone{margin:12px 0}
+/* Keep the left artwork exactly one original grid track wide. */
+.gs-section-left{min-width:0}
+.gs-section-topic-panel{display:none}
+#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical,#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:0}
+#overview>.grid.gs-section-vertical{--gs-art-track:calc((100% - 40px)/3);--gs-row-gap:20px}
+.gs-subject-art-grid.gs-section-vertical{--gs-art-track:calc((100% - 40px)/3);--gs-row-gap:20px}
+#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{--gs-art-track:calc((100% - 18px)/2);--gs-row-gap:18px}
+.gs-section-vertical .section-card,.gs-section-vertical .gs-subject-art-card,#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical>a{display:grid;grid-template-columns:minmax(0,var(--gs-art-track)) minmax(0,1fr);gap:var(--gs-row-gap);align-items:start;min-width:0;width:100%;padding:22px 0;border-top:1px solid var(--line,#e7e7eb);line-height:1.4}
+.gs-section-vertical .section-card:hover,.gs-section-vertical .gs-subject-art-card:hover{transform:none}
+.gs-section-vertical .gs-section-topic-panel{display:block;min-width:0;color:var(--ink,#1d1d1f);padding:0 0 4px}
+.gs-topic-heading{display:flex;align-items:baseline;gap:10px;line-height:1.25}
+.gs-topic-section-number{font-size:12px;font-weight:650;color:var(--muted,#66666b);flex:none;font-variant-numeric:tabular-nums}
+.gs-topic-section-title{font-size:20px;font-weight:650;letter-spacing:-.025em;overflow-wrap:anywhere;min-width:0}
+.gs-topic-count,.gs-topic-status{font-size:12px;color:var(--muted,#66666b);margin:7px 0 11px 26px;line-height:1.5}
+.gs-topic-list{display:grid;grid-template-columns:minmax(0,1fr);gap:0 18px;padding:0;margin:0;list-style:none}
+.gs-topic-list-dense{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gs-topic-row{display:flex;align-items:baseline;gap:9px;padding:8px 0;border-bottom:1px solid var(--line,#e7e7eb);min-width:0;line-height:1.45;font-size:13px}
+.gs-topic-index{color:var(--muted,#66666b);font-size:11px;flex:none;font-variant-numeric:tabular-nums}
+.gs-topic-name{min-width:0;overflow-wrap:anywhere}
+@media(max-width:850px){#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical{--gs-art-track:calc((100% - 15px)/2);--gs-row-gap:15px}.gs-topic-list-dense{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical{--gs-art-track:100%;--gs-row-gap:14px}#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical>a{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:580px){.gs-section-view-controls{width:100%;justify-content:flex-start}.gs-section-view-controls>.search,.gs-section-view-controls>.gs-subject-search{flex:1 1 100%;width:100%}.gs-section-view-standalone{justify-content:flex-end}#overview>.grid.gs-section-vertical,.gs-subject-art-grid.gs-section-vertical{--gs-art-track:100%;--gs-row-gap:14px}.gs-section-vertical .section-card,.gs-section-vertical .gs-subject-art-card{grid-template-columns:minmax(0,1fr);padding:18px 0}.gs-topic-section-title{font-size:18px}}
+
+/* The right-hand heading already supplies the section title in vertical view. */
+.gs-section-vertical .gs-section-left:has(img) .gs-section-caption{display:none}
+
+/* Independent semantic links: section artwork and topic panel are siblings. */
+.gs-section-vertical .gs-topic-section-row{display:grid;grid-template-columns:minmax(0,var(--gs-art-track)) minmax(0,1fr);gap:var(--gs-row-gap);align-items:start;min-width:0;width:100%;padding:22px 0;border-top:1px solid var(--line,#e7e7eb)}
+.gs-section-vertical .gs-topic-section-row:has(>a[hidden]){display:none!important}
+.gs-section-vertical .gs-topic-section-row>a.gs-topic-art{display:block;min-width:0;width:100%;padding:0;border-top:0;transform:none}
+.gs-section-vertical .gs-topic-art:has(img) .gs-section-caption{display:none}
+.gs-section-vertical .gs-topic-section-row .gs-section-topic-panel{display:block;min-width:0}
+.gs-topic-row{display:block;padding:0}
+.gs-topic-link{display:flex;align-items:baseline;gap:9px;min-width:0;width:100%;padding:8px 5px 8px 0;border-radius:4px;text-decoration:none;color:inherit}
+.gs-topic-link:hover,.gs-topic-link:focus-visible{background:var(--soft,#f1f1f3);text-decoration:none}
+.gs-topic-link:hover .gs-topic-name,.gs-topic-link:focus-visible .gs-topic-name{text-decoration:underline;text-underline-offset:3px}
+.gs-topic-link:focus-visible{outline:2px solid var(--accent,#666);outline-offset:1px}
+@media(max-width:580px){.gs-section-vertical .gs-topic-section-row{grid-template-columns:minmax(0,1fr);padding:18px 0}}
+@media(max-width:760px){#missing-detail-frontend .frontend-roadmap-grid.gs-section-vertical .gs-topic-section-row{grid-template-columns:minmax(0,1fr)}}

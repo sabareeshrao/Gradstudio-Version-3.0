@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-29",
+  "domainId": "DOM-AI",
+  "slug": "ai-infrastructure-and-accelerated-computing",
+  "title": "AI Infrastructure and Accelerated Computing",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-415",
+      "order": 1,
+      "title": "AI Compute Infrastructure Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-416",
+      "order": 2,
+      "title": "CPU, GPU, TPU and Specialized Accelerator Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-417",
+      "order": 3,
+      "title": "Memory Hierarchies, Bandwidth and Data Movement",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-418",
+      "order": 4,
+      "title": "Parallel Computing and GPU Execution Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-419",
+      "order": 5,
+      "title": "CUDA Programming and Kernel Fundamentals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-420",
+      "order": 6,
+      "title": "Tensor Operations, Matrix Multiplication and Specialized Compute Units",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-421",
+      "order": 7,
+      "title": "GPU Kernel Optimization, Profiling and Fusion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-422",
+      "order": 8,
+      "title": "Numerical Formats and Mixed-Precision Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-423",
+      "order": 9,
+      "title": "AI Compilers, Graph Optimization and Kernel Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-424",
+      "order": 10,
+      "title": "Accelerator Interconnects and Collective Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-425",
+      "order": 11,
+      "title": "Distributed Training Infrastructure and Parallelism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-426",
+      "order": 12,
+      "title": "Large-Scale Inference Infrastructure and Scheduling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-427",
+      "order": 13,
+      "title": "Storage Systems, Data Loading and Checkpoint Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-428",
+      "order": 14,
+      "title": "Containers, Kubernetes and Accelerator Orchestration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-429",
+      "order": 15,
+      "title": "Cloud and On-Premises AI Cluster Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-430",
+      "order": 16,
+      "title": "Capacity Planning, Utilization and Compute Economics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-431",
+      "order": 17,
+      "title": "Infrastructure Observability, Reliability and Fault Tolerance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-432",
+      "order": 18,
+      "title": "Energy Efficiency, Cooling and Sustainable Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-433",
+      "order": 19,
+      "title": "End-to-End Accelerated AI Infrastructure Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

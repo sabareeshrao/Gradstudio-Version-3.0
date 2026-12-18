@@ -1,0 +1,68 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="TensorRT microchip inference architecture poster">
+<rect width="360" height="480" fill="#161916"/>
+<rect x="24" y="24" width="8" height="8" fill="#A5D74B"/>
+<text x="42" y="32" font-size="9" font-weight="700" letter-spacing="1.5" fill="#B4BDB0">GPU INFERENCE OPTIMIZATION</text>
+<text x="336" y="32" font-size="11" text-anchor="end" fill="#B4BDB0">15</text>
+<path d="M24 49H336" stroke="#444D40"/>
+<text x="24" y="77" font-size="13" font-weight="700" letter-spacing="3" fill="#A5D74B">NVIDIA</text>
+<text x="21" y="136" font-size="62" font-weight="750" letter-spacing="-3.5" fill="#F2F4EB">TensorRT</text>
+<text x="25" y="160" font-size="12" fill="#B4BDB0">Optimize neural networks for GPUs.</text>
+<g stroke="#53634B" stroke-width="1.5" fill="none">
+<path d="M24 215H46V206H88"/><path d="M336 215H314V224H272"/>
+<path d="M24 239H49V230H88"/><path d="M336 239H311V248H272"/>
+<path d="M24 263H52V254H88"/><path d="M336 263H308V272H272"/>
+<path d="M24 287H55V278H88"/><path d="M336 287H305V296H272"/>
+<path d="M24 311H58V302H88"/><path d="M336 311H302V320H272"/>
+<path d="M24 335H61V326H88"/><path d="M336 335H299V344H272"/>
+<path d="M116 178V195M116 355V372"/>
+<path d="M148 178V195M148 355V372"/>
+<path d="M180 178V195M180 355V372"/>
+<path d="M212 178V195M212 355V372"/>
+<path d="M244 178V195M244 355V372"/>
+</g>
+<rect x="88" y="195" width="184" height="160" rx="5" fill="#30392C" stroke="#A5D74B" stroke-width="1.5"/>
+<rect x="102" y="209" width="156" height="132" rx="3" fill="#20251D" stroke="#53634B"/>
+<rect x="114" y="220" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="136" y="220" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="158" y="220" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="180" y="220" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="202" y="220" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="224" y="220" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="114" y="240" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="136" y="240" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="158" y="240" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="180" y="240" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="202" y="240" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="224" y="240" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="114" y="260" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="136" y="260" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="158" y="260" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="180" y="260" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="202" y="260" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="224" y="260" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="114" y="280" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="136" y="280" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="158" y="280" width="16" height="14" rx="1" fill="#A5D74B"/>
+<rect x="180" y="280" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="202" y="280" width="16" height="14" rx="1" fill="#465A36"/>
+<rect x="224" y="280" width="16" height="14" rx="1" fill="#465A36"/>
+<text x="180" y="322" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="#DDE9C8">INFERENCE ENGINE</text>
+<circle cx="24" cy="215" r="2.5" fill="#A5D74B"/>
+<circle cx="24" cy="239" r="2.5" fill="#A5D74B"/>
+<circle cx="24" cy="263" r="2.5" fill="#A5D74B"/>
+<circle cx="24" cy="287" r="2.5" fill="#A5D74B"/>
+<circle cx="24" cy="311" r="2.5" fill="#A5D74B"/>
+<circle cx="24" cy="335" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="215" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="239" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="263" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="287" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="311" r="2.5" fill="#A5D74B"/>
+<circle cx="336" cy="335" r="2.5" fill="#A5D74B"/>
+<rect x="24" y="386" width="100" height="30" rx="2" fill="#30392C"/><text x="74" y="405" text-anchor="middle" font-size="12" font-weight="700" font-family="monospace" fill="#DDE9C8">FP32</text>
+<rect x="130" y="386" width="100" height="30" rx="2" fill="#30392C"/><text x="180" y="405" text-anchor="middle" font-size="12" font-weight="700" font-family="monospace" fill="#DDE9C8">FP16</text>
+<rect x="236" y="386" width="100" height="30" rx="2" fill="#A5D74B"/><text x="286" y="405" text-anchor="middle" font-size="12" font-weight="700" font-family="monospace" fill="#161916">INT8</text>
+<path d="M24 431H336" stroke="#444D40"/>
+<text x="24" y="450" font-size="17" font-weight="700" fill="#F2F4EB">Engineered for faster inference.</text>
+<text x="24" y="467" font-size="8" letter-spacing="1" fill="#B4BDB0">PRECISION · FUSION · GPU EXECUTION</text>
+</svg>

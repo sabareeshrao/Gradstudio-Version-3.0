@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-40",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "kotlin",
+  "title": "Kotlin",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-641",
+      "order": 1,
+      "title": "Kotlin Foundations and JVM Execution Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-642",
+      "order": 2,
+      "title": "Variables, Types, Operators and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-643",
+      "order": 3,
+      "title": "Null Safety and Smart Casts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-644",
+      "order": 4,
+      "title": "Functions, Default Arguments and Named Parameters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-645",
+      "order": 5,
+      "title": "Classes, Objects, Constructors and Properties",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-646",
+      "order": 6,
+      "title": "Interfaces, Inheritance and Delegation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-647",
+      "order": 7,
+      "title": "Data Classes, Sealed Types and Enums",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-648",
+      "order": 8,
+      "title": "Collections and Functional Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-649",
+      "order": 9,
+      "title": "Higher-Order Functions, Lambdas and Closures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-650",
+      "order": 10,
+      "title": "Extension Functions and Scope Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-651",
+      "order": 11,
+      "title": "Generics, Variance and Reified Type Parameters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-652",
+      "order": 12,
+      "title": "Exceptions, Resource Management and Error Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-653",
+      "order": 13,
+      "title": "Coroutines, Structured Concurrency and Cancellation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-654",
+      "order": 14,
+      "title": "Flow, StateFlow and SharedFlow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-655",
+      "order": 15,
+      "title": "Java Interoperability and JVM Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-656",
+      "order": 16,
+      "title": "Packages, Gradle and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-657",
+      "order": 17,
+      "title": "Files, Serialization, Networking and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-658",
+      "order": 18,
+      "title": "Testing, Debugging and Performance Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-659",
+      "order": 19,
+      "title": "Kotlin Multiplatform and Platform Interoperability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-660",
+      "order": 20,
+      "title": "Android and Server-Side Kotlin Application Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-661",
+      "order": 21,
+      "title": "End-to-End Kotlin Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

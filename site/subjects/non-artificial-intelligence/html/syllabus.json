@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-43",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "html",
+  "title": "HTML",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-703",
+      "order": 1,
+      "title": "HTML Foundations and the Web Document Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-704",
+      "order": 2,
+      "title": "Document Structure, Metadata and Character Encoding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-705",
+      "order": 3,
+      "title": "Text Content, Headings and Semantic Elements",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-706",
+      "order": 4,
+      "title": "Links, URLs and Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-707",
+      "order": 5,
+      "title": "Lists, Tables and Structured Content",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-708",
+      "order": 6,
+      "title": "Images, Responsive Images and Image Semantics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-709",
+      "order": 7,
+      "title": "Audio, Video and Embedded Content",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-710",
+      "order": 8,
+      "title": "Forms, Input Controls and Native Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-711",
+      "order": 9,
+      "title": "Interactive Elements, Dialogs and Disclosure Widgets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-712",
+      "order": 10,
+      "title": "Semantic Page Layout and Document Landmarks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-713",
+      "order": 11,
+      "title": "Accessibility, Labels and Keyboard Interaction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-714",
+      "order": 12,
+      "title": "HTML Parsing, DOM Construction and Browser Behavior",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-715",
+      "order": 13,
+      "title": "Script, Stylesheet and Resource Loading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-716",
+      "order": 14,
+      "title": "Custom Data Attributes, Templates and Web Components Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-717",
+      "order": 15,
+      "title": "Search Discoverability, Metadata and Structured Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-718",
+      "order": 16,
+      "title": "HTML Validation, Security and Maintainable Markup",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-719",
+      "order": 17,
+      "title": "End-to-End Accessible HTML Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

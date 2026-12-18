@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-117",
+  "domainId": "DOM-AI",
+  "category": "AI Engineering and Infrastructure",
+  "slug": "langchain",
+  "title": "LangChain",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2153",
+      "order": 1,
+      "title": "LangChain Foundations and Composable Application Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2154",
+      "order": 2,
+      "title": "Chat Models, Messages and Model Provider Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2155",
+      "order": 3,
+      "title": "Prompt Templates and Context Construction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2156",
+      "order": 4,
+      "title": "Structured Outputs, Parsing and Schema Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2157",
+      "order": 5,
+      "title": "Runnable Composition and Execution Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2158",
+      "order": 6,
+      "title": "Document Loading, Transformation and Text Splitting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2159",
+      "order": 7,
+      "title": "Embeddings, Vector Stores and Retrieval Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2160",
+      "order": 8,
+      "title": "Retrieval-Augmented Generation Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2161",
+      "order": 9,
+      "title": "Tool Definition, Tool Calling and External Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2162",
+      "order": 10,
+      "title": "Agent Design and Model-Driven Tool Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2163",
+      "order": 11,
+      "title": "LangGraph State, Nodes, Edges and Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2164",
+      "order": 12,
+      "title": "Persistence, Checkpointing and Conversational State",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2165",
+      "order": 13,
+      "title": "Human-in-the-Loop Workflows and Execution Controls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2166",
+      "order": 14,
+      "title": "Streaming, Asynchronous Execution and Parallelism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2167",
+      "order": 15,
+      "title": "Evaluation, Tracing and LangSmith Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2168",
+      "order": 16,
+      "title": "Reliability, Prompt Injection Defense and Permission Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2169",
+      "order": 17,
+      "title": "Deployment, Cost Optimization and Application Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2170",
+      "order": 18,
+      "title": "End-to-End LangChain and LangGraph Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

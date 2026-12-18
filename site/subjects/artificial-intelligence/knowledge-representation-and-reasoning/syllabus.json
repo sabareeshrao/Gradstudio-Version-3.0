@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-9",
+  "domainId": "DOM-AI",
+  "slug": "knowledge-representation-and-reasoning",
+  "title": "Knowledge Representation and Reasoning",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs.",
+  "totals": {
+    "sections": 14,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-93",
+      "order": 1,
+      "title": "Knowledge Representation Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-94",
+      "order": 2,
+      "title": "Propositional Logic and Logical Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-95",
+      "order": 3,
+      "title": "First-Order Logic and Quantification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-96",
+      "order": 4,
+      "title": "Unification, Resolution and Automated Theorem Proving",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-97",
+      "order": 5,
+      "title": "Semantic Networks, Frames and Structured Knowledge",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-98",
+      "order": 6,
+      "title": "Description Logics and Ontologies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-99",
+      "order": 7,
+      "title": "Knowledge Graphs, RDF and SPARQL",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-100",
+      "order": 8,
+      "title": "Logic Programming and Deductive Databases",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-101",
+      "order": 9,
+      "title": "Nonmonotonic Reasoning and Default Logic",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-102",
+      "order": 10,
+      "title": "Temporal, Spatial and Modal Reasoning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-103",
+      "order": 11,
+      "title": "Constraint Representation and Reasoning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-104",
+      "order": 12,
+      "title": "Neuro-Symbolic Integration and Knowledge-Based Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-105",
+      "order": 13,
+      "title": "Knowledge Validation, Consistency and Reasoning Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-106",
+      "order": 14,
+      "title": "End-to-End Knowledge Representation Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

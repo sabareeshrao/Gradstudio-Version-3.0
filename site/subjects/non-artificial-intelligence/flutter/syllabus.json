@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-54",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "flutter",
+  "title": "Flutter",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-912",
+      "order": 1,
+      "title": "Flutter Foundations and Cross-Platform Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-913",
+      "order": 2,
+      "title": "Dart Language and Asynchronous Programming Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-914",
+      "order": 3,
+      "title": "Project Structure, Toolchain and Application Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-915",
+      "order": 4,
+      "title": "Widgets, Element Trees and Declarative UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-916",
+      "order": 5,
+      "title": "Layout Constraints, Composition and Responsive Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-917",
+      "order": 6,
+      "title": "Stateful Widgets, State and Widget Lifecycles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-918",
+      "order": 7,
+      "title": "State Management and Reactive Application Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-919",
+      "order": 8,
+      "title": "Navigation, Routing and Deep Linking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-920",
+      "order": 9,
+      "title": "Forms, Input Validation and User Interaction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-921",
+      "order": 10,
+      "title": "Theming, Typography and Design Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-922",
+      "order": 11,
+      "title": "Lists, Scrolling, Gestures and Animations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-923",
+      "order": 12,
+      "title": "Networking, Serialization and Remote Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-924",
+      "order": 13,
+      "title": "Local Storage, Persistence and Offline Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-925",
+      "order": 14,
+      "title": "Platform Channels, Plugins and Native Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-926",
+      "order": 15,
+      "title": "Accessibility, Internationalization and Adaptive UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-927",
+      "order": 16,
+      "title": "Testing, Debugging and Rendering Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-928",
+      "order": 17,
+      "title": "Build Signing, Release and Platform Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-929",
+      "order": 18,
+      "title": "Security, Observability and Application Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-930",
+      "order": 19,
+      "title": "End-to-End Flutter Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

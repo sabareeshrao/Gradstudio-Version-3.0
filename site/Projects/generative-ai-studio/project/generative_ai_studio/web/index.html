@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generative AI Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark" aria-hidden="true">GS</span><span>Generative AI Studio</span></div>
+    <span class="backend" id="backend">Connecting to server…</span>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar" aria-label="Application workflows">
+      <p class="eyebrow">WORKSPACE</p>
+      <button type="button" class="nav active" id="askTab" aria-pressed="true">Text generation</button>
+      <button type="button" class="nav" id="agentTab" aria-pressed="false" disabled>Agent workspace</button>
+      <div class="sidebar-note">
+        <strong>Local application</strong>
+        <p>Model and credential settings are controlled by the server operator.</p>
+      </div>
+    </aside>
+    <main>
+      <section class="intro">
+        <p class="eyebrow" id="modeLabel">INFERENCE</p>
+        <h1 id="heading">Generate text</h1>
+        <p id="description">Submit a prompt to the selected text provider.</p>
+        <p class="muted" id="providerNotice">Checking provider capabilities…</p>
+      </section>
+      <form id="requestForm" class="panel">
+        <label for="prompt" id="promptLabel">Prompt</label>
+        <textarea id="prompt" rows="5" maxlength="12000" required placeholder="Explain causal attention…"></textarea>
+        <div id="instructionsField">
+          <label for="instructions">Optional instructions</label>
+          <textarea id="instructions" rows="2" maxlength="4000" placeholder="Be concise"></textarea>
+        </div>
+        <div class="form-footer">
+          <div>
+            <label for="budget" id="budgetLabel">Output token limit</label>
+            <input id="budget" type="number" min="16" max="2048" value="128" required>
+          </div>
+          <button id="submit" type="submit" disabled>Generate</button>
+        </div>
+        <p class="notice" id="notice" role="status"></p>
+      </form>
+      <section class="panel result" aria-label="Response" aria-live="polite">
+        <div class="section-head"><h2>Response</h2><span class="muted" id="resultStatus">Idle</span></div>
+        <pre id="answer" class="answer">Your result will appear here.</pre>
+        <dl class="metadata">
+          <div><dt>Provider</dt><dd id="resultProvider">—</dd></div>
+          <div><dt>Model</dt><dd id="resultModel">—</dd></div>
+          <div><dt>Input tokens</dt><dd id="inputTokens">—</dd></div>
+          <div><dt>Output tokens</dt><dd id="outputTokens">—</dd></div>
+        </dl>
+        <section id="traceSection" hidden>
+          <h2>Tool execution trace</h2>
+          <ol id="trace"></ol>
+        </section>
+      </section>
+      <section class="dashboard" aria-labelledby="dashboardHeading">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">EXPERIMENTS</p>
+            <h2 id="dashboardHeading">Studio dashboard</h2>
+          </div>
+          <button type="button" class="secondary" id="refreshDashboard" disabled>Refresh reports</button>
+        </div>
+        <p class="muted">Saved local artifacts only. Missing results are not zero scores.</p>
+        <p id="dashboardStatus" class="notice" role="status">Loading reports…</p>
+        <div class="dashboard-grid">
+          <article class="panel summary">
+            <span class="muted">Dataset audit</span>
+            <strong id="auditState">Not loaded</strong>
+            <p class="muted" id="auditDetail"></p>
+          </article>
+          <article class="panel summary">
+            <span class="muted">Saved sample coverage</span>
+            <strong id="modelCoverage">—</strong>
+            <p class="muted">Evaluated model families, not model accuracy.</p>
+          </article>
+        </div>
+        <div class="panel">
+          <h2>Model experiments</h2>
+          <div id="modelCards" class="model-grid"></div>
+          <details><summary>Dataset partition audit</summary><pre id="auditReport" class="report">Not loaded.</pre></details>
+        </div>
+        <div class="panel">
+          <div class="section-head">
+            <h2>Offline inference benchmark</h2>
+            <button type="button" class="secondary" id="runBenchmark" disabled>Run benchmark</button>
+          </div>
+          <p class="muted" id="benchmarkNotice">Four fixed prompts, up to 32 tokens each.</p>
+          <div class="dashboard-grid metric-grid">
+            <div><span class="muted">P50 latency</span><strong id="p50">—</strong></div>
+            <div><span class="muted">P95 latency</span><strong id="p95">—</strong></div>
+            <div><span class="muted">Tokens / second</span><strong id="throughput">—</strong></div>
+            <div><span class="muted">Successful calls</span><strong id="successCount">—</strong></div>
+          </div>
+          <p class="notice" id="benchmarkStatus" role="status">Not run.</p>
+          <details><summary>Benchmark methodology</summary><ul id="benchmarkNotes"></ul></details>
+        </div>
+        <div class="panel">
+          <h2>Human review required</h2>
+          <p class="muted">These obligations do not certify model readiness.</p>
+          <ul id="humanReview"></ul>
+          <details><summary>Interpretation and limitations</summary><ul id="dashboardLimits"></ul></details>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

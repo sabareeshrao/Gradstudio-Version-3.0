@@ -1,0 +1,31 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Ollama industrial minimalism local inference poster">
+<rect width="360" height="480" fill="#F1F2EB"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.8" fill="#61665B">LOCAL MODEL INFERENCE</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#61665B">13</text>
+<path d="M24 48H336" stroke="#B8BDB1"/>
+<text x="20" y="133" font-size="83" font-weight="800" letter-spacing="-4.5" fill="#21251F">Ollama.</text>
+<text x="26" y="158" font-size="12" fill="#61665B">Your models. Your machine.</text>
+<rect x="24" y="183" width="312" height="219" rx="4" fill="#E0E4D9"/>
+<text x="39" y="204" font-size="9" font-weight="700" letter-spacing="1.5" fill="#61665B">ON-DEVICE ARCHITECTURE</text>
+<rect x="66" y="219" width="228" height="112" rx="7" fill="#222720"/>
+<rect x="75" y="228" width="210" height="94" rx="2" fill="#303A2D"/>
+<circle cx="87" cy="239" r="2.5" fill="#A7C78A"/>
+<circle cx="96" cy="239" r="2.5" fill="#778870"/>
+<circle cx="105" cy="239" r="2.5" fill="#778870"/>
+<path d="M84 248H276" stroke="#52634B"/>
+<text x="86" y="265" font-family="monospace" font-size="10" fill="#D1E8BD">$ ollama run gemma3</text>
+<text x="86" y="286" font-family="monospace" font-size="10" fill="#A7C78A">Model ready.</text>
+<text x="86" y="307" font-family="monospace" font-size="10" fill="#F1F2EB">&gt;&gt;&gt;</text>
+<rect x="111" y="298" width="6" height="11" fill="#A7C78A"/>
+<path d="M53 331H307L322 345Q322 350 312 350H48Q38 350 38 345Z" fill="#697365"/>
+<rect x="154" y="334" width="52" height="5" rx="2" fill="#A8B1A3"/>
+<g fill="#61665B" font-size="8" font-weight="700" letter-spacing=".8" text-anchor="middle"><text x="89" y="371">MODEL</text><text x="180" y="371">RUNTIME</text><text x="271" y="371">LOCAL API</text></g>
+<path d="M89 383H271" stroke="#9CAA93"/>
+<circle cx="89" cy="383" r="4" fill="#66854F"/>
+<circle cx="180" cy="383" r="4" fill="#66854F"/>
+<circle cx="271" cy="383" r="4" fill="#66854F"/>
+<path d="M24 420H336" stroke="#B8BDB1"/>
+<text x="24" y="444" font-size="20" font-weight="700" letter-spacing="-.5" fill="#21251F">Bring inference home.</text>
+<text x="24" y="463" font-size="9" font-weight="600" letter-spacing="1" fill="#61665B">DOWNLOAD · RUN · INTEGRATE</text>
+<circle cx="329" cy="457" r="6" fill="#66854F"/>
+</svg>

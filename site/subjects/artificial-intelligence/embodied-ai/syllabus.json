@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-23",
+  "domainId": "DOM-AI",
+  "slug": "embodied-ai",
+  "title": "Embodied AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-314",
+      "order": 1,
+      "title": "Embodied Intelligence Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-315",
+      "order": 2,
+      "title": "Embodiment, Affordances and Sensorimotor Loops",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-316",
+      "order": 3,
+      "title": "Physical and Virtual Agent Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-317",
+      "order": 4,
+      "title": "Multimodal Perception and Spatial Understanding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-318",
+      "order": 5,
+      "title": "Proprioception, State Estimation and World Representations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-319",
+      "order": 6,
+      "title": "Action Spaces and Motor Skills",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-320",
+      "order": 7,
+      "title": "Learning from Interaction and Demonstration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-321",
+      "order": 8,
+      "title": "Embodied Reinforcement Learning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-322",
+      "order": 9,
+      "title": "Language-Guided Navigation and Manipulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-323",
+      "order": 10,
+      "title": "Vision-Language-Action Architectures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-324",
+      "order": 11,
+      "title": "World Models and Predictive Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-325",
+      "order": 12,
+      "title": "Simulation, Domain Randomization and Sim-to-Real",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-326",
+      "order": 13,
+      "title": "Continual Learning and Adaptation in Physical Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-327",
+      "order": 14,
+      "title": "Embodied Agent Evaluation and Benchmarking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-328",
+      "order": 15,
+      "title": "Human Interaction, Physical Safety and Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-329",
+      "order": 16,
+      "title": "End-to-End Embodied AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

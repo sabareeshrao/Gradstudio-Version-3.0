@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Kubeflow cloud infrastructure isometric architecture poster">
+<rect width="360" height="480" fill="#E7EEE9"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.5" fill="#506C62">CLOUD-NATIVE MACHINE LEARNING</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#506C62">20</text>
+<path d="M24 49H336" stroke="#A9BDB3"/>
+<text x="21" y="120" font-size="62" font-weight="800" letter-spacing="-3.5" fill="#173D36">Kubeflow</text>
+<text x="25" y="149" font-size="12" fill="#506C62">Machine learning on Kubernetes.</text>
+<rect x="24" y="175" width="312" height="233" rx="4" fill="#173D36"/>
+<text x="40" y="196" font-size="9" font-weight="700" letter-spacing="1.4" fill="#B7D7C8">ML PIPELINE</text>
+<rect x="40" y="211" width="80" height="29" rx="3" fill="#D1E5D9"/><text x="80" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="#173D36">Prepare</text>
+<rect x="136" y="211" width="80" height="29" rx="3" fill="#A9E0AD"/><text x="176" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="#173D36">Train</text>
+<rect x="232" y="211" width="80" height="29" rx="3" fill="#D1E5D9"/><text x="272" y="229" text-anchor="middle" font-size="10" font-weight="700" fill="#173D36">Evaluate</text>
+<g stroke="#A9E0AD" stroke-width="1.4" fill="none"><path d="M122 225H134M130 221L134 225L130 229"/><path d="M218 225H230M226 221L230 225L226 229"/></g>
+<path d="M40 254H320" stroke="#4A7064"/>
+<g transform="translate(97 295)"><path d="M0 -18L36 0L0 18L-36 0Z" fill="#A9E0AD" stroke="#173D36"/><path d="M-36 0L0 18V49L-36 31Z" fill="#659987" stroke="#173D36"/><path d="M0 18L36 0V31L0 49Z" fill="#3D7162" stroke="#173D36"/><path d="M-16 0L0 -8L16 0L0 8Z" fill="#173D36" opacity=".8"/></g>
+<g transform="translate(180 283)"><path d="M0 -18L36 0L0 18L-36 0Z" fill="#A9E0AD" stroke="#173D36"/><path d="M-36 0L0 18V49L-36 31Z" fill="#659987" stroke="#173D36"/><path d="M0 18L36 0V31L0 49Z" fill="#3D7162" stroke="#173D36"/><path d="M-16 0L0 -8L16 0L0 8Z" fill="#173D36" opacity=".8"/></g>
+<g transform="translate(263 295)"><path d="M0 -18L36 0L0 18L-36 0Z" fill="#A9E0AD" stroke="#173D36"/><path d="M-36 0L0 18V49L-36 31Z" fill="#659987" stroke="#173D36"/><path d="M0 18L36 0V31L0 49Z" fill="#3D7162" stroke="#173D36"/><path d="M-16 0L0 -8L16 0L0 8Z" fill="#173D36" opacity=".8"/></g>
+<path d="M40 360H320" stroke="#4A7064"/>
+<rect x="40" y="373" width="280" height="22" rx="2" fill="#315E51"/>
+<text x="180" y="388" text-anchor="middle" font-size="9" font-weight="700" letter-spacing="1.8" fill="#D1E5D9">KUBERNETES CLUSTER</text>
+<path d="M24 423H336" stroke="#A9BDB3"/>
+<text x="24" y="446" font-size="20" font-weight="700" letter-spacing="-.5" fill="#173D36">Build reproducible ML systems.</text>
+<text x="24" y="465" font-size="9" font-weight="600" letter-spacing=".9" fill="#506C62">PIPELINES · TRAINING · ORCHESTRATION</text>
+</svg>

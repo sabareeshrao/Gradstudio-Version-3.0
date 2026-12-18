@@ -1,0 +1,41 @@
+/* PetClinic-only presentation adjustments; the shared compact GitHub shell is unchanged. */
+.repo-title .branch {color:#a2b9d2}
+.demo-pill {color:#d2f4da;border-color:#2d6a45;background:#122a1b}
+.commit-mode {color:#b4e2c4;background:#10281b;border-color:#24663c}
+.code-row.saved.active {background:#1d303d}
+.code-row.saved.active .line-num {border-left-color:#e3b341}
+.code-row .line-time {font-size:10px}
+.terminal-empty {padding:19px}
+.progress-loading {padding:32px 20px;color:#acbccc;font:13px/1.8 ui-monospace,Consolas,monospace}
+@media(max-width:440px){.top-stats #topStep {display:none} .identity{font-size:11px} .demo-pill{display:none}}
+
+/* Logical commits: compact navigation, no panels stealing editor height. */
+.main {position:relative}
+.commitbar .commit-actions {display:flex;align-items:center;gap:4px;flex:none}
+.commit-actions .small {max-width:170px;font-size:10px;padding:2px 8px;color:#a5d4ff;background:#14293b}
+.commit-actions .small span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.commit-actions .square {min-width:23px;width:24px;height:23px;padding:1px 5px}
+.commit-details {position:absolute;z-index:20;right:12px;top:120px;width:min(435px,calc(100% - 24px));max-height:min(68vh,500px);overflow:auto;background:#111923;border:1px solid #3b5065;border-radius:8px;box-shadow:0 12px 38px #000b}
+.commit-detail-head {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border);color:#e6edf3}
+.commit-detail-head b {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.commit-detail-list {max-height:310px;overflow:auto}
+.commit-file {border:0;border-bottom:1px solid #202b37;background:transparent;color:#b6d6f4;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:9px 12px;width:100%;gap:9px;cursor:pointer}
+.commit-file:hover {background:#1b3148}
+.commit-file span {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.commit-file b {color:#60cd84;font-variant-numeric:tabular-nums}
+.commit-detail-foot {padding:9px 12px;color:#8c9fb0;font-size:10px}
+.tree-node .node-icon,.tree-node .caret {flex:none}
+.explorer {height:100%;min-height:0}
+.filetree {max-width:100%;overflow-x:hidden}
+.node-title {max-width:100%}
+.terminal-panel {height:25%}
+@media(max-width:790px) {
+ .commit-details {top:148px;right:5px;width:calc(100% - 10px)}
+ .commit-left #commitTitle {max-width:48vw}
+ .commit-actions .small {max-width:100px}
+ .explorer.open {height:100%;bottom:0}
+}
+
+.commit-file .commit-file-info {display:flex;flex-direction:column;min-width:0;gap:3px;flex:1}
+.commit-file .commit-file-info span {max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.commit-file .commit-file-info small {color:#91a1b2;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

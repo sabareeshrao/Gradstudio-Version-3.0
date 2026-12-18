@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-108",
+  "domainId": "DOM-NON-AI",
+  "category": "Data Science and Scientific Computing",
+  "slug": "mathematics",
+  "title": "Mathematics",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1983",
+      "order": 1,
+      "title": "Mathematical Foundations, Logic and Proof Techniques",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1984",
+      "order": 2,
+      "title": "Sets, Relations and Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1985",
+      "order": 3,
+      "title": "Number Systems, Arithmetic and Algebraic Expressions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1986",
+      "order": 4,
+      "title": "Equations, Inequalities and Systems of Equations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1987",
+      "order": 5,
+      "title": "Polynomials, Exponents and Logarithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1988",
+      "order": 6,
+      "title": "Geometry, Coordinate Systems and Trigonometry",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1989",
+      "order": 7,
+      "title": "Sequences, Series and Mathematical Induction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1990",
+      "order": 8,
+      "title": "Vectors, Matrices and Linear Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1991",
+      "order": 9,
+      "title": "Vector Spaces, Basis, Rank and Linear Independence",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1992",
+      "order": 10,
+      "title": "Determinants, Eigenvalues and Eigenvectors",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1993",
+      "order": 11,
+      "title": "Orthogonality, Projections and Matrix Decompositions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1994",
+      "order": 12,
+      "title": "Limits, Continuity and Differential Calculus",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1995",
+      "order": 13,
+      "title": "Integral Calculus and Fundamental Theorems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1996",
+      "order": 14,
+      "title": "Multivariable Calculus, Gradients and Jacobians",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1997",
+      "order": 15,
+      "title": "Differential Equations and Dynamical Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1998",
+      "order": 16,
+      "title": "Discrete Mathematics and Combinatorics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1999",
+      "order": 17,
+      "title": "Graph Theory and Recurrence Relations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2000",
+      "order": 18,
+      "title": "Probability Theory and Mathematical Expectation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2001",
+      "order": 19,
+      "title": "Optimization, Convexity and Lagrange Multipliers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2002",
+      "order": 20,
+      "title": "Numerical Methods, Approximation and Error Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2003",
+      "order": 21,
+      "title": "Complex Numbers and Fourier Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2004",
+      "order": 22,
+      "title": "Information Theory and Mathematical Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2005",
+      "order": 23,
+      "title": "End-to-End Applied Mathematics and Computational Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

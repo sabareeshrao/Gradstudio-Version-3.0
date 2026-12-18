@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-32",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "java",
+  "title": "Java",
+  "allocationStatus": "partially-allocated",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula. Use Java 21 as the teaching baseline, note Java 8 and 17 compatibility where relevant, and use IntelliJ IDEA for IDE instruction.",
+  "totals": {
+    "sections": 24,
+    "chapters": 1,
+    "plannedIdeaCards": 25,
+    "titledIdeaCards": 25
+  },
+  "sections": [
+    {
+      "id": "SEC-473",
+      "order": 1,
+      "title": "Java Foundations, JDK 21 and Program Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-474",
+      "order": 2,
+      "title": "Variables, Primitive Types, References and Operators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-475",
+      "order": 3,
+      "title": "Control Flow, Arrays and Strings",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-476",
+      "order": 4,
+      "title": "Methods, Scope and Parameter Passing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-477",
+      "order": 5,
+      "title": "Classes, Objects and Constructors",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-478",
+      "order": 6,
+      "title": "Encapsulation, Inheritance, Polymorphism and Abstraction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-479",
+      "order": 7,
+      "title": "Interfaces, Abstract Classes and Object Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-480",
+      "order": 8,
+      "title": "Packages, Access Control and Modules",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-481",
+      "order": 9,
+      "title": "Exception Handling and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-482",
+      "order": 10,
+      "title": "Generics, Type Erasure and Wildcards",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-483",
+      "order": 11,
+      "title": "Collections Framework and Data Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-484",
+      "order": 12,
+      "title": "Lambda Expressions, Functional Interfaces and Streams",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-485",
+      "order": 13,
+      "title": "Records, Sealed Classes and Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-486",
+      "order": 14,
+      "title": "Date-Time, Numbers and Core Standard Library",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-487",
+      "order": 15,
+      "title": "File I/O, NIO and Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-488",
+      "order": 16,
+      "title": "Threads, Synchronization and Java Memory Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-489",
+      "order": 17,
+      "title": "Executors, CompletableFuture and Virtual Threads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-490",
+      "order": 18,
+      "title": "Networking, Sockets and HTTP Client",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-491",
+      "order": 19,
+      "title": "JDBC, SQL Integration and Transaction Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-492",
+      "order": 20,
+      "title": "Annotations, Reflection and Class Loading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-493",
+      "order": 21,
+      "title": "JVM Architecture, Garbage Collection and Runtime Internals",
+      "allocationStatus": "partially-allocated",
+      "plannedIdeaCards": 25,
+      "chapters": [
+        {
+          "id": "CH-JAVA-493-01",
+          "order": 1,
+          "title": "Finding and Fixing Memory Leaks — Reinventing Memory Leak Detection and Prevention from Scratch",
+          "plannedIdeaCards": 25,
+          "contentStatus": "published",
+          "cardTitles": [
+            "Why applications need memory to exist",
+            "Creating objects and consuming heap space",
+            "Discovering object references and ownership",
+            "Inventing automatic memory reclamation",
+            "Understanding how garbage collection decides what survives",
+            "Building our first intentional memory leak",
+            "Why garbage collection cannot remove reachable objects",
+            "How static collections retain forgotten information",
+            "When unlimited caches become memory traps",
+            "Hidden retention through listeners, callbacks and ThreadLocal",
+            "Distinguishing normal memory growth from actual leaks",
+            "Designing a repeatable memory stress experiment",
+            "Observing garbage collection and retained heap growth",
+            "Discovering suspicious objects using class histograms",
+            "Capturing and investigating a heap dump",
+            "Finding the responsible reference using GC root paths, dominators and retained size",
+            "Removing unnecessary references and establishing ownership",
+            "Inventing bounded caches and eviction mechanisms",
+            "Discovering weak references and their limitations",
+            "Engineering lifecycle-aware cleanup",
+            "Finding off-heap memory and native resource leaks",
+            "Repeating our experiments and proving the fixes work",
+            "Inventing continuous memory monitoring and regression detection",
+            "Designing applications with explicit resource lifecycles",
+            "Transferring memory management principles to other engineering systems"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SEC-494",
+      "order": 22,
+      "title": "IntelliJ IDEA, Maven, Gradle and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-495",
+      "order": 23,
+      "title": "Testing, Debugging, Logging and Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-496",
+      "order": 24,
+      "title": "Design Patterns, Clean Code and Enterprise Java Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

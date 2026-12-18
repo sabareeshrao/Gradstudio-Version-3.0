@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-107",
+  "domainId": "DOM-NON-AI",
+  "category": "Data Science and Scientific Computing",
+  "slug": "statistics",
+  "title": "Statistics",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1960",
+      "order": 1,
+      "title": "Statistical Foundations and Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1961",
+      "order": 2,
+      "title": "Populations, Samples and Sampling Methods",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1962",
+      "order": 3,
+      "title": "Descriptive Statistics and Measures of Center",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1963",
+      "order": 4,
+      "title": "Dispersion, Quantiles and Distribution Shape",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1964",
+      "order": 5,
+      "title": "Probability, Conditional Probability and Bayes Rule",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1965",
+      "order": 6,
+      "title": "Random Variables, Expectations and Variance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1966",
+      "order": 7,
+      "title": "Discrete and Continuous Probability Distributions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1967",
+      "order": 8,
+      "title": "Joint Distributions, Covariance and Correlation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1968",
+      "order": 9,
+      "title": "Sampling Distributions and the Central Limit Theorem",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1969",
+      "order": 10,
+      "title": "Point Estimation and Statistical Properties of Estimators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1970",
+      "order": 11,
+      "title": "Confidence Intervals and Uncertainty Quantification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1971",
+      "order": 12,
+      "title": "Hypothesis Testing, Significance and Statistical Power",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1972",
+      "order": 13,
+      "title": "Parametric and Nonparametric Tests",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1973",
+      "order": 14,
+      "title": "Analysis of Variance and Multiple Comparisons",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1974",
+      "order": 15,
+      "title": "Simple and Multiple Linear Regression",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1975",
+      "order": 16,
+      "title": "Generalized Linear Models and Logistic Regression",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1976",
+      "order": 17,
+      "title": "Experimental Design, Randomization and Confounding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1977",
+      "order": 18,
+      "title": "Bayesian Statistical Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1978",
+      "order": 19,
+      "title": "Resampling, Bootstrap and Monte Carlo Methods",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1979",
+      "order": 20,
+      "title": "Time Series and Dependence Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1980",
+      "order": 21,
+      "title": "Multivariate Statistics and Dimensionality Reduction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1981",
+      "order": 22,
+      "title": "Statistical Interpretation, Reproducibility and Ethics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1982",
+      "order": 23,
+      "title": "End-to-End Applied Statistics Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

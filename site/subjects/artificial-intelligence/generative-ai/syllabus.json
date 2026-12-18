@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-15",
+  "domainId": "DOM-AI",
+  "slug": "generative-ai",
+  "title": "Generative AI",
+  "allocationStatus": "roadmap-chapters-allocated",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula. Existing roadmap topic titles and descriptions are retained verbatim, with original topic IDs, source order and lesson destination paths. Idea-card counts and IDs remain unallocated. Section mapping is provisional and does not certify full curriculum coverage.",
+  "totals": {
+    "sections": 17,
+    "chapters": 53,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-175",
+      "order": 1,
+      "title": "Generative AI Foundations and Problem Formulation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-814",
+          "sourceOrder": 1,
+          "title": "Generative AI Foundations and Problem Formulation",
+          "description": "Generative artificial intelligence creates new content by learning patterns from existing examples. A model might produce a photograph from a description, compose a short piece of text or generate a synthetic observation for a simulation. Unlike a classifier that selects an existing label, a generative model must represent enough of the data's structure to produce a useful new sample. Different generation tasks require different representations, training objectives and evaluation methods. Begin with the distinction between generation and prediction, then study how input conditions, randomness and learned distributions influence the resulting content.",
+          "sourceTopicId": "GENERATIVE-AI-1",
+          "lessonPath": "subjects/generative-ai/batch-634/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-815",
+          "sourceOrder": 2,
+          "title": "Introduction to Generative AI",
+          "description": "Generative AI is a branch of artificial intelligence concerned with producing new content such as text, images, sound and video. A model learns relationships from training examples and uses those relationships to construct outputs that resemble relevant patterns in the data. For instance, an image generator can learn how shapes, colors and objects commonly appear together, allowing it to create a new scene from a description. Generated content is not necessarily accurate, original or suitable simply because it appears convincing. Learn to distinguish the model's training process from its generation process and identify how the intended application determines what counts as a successful result.",
+          "sourceTopicId": "GENERATIVE-AI-2",
+          "lessonPath": "subjects/generative-ai/batch-635/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-816",
+          "sourceOrder": 3,
+          "title": "Generative, Discriminative and Conditional Tasks",
+          "description": "A discriminative model typically predicts a category or value from an input, while a generative model represents how observations can be produced or estimates their distribution. A classifier may identify whether a picture contains a bicycle, whereas a generator may produce an image containing one. Conditional generation uses additional information, such as a text prompt, reference image or class label, to guide the output. These categories describe modeling objectives rather than mutually exclusive software architectures. Compare several tasks, identify their inputs and expected outputs and decide whether sample quality, diversity, factual accuracy or condition adherence is most important for each.",
+          "sourceTopicId": "GENERATIVE-AI-3",
+          "lessonPath": "subjects/generative-ai/batch-636/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-176",
+      "order": 2,
+      "title": "Generative Modeling Objectives and Data Distributions",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-817",
+          "sourceOrder": 4,
+          "title": "Generative Modeling Objectives and Data Distributions",
+          "description": "Generative modeling begins with the idea that observed examples come from an underlying data distribution. A model attempts to capture useful aspects of that distribution so it can assign probabilities, generate samples or both. Some methods learn through explicit likelihood calculations, while others use objectives involving reconstruction, adversarial feedback or noise removal. Understanding the training objective helps explain what the resulting model is encouraged to do and which aspects of quality the objective may overlook. Study simple probability distributions before high-dimensional content, and compare the relationship between learning a model, generating observations and evaluating whether those observations resemble the intended data.",
+          "sourceTopicId": "GENERATIVE-AI-4",
+          "lessonPath": "subjects/generative-ai/batch-637/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-818",
+          "sourceOrder": 5,
+          "title": "Data Distributions, Likelihood and Sampling",
+          "description": "A data distribution describes the relative likelihood of different observations. In a small example, it might describe the possible heights of plants, while an image distribution describes far more complicated relationships among pixels. Maximum likelihood training selects model parameters that make observed examples likely according to the model. Sampling uses a learned distribution or generation procedure to produce new observations. A model may assign useful probabilities without creating visually appealing samples, and some generators can create samples without exposing tractable likelihoods. Experiment with a simple numerical distribution to understand how estimated parameters, sampled values and the available training data are connected.",
+          "sourceTopicId": "GENERATIVE-AI-5",
+          "lessonPath": "subjects/generative-ai/batch-638/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-819",
+          "sourceOrder": 6,
+          "title": "Divergences, Training Objectives and Generalization",
+          "description": "A training objective specifies what a generative model should improve while learning. Divergence measures such as Kullback-Leibler divergence compare probability distributions in particular ways, while reconstruction, adversarial and denoising objectives provide different learning signals. These objectives may emphasize different properties of the data, and optimizing one does not guarantee that all desired properties will improve. Generalization means generating useful patterns beyond memorized training examples. Compare several small generative models using independent data and inspect both common and unusual outputs. Distinguish a low training loss from evidence that a model captures a diverse and representative distribution without merely reproducing its examples.",
+          "sourceTopicId": "GENERATIVE-AI-6",
+          "lessonPath": "subjects/generative-ai/batch-639/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-177",
+      "order": 3,
+      "title": "Latent Representations and Generative Autoencoders",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-820",
+          "sourceOrder": 7,
+          "title": "Latent Representations and Generative Autoencoders",
+          "description": "Latent representations store information about an observation in a numerical form that may be easier to manipulate than the original data. An autoencoder learns to transform an input into a representation and reconstruct the input from it. Generative autoencoders additionally organize the representation so new examples can be created by sampling or otherwise selecting latent values. The usefulness of a latent space depends on its training objective, size and structure. Learn how encoding, decoding and reconstruction work, then examine how probability distributions and regularization can make a representation suitable for generation rather than compression alone.",
+          "sourceTopicId": "GENERATIVE-AI-7",
+          "lessonPath": "subjects/generative-ai/batch-640/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-821",
+          "sourceOrder": 8,
+          "title": "Autoencoders and Latent Space",
+          "description": "An autoencoder consists of an encoder that maps an input to a representation and a decoder that attempts to reconstruct the input. A small latent space or another constraint encourages the network to preserve useful information instead of simply copying everything. For example, an autoencoder trained on digit images may learn numerical features that capture aspects of their shapes. However, a standard autoencoder does not necessarily organize its latent space so arbitrary values produce meaningful outputs. Train a small model, compare original and reconstructed images and explore interpolation between encoded examples to understand what the representation preserves and where its limitations appear.",
+          "sourceTopicId": "GENERATIVE-AI-8",
+          "lessonPath": "subjects/generative-ai/batch-641/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-822",
+          "sourceOrder": 9,
+          "title": "Variational Autoencoders and Reparameterization",
+          "description": "A variational autoencoder, or VAE, represents an input using a probability distribution over latent values rather than only one fixed code. During training, its decoder learns to reconstruct data from sampled representations, while a regularization term encourages the approximate latent distribution to remain compatible with a chosen prior. The reparameterization trick expresses a sampled value using learned parameters and independent noise so gradients can pass through the calculation. After training, new examples can be generated by sampling from the prior and decoding. Compare reconstruction quality, latent organization and generated diversity as the latent size and regularization strength are adjusted.",
+          "sourceTopicId": "GENERATIVE-AI-9",
+          "lessonPath": "subjects/generative-ai/batch-642/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-178",
+      "order": 4,
+      "title": "Adversarial Generative Models",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-823",
+          "sourceOrder": 10,
+          "title": "Adversarial Generative Models",
+          "description": "Adversarial generative models use two competing components to create a learning signal for generation. A generator produces candidate samples, and a discriminator or critic evaluates differences between generated and real data. As both components improve, the generator can learn to produce increasingly convincing examples. This form of training can be difficult because each component's objective depends on the changing behavior of the other. Learn the basic adversarial process, recognize failures such as limited sample diversity and compare alternative objectives or training techniques. Evaluate generated samples using more than the discriminator's output because a favorable score does not establish overall quality.",
+          "sourceTopicId": "GENERATIVE-AI-10",
+          "lessonPath": "subjects/generative-ai/batch-643/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-824",
+          "sourceOrder": 11,
+          "title": "Generative Adversarial Networks",
+          "description": "A generative adversarial network, commonly called a GAN, trains a generator and discriminator together. The generator transforms random inputs into synthetic observations, while the discriminator learns to distinguish those observations from real training examples. Feedback from the discriminator guides updates to the generator. A GAN does not usually require a tractable probability density for each generated sample, which distinguishes it from some likelihood-based models. Build a small GAN using a simple dataset, observe both components' learning curves and inspect generated examples over time. Compare quality and diversity, and investigate whether the generator produces different useful samples rather than repeatedly returning similar outputs.",
+          "sourceTopicId": "GENERATIVE-AI-11",
+          "lessonPath": "subjects/generative-ai/batch-644/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-825",
+          "sourceOrder": 12,
+          "title": "GAN Objectives, Mode Collapse and Training Stability",
+          "description": "Mode collapse occurs when a generator produces only a limited variety of outputs even though the training data contain many different patterns. Adversarial training may also become unstable when one component learns much faster than the other or provides poor feedback. Alternative objectives, including Wasserstein-inspired methods, and techniques such as gradient penalties or spectral normalization address particular training difficulties. No individual technique guarantees successful adversarial learning for every model. Compare several training settings using the same dataset and evaluation budget, inspect changes in output diversity and report variability across independent runs instead of relying only on one favorable sample collection.",
+          "sourceTopicId": "GENERATIVE-AI-12",
+          "lessonPath": "subjects/generative-ai/batch-645/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-179",
+      "order": 5,
+      "title": "Autoregressive Generation Across Modalities",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-826",
+          "sourceOrder": 13,
+          "title": "Autoregressive Generation Across Modalities",
+          "description": "Autoregressive generation creates content one element at a time by predicting the next element from information already available. A language model predicts tokens from earlier tokens, while other autoregressive models may generate image patches, audio codes or structured observations in a selected order. The order and representation determine how information is supplied during training and generation. This approach can model complicated distributions through a sequence of simpler conditional predictions, but generation may become slow when each step depends on the previous result. Learn how conditional probabilities, causal masking and sampling work together before comparing autoregressive models across different modalities.",
+          "sourceTopicId": "GENERATIVE-AI-13",
+          "lessonPath": "subjects/generative-ai/batch-646/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-827",
+          "sourceOrder": 14,
+          "title": "Autoregressive Factorization and Teacher Forcing",
+          "description": "Autoregressive modeling expresses the probability of a sequence as a product of conditional probabilities for its successive elements. A text generator, for example, estimates the probability of a token given earlier tokens. During training, teacher forcing commonly supplies the actual preceding elements from a training example, allowing many predictions to be evaluated efficiently. During generation, the model often receives its own previously generated elements, so mistakes can influence later outputs. Implement a small next-token predictor and compare its behavior during training and free generation. Inspect whether low prediction loss leads to coherent sequences and identify examples where early errors accumulate.",
+          "sourceTopicId": "GENERATIVE-AI-14",
+          "lessonPath": "subjects/generative-ai/batch-647/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-828",
+          "sourceOrder": 15,
+          "title": "Autoregressive Image, Audio and Sequence Models",
+          "description": "Autoregressive models can generate more than written language by representing other kinds of content as ordered numerical or discrete elements. An image model might generate pixels or compressed image tokens, while an audio model might predict waveform samples or acoustic codes. The choice of ordering and representation affects how easily the model can learn important spatial or temporal relationships. Generating many small elements sequentially can also require substantial computation. Compare representations for a simple generation task and examine how sequence length, sample quality and generation time change. Use appropriate evaluation methods for the target modality rather than assuming text-generation metrics apply to every sequence.",
+          "sourceTopicId": "GENERATIVE-AI-15",
+          "lessonPath": "subjects/generative-ai/batch-648/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-180",
+      "order": 6,
+      "title": "Diffusion and Score-Based Generative Models",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-829",
+          "sourceOrder": 16,
+          "title": "Diffusion and Score-Based Generative Models",
+          "description": "Diffusion models learn to generate samples by reversing a process that gradually adds noise to data. During training, a model observes corrupted examples and learns information needed to remove noise or guide samples toward the data distribution. Generation commonly begins with random noise and uses repeated model evaluations to produce structured content. Score-based approaches describe related generation methods using gradients of probability densities. The noise schedule, prediction target and sampling procedure influence how these systems behave. Start with a small visual or numerical example, then explore faster sampling and compressed representations used in larger generation systems.",
+          "sourceTopicId": "GENERATIVE-AI-16",
+          "lessonPath": "subjects/generative-ai/batch-649/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-830",
+          "sourceOrder": 17,
+          "title": "Forward Diffusion and Learned Denoising",
+          "description": "Forward diffusion gradually introduces random noise into a data example according to a chosen schedule. An image may begin as a clear picture and become increasingly difficult to distinguish from noise. A neural denoising model learns to predict information about the clean example, added noise or another related target from a corrupted sample and its noise level. During generation, this learned information helps transform a noisy starting point into a meaningful output. Visualize several stages of a forward process and train or inspect a small denoising model. Compare prediction errors at different noise levels to understand why the training schedule and representation matter.",
+          "sourceTopicId": "GENERATIVE-AI-17",
+          "lessonPath": "subjects/generative-ai/batch-650/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-831",
+          "sourceOrder": 18,
+          "title": "Score Matching and Reverse Sampling",
+          "description": "A score function describes how the logarithm of a probability density changes with respect to its input. In score-based generation, a model learns useful approximations of such directions, helping a sampling procedure move noisy observations toward regions associated with the data distribution. Reverse diffusion can be expressed through related discrete or continuous mathematical processes, and numerical samplers approximate the required updates. Different samplers trade model evaluations against output quality and other properties. Compare generated samples under several step counts, inspect consistency and diversity across random seeds and distinguish the learned denoising model from the algorithm used to generate samples with it.",
+          "sourceTopicId": "GENERATIVE-AI-18",
+          "lessonPath": "subjects/generative-ai/batch-651/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-832",
+          "sourceOrder": 19,
+          "title": "Latent Diffusion and Diffusion Architectures",
+          "description": "Latent diffusion performs much of the noise-removal process in a compressed representation instead of working directly with every pixel or waveform sample. An encoder creates this representation, a denoising network learns to operate within it and a decoder converts the generated representation into the final content. U-Net and transformer-based architectures provide different ways to implement the denoising component. Compression can reduce computational requirements but may also limit fine detail or introduce reconstruction artifacts. Compare a small pixel-based and latent-based generation workflow, recording model size, sampling time and output quality, and examine how the encoding and decoding stages affect the final result.",
+          "sourceTopicId": "GENERATIVE-AI-19",
+          "lessonPath": "subjects/generative-ai/batch-652/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 4,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-181",
+      "order": 7,
+      "title": "Flow-Based Generation and Flow Matching",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-833",
+          "sourceOrder": 20,
+          "title": "Flow-Based Generation and Flow Matching",
+          "description": "Flow-based generation uses transformations that move samples from a simpler distribution toward a more complicated distribution. Normalizing flows construct invertible transformations that allow density calculations through a change-of-variables relationship. Flow matching instead learns a time-dependent movement field that guides samples along paths between distributions, often using a numerical integration procedure during generation. These approaches share an interest in transforming distributions but differ in their construction and training requirements. Learn their basic ideas using two-dimensional examples, then compare their likelihood capabilities, sampling costs and numerical behavior with other generative model families.",
+          "sourceTopicId": "GENERATIVE-AI-20",
+          "lessonPath": "subjects/generative-ai/batch-653/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-834",
+          "sourceOrder": 21,
+          "title": "Normalizing Flows and Invertible Transformations",
+          "description": "A normalizing flow transforms a sample from a known base distribution using a sequence of invertible functions. Invertibility makes it possible to recover the original sample and calculate how probability density changes under the transformation using an appropriate Jacobian determinant. This provides a way to learn complicated distributions while retaining tractable density evaluation for suitable architectures. The requirement that transformations be invertible influences the network design and can limit which operations are convenient. Visualize a simple flow that reshapes a two-dimensional distribution, compare samples before and after transformation and inspect how the model balances expressive power, computational cost and the ability to calculate likelihoods.",
+          "sourceTopicId": "GENERATIVE-AI-21",
+          "lessonPath": "subjects/generative-ai/batch-654/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-835",
+          "sourceOrder": 22,
+          "title": "Flow Matching and Numerical Integration",
+          "description": "Flow matching trains a model to predict a movement direction that can guide samples from a base distribution toward a target data distribution over time. In a common formulation, training constructs paths between noisy starting points and data examples, then learns a vector field associated with those paths. Generation follows the learned field using a numerical solver, gradually transforming a starting sample into structured content. The path design and solver determine important aspects of training and sampling. Experiment with a small two-dimensional example, visualize intermediate sample positions and compare output quality and computation when different integration step sizes or solver settings are used.",
+          "sourceTopicId": "GENERATIVE-AI-22",
+          "lessonPath": "subjects/generative-ai/batch-655/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-182",
+      "order": 8,
+      "title": "Conditional Generation and Controllability",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-836",
+          "sourceOrder": 23,
+          "title": "Conditional Generation and Controllability",
+          "description": "Conditional generation guides a generative model using information about the desired result. Conditions can describe a category, text instruction, reference image, layout or another property that the output should satisfy. A model may incorporate these conditions during training or use additional guidance during sampling. Controllability concerns how reliably the output responds to requested changes while preserving other important information. Stronger guidance can sometimes reduce diversity or introduce artifacts, so successful conditioning involves tradeoffs. Learn to define measurable conditions, compare generated samples under controlled changes and evaluate whether the model follows the intended information rather than merely producing plausible content.",
+          "sourceTopicId": "GENERATIVE-AI-23",
+          "lessonPath": "subjects/generative-ai/batch-656/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-837",
+          "sourceOrder": 24,
+          "title": "Conditioning, Guidance and Cross-Attention",
+          "description": "A conditional model learns to generate samples using additional input information, such as a caption describing an image. Cross-attention is one mechanism that lets representations in the generation network use features from the conditioning input. Guidance techniques can change the influence of a condition during sampling, and classifier-free guidance commonly combines conditional and unconditional predictions to encourage adherence. Excessive guidance may produce artifacts or reduce variety. Compare outputs generated from the same random starting point with different conditions or guidance settings. Evaluate whether the requested concepts actually appear and whether stronger conditioning harms other aspects of quality.",
+          "sourceTopicId": "GENERATIVE-AI-24",
+          "lessonPath": "subjects/generative-ai/batch-657/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-838",
+          "sourceOrder": 25,
+          "title": "Structural Control, Constraints and Editing Consistency",
+          "description": "Structural control provides additional information about the arrangement or content of an output, such as a segmentation mask, edge map, pose representation or required data schema. These conditions help a generator produce content that meets more specific requirements than a general text description. Editing applications may also need to preserve unchanged regions or maintain consistent object properties. Some constraints can be checked directly, while semantic requirements may require more detailed evaluation. Test a controlled generation task with explicit input changes and measure both condition satisfaction and unintended modifications. Distinguish a convincing-looking output from one that actually preserves the specified structure and information.",
+          "sourceTopicId": "GENERATIVE-AI-25",
+          "lessonPath": "subjects/generative-ai/batch-658/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-183",
+      "order": 9,
+      "title": "Text Generation and Structured Outputs",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-839",
+          "sourceOrder": 26,
+          "title": "Text Generation and Structured Outputs",
+          "description": "Text generation produces written sequences for tasks such as answering questions, summarizing documents and creating structured information. A model typically generates tokens according to learned language patterns and the provided context. Decoding settings influence which tokens are selected, while instructions and output constraints shape the desired result. A useful text system must balance fluency with factual accuracy, source grounding and adherence to the required format. Learn to compare generation methods with reproducible examples, verify important claims against available evidence and handle cases where the model cannot reliably provide the requested information instead of accepting polished language as proof of correctness.",
+          "sourceTopicId": "GENERATIVE-AI-26",
+          "lessonPath": "subjects/generative-ai/batch-659/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-840",
+          "sourceOrder": 27,
+          "title": "Text Decoding, Sampling and Output Quality",
+          "description": "A text model produces scores for possible next tokens, and a decoding procedure chooses which token to generate. Greedy decoding selects the highest-scoring option, while sampling introduces variation by selecting from a probability distribution. Temperature, top-k and nucleus sampling change how strongly the procedure favors likely tokens or excludes unlikely alternatives. Different settings can influence repetition, creativity and consistency, but they cannot ensure factual accuracy. Generate several responses to the same prompt using controlled settings, compare their usefulness and inspect whether changes improve the intended task. Choose decoding parameters according to actual evaluation rather than assuming that more randomness always produces better writing.",
+          "sourceTopicId": "GENERATIVE-AI-27",
+          "lessonPath": "subjects/generative-ai/batch-660/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-841",
+          "sourceOrder": 28,
+          "title": "Structured Generation, Constraints and Grounding",
+          "description": "Structured generation produces text in a required format, such as a JSON object containing specified fields or a document following an established template. Constrained decoding can prevent certain invalid sequences, while schema validation checks whether a generated result satisfies structural requirements. A syntactically valid result may still contain incorrect facts or values that violate application rules. Grounding connects generated statements to relevant source information, making important claims easier to verify. Build a small extraction or summarization example, validate the output format and compare each important field with its supporting evidence. Define how the application should respond when required information is missing or uncertain.",
+          "sourceTopicId": "GENERATIVE-AI-28",
+          "lessonPath": "subjects/generative-ai/batch-661/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-184",
+      "order": 10,
+      "title": "Image Generation and Editing",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-842",
+          "sourceOrder": 29,
+          "title": "Image Generation and Editing",
+          "description": "Image generation produces new pictures from learned visual patterns, often guided by text, images or other conditions. Editing modifies selected properties or regions of an existing picture while attempting to preserve the parts that should remain unchanged. A visual generation workflow includes input preparation, model selection, sampling and evaluation of the resulting image. Generated details may be realistic without corresponding to actual objects or events, which matters when visual content is used as evidence. Learn common generation and editing techniques, compare their controllability and inspect failures involving spatial relationships, fine details and unintended changes to the source image.",
+          "sourceTopicId": "GENERATIVE-AI-29",
+          "lessonPath": "subjects/generative-ai/batch-662/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-843",
+          "sourceOrder": 30,
+          "title": "Text-to-Image Generation and Visual Conditioning",
+          "description": "Text-to-image generation converts a written description into a picture using a model trained to associate language with visual patterns. The system typically encodes the description into numerical features and uses those features to guide a generation procedure such as diffusion or autoregressive prediction. Prompt wording, model training data and random starting values influence the resulting image. A model may produce a visually attractive result while misunderstanding object counts, positions or requested relationships. Compare generated outputs for several closely related descriptions, inspect whether each required detail appears and evaluate both visual quality and adherence to the intended content rather than judging images by appearance alone.",
+          "sourceTopicId": "GENERATIVE-AI-30",
+          "lessonPath": "subjects/generative-ai/batch-663/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-844",
+          "sourceOrder": 31,
+          "title": "Image-to-Image Generation, Inpainting and Editing",
+          "description": "Image-to-image generation uses an existing image as information for producing a related output. Inpainting fills or changes a selected region, while other editing approaches may adjust style, composition or particular object properties. A mask or structural condition can identify which areas should be modified and which should remain intact. The generation process may still introduce unexpected changes, especially near boundaries or when the requested edit conflicts with the original scene. Test a small editing task with known requirements and compare the result with the source image. Evaluate preservation of unchanged content, consistency of lighting and geometry and whether the intended change was achieved.",
+          "sourceTopicId": "GENERATIVE-AI-31",
+          "lessonPath": "subjects/generative-ai/batch-664/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-185",
+      "order": 11,
+      "title": "Audio, Speech and Music Generation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-845",
+          "sourceOrder": 32,
+          "title": "Audio, Speech and Music Generation",
+          "description": "Audio generation creates sound using learned representations of waveforms, acoustic features or compressed audio tokens. Speech synthesis focuses on converting linguistic information into understandable spoken audio, while music and general audio generation address other kinds of temporal structure. Unlike a still image, sound must remain consistent as it unfolds over time, and small timing or waveform errors can produce noticeable artifacts. Different applications require evaluation of intelligibility, naturalness, rhythm or condition adherence. Learn how audio representations and decoding affect generation, and use appropriate permissions, disclosures and evaluation practices when working with recorded voices or protected musical material.",
+          "sourceTopicId": "GENERATIVE-AI-32",
+          "lessonPath": "subjects/generative-ai/batch-665/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-846",
+          "sourceOrder": 33,
+          "title": "Speech Synthesis and Neural Audio Codecs",
+          "description": "Speech synthesis generates audible language from text or another representation of linguistic content. A system may predict acoustic features and convert them into waveforms using a vocoder, or it may generate compressed audio tokens that a neural codec decodes into sound. These representations have different requirements for timing, computational cost and reconstruction quality. Pronunciation, pacing and clarity should be evaluated separately from similarity to a particular speaker. Compare several synthesis settings using permitted voices, test unusual words and measure generation delay and intelligibility. Ensure that generated speech is not presented as an authentic recording of someone without appropriate authorization and disclosure.",
+          "sourceTopicId": "GENERATIVE-AI-33",
+          "lessonPath": "subjects/generative-ai/batch-666/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-847",
+          "sourceOrder": 34,
+          "title": "Music, Sound Effects and Conditional Audio Generation",
+          "description": "Generative audio models can produce sound effects, musical sequences or other acoustic content using conditions such as a written description, rhythm pattern or approved reference recording. Models may work with spectrograms, waveform samples or discrete acoustic representations. Music generation requires relationships across time, including rhythm, pitch and longer structural patterns, while sound effects may prioritize precise timing or recognizable acoustic characteristics. Compare outputs using controlled conditions and assess coherence, artifacts, variety and relevance to the request. Use original or appropriately licensed material, document source permissions and distinguish a generated recording from an actual recording of an event or performance.",
+          "sourceTopicId": "GENERATIVE-AI-34",
+          "lessonPath": "subjects/generative-ai/batch-667/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-186",
+      "order": 12,
+      "title": "Video, Animation and 3D Generation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-848",
+          "sourceOrder": 35,
+          "title": "Video, Animation and 3D Generation",
+          "description": "Video and three-dimensional generation introduce relationships that extend beyond the contents of a single image. Video models must maintain consistency across frames while representing movement, changing viewpoints and evolving scenes. Three-dimensional generation must describe objects or environments in a form that can support viewing or rendering from different positions. Representations and generation methods affect how well these systems preserve geometry, appearance and temporal continuity. Learn to compare frame-level quality with consistency across time or viewpoints, and inspect failures that may be hidden when individual generated images are evaluated without considering the complete sequence or scene.",
+          "sourceTopicId": "GENERATIVE-AI-35",
+          "lessonPath": "subjects/generative-ai/batch-668/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-849",
+          "sourceOrder": 36,
+          "title": "Video Generation and Temporal Consistency",
+          "description": "Video generation produces sequences of images representing motion or changes over time. Models may generate a complete group of frames together or create portions of a sequence using previous context. Temporal attention and other sequence-modeling techniques help connect information across frames, reducing inconsistent object appearance or sudden unexplained changes. A realistic individual frame does not guarantee smooth or physically coherent movement across the complete video. Compare generated clips using the same conditions, inspect object continuity, motion and camera behavior and measure generation cost. Evaluate whether longer clips preserve the requested scene and events rather than relying exclusively on still-frame quality scores.",
+          "sourceTopicId": "GENERATIVE-AI-36",
+          "lessonPath": "subjects/generative-ai/batch-669/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-850",
+          "sourceOrder": 37,
+          "title": "3D Generation, Scene Representations and Novel Views",
+          "description": "Three-dimensional generation creates representations of objects or scenes that can be viewed from different positions. Possible outputs include meshes, point clouds, radiance fields or collections of spatial primitives, depending on the model and intended use. Some approaches generate multiple views and estimate geometry from them, while others produce a three-dimensional representation more directly. Visual consistency between views is important because attractive pictures from individual angles may not correspond to a coherent object. Generate or inspect a small scene, compare views and measure geometric consistency where reference information exists. Distinguish rendering quality from physical accuracy and suitability for downstream design or simulation tasks.",
+          "sourceTopicId": "GENERATIVE-AI-37",
+          "lessonPath": "subjects/generative-ai/batch-670/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-187",
+      "order": 13,
+      "title": "Training Data, Synthetic Data and Model Adaptation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-851",
+          "sourceOrder": 38,
+          "title": "Training Data, Synthetic Data and Model Adaptation",
+          "description": "Training data determines which patterns a generative model has opportunities to learn. Data preparation involves selecting representative examples, checking permissions, removing problematic duplicates and maintaining information about sources and transformations. Synthetic data can supplement existing examples, but generated observations may contain artifacts or reinforce limitations of the model that created them. Model adaptation adjusts an existing generator to a new domain, task or condition without necessarily training it from the beginning. Learn to evaluate the quality and relevance of data, compare adaptation strategies and test results on independent examples rather than assuming that more training material always improves generation.",
+          "sourceTopicId": "GENERATIVE-AI-38",
+          "lessonPath": "subjects/generative-ai/batch-671/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-852",
+          "sourceOrder": 39,
+          "title": "Data Collection, Deduplication and Synthetic Data",
+          "description": "Generative model training may use large collections of text, images, recordings or structured examples. Duplicate material can increase the influence of particular observations and complicate evaluation if similar examples appear in both training and testing. Data filtering can remove corrupted or unsuitable material, but filtering choices may also reduce coverage of important patterns. Synthetic data provides additional examples produced by another system, which should be checked for quality and usefulness before inclusion. Build a small documented dataset, inspect duplicates and data distributions and compare training results with and without a synthetic supplement. Keep evaluation material separate and record the origins and permissions of the data.",
+          "sourceTopicId": "GENERATIVE-AI-39",
+          "lessonPath": "subjects/generative-ai/batch-672/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-853",
+          "sourceOrder": 40,
+          "title": "Fine-Tuning, Adapters and Domain Adaptation",
+          "description": "Fine-tuning adjusts a pretrained generative model using examples associated with a new domain or behavior. Parameter-efficient adaptation methods, such as low-rank adapters, modify a smaller collection of trainable parameters while preserving most of the original model weights. These methods can reduce resource requirements, but poor training examples or excessive adjustment may reduce general capabilities or increase memorization. Select a clear adaptation objective and compare an unchanged model with adapted versions using independent test cases. Inspect both the desired improvement and possible unwanted changes, and document the base model, training data permissions, settings and limitations so the adapted artifact can be evaluated responsibly.",
+          "sourceTopicId": "GENERATIVE-AI-40",
+          "lessonPath": "subjects/generative-ai/batch-673/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-188",
+      "order": 14,
+      "title": "Generation Evaluation, Fidelity and Diversity",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-854",
+          "sourceOrder": 41,
+          "title": "Generation Evaluation, Fidelity and Diversity",
+          "description": "Generative model evaluation examines whether outputs are useful, varied and consistent with their intended conditions. Fidelity concerns how well generated content resembles relevant real examples or preserves required information, while diversity concerns whether the model produces a meaningful range of alternatives. Different modalities require different evaluation methods, and no single score captures every aspect of quality. Human assessments, automated measurements and targeted tests can provide complementary evidence. Learn to compare generators using consistent conditions, independent examples and explicit evaluation criteria. Inspect common failures and avoid treating impressive selected outputs as representative evidence of overall model performance.",
+          "sourceTopicId": "GENERATIVE-AI-41",
+          "lessonPath": "subjects/generative-ai/batch-674/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-855",
+          "sourceOrder": 42,
+          "title": "Fidelity, Diversity and Modality-Specific Metrics",
+          "description": "Fidelity measures how closely generated samples match relevant characteristics of the intended data, while diversity examines the variety of meaningful samples a model can produce. Image generation may use feature-based distribution comparisons such as FID, while text, speech and video require other measurements suited to their specific tasks. These metrics have assumptions, depend on the evaluation data and may miss important errors. Compare several output collections using consistent sample counts and evaluation settings, and inspect representative examples alongside numerical results. Choose measurements that reflect actual application requirements rather than relying on one popular score as a universal indicator of generation quality.",
+          "sourceTopicId": "GENERATIVE-AI-42",
+          "lessonPath": "subjects/generative-ai/batch-675/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-856",
+          "sourceOrder": 43,
+          "title": "Human Evaluation, Memorization and Failure Analysis",
+          "description": "Human evaluation uses defined criteria to assess properties such as relevance, naturalness, usefulness and adherence to instructions. Reviewers may disagree, so evaluation guidelines and representative examples are important for interpreting results. Memorization checks investigate whether generated outputs reproduce training examples or unusually similar content, while failure analysis groups mistakes into categories that can guide improvements. Establish a small evaluation protocol with independent inputs and clear scoring criteria, then compare outputs without selecting only favorable examples. Document evaluator uncertainty, examine rare but important failures and distinguish evidence of similarity or memorization from unsupported claims about the origin of an individual generated sample.",
+          "sourceTopicId": "GENERATIVE-AI-43",
+          "lessonPath": "subjects/generative-ai/batch-676/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-189",
+      "order": 15,
+      "title": "Provenance, Copyright, Safety and Responsible Generation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-857",
+          "sourceOrder": 44,
+          "title": "Provenance, Copyright, Safety and Responsible Generation",
+          "description": "Responsible generation considers the effects of synthetic content on people, creators and the applications that use it. Provenance records information about where an artifact came from or how it was produced, while copyright and licensing affect which materials may be used and distributed. Safety evaluation addresses harmful outputs, privacy risks and misleading representations. These concerns vary across text, images, audio and video, so a single policy or technical filter cannot resolve every issue. Learn to document data and model permissions, assess foreseeable misuse and distinguish generated content from verified evidence in situations where confusion could have significant consequences.",
+          "sourceTopicId": "GENERATIVE-AI-44",
+          "lessonPath": "subjects/generative-ai/batch-677/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-858",
+          "sourceOrder": 45,
+          "title": "Data Rights, Attribution and Content Provenance",
+          "description": "Data rights concern whether training examples, reference material and generated artifacts can be used for a particular purpose. Licenses and contractual permissions may impose different conditions on copying, adaptation or distribution. Provenance information can describe source materials, model versions and generation or editing steps, helping users understand an artifact's origin. Technical metadata or content credentials can provide useful evidence but may be absent or removed, and their absence alone does not establish deception. Maintain a record of permitted source material and review relevant terms for the intended application. Do not assume that generated content is automatically free of rights-related concerns.",
+          "sourceTopicId": "GENERATIVE-AI-45",
+          "lessonPath": "subjects/generative-ai/batch-678/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-859",
+          "sourceOrder": 46,
+          "title": "Safety, Privacy and Misleading Synthetic Content",
+          "description": "Generative systems can produce inaccurate information, inappropriate content or realistic synthetic material that users may mistake for genuine evidence. Training data and prompts may contain private information, and a model can sometimes reproduce sensitive details. Responsible system design includes minimizing unnecessary data collection, assessing foreseeable misuse and applying suitable input, output and access controls. Evaluation should include difficult examples rather than only ordinary requests. Clearly label generated content where appropriate, respect authorization for identifiable voices and other sensitive references and provide review or escalation procedures for important decisions. A fluent or realistic output should not bypass established verification requirements.",
+          "sourceTopicId": "GENERATIVE-AI-46",
+          "lessonPath": "subjects/generative-ai/batch-679/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-190",
+      "order": 16,
+      "title": "Generative AI Engineering and Production Workflows",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-860",
+          "sourceOrder": 47,
+          "title": "Generative AI Engineering and Production Workflows",
+          "description": "Generative AI engineering turns trained models into applications that can reliably accept inputs, produce outputs and handle failures. A production workflow may involve preparing conditions, selecting a model, managing computation, validating results and storing only necessary information. Generation can require substantial resources, particularly for long text, high-resolution images or video. Developers must balance response quality, waiting time, cost and operational reliability. Learn to establish clear input-output contracts, measure real application performance and build fallback and monitoring procedures. A useful production system is evaluated as a complete workflow rather than only by the quality of selected model outputs.",
+          "sourceTopicId": "GENERATIVE-AI-47",
+          "lessonPath": "subjects/generative-ai/batch-680/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-861",
+          "sourceOrder": 48,
+          "title": "Generation Pipelines, APIs and Reproducibility",
+          "description": "A generation pipeline organizes the steps from receiving a request to returning the generated artifact. It may validate inputs, prepare model representations, select sampling settings and perform output checks. APIs allow other applications to use the pipeline through a documented interface. Reproducibility requires recording relevant model versions, prompts, random seeds and generation settings, although exact outputs can still vary with hardware and implementation details. Build a small pipeline with explicit configuration and tests for unsupported inputs, generation failures and invalid outputs. Keep artifact metadata and source information when needed, and avoid storing private prompts or reference files unnecessarily.",
+          "sourceTopicId": "GENERATIVE-AI-48",
+          "lessonPath": "subjects/generative-ai/batch-681/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-862",
+          "sourceOrder": 49,
+          "title": "Production Monitoring, Resource Use and Quality Controls",
+          "description": "A deployed generative application should monitor response time, failure rates, resource consumption and task-specific measures of output quality. Longer inputs, additional sampling steps and larger output resolutions can increase cost and waiting time. Batching, caching and efficient model implementations can help when they preserve required behavior. Quality controls may check format, condition adherence, factual support or other application requirements before returning results. Compare performance under representative workloads and identify conditions that exceed the system's capacity. Establish model-version tracking, suitable access controls, fallback behavior and rollback procedures so an update does not silently reduce quality or reliability.",
+          "sourceTopicId": "GENERATIVE-AI-49",
+          "lessonPath": "subjects/generative-ai/batch-682/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-191",
+      "order": 17,
+      "title": "End-to-End Generative AI Projects",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-863",
+          "sourceOrder": 50,
+          "title": "End-to-End Generative AI Projects",
+          "description": "Generative AI projects combine model understanding with practical development and evaluation. A small generative modeling experiment can reveal how training objectives and sampling choices influence outputs, while a conditional application demonstrates controllability and quality checks. Larger projects can integrate multiple components into a reproducible workflow with documented resource and safety requirements. Each project should begin with a defined task, suitable source material, a baseline and clear evaluation criteria. Inspect failures and compare alternative methods rather than reporting only attractive generated samples, and describe which conclusions the available experiments actually support.",
+          "sourceTopicId": "GENERATIVE-AI-50",
+          "lessonPath": "subjects/generative-ai/batch-683/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-864",
+          "sourceOrder": 51,
+          "title": "Project: VAE, GAN and Diffusion Comparison",
+          "description": "Build or adapt small variational autoencoder, adversarial and diffusion models using a manageable, appropriately licensed dataset. Define comparable training or evaluation budgets and generate a collection of samples from each model. Inspect reconstruction behavior where relevant, sample diversity, visual fidelity and the computation required to generate results. Vary one important setting at a time, such as latent size or sampling steps, and record how outputs change. Repeat selected experiments with independent random seeds and include unsuccessful examples. Deliver reproducible model configurations and a report explaining the different learning objectives, observed tradeoffs and limitations of comparing small educational models with large production generators.",
+          "sourceTopicId": "GENERATIVE-AI-51",
+          "lessonPath": "subjects/generative-ai/batch-684/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-865",
+          "sourceOrder": 52,
+          "title": "Project: Conditional Generation and Editing Workflow",
+          "description": "Create a small application that generates or edits content according to an explicit condition, such as a text description and approved reference image. Define which output properties should change and which information must remain consistent. Compare several conditioning or sampling settings using a fixed collection of inputs, and evaluate the resulting artifacts for relevance, unintended changes and quality. Include examples where the model fails to satisfy the request and define how the application should handle them. Record source permissions, model versions, generation settings and evaluation criteria so others can inspect and reproduce the workflow rather than judging it only from selected successful examples.",
+          "sourceTopicId": "GENERATIVE-AI-52",
+          "lessonPath": "subjects/generative-ai/batch-685/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-866",
+          "sourceOrder": 53,
+          "title": "Project: Responsible Generative AI Capstone",
+          "description": "Build a generative AI application for a clearly defined task using an appropriate model or combination of models. Establish a baseline, design a validated request interface and evaluate outputs using independent examples and criteria suited to the modality. Include checks for required format or condition adherence, relevant privacy protections and a way to communicate uncertainty or failure. Measure resource use and response time under representative conditions, and test changes to model or generation settings before release. Deliver reproducible code, documented source permissions, evaluation results and an explanation of the application's intended uses, limitations and safeguards rather than claiming that its generated outputs are universally reliable.",
+          "sourceTopicId": "GENERATIVE-AI-53",
+          "lessonPath": "subjects/generative-ai/batch-686/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 4,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    }
+  ],
+  "roadmapSource": {
+    "repository": "sabareeshrao/Roadmap",
+    "file": "revised-parts/part-06.md",
+    "subject": "Generative AI",
+    "revision": "190cc1d3e55d8d3443b7033d52f03ba100d92c9b"
+  }
+}

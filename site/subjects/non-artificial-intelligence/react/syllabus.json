@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-45",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "react",
+  "title": "React",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 22,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-740",
+      "order": 1,
+      "title": "React Foundations and Declarative UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-741",
+      "order": 2,
+      "title": "JSX, Elements and Component Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-742",
+      "order": 3,
+      "title": "Props, Children and Component Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-743",
+      "order": 4,
+      "title": "State, Events and Immutable Updates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-744",
+      "order": 5,
+      "title": "Conditional Rendering, Lists and Keys",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-745",
+      "order": 6,
+      "title": "Rendering, Reconciliation and Component Identity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-746",
+      "order": 7,
+      "title": "Hooks, State Reducers and Custom Hooks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-747",
+      "order": 8,
+      "title": "Effects, Synchronization and Cleanup",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-748",
+      "order": 9,
+      "title": "Refs and Imperative Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-749",
+      "order": 10,
+      "title": "Context, Shared State and State Management Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-750",
+      "order": 11,
+      "title": "Forms, Controlled Inputs and Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-751",
+      "order": 12,
+      "title": "Data Fetching, Caching and Server State",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-752",
+      "order": 13,
+      "title": "Routing, Navigation and URL State",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-753",
+      "order": 14,
+      "title": "Error Boundaries, Suspense and Async UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-754",
+      "order": 15,
+      "title": "Transitions, Concurrent Rendering and Responsive Updates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-755",
+      "order": 16,
+      "title": "Client Rendering, Server Rendering and Hydration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-756",
+      "order": 17,
+      "title": "React Server Components and Framework Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-757",
+      "order": 18,
+      "title": "Styling, Design Systems and Accessible Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-758",
+      "order": 19,
+      "title": "Performance Profiling and Memoization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-759",
+      "order": 20,
+      "title": "Testing, Debugging and Developer Tooling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-760",
+      "order": 21,
+      "title": "Security, Build Configuration and Production Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-761",
+      "order": 22,
+      "title": "End-to-End React Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

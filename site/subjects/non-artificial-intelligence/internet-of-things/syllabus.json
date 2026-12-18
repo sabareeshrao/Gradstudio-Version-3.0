@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-122",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "internet-of-things",
+  "title": "Internet of Things (IoT)",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2245",
+      "order": 1,
+      "title": "IoT Foundations and Device-to-Cloud Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2246",
+      "order": 2,
+      "title": "Sensors, Actuators and Physical Data Acquisition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2247",
+      "order": 3,
+      "title": "Microcontrollers, Embedded Devices and Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2248",
+      "order": 4,
+      "title": "Device Communication and Serial Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2249",
+      "order": 5,
+      "title": "Wi-Fi, Bluetooth Low Energy and Low-Power Networks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2250",
+      "order": 6,
+      "title": "MQTT, CoAP and IoT Messaging Protocols",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2251",
+      "order": 7,
+      "title": "Device Identity, Provisioning and Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2252",
+      "order": 8,
+      "title": "Edge Gateways and Local Data Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2253",
+      "order": 9,
+      "title": "Telemetry Ingestion, Storage and Stream Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2254",
+      "order": 10,
+      "title": "Device State, Digital Twins and Remote Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2255",
+      "order": 11,
+      "title": "Cloud IoT Platforms and Application Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2256",
+      "order": 12,
+      "title": "Power Management and Battery-Constrained Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2257",
+      "order": 13,
+      "title": "Firmware Updates and Device Fleet Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2258",
+      "order": 14,
+      "title": "IoT Security, Privacy and Trust Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2259",
+      "order": 15,
+      "title": "Reliability, Offline Operation and Fault Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2260",
+      "order": 16,
+      "title": "Monitoring, Diagnostics and Device Lifecycle Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2261",
+      "order": 17,
+      "title": "Industrial, Smart Home and Environmental IoT Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2262",
+      "order": 18,
+      "title": "End-to-End IoT Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

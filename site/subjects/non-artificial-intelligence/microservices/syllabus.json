@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-84",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "microservices",
+  "title": "Microservices",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 22,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1532",
+      "order": 1,
+      "title": "Microservice Foundations and Monolith-to-Service Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1533",
+      "order": 2,
+      "title": "Domain-Driven Design, Bounded Contexts and Service Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1534",
+      "order": 3,
+      "title": "Service Contracts, API Design and Versioning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1535",
+      "order": 4,
+      "title": "Synchronous Communication and Remote Service Clients",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1536",
+      "order": 5,
+      "title": "Asynchronous Messaging and Event-Driven Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1537",
+      "order": 6,
+      "title": "Database per Service and Data Ownership",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1538",
+      "order": 7,
+      "title": "Distributed Transactions, Sagas and Transactional Outbox",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1539",
+      "order": 8,
+      "title": "CQRS, Event Sourcing and Read Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1540",
+      "order": 9,
+      "title": "Service Discovery, Configuration and Secrets Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1541",
+      "order": 10,
+      "title": "API Gateways and Backend-for-Frontend Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1542",
+      "order": 11,
+      "title": "Timeouts, Retries, Circuit Breakers and Bulkheads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1543",
+      "order": 12,
+      "title": "Idempotency, Deduplication and Reliable Message Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1544",
+      "order": 13,
+      "title": "Authentication, Authorization and Service-to-Service Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1545",
+      "order": 14,
+      "title": "Containers, Orchestration and Service Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1546",
+      "order": 15,
+      "title": "Service Mesh and Traffic Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1547",
+      "order": 16,
+      "title": "Observability, Metrics, Logs and Distributed Tracing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1548",
+      "order": 17,
+      "title": "Unit, Integration, Contract and End-to-End Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1549",
+      "order": 18,
+      "title": "CI/CD, Release Strategies and Compatibility Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1550",
+      "order": 19,
+      "title": "Scaling, Capacity Planning and Cost Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1551",
+      "order": 20,
+      "title": "Failure Recovery, Incident Response and Operational Ownership",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1552",
+      "order": 21,
+      "title": "Incremental Migration, Strangler Patterns and Architecture Evolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1553",
+      "order": 22,
+      "title": "End-to-End Production Microservices Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

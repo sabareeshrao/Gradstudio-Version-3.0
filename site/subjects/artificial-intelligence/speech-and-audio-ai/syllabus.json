@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-6",
+  "domainId": "DOM-AI",
+  "slug": "speech-and-audio-ai",
+  "title": "Speech and Audio AI",
+  "prerequisiteSubjectIds": [
+    "SUB-1",
+    "SUB-2",
+    "SUB-4"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct acoustic problems, signal-processing mechanisms, perceptual and linguistic concepts, model architectures, worked experiments and failure modes. Begin with sound and digital audio before learned speech and audio systems. Build on ML, DL and NLP rather than repeating general foundations. Counts are planning targets, not completed lessons.",
+  "blueprintPolicy": "Canonical section blueprints contain permanent card IDs, titles, order and planning status. Preserve IDs during revisions.",
+  "totals": {
+    "sections": 11,
+    "chapters": 56,
+    "plannedIdeaCards": 628,
+    "titledIdeaCards": 628
+  },
+  "sections": [
+    {
+      "id": "SEC-59",
+      "order": 1,
+      "title": "Acoustics and Digital Audio Foundations",
+      "plannedIdeaCards": 54,
+      "cardBlueprint": "card-blueprints/SEC-59.json",
+      "chapters": [
+        {
+          "id": "CH-402",
+          "order": 1,
+          "title": "Introduction to Speech and Audio AI",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5448",
+            "last": "IC-5457"
+          }
+        },
+        {
+          "id": "CH-403",
+          "order": 2,
+          "title": "Sound Waves and Acoustic Properties",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5458",
+            "last": "IC-5468"
+          }
+        },
+        {
+          "id": "CH-404",
+          "order": 3,
+          "title": "Digital Sampling and Quantization",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5469",
+            "last": "IC-5479"
+          }
+        },
+        {
+          "id": "CH-405",
+          "order": 4,
+          "title": "Audio Channels, Formats and Time",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5480",
+            "last": "IC-5490"
+          }
+        },
+        {
+          "id": "CH-406",
+          "order": 5,
+          "title": "Human Hearing and Speech Production",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5491",
+            "last": "IC-5501"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-60",
+      "order": 2,
+      "title": "Audio Signal Processing and Representations",
+      "plannedIdeaCards": 56,
+      "cardBlueprint": "card-blueprints/SEC-60.json",
+      "chapters": [
+        {
+          "id": "CH-407",
+          "order": 1,
+          "title": "Time-Domain Audio Processing",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5502",
+            "last": "IC-5512"
+          }
+        },
+        {
+          "id": "CH-408",
+          "order": 2,
+          "title": "Fourier Transform and Spectral Analysis",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5513",
+            "last": "IC-5524"
+          }
+        },
+        {
+          "id": "CH-409",
+          "order": 3,
+          "title": "Short-Time Fourier Transform and Spectrograms",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5525",
+            "last": "IC-5535"
+          }
+        },
+        {
+          "id": "CH-410",
+          "order": 4,
+          "title": "Mel Spectrograms, MFCCs and Acoustic Features",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5536",
+            "last": "IC-5546"
+          }
+        },
+        {
+          "id": "CH-411",
+          "order": 5,
+          "title": "Digital Filters and Acoustic Measurements",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5547",
+            "last": "IC-5557"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-61",
+      "order": 3,
+      "title": "Speech Linguistics and Audio Data",
+      "plannedIdeaCards": 53,
+      "cardBlueprint": "card-blueprints/SEC-61.json",
+      "chapters": [
+        {
+          "id": "CH-412",
+          "order": 1,
+          "title": "Phonetics and Phonology for Speech Systems",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5558",
+            "last": "IC-5568"
+          }
+        },
+        {
+          "id": "CH-413",
+          "order": 2,
+          "title": "Speech Segmentation and Alignment",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5569",
+            "last": "IC-5578"
+          }
+        },
+        {
+          "id": "CH-414",
+          "order": 3,
+          "title": "Audio Recording and Dataset Design",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5579",
+            "last": "IC-5589"
+          }
+        },
+        {
+          "id": "CH-415",
+          "order": 4,
+          "title": "Transcription and Audio Annotation",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5590",
+            "last": "IC-5599"
+          }
+        },
+        {
+          "id": "CH-416",
+          "order": 5,
+          "title": "Audio Preprocessing and Augmentation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5600",
+            "last": "IC-5610"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-62",
+      "order": 4,
+      "title": "Automatic Speech Recognition",
+      "plannedIdeaCards": 59,
+      "cardBlueprint": "card-blueprints/SEC-62.json",
+      "chapters": [
+        {
+          "id": "CH-417",
+          "order": 1,
+          "title": "Classical Speech Recognition",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5611",
+            "last": "IC-5621"
+          }
+        },
+        {
+          "id": "CH-418",
+          "order": 2,
+          "title": "Connectionist Temporal Classification",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5622",
+            "last": "IC-5633"
+          }
+        },
+        {
+          "id": "CH-419",
+          "order": 3,
+          "title": "Attention and Transducer Speech Recognition",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5634",
+            "last": "IC-5645"
+          }
+        },
+        {
+          "id": "CH-420",
+          "order": 4,
+          "title": "Modern Speech Encoders and Pretraining",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5646",
+            "last": "IC-5657"
+          }
+        },
+        {
+          "id": "CH-421",
+          "order": 5,
+          "title": "Streaming ASR and Recognition Evaluation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5658",
+            "last": "IC-5669"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-63",
+      "order": 5,
+      "title": "Speech Synthesis and Spoken Language Generation",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-63.json",
+      "chapters": [
+        {
+          "id": "CH-422",
+          "order": 1,
+          "title": "Text-to-Speech Pipeline",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5670",
+            "last": "IC-5680"
+          }
+        },
+        {
+          "id": "CH-423",
+          "order": 2,
+          "title": "Neural Acoustic Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5681",
+            "last": "IC-5691"
+          }
+        },
+        {
+          "id": "CH-424",
+          "order": 3,
+          "title": "Neural Vocoders",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5692",
+            "last": "IC-5702"
+          }
+        },
+        {
+          "id": "CH-425",
+          "order": 4,
+          "title": "Prosody, Expressive and Multilingual Speech",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5703",
+            "last": "IC-5713"
+          }
+        },
+        {
+          "id": "CH-426",
+          "order": 5,
+          "title": "Voice Adaptation and Responsible Synthesis",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5714",
+            "last": "IC-5724"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-64",
+      "order": 6,
+      "title": "Audio Understanding and Acoustic Event Recognition",
+      "plannedIdeaCards": 56,
+      "cardBlueprint": "card-blueprints/SEC-64.json",
+      "chapters": [
+        {
+          "id": "CH-427",
+          "order": 1,
+          "title": "Audio Classification",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5725",
+            "last": "IC-5735"
+          }
+        },
+        {
+          "id": "CH-428",
+          "order": 2,
+          "title": "Sound Event Detection",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5736",
+            "last": "IC-5746"
+          }
+        },
+        {
+          "id": "CH-429",
+          "order": 3,
+          "title": "Voice Activity and Keyword Spotting",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5747",
+            "last": "IC-5757"
+          }
+        },
+        {
+          "id": "CH-430",
+          "order": 4,
+          "title": "Speaker Diarization and Speaker Representations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5758",
+            "last": "IC-5769"
+          }
+        },
+        {
+          "id": "CH-431",
+          "order": 5,
+          "title": "Audio Embeddings and Semantic Retrieval",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5770",
+            "last": "IC-5780"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-65",
+      "order": 7,
+      "title": "Speech Enhancement and Source Separation",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-65.json",
+      "chapters": [
+        {
+          "id": "CH-432",
+          "order": 1,
+          "title": "Noise Reduction and Speech Enhancement",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5781",
+            "last": "IC-5791"
+          }
+        },
+        {
+          "id": "CH-433",
+          "order": 2,
+          "title": "Source Separation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5792",
+            "last": "IC-5802"
+          }
+        },
+        {
+          "id": "CH-434",
+          "order": 3,
+          "title": "Microphone Arrays and Beamforming",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5803",
+            "last": "IC-5813"
+          }
+        },
+        {
+          "id": "CH-435",
+          "order": 4,
+          "title": "Echo Cancellation and Dereverberation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5814",
+            "last": "IC-5824"
+          }
+        },
+        {
+          "id": "CH-436",
+          "order": 5,
+          "title": "Enhancement Evaluation and Tradeoffs",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5825",
+            "last": "IC-5835"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-66",
+      "order": 8,
+      "title": "Music Information Retrieval and Generative Audio",
+      "plannedIdeaCards": 56,
+      "cardBlueprint": "card-blueprints/SEC-66.json",
+      "chapters": [
+        {
+          "id": "CH-437",
+          "order": 1,
+          "title": "Music Signal Representations",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5836",
+            "last": "IC-5846"
+          }
+        },
+        {
+          "id": "CH-438",
+          "order": 2,
+          "title": "Music Analysis and Transcription",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5847",
+            "last": "IC-5857"
+          }
+        },
+        {
+          "id": "CH-439",
+          "order": 3,
+          "title": "Music Retrieval and Similarity",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5858",
+            "last": "IC-5868"
+          }
+        },
+        {
+          "id": "CH-440",
+          "order": 4,
+          "title": "Generative Audio and Neural Audio Codecs",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5869",
+            "last": "IC-5880"
+          }
+        },
+        {
+          "id": "CH-441",
+          "order": 5,
+          "title": "Music Generation and Audio Editing",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5881",
+            "last": "IC-5891"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-67",
+      "order": 9,
+      "title": "Multimodal Audio and Spoken AI Systems",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-67.json",
+      "chapters": [
+        {
+          "id": "CH-442",
+          "order": 1,
+          "title": "Audio-Text Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5892",
+            "last": "IC-5902"
+          }
+        },
+        {
+          "id": "CH-443",
+          "order": 2,
+          "title": "Speech Translation and Multilingual Audio",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5903",
+            "last": "IC-5913"
+          }
+        },
+        {
+          "id": "CH-444",
+          "order": 3,
+          "title": "Spoken Dialogue and Voice Agents",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5914",
+            "last": "IC-5924"
+          }
+        },
+        {
+          "id": "CH-445",
+          "order": 4,
+          "title": "Audio-Visual Speech and Event Understanding",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5925",
+            "last": "IC-5935"
+          }
+        },
+        {
+          "id": "CH-446",
+          "order": 5,
+          "title": "Audio Authenticity and Responsible Evaluation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5936",
+            "last": "IC-5946"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-68",
+      "order": 10,
+      "title": "Audio AI Engineering, Evaluation and Deployment",
+      "plannedIdeaCards": 55,
+      "cardBlueprint": "card-blueprints/SEC-68.json",
+      "chapters": [
+        {
+          "id": "CH-447",
+          "order": 1,
+          "title": "Audio Libraries and Feature Pipelines",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5947",
+            "last": "IC-5957"
+          }
+        },
+        {
+          "id": "CH-448",
+          "order": 2,
+          "title": "Training Neural Audio Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5958",
+            "last": "IC-5968"
+          }
+        },
+        {
+          "id": "CH-449",
+          "order": 3,
+          "title": "Audio Evaluation and Error Analysis",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5969",
+            "last": "IC-5979"
+          }
+        },
+        {
+          "id": "CH-450",
+          "order": 4,
+          "title": "Real-Time and Edge Audio Processing",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5980",
+            "last": "IC-5990"
+          }
+        },
+        {
+          "id": "CH-451",
+          "order": 5,
+          "title": "Privacy, Safety and Production Monitoring",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5991",
+            "last": "IC-6001"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-69",
+      "order": 11,
+      "title": "End-to-End Speech and Audio AI Projects",
+      "plannedIdeaCards": 74,
+      "cardBlueprint": "card-blueprints/SEC-69.json",
+      "chapters": [
+        {
+          "id": "CH-452",
+          "order": 1,
+          "title": "Project: Interactive Audio Signal Analyzer",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6002",
+            "last": "IC-6012"
+          }
+        },
+        {
+          "id": "CH-453",
+          "order": 2,
+          "title": "Project: Speech-to-Text System",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6013",
+            "last": "IC-6024"
+          }
+        },
+        {
+          "id": "CH-454",
+          "order": 3,
+          "title": "Project: Text-to-Speech Application",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6025",
+            "last": "IC-6036"
+          }
+        },
+        {
+          "id": "CH-455",
+          "order": 4,
+          "title": "Project: Environmental Sound and Wake-Word Detection",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6037",
+            "last": "IC-6048"
+          }
+        },
+        {
+          "id": "CH-456",
+          "order": 5,
+          "title": "Project: Speech Enhancement and Separation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6049",
+            "last": "IC-6060"
+          }
+        },
+        {
+          "id": "CH-457",
+          "order": 6,
+          "title": "Project: Real-Time Spoken AI Capstone",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-6061",
+            "last": "IC-6075"
+          }
+        }
+      ]
+    }
+  ]
+}

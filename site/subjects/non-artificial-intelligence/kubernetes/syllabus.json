@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-59",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "kubernetes",
+  "title": "Kubernetes",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 25,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1023",
+      "order": 1,
+      "title": "Kubernetes Foundations and Declarative Orchestration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1024",
+      "order": 2,
+      "title": "Cluster Architecture, Control Plane and Worker Nodes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1025",
+      "order": 3,
+      "title": "API Objects, Manifests, Namespaces and Labels",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1026",
+      "order": 4,
+      "title": "Pods, Container Lifecycle and Multi-Container Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1027",
+      "order": 5,
+      "title": "Deployments, ReplicaSets and Rolling Updates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1028",
+      "order": 6,
+      "title": "StatefulSets, DaemonSets, Jobs and CronJobs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1029",
+      "order": 7,
+      "title": "Services, DNS and Cluster Service Discovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1030",
+      "order": 8,
+      "title": "Ingress, Gateway API and External Traffic Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1031",
+      "order": 9,
+      "title": "Container Networking, CNI and Network Policies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1032",
+      "order": 10,
+      "title": "Persistent Volumes, Storage Classes and Stateful Workloads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1033",
+      "order": 11,
+      "title": "ConfigMaps, Secrets and Application Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1034",
+      "order": 12,
+      "title": "Resource Requests, Limits and Quality of Service",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1035",
+      "order": 13,
+      "title": "Scheduling, Affinity, Taints and Topology Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1036",
+      "order": 14,
+      "title": "Health Probes, Disruption Budgets and Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1037",
+      "order": 15,
+      "title": "Horizontal, Vertical and Cluster Autoscaling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1038",
+      "order": 16,
+      "title": "Service Accounts, RBAC and Admission Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1039",
+      "order": 17,
+      "title": "Pod Security, Workload Isolation and Supply-Chain Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1040",
+      "order": 18,
+      "title": "Helm, Kustomize and Application Packaging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1041",
+      "order": 19,
+      "title": "Custom Resource Definitions, Controllers and Operators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1042",
+      "order": 20,
+      "title": "Observability, Logging, Metrics and Troubleshooting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1043",
+      "order": 21,
+      "title": "GitOps, CI/CD and Release Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1044",
+      "order": 22,
+      "title": "Cluster Provisioning, Upgrades and Managed Kubernetes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1045",
+      "order": 23,
+      "title": "Multi-Cluster Architecture, Backup and Disaster Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1046",
+      "order": 24,
+      "title": "Cost, Capacity and Production Reliability Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1047",
+      "order": 25,
+      "title": "End-to-End Kubernetes Application and Platform Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

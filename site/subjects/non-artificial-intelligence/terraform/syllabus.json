@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-60",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "terraform",
+  "title": "Terraform",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1048",
+      "order": 1,
+      "title": "Infrastructure as Code Foundations and Declarative Provisioning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1049",
+      "order": 2,
+      "title": "Terraform CLI, Providers and Initialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1050",
+      "order": 3,
+      "title": "HCL Syntax, Expressions and Resource Blocks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1051",
+      "order": 4,
+      "title": "Input Variables, Local Values and Outputs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1052",
+      "order": 5,
+      "title": "Data Sources, References and Dependency Graphs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1053",
+      "order": 6,
+      "title": "Planning, Applying and Destroying Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1054",
+      "order": 7,
+      "title": "State Files, Resource Identity and State Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1055",
+      "order": 8,
+      "title": "Remote Backends, State Locking and Collaboration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1056",
+      "order": 9,
+      "title": "Modules, Composition and Reusable Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1057",
+      "order": 10,
+      "title": "Collections, For Expressions, Count and For Each",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1058",
+      "order": 11,
+      "title": "Resource Lifecycle, Preconditions and Postconditions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1059",
+      "order": 12,
+      "title": "Importing Existing Resources and Refactoring State Addresses",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1060",
+      "order": 13,
+      "title": "Provider Configuration, Aliases and Multi-Region Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1061",
+      "order": 14,
+      "title": "Environment Separation, Workspaces and Configuration Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1062",
+      "order": 15,
+      "title": "Secrets, Sensitive Values and State Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1063",
+      "order": 16,
+      "title": "Formatting, Validation, Testing and Policy Checks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1064",
+      "order": 17,
+      "title": "CI/CD, Approval Workflows and Infrastructure Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1065",
+      "order": 18,
+      "title": "Drift Detection, Change Review and Operational Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1066",
+      "order": 19,
+      "title": "Version Constraints, Provider Upgrades and Module Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1067",
+      "order": 20,
+      "title": "End-to-End Terraform Cloud Infrastructure Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

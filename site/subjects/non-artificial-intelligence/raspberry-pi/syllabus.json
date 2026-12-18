@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-112",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "raspberry-pi",
+  "title": "Raspberry Pi",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2063",
+      "order": 1,
+      "title": "Raspberry Pi Foundations and Single-Board Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2064",
+      "order": 2,
+      "title": "Board Components, Models and Hardware Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2065",
+      "order": 3,
+      "title": "Operating System Installation and Initial Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2066",
+      "order": 4,
+      "title": "Linux Administration and Remote Access",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2067",
+      "order": 5,
+      "title": "GPIO, Digital Signals and Safe Circuit Connections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2068",
+      "order": 6,
+      "title": "Python-Based Hardware Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2069",
+      "order": 7,
+      "title": "Sensors, Actuators and Data Acquisition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2070",
+      "order": 8,
+      "title": "I2C, SPI and UART Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2071",
+      "order": 9,
+      "title": "Camera, Display and Multimedia Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2072",
+      "order": 10,
+      "title": "Networking, Local Services and Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2073",
+      "order": 11,
+      "title": "Storage, Boot Configuration and Power Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2074",
+      "order": 12,
+      "title": "IoT Data Collection and Edge Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2075",
+      "order": 13,
+      "title": "Containerized Services and Local Application Hosting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2076",
+      "order": 14,
+      "title": "Security, Updates and Device Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2077",
+      "order": 15,
+      "title": "Testing, Diagnostics and Hardware Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2078",
+      "order": 16,
+      "title": "End-to-End Raspberry Pi Embedded Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

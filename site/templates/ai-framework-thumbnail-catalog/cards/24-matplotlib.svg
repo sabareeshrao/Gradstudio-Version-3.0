@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Matplotlib educational poster">
+
+<rect x="0" y="0" width="360" height="480" fill="#FFF8E8" />
+<rect x="24" y="24" width="312" height="26" fill="#20334D" />
+<text x="35" y="41" font-size="9" fill="#FFFFFF" font-weight="700" letter-spacing="1.5">DATA VISUALIZATION</text><text x="325" y="41" font-size="11" fill="#FFFFFF" font-weight="600" text-anchor="end">24</text>
+<text x="21" y="115" font-size="66" fill="#20334D" font-weight="800" letter-spacing="-3">Matplot</text>
+<text x="21" y="175" font-size="66" fill="#C34F30" font-weight="800" letter-spacing="-3">lib.</text>
+<text x="25" y="201" font-size="11" fill="#6E6657" font-weight="400" >Give every dataset a visual language.</text>
+<rect x="24" y="222" width="152" height="169" fill="#F0DFBE" rx="2"/>
+<text x="36" y="241" font-size="9" fill="#20334D" font-weight="700" letter-spacing="1">01 / LINE</text>
+<path d="M40 258H160" fill="none" stroke="#DAC9A8" stroke-width="0.8" /><path d="M40 279H160" fill="none" stroke="#DAC9A8" stroke-width="0.8" /><path d="M40 300H160" fill="none" stroke="#DAC9A8" stroke-width="0.8" /><path d="M40 321H160" fill="none" stroke="#DAC9A8" stroke-width="0.8" />
+<path d="M40 253V333H160" fill="none" stroke="#20334D" stroke-width="1.2" />
+<path d="M40 320L63 300L86 308L110 270L135 283L160 258" fill="none" stroke="#C34F30" stroke-width="2.4" />
+<circle cx="40" cy="320" r="2.6" fill="#C34F30"/><circle cx="63" cy="300" r="2.6" fill="#C34F30"/><circle cx="86" cy="308" r="2.6" fill="#C34F30"/><circle cx="110" cy="270" r="2.6" fill="#C34F30"/><circle cx="135" cy="283" r="2.6" fill="#C34F30"/><circle cx="160" cy="258" r="2.6" fill="#C34F30"/>
+<text x="100" y="369" font-size="12" fill="#20334D" font-weight="700" text-anchor="middle">Trends</text>
+<rect x="184" y="222" width="152" height="169" fill="#20334D" rx="2"/>
+<text x="196" y="241" font-size="9" fill="#F5E7C8" font-weight="700" letter-spacing="1">02 / BAR</text>
+<rect x="199" y="305" width="17" height="28" fill="#E9AD58" /><rect x="223" y="286" width="17" height="47" fill="#D86746" /><rect x="247" y="298" width="17" height="35" fill="#8AB3A8" /><rect x="271" y="263" width="17" height="70" fill="#E9AD58" /><rect x="295" y="277" width="17" height="56" fill="#D86746" />
+<path d="M196 333H324" fill="none" stroke="#91A2AF" stroke-width="1" />
+<text x="260" y="369" font-size="12" fill="#F5E7C8" font-weight="700" text-anchor="middle">Comparisons</text>
+<path d="M24 412H336" fill="none" stroke="#C8BCA1" stroke-width="1" />
+<text x="24" y="438" font-size="22" fill="#20334D" font-weight="700" letter-spacing="-.6">Visualize the invisible.</text>
+<text x="24" y="461" font-size="9" fill="#6E6657" font-weight="600" letter-spacing="1.2">FIGURES · AXES · PLOTS</text>
+
+</svg>

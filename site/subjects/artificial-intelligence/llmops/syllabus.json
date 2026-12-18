@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-27",
+  "domainId": "DOM-AI",
+  "slug": "llmops",
+  "title": "LLMOps",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-381",
+      "order": 1,
+      "title": "LLMOps Foundations and Language Model Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-382",
+      "order": 2,
+      "title": "Model Providers, Gateways and Model Routing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-383",
+      "order": 3,
+      "title": "Prompt, Template and Configuration Versioning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-384",
+      "order": 4,
+      "title": "Dataset and Evaluation Suite Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-385",
+      "order": 5,
+      "title": "Fine-Tuning, Adaptation and Artifact Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-386",
+      "order": 6,
+      "title": "LLM Inference Serving and Scaling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-387",
+      "order": 7,
+      "title": "Context Management, Caching and Batching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-388",
+      "order": 8,
+      "title": "Retrieval and Vector Index Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-389",
+      "order": 9,
+      "title": "Agent and Tool Execution Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-390",
+      "order": 10,
+      "title": "Continuous Evaluation and Regression Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-391",
+      "order": 11,
+      "title": "Tracing, Observability and Quality Monitoring",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-392",
+      "order": 12,
+      "title": "Latency, Token Usage and Cost Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-393",
+      "order": 13,
+      "title": "Release Strategies, Canary Evaluation and Rollback",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-394",
+      "order": 14,
+      "title": "Security, Privacy and Access Governance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-395",
+      "order": 15,
+      "title": "Feedback Loops and Continuous Improvement",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-396",
+      "order": 16,
+      "title": "Incident Response and Operational Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-397",
+      "order": 17,
+      "title": "End-to-End LLMOps Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

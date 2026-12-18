@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-19",
+  "domainId": "DOM-AI",
+  "slug": "multi-agent-systems",
+  "title": "Multi-Agent Systems",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-247",
+      "order": 1,
+      "title": "Multi-Agent Systems Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-248",
+      "order": 2,
+      "title": "Agent Models, Environments and Interaction Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-249",
+      "order": 3,
+      "title": "Distributed Decision-Making and Autonomy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-250",
+      "order": 4,
+      "title": "Communication Protocols and Shared Information",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-251",
+      "order": 5,
+      "title": "Cooperation, Coordination and Task Allocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-252",
+      "order": 6,
+      "title": "Game Theory and Strategic Interaction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-253",
+      "order": 7,
+      "title": "Negotiation, Auctions and Mechanism Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-254",
+      "order": 8,
+      "title": "Consensus and Distributed Coordination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-255",
+      "order": 9,
+      "title": "Multi-Agent Planning and Joint Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-256",
+      "order": 10,
+      "title": "Multi-Agent Reinforcement Learning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-257",
+      "order": 11,
+      "title": "Swarm Behavior and Collective Intelligence",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-258",
+      "order": 12,
+      "title": "LLM-Based Multi-Agent Architectures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-259",
+      "order": 13,
+      "title": "Emergent Behavior, Conflict and Failure Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-260",
+      "order": 14,
+      "title": "Simulation, Evaluation and Scalability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-261",
+      "order": 15,
+      "title": "Safety, Governance and Responsible Multi-Agent Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-262",
+      "order": 16,
+      "title": "End-to-End Multi-Agent Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

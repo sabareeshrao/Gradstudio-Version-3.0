@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GradStudio Learning Workspace</title>
+<script>
+const source = new URLSearchParams(location.search);
+const target = new URL("../workspace/", location.href);
+for (const key of ["subject", "section", "q"]) {
+  if (source.has(key)) target.searchParams.set(key, source.get(key));
+}
+const chapter = source.get("chapter") ?? source.get("topic");
+if (chapter) target.searchParams.set("chapter", chapter);
+location.replace(target.href);
+</script>
+<a href="../workspace/">Open the Learning Workspace</a>
+</html>

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-128",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "game-development",
+  "title": "Game Development",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2361",
+      "order": 1,
+      "title": "Game Development Foundations and the Game Loop",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2362",
+      "order": 2,
+      "title": "Game Design, Mechanics and Player Experience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2363",
+      "order": 3,
+      "title": "Game Engines, Scenes and Entity Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2364",
+      "order": 4,
+      "title": "Vectors, Coordinate Systems and Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2365",
+      "order": 5,
+      "title": "Input Handling and Player Controllers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2366",
+      "order": 6,
+      "title": "2D Rendering, Sprites and Tilemaps",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2367",
+      "order": 7,
+      "title": "3D Rendering, Meshes, Cameras and Lighting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2368",
+      "order": 8,
+      "title": "Physics, Collision Detection and Response",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2369",
+      "order": 9,
+      "title": "Animation, State Machines and Character Behavior",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2370",
+      "order": 10,
+      "title": "Game AI, Pathfinding and Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2371",
+      "order": 11,
+      "title": "Audio Systems and Interactive Sound Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2372",
+      "order": 12,
+      "title": "User Interfaces, Menus and Accessibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2373",
+      "order": 13,
+      "title": "Level Design, Procedural Generation and World Building",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2374",
+      "order": 14,
+      "title": "Resource Management, Assets and Content Pipelines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2375",
+      "order": 15,
+      "title": "Multiplayer Networking and State Synchronization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2376",
+      "order": 16,
+      "title": "Saving, Persistence and Game Progression",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2377",
+      "order": 17,
+      "title": "Shaders, Visual Effects and Graphics Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2378",
+      "order": 18,
+      "title": "Testing, Debugging and Performance Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2379",
+      "order": 19,
+      "title": "Build, Distribution and Platform Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2380",
+      "order": 20,
+      "title": "End-to-End Game Development Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-67",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "postgresql",
+  "title": "PostgreSQL",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1183",
+      "order": 1,
+      "title": "PostgreSQL Foundations and Server Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1184",
+      "order": 2,
+      "title": "Installation, Clusters, Databases and psql",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1185",
+      "order": 3,
+      "title": "Schemas, Roles, Search Paths and Object Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1186",
+      "order": 4,
+      "title": "PostgreSQL Data Types, Arrays, JSONB and Range Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1187",
+      "order": 5,
+      "title": "Constraints, Sequences, Identity Columns and Schema Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1188",
+      "order": 6,
+      "title": "PostgreSQL Querying, CTEs and Advanced SQL Extensions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1189",
+      "order": 7,
+      "title": "Functions, Procedures, PL/pgSQL and Triggers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1190",
+      "order": 8,
+      "title": "MVCC, Transaction Isolation and Concurrency Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1191",
+      "order": 9,
+      "title": "Locks, Deadlocks and Transaction Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1192",
+      "order": 10,
+      "title": "Index Types, Operator Classes and Index Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1193",
+      "order": 11,
+      "title": "Query Planner, Statistics and EXPLAIN ANALYZE",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1194",
+      "order": 12,
+      "title": "Table Partitioning and Large-Scale Data Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1195",
+      "order": 13,
+      "title": "TOAST, Storage Layout, WAL and Checkpointing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1196",
+      "order": 14,
+      "title": "VACUUM, Autovacuum and Table Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1197",
+      "order": 15,
+      "title": "Full-Text Search and Specialized Query Capabilities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1198",
+      "order": 16,
+      "title": "Extensions, pgvector and Geographic Data Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1199",
+      "order": 17,
+      "title": "Connection Management, Pooling and Application Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1200",
+      "order": 18,
+      "title": "Authentication, Roles, Row-Level Security and Encryption",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1201",
+      "order": 19,
+      "title": "Backup, Restore and Point-in-Time Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1202",
+      "order": 20,
+      "title": "Streaming Replication, Logical Replication and High Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1203",
+      "order": 21,
+      "title": "Monitoring, Performance Tuning and Capacity Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1204",
+      "order": 22,
+      "title": "Migrations, Upgrades and Production Database Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1205",
+      "order": 23,
+      "title": "End-to-End PostgreSQL Database Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

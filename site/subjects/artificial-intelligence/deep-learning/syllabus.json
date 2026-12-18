@@ -1,0 +1,1185 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-2",
+  "domainId": "DOM-AI",
+  "slug": "deep-learning",
+  "title": "Deep Learning",
+  "prerequisiteSubjectIds": [
+    "SUB-1"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct conceptual steps, mechanisms, worked examples, meaningful experiments and failure modes. Build on Machine Learning rather than repeating its full mathematical or classical ML curriculum. Detailed NLP, LLM, computer vision and MLOps curricula remain separate subjects. Counts are planned authoring targets, not published lessons. Preserve permanent IDs when changing titles or order.",
+  "blueprintPolicy": "Section blueprint JSON files contain canonical individual card IDs, titles, order and planning status. The syllabus page is a generated view of the blueprints.",
+  "totals": {
+    "sections": 12,
+    "chapters": 96,
+    "plannedIdeaCards": 1208,
+    "titledIdeaCards": 1208
+  },
+  "sections": [
+    {
+      "id": "SEC-16",
+      "order": 1,
+      "title": "Neural Network Foundations",
+      "plannedIdeaCards": 88,
+      "cardBlueprint": "card-blueprints/SEC-16.json",
+      "chapters": [
+        {
+          "id": "CH-121",
+          "order": 1,
+          "title": "Introduction to Deep Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2050",
+            "last": "IC-2061"
+          }
+        },
+        {
+          "id": "CH-122",
+          "order": 2,
+          "title": "Artificial Neuron",
+          "plannedIdeaCards": 9,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2062",
+            "last": "IC-2070"
+          }
+        },
+        {
+          "id": "CH-123",
+          "order": 3,
+          "title": "Perceptron and Linear Separability",
+          "plannedIdeaCards": 9,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2071",
+            "last": "IC-2079"
+          }
+        },
+        {
+          "id": "CH-124",
+          "order": 4,
+          "title": "Activation Functions",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2080",
+            "last": "IC-2093"
+          }
+        },
+        {
+          "id": "CH-125",
+          "order": 5,
+          "title": "Multilayer Perceptrons",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2094",
+            "last": "IC-2106"
+          }
+        },
+        {
+          "id": "CH-126",
+          "order": 6,
+          "title": "Tensors and Neural Network Shapes",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2107",
+            "last": "IC-2116"
+          }
+        },
+        {
+          "id": "CH-127",
+          "order": 7,
+          "title": "Computation Graphs",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2117",
+            "last": "IC-2126"
+          }
+        },
+        {
+          "id": "CH-128",
+          "order": 8,
+          "title": "Forward Propagation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2127",
+            "last": "IC-2137"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-17",
+      "order": 2,
+      "title": "Backpropagation and Neural Optimization",
+      "plannedIdeaCards": 104,
+      "cardBlueprint": "card-blueprints/SEC-17.json",
+      "chapters": [
+        {
+          "id": "CH-129",
+          "order": 1,
+          "title": "Chain Rule and Local Gradients",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2138",
+            "last": "IC-2147"
+          }
+        },
+        {
+          "id": "CH-130",
+          "order": 2,
+          "title": "Backpropagation",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2148",
+            "last": "IC-2162"
+          }
+        },
+        {
+          "id": "CH-131",
+          "order": 3,
+          "title": "Automatic Differentiation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2163",
+            "last": "IC-2174"
+          }
+        },
+        {
+          "id": "CH-132",
+          "order": 4,
+          "title": "Loss Functions for Deep Networks",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2175",
+            "last": "IC-2189"
+          }
+        },
+        {
+          "id": "CH-133",
+          "order": 5,
+          "title": "Gradient Flow",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2190",
+            "last": "IC-2201"
+          }
+        },
+        {
+          "id": "CH-134",
+          "order": 6,
+          "title": "Weight Initialization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2202",
+            "last": "IC-2213"
+          }
+        },
+        {
+          "id": "CH-135",
+          "order": 7,
+          "title": "Optimizers",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2214",
+            "last": "IC-2228"
+          }
+        },
+        {
+          "id": "CH-136",
+          "order": 8,
+          "title": "Learning Rates and Training Dynamics",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2229",
+            "last": "IC-2241"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-18",
+      "order": 3,
+      "title": "Generalization and Training Stability",
+      "plannedIdeaCards": 90,
+      "cardBlueprint": "card-blueprints/SEC-18.json",
+      "chapters": [
+        {
+          "id": "CH-137",
+          "order": 1,
+          "title": "Normalization Layers",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2242",
+            "last": "IC-2254"
+          }
+        },
+        {
+          "id": "CH-138",
+          "order": 2,
+          "title": "Dropout and Stochastic Regularization",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2255",
+            "last": "IC-2265"
+          }
+        },
+        {
+          "id": "CH-139",
+          "order": 3,
+          "title": "Weight Decay and Explicit Regularization",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2266",
+            "last": "IC-2275"
+          }
+        },
+        {
+          "id": "CH-140",
+          "order": 4,
+          "title": "Data Augmentation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2276",
+            "last": "IC-2287"
+          }
+        },
+        {
+          "id": "CH-141",
+          "order": 5,
+          "title": "Early Stopping and Validation",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2288",
+            "last": "IC-2297"
+          }
+        },
+        {
+          "id": "CH-142",
+          "order": 6,
+          "title": "Learning Curves and Failure Diagnosis",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2298",
+            "last": "IC-2309"
+          }
+        },
+        {
+          "id": "CH-143",
+          "order": 7,
+          "title": "Capacity and Architecture Selection",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2310",
+            "last": "IC-2319"
+          }
+        },
+        {
+          "id": "CH-144",
+          "order": 8,
+          "title": "Calibration and Uncertainty",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2320",
+            "last": "IC-2331"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-19",
+      "order": 4,
+      "title": "Convolutional Neural Networks",
+      "plannedIdeaCards": 91,
+      "cardBlueprint": "card-blueprints/SEC-19.json",
+      "chapters": [
+        {
+          "id": "CH-145",
+          "order": 1,
+          "title": "Convolution and Local Receptive Fields",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2332",
+            "last": "IC-2343"
+          }
+        },
+        {
+          "id": "CH-146",
+          "order": 2,
+          "title": "Stride, Padding and Dilation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2344",
+            "last": "IC-2354"
+          }
+        },
+        {
+          "id": "CH-147",
+          "order": 3,
+          "title": "Channels and Feature Maps",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2355",
+            "last": "IC-2366"
+          }
+        },
+        {
+          "id": "CH-148",
+          "order": 4,
+          "title": "Pooling and Spatial Reduction",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2367",
+            "last": "IC-2376"
+          }
+        },
+        {
+          "id": "CH-149",
+          "order": 5,
+          "title": "CNN Architecture and Feature Hierarchies",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2377",
+            "last": "IC-2388"
+          }
+        },
+        {
+          "id": "CH-150",
+          "order": 6,
+          "title": "Classic CNN Architectures",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2389",
+            "last": "IC-2400"
+          }
+        },
+        {
+          "id": "CH-151",
+          "order": 7,
+          "title": "Residual Networks",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2401",
+            "last": "IC-2412"
+          }
+        },
+        {
+          "id": "CH-152",
+          "order": 8,
+          "title": "Efficient Convolutional Designs",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2413",
+            "last": "IC-2422"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-20",
+      "order": 5,
+      "title": "Sequence Models and Recurrent Networks",
+      "plannedIdeaCards": 92,
+      "cardBlueprint": "card-blueprints/SEC-20.json",
+      "chapters": [
+        {
+          "id": "CH-153",
+          "order": 1,
+          "title": "Sequential Data and Temporal Representations",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2423",
+            "last": "IC-2433"
+          }
+        },
+        {
+          "id": "CH-154",
+          "order": 2,
+          "title": "Recurrent Neural Networks",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2434",
+            "last": "IC-2445"
+          }
+        },
+        {
+          "id": "CH-155",
+          "order": 3,
+          "title": "Backpropagation Through Time",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2446",
+            "last": "IC-2457"
+          }
+        },
+        {
+          "id": "CH-156",
+          "order": 4,
+          "title": "Long Short-Term Memory",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2458",
+            "last": "IC-2471"
+          }
+        },
+        {
+          "id": "CH-157",
+          "order": 5,
+          "title": "Gated Recurrent Units",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2472",
+            "last": "IC-2481"
+          }
+        },
+        {
+          "id": "CH-158",
+          "order": 6,
+          "title": "Encoder-Decoder Sequence Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2482",
+            "last": "IC-2493"
+          }
+        },
+        {
+          "id": "CH-159",
+          "order": 7,
+          "title": "Temporal Convolutional Networks",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2494",
+            "last": "IC-2503"
+          }
+        },
+        {
+          "id": "CH-160",
+          "order": 8,
+          "title": "Sequence Modeling in Practice",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2504",
+            "last": "IC-2514"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-21",
+      "order": 6,
+      "title": "Attention and Transformer Foundations",
+      "plannedIdeaCards": 93,
+      "cardBlueprint": "card-blueprints/SEC-21.json",
+      "chapters": [
+        {
+          "id": "CH-161",
+          "order": 1,
+          "title": "The Attention Idea",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2515",
+            "last": "IC-2526"
+          }
+        },
+        {
+          "id": "CH-162",
+          "order": 2,
+          "title": "Scaled Dot-Product Attention",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2527",
+            "last": "IC-2538"
+          }
+        },
+        {
+          "id": "CH-163",
+          "order": 3,
+          "title": "Multi-Head Attention",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2539",
+            "last": "IC-2550"
+          }
+        },
+        {
+          "id": "CH-164",
+          "order": 4,
+          "title": "Positional Representations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2551",
+            "last": "IC-2562"
+          }
+        },
+        {
+          "id": "CH-165",
+          "order": 5,
+          "title": "Masks and Causal Attention",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2563",
+            "last": "IC-2572"
+          }
+        },
+        {
+          "id": "CH-166",
+          "order": 6,
+          "title": "Transformer Block",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2573",
+            "last": "IC-2584"
+          }
+        },
+        {
+          "id": "CH-167",
+          "order": 7,
+          "title": "Encoder, Decoder and Encoder-Decoder Transformers",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2585",
+            "last": "IC-2595"
+          }
+        },
+        {
+          "id": "CH-168",
+          "order": 8,
+          "title": "Efficient Attention and Long Sequences",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2596",
+            "last": "IC-2607"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-22",
+      "order": 7,
+      "title": "Representation Learning and Self-Supervision",
+      "plannedIdeaCards": 96,
+      "cardBlueprint": "card-blueprints/SEC-22.json",
+      "chapters": [
+        {
+          "id": "CH-169",
+          "order": 1,
+          "title": "Embeddings and Representation Spaces",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2608",
+            "last": "IC-2618"
+          }
+        },
+        {
+          "id": "CH-170",
+          "order": 2,
+          "title": "Autoencoders",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2619",
+            "last": "IC-2631"
+          }
+        },
+        {
+          "id": "CH-171",
+          "order": 3,
+          "title": "Contrastive Learning",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2632",
+            "last": "IC-2644"
+          }
+        },
+        {
+          "id": "CH-172",
+          "order": 4,
+          "title": "Noncontrastive Self-Supervision",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2645",
+            "last": "IC-2655"
+          }
+        },
+        {
+          "id": "CH-173",
+          "order": 5,
+          "title": "Masked Representation Learning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2656",
+            "last": "IC-2666"
+          }
+        },
+        {
+          "id": "CH-174",
+          "order": 6,
+          "title": "Transfer Learning and Fine-Tuning",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2667",
+            "last": "IC-2679"
+          }
+        },
+        {
+          "id": "CH-175",
+          "order": 7,
+          "title": "Metric Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2680",
+            "last": "IC-2691"
+          }
+        },
+        {
+          "id": "CH-176",
+          "order": 8,
+          "title": "Multimodal Representation Alignment",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2692",
+            "last": "IC-2703"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-23",
+      "order": 8,
+      "title": "Generative Deep Learning",
+      "plannedIdeaCards": 104,
+      "cardBlueprint": "card-blueprints/SEC-23.json",
+      "chapters": [
+        {
+          "id": "CH-177",
+          "order": 1,
+          "title": "Generative Modeling Foundations",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2704",
+            "last": "IC-2713"
+          }
+        },
+        {
+          "id": "CH-178",
+          "order": 2,
+          "title": "Variational Autoencoders",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2714",
+            "last": "IC-2727"
+          }
+        },
+        {
+          "id": "CH-179",
+          "order": 3,
+          "title": "Generative Adversarial Networks",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2728",
+            "last": "IC-2741"
+          }
+        },
+        {
+          "id": "CH-180",
+          "order": 4,
+          "title": "Stable Adversarial Training",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2742",
+            "last": "IC-2753"
+          }
+        },
+        {
+          "id": "CH-181",
+          "order": 5,
+          "title": "Autoregressive Generative Models",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2754",
+            "last": "IC-2766"
+          }
+        },
+        {
+          "id": "CH-182",
+          "order": 6,
+          "title": "Diffusion Models",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2767",
+            "last": "IC-2781"
+          }
+        },
+        {
+          "id": "CH-183",
+          "order": 7,
+          "title": "Conditional and Latent Diffusion",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2782",
+            "last": "IC-2795"
+          }
+        },
+        {
+          "id": "CH-184",
+          "order": 8,
+          "title": "Flow-Based and Flow-Matching Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2796",
+            "last": "IC-2807"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-24",
+      "order": 9,
+      "title": "Specialized Deep Network Architectures",
+      "plannedIdeaCards": 102,
+      "cardBlueprint": "card-blueprints/SEC-24.json",
+      "chapters": [
+        {
+          "id": "CH-185",
+          "order": 1,
+          "title": "Vision Transformers",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2808",
+            "last": "IC-2820"
+          }
+        },
+        {
+          "id": "CH-186",
+          "order": 2,
+          "title": "Object Detection Networks",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2821",
+            "last": "IC-2834"
+          }
+        },
+        {
+          "id": "CH-187",
+          "order": 3,
+          "title": "Image Segmentation Networks",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2835",
+            "last": "IC-2848"
+          }
+        },
+        {
+          "id": "CH-188",
+          "order": 4,
+          "title": "Graph Neural Networks",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2849",
+            "last": "IC-2863"
+          }
+        },
+        {
+          "id": "CH-189",
+          "order": 5,
+          "title": "Siamese and Two-Tower Networks",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2864",
+            "last": "IC-2874"
+          }
+        },
+        {
+          "id": "CH-190",
+          "order": 6,
+          "title": "Mixture-of-Experts Networks",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2875",
+            "last": "IC-2886"
+          }
+        },
+        {
+          "id": "CH-191",
+          "order": 7,
+          "title": "State Space Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2887",
+            "last": "IC-2897"
+          }
+        },
+        {
+          "id": "CH-192",
+          "order": 8,
+          "title": "Neural Architecture Search and Design",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2898",
+            "last": "IC-2909"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-25",
+      "order": 10,
+      "title": "Deep Learning Implementation and Experimentation",
+      "plannedIdeaCards": 107,
+      "cardBlueprint": "card-blueprints/SEC-25.json",
+      "chapters": [
+        {
+          "id": "CH-193",
+          "order": 1,
+          "title": "PyTorch Fundamentals",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2910",
+            "last": "IC-2922"
+          }
+        },
+        {
+          "id": "CH-194",
+          "order": 2,
+          "title": "TensorFlow and Keras Fundamentals",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2923",
+            "last": "IC-2935"
+          }
+        },
+        {
+          "id": "CH-195",
+          "order": 3,
+          "title": "Dataset and DataLoader Design",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2936",
+            "last": "IC-2948"
+          }
+        },
+        {
+          "id": "CH-196",
+          "order": 4,
+          "title": "Building a Training Loop",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2949",
+            "last": "IC-2963"
+          }
+        },
+        {
+          "id": "CH-197",
+          "order": 5,
+          "title": "GPU Computing for Deep Learning",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2964",
+            "last": "IC-2977"
+          }
+        },
+        {
+          "id": "CH-198",
+          "order": 6,
+          "title": "Mixed Precision Training",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2978",
+            "last": "IC-2989"
+          }
+        },
+        {
+          "id": "CH-199",
+          "order": 7,
+          "title": "Experiment Design and Reproducibility",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2990",
+            "last": "IC-3002"
+          }
+        },
+        {
+          "id": "CH-200",
+          "order": 8,
+          "title": "Profiling and Debugging Neural Networks",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3003",
+            "last": "IC-3016"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-26",
+      "order": 11,
+      "title": "Scaling, Compression and Deployment",
+      "plannedIdeaCards": 106,
+      "cardBlueprint": "card-blueprints/SEC-26.json",
+      "chapters": [
+        {
+          "id": "CH-201",
+          "order": 1,
+          "title": "Distributed Data Parallel Training",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3017",
+            "last": "IC-3030"
+          }
+        },
+        {
+          "id": "CH-202",
+          "order": 2,
+          "title": "Model Parallelism and Sharded Training",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3031",
+            "last": "IC-3044"
+          }
+        },
+        {
+          "id": "CH-203",
+          "order": 3,
+          "title": "Training Memory and Compute Estimation",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3045",
+            "last": "IC-3057"
+          }
+        },
+        {
+          "id": "CH-204",
+          "order": 4,
+          "title": "Pruning and Sparsity",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3058",
+            "last": "IC-3069"
+          }
+        },
+        {
+          "id": "CH-205",
+          "order": 5,
+          "title": "Neural Network Quantization",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3070",
+            "last": "IC-3083"
+          }
+        },
+        {
+          "id": "CH-206",
+          "order": 6,
+          "title": "Knowledge Distillation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3084",
+            "last": "IC-3095"
+          }
+        },
+        {
+          "id": "CH-207",
+          "order": 7,
+          "title": "Inference Optimization and Model Serving",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3096",
+            "last": "IC-3109"
+          }
+        },
+        {
+          "id": "CH-208",
+          "order": 8,
+          "title": "Edge and Production Deep Learning",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3110",
+            "last": "IC-3122"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-27",
+      "order": 12,
+      "title": "End-to-End Deep Learning Projects",
+      "plannedIdeaCards": 135,
+      "cardBlueprint": "card-blueprints/SEC-27.json",
+      "chapters": [
+        {
+          "id": "CH-209",
+          "order": 1,
+          "title": "Build a Neural Network from Scratch",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3123",
+            "last": "IC-3137"
+          }
+        },
+        {
+          "id": "CH-210",
+          "order": 2,
+          "title": "Image Classification with a CNN",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3138",
+            "last": "IC-3153"
+          }
+        },
+        {
+          "id": "CH-211",
+          "order": 3,
+          "title": "Sequence Classification with Recurrent Networks",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3154",
+            "last": "IC-3168"
+          }
+        },
+        {
+          "id": "CH-212",
+          "order": 4,
+          "title": "Train a Small Transformer",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3169",
+            "last": "IC-3186"
+          }
+        },
+        {
+          "id": "CH-213",
+          "order": 5,
+          "title": "Image Generation with a VAE",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3187",
+            "last": "IC-3201"
+          }
+        },
+        {
+          "id": "CH-214",
+          "order": 6,
+          "title": "Build a Tiny Diffusion Model",
+          "plannedIdeaCards": 17,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3202",
+            "last": "IC-3218"
+          }
+        },
+        {
+          "id": "CH-215",
+          "order": 7,
+          "title": "Object Detection or Segmentation Project",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3219",
+            "last": "IC-3234"
+          }
+        },
+        {
+          "id": "CH-216",
+          "order": 8,
+          "title": "Production Deep Learning Capstone",
+          "plannedIdeaCards": 23,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3235",
+            "last": "IC-3257"
+          }
+        }
+      ]
+    }
+  ]
+}

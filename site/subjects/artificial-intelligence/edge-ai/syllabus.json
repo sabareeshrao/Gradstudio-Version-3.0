@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-28",
+  "domainId": "DOM-AI",
+  "slug": "edge-ai",
+  "title": "Edge AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-398",
+      "order": 1,
+      "title": "Edge AI Foundations and Deployment Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-399",
+      "order": 2,
+      "title": "Embedded Processors, Microcontrollers and Edge Accelerators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-400",
+      "order": 3,
+      "title": "Sensor Data Acquisition and Local Preprocessing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-401",
+      "order": 4,
+      "title": "Compact Neural Network Architectures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-402",
+      "order": 5,
+      "title": "Model Compression, Pruning and Distillation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-403",
+      "order": 6,
+      "title": "Quantization and Reduced-Precision Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-404",
+      "order": 7,
+      "title": "TinyML and Microcontroller Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-405",
+      "order": 8,
+      "title": "Mobile and Embedded AI Runtimes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-406",
+      "order": 9,
+      "title": "Hardware-Aware Compilation and Operator Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-407",
+      "order": 10,
+      "title": "Real-Time Vision and Audio at the Edge",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-408",
+      "order": 11,
+      "title": "On-Device Language Models and Multimodal Inference",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-409",
+      "order": 12,
+      "title": "Edge-Cloud Partitioning and Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-410",
+      "order": 13,
+      "title": "Federated Learning and On-Device Adaptation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-411",
+      "order": 14,
+      "title": "Power, Thermal and Memory Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-412",
+      "order": 15,
+      "title": "Edge Benchmarking, Testing and Robustness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-413",
+      "order": 16,
+      "title": "Secure Updates, Privacy and Fleet Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-414",
+      "order": 17,
+      "title": "End-to-End Edge AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

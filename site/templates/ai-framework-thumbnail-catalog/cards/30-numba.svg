@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Numba educational poster">
+
+<rect width="360" height="480" fill="#1B1D20"/>
+<rect width="360" height="7" fill="#F1AE42"/>
+<text x="24" y="34" font-size="9" font-weight="700" letter-spacing="1.6" fill="#B7BBC0">HIGH-PERFORMANCE PYTHON</text>
+<text x="336" y="34" text-anchor="end" font-size="11" fill="#B7BBC0">30</text>
+<path d="M24 49H336" stroke="#45494F"/>
+<text x="21" y="132" font-size="82" font-weight="800" letter-spacing="-4" fill="#F1AE42">Numba.</text>
+<text x="26" y="158" font-size="12" fill="#B7BBC0">Compile Python for faster execution.</text>
+<rect x="24" y="181" width="312" height="64" rx="3" fill="#2B2E33"/>
+<text x="39" y="199" font-size="8" font-weight="700" letter-spacing="1.2" fill="#B7BBC0">01 / PYTHON SOURCE</text>
+<text x="39" y="218" font-family="monospace" font-size="11" fill="#F1AE42">@njit</text>
+<text x="39" y="233" font-family="monospace" font-size="11" fill="#E8E9E9">def compute(x): ...</text>
+<path d="M180 245V258M175 253L180 258L185 253" stroke="#F1AE42" stroke-width="1.5" fill="none"/>
+<rect x="65" y="258" width="230" height="67" rx="3" fill="#F1AE42"/>
+<g stroke="#1B1D20" stroke-width="1.5" fill="none"><rect x="80" y="275" width="29" height="29" rx="2"/><rect x="87" y="282" width="15" height="15"/><path d="M85 270V275M95 270V275M105 270V275M85 304V309M95 304V309M105 304V309"/></g>
+<text x="124" y="286" font-size="9" font-weight="700" letter-spacing="1" fill="#1B1D20">02 / LLVM</text>
+<text x="124" y="304" font-size="13" font-weight="700" fill="#1B1D20">JIT compilation</text>
+<path d="M180 325V338M175 333L180 338L185 333" stroke="#F1AE42" stroke-width="1.5" fill="none"/>
+<rect x="24" y="338" width="312" height="66" rx="3" fill="#2B2E33"/>
+<text x="39" y="357" font-size="8" font-weight="700" letter-spacing="1.2" fill="#B7BBC0">03 / NATIVE MACHINE CODE</text>
+<rect x="39" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="55" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="71" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<rect x="87" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="103" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="119" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<rect x="135" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="151" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="167" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<rect x="183" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="199" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="215" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<rect x="231" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="247" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="263" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<rect x="279" y="371" width="12" height="17" rx="1" fill="#F1AE42"/>
+<rect x="295" y="371" width="12" height="17" rx="1" fill="#7D6C4F"/>
+<rect x="311" y="371" width="12" height="17" rx="1" fill="#51565D"/>
+<path d="M24 422H336" stroke="#45494F"/>
+<text x="24" y="446" font-size="20" font-weight="700" fill="#F3F4F4">Python meets native speed.</text>
+<text x="24" y="465" font-size="9" letter-spacing="1.1" fill="#B7BBC0">COMPILE · OPTIMIZE · EXECUTE</text>
+</svg>

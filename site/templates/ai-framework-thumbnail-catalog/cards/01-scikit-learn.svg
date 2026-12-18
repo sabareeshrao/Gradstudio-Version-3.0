@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="title desc"><title id="title">Scikit-learn</title><desc id="desc">A statistical geometry poster featuring two classes and an illustrative classification decision boundary.</desc><rect width="360" height="480" fill="#F5F2E9"/><rect x="24" y="24" width="24" height="5" fill="#E76D29"/><text x="57" y="30" font-size="9" font-weight="700" letter-spacing="2" fill="#34382F">MACHINE LEARNING</text><text x="336" y="30" text-anchor="end" font-size="10" font-weight="600" fill="#34382F">01</text><path d="M24 46H336" stroke="#262A24"/><text x="23" y="101" font-size="51" font-weight="750" letter-spacing="-2.8" fill="#20241E">Scikit</text><text x="23" y="149" font-size="51" font-weight="750" letter-spacing="-2.8" fill="#20241E">learn.</text><text x="336" y="111" text-anchor="end" font-size="10" font-weight="600" letter-spacing="1" fill="#AC542B">PYTHON</text><text x="336" y="126" text-anchor="end" font-size="10" fill="#676B60">ML TOOLKIT</text><rect x="24" y="174" width="312" height="218" rx="2" fill="#EAE7DC"/>
+<path d="M48 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M81 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M114 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M147 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M180 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M213 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M246 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M279 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M312 204V365" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 205H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 237H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 269H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 301H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 333H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 365H312" stroke="#D2D0C4" stroke-width=".65"/>
+<path d="M48 205H312V365H48Z" fill="#607A69" opacity=".07"/><path d="M160 205H312V365H207Q219 322 182 290Q142 250 160 205Z" fill="#E76D29" opacity=".12"/><path d="M160 205Q142 250 182 290Q219 322 207 365" fill="none" stroke="#242A23" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="77" cy="242" r="4.7" fill="#496A58"/>
+<circle cx="96" cy="224" r="4.7" fill="#496A58"/>
+<circle cx="113" cy="250" r="4.7" fill="#496A58"/>
+<circle cx="128" cy="231" r="4.7" fill="#496A58"/>
+<circle cx="92" cy="277" r="4.7" fill="#496A58"/>
+<circle cx="137" cy="268" r="4.7" fill="#496A58"/>
+<circle cx="67" cy="301" r="4.7" fill="#496A58"/>
+<circle cx="116" cy="301" r="4.7" fill="#496A58"/>
+<circle cx="151" cy="310" r="4.7" fill="#496A58"/>
+<circle cx="92" cy="339" r="4.7" fill="#496A58"/>
+<circle cx="133" cy="348" r="4.7" fill="#496A58"/>
+<circle cx="170" cy="336" r="4.7" fill="#496A58"/>
+<rect x="189" y="227" width="8" height="8" fill="#DE682A"/>
+<rect x="229" y="216" width="8" height="8" fill="#DE682A"/>
+<rect x="271" y="240" width="8" height="8" fill="#DE682A"/>
+<rect x="207" y="259" width="8" height="8" fill="#DE682A"/>
+<rect x="247" y="265" width="8" height="8" fill="#DE682A"/>
+<rect x="288" y="282" width="8" height="8" fill="#DE682A"/>
+<rect x="221" y="299" width="8" height="8" fill="#DE682A"/>
+<rect x="256" y="319" width="8" height="8" fill="#DE682A"/>
+<rect x="295" y="339" width="8" height="8" fill="#DE682A"/>
+<rect x="235" y="346" width="8" height="8" fill="#DE682A"/>
+<rect x="276" y="306" width="8" height="8" fill="#DE682A"/>
+<rect x="298" y="214" width="8" height="8" fill="#DE682A"/>
+<path d="M48 201V365H316" stroke="#383C33" stroke-width="1.2" fill="none"/><text x="36" y="190" font-size="8" font-weight="700" letter-spacing="1.4" fill="#676B60">DECISION BOUNDARY</text><text x="180" y="382" text-anchor="middle" font-size="8" letter-spacing="1.1" fill="#676B60">FEATURE 01</text><text transform="translate(39 284) rotate(-90)" text-anchor="middle" font-size="8" letter-spacing="1.1" fill="#676B60">FEATURE 02</text><circle cx="29" cy="405" r="4" fill="#496A58"/><text x="39" y="408" font-size="9" fill="#34382F">Class A</text><rect x="99" y="401" width="8" height="8" fill="#DE682A"/><text x="115" y="408" font-size="9" fill="#34382F">Class B</text><path d="M234 405H253" stroke="#34382F" stroke-dasharray="4 3" stroke-width="1.5"/><text x="260" y="408" font-size="9" fill="#34382F">Boundary</text><path d="M24 424H336" stroke="#242A23"/><text x="24" y="444" font-size="12" font-weight="700" fill="#242A23">Classification. Regression. Clustering.</text><text x="24" y="461" font-size="10" fill="#676B60">Learn patterns. Predict outcomes.</text><path d="M319 449H335M329 443L335 449L329 455" stroke="#E76D29" stroke-width="2" fill="none"/></svg>

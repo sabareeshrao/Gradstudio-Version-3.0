@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-66",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "sql",
+  "title": "SQL",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 22,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1161",
+      "order": 1,
+      "title": "SQL Foundations and the Relational Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1162",
+      "order": 2,
+      "title": "Tables, Rows, Columns and Relational Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1163",
+      "order": 3,
+      "title": "SELECT Queries, Expressions and Aliases",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1164",
+      "order": 4,
+      "title": "Filtering, Sorting, NULL and Three-Valued Logic",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1165",
+      "order": 5,
+      "title": "Aggregate Functions, GROUP BY and HAVING",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1166",
+      "order": 6,
+      "title": "Joins and Relational Relationships",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1167",
+      "order": 7,
+      "title": "Subqueries, Correlated Subqueries and EXISTS",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1168",
+      "order": 8,
+      "title": "Set Operations and Relational Division",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1169",
+      "order": 9,
+      "title": "Common Table Expressions and Recursive Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1170",
+      "order": 10,
+      "title": "Window Functions and Analytical SQL",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1171",
+      "order": 11,
+      "title": "Data Definition, Schema Design and Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1172",
+      "order": 12,
+      "title": "INSERT, UPDATE, DELETE and MERGE",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1173",
+      "order": 13,
+      "title": "Keys, Functional Dependencies and Normalization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1174",
+      "order": 14,
+      "title": "Transactions, ACID and Isolation Levels",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1175",
+      "order": 15,
+      "title": "Views, Materialized Views and Reusable Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1176",
+      "order": 16,
+      "title": "Indexes, Query Plans and Optimization Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1177",
+      "order": 17,
+      "title": "Stored Routines, Triggers and Database-Specific Extensions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1178",
+      "order": 18,
+      "title": "Date-Time, String, Numeric and JSON Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1179",
+      "order": 19,
+      "title": "Data Modeling for Transactional and Analytical Workloads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1180",
+      "order": 20,
+      "title": "Access Control, Parameterized Queries and SQL Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1181",
+      "order": 21,
+      "title": "SQL Testing, Data Quality and Query Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1182",
+      "order": 22,
+      "title": "End-to-End SQL Data Analysis and Database Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

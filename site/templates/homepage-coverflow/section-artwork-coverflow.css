@@ -1,0 +1,21 @@
+/* Approved section artwork. Scoped to the playground homepage. */
+#gs-section-artwork{color:inherit;background:transparent;margin:clamp(28px,4vw,58px) auto;min-width:0}
+#gs-section-artwork .gs-section-art-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:18px}
+#gs-section-artwork h2{margin:0;font-size:clamp(23px,3vw,34px);line-height:1.16;letter-spacing:-.045em;font-weight:650}
+#gs-section-artwork p{font-size:14px;opacity:.67;margin:7px 0 0}
+#gs-section-artwork .gs-section-art-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}
+#gs-section-artwork .gs-section-art-tools label{opacity:.7}
+#gs-section-artwork select{font:inherit;color:inherit;background:transparent;border:1px solid #8886;border-radius:8px;padding:8px 28px 8px 12px;max-width:min(270px,70vw)}
+#gs-section-artwork select option{color:#203f32;background:#f7f8f1}
+#gs-section-artwork .gs-section-art-tools a{font-size:12px;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+#gs-section-artwork .gs-section-art-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;font-size:12px}
+#gs-section-artwork .gs-section-art-nav>div{display:flex;gap:7px}
+#gs-section-artwork button{display:grid;place-items:center;width:34px;height:34px;border:1px solid #8886;border-radius:50%;background:transparent;color:inherit;cursor:pointer;font-size:17px;line-height:1}
+#gs-section-artwork button:disabled{opacity:.32;cursor:default}
+#gs-section-artwork .gs-section-art-rail{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 28px)/3);gap:14px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:3px 0 12px;touch-action:pan-x pan-y pinch-zoom}
+#gs-section-artwork .gs-section-art-card{display:block;aspect-ratio:16/9;min-width:0;border-radius:9px;overflow:hidden;scroll-snap-align:start;line-height:0;background:#e8eddf}
+#gs-section-artwork .gs-section-art-card img{display:block;width:100%;height:100%;object-fit:contain;aspect-ratio:16/9}
+#gs-section-artwork .gs-section-art-card:focus-visible{outline:2px solid #6db33f;outline-offset:-3px}
+#gs-section-artwork [aria-busy=true]{opacity:.65}
+@media(max-width:800px){#gs-section-artwork .gs-section-art-rail{grid-auto-columns:calc((100% - 14px)/2)}}
+@media(max-width:520px){#gs-section-artwork .gs-section-art-rail{grid-auto-columns:86%;gap:10px}#gs-section-artwork .gs-section-art-tools{gap:8px}}

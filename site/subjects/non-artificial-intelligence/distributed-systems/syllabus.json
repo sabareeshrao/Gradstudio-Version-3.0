@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-83",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "distributed-systems",
+  "title": "Distributed Systems",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1509",
+      "order": 1,
+      "title": "Distributed Systems Foundations and Partial Failure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1510",
+      "order": 2,
+      "title": "Network Communication, RPC and Remote Invocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1511",
+      "order": 3,
+      "title": "Time, Logical Clocks and Event Ordering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1512",
+      "order": 4,
+      "title": "Concurrency, Causality and Distributed Coordination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1513",
+      "order": 5,
+      "title": "Failure Models, Failure Detection and Membership",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1514",
+      "order": 6,
+      "title": "Replication, Leader Election and Primary-Backup Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1515",
+      "order": 7,
+      "title": "Consensus, Quorums and Raft",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1516",
+      "order": 8,
+      "title": "Consistency Models, Linearizability and Sequential Consistency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1517",
+      "order": 9,
+      "title": "CAP, PACELC and Availability Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1518",
+      "order": 10,
+      "title": "Partitioning, Sharding and Consistent Hashing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1519",
+      "order": 11,
+      "title": "Distributed Transactions, Two-Phase Commit and Sagas",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1520",
+      "order": 12,
+      "title": "Eventual Consistency, Conflict Resolution and CRDTs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1521",
+      "order": 13,
+      "title": "Distributed Storage, Logs and File Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1522",
+      "order": 14,
+      "title": "Message Delivery, Ordering and Idempotent Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1523",
+      "order": 15,
+      "title": "Distributed Scheduling, Work Queues and Resource Allocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1524",
+      "order": 16,
+      "title": "Distributed Caching and Service Discovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1525",
+      "order": 17,
+      "title": "Fault Tolerance, Retries, Backpressure and Resilience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1526",
+      "order": 18,
+      "title": "Distributed Observability, Tracing and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1527",
+      "order": 19,
+      "title": "Security, Trust and Communication Across Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1528",
+      "order": 20,
+      "title": "Distributed Systems Testing, Simulation and Fault Injection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1529",
+      "order": 21,
+      "title": "Geo-Replication, Disaster Recovery and Multi-Region Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1530",
+      "order": 22,
+      "title": "Performance Modeling and Scaling Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1531",
+      "order": 23,
+      "title": "End-to-End Distributed Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

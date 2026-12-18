@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-31",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "python",
+  "title": "Python",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-453",
+      "order": 1,
+      "title": "Python Foundations and Execution Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-454",
+      "order": 2,
+      "title": "Variables, Built-in Types and Operators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-455",
+      "order": 3,
+      "title": "Strings, Text Processing and Unicode",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-456",
+      "order": 4,
+      "title": "Control Flow and Iteration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-457",
+      "order": 5,
+      "title": "Lists, Tuples, Sets and Dictionaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-458",
+      "order": 6,
+      "title": "Functions, Scope and Closures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-459",
+      "order": 7,
+      "title": "Modules, Packages and Import System",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-460",
+      "order": 8,
+      "title": "Object-Oriented Programming and Python Data Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-461",
+      "order": 9,
+      "title": "Exceptions, Context Managers and Resource Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-462",
+      "order": 10,
+      "title": "Iterators, Generators and Comprehensions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-463",
+      "order": 11,
+      "title": "Functional Programming and Decorators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-464",
+      "order": 12,
+      "title": "Files, Serialization and Data Formats",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-465",
+      "order": 13,
+      "title": "Standard Library and Operating System Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-466",
+      "order": 14,
+      "title": "Type Hints, Protocols and Static Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-467",
+      "order": 15,
+      "title": "Concurrency, Multiprocessing and Async IO",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-468",
+      "order": 16,
+      "title": "Networking, HTTP and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-469",
+      "order": 17,
+      "title": "Virtual Environments, Dependencies and Packaging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-470",
+      "order": 18,
+      "title": "Testing, Debugging and Logging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-471",
+      "order": 19,
+      "title": "Performance, Memory Management and CPython Internals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-472",
+      "order": 20,
+      "title": "Automation, Data Processing and Production Python Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-8",
+  "domainId": "DOM-AI",
+  "slug": "expert-systems",
+  "title": "Expert Systems",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs.",
+  "totals": {
+    "sections": 12,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-81",
+      "order": 1,
+      "title": "Expert Systems Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-82",
+      "order": 2,
+      "title": "Knowledge Acquisition and Expert Knowledge Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-83",
+      "order": 3,
+      "title": "Rule-Based Knowledge Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-84",
+      "order": 4,
+      "title": "Inference Engines and Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-85",
+      "order": 5,
+      "title": "Forward and Backward Chaining",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-86",
+      "order": 6,
+      "title": "Conflict Resolution and Rule Execution Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-87",
+      "order": 7,
+      "title": "Uncertainty and Certainty Factors",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-88",
+      "order": 8,
+      "title": "Explanation Facilities and Knowledge Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-89",
+      "order": 9,
+      "title": "Expert System Architecture and Rule Engines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-90",
+      "order": 10,
+      "title": "Hybrid Expert Systems and Decision Support",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-91",
+      "order": 11,
+      "title": "Testing, Maintenance and Responsible Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-92",
+      "order": 12,
+      "title": "End-to-End Expert System Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

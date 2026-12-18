@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-63",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "ansible",
+  "title": "Ansible",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1102",
+      "order": 1,
+      "title": "Ansible Foundations and Agentless Automation Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1103",
+      "order": 2,
+      "title": "Control Nodes, Managed Hosts and Connection Methods",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1104",
+      "order": 3,
+      "title": "Static and Dynamic Inventory and Host Groups",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1105",
+      "order": 4,
+      "title": "Ad Hoc Commands, Modules and Idempotent Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1106",
+      "order": 5,
+      "title": "YAML Playbooks, Plays, Tasks and Handlers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1107",
+      "order": 6,
+      "title": "Variables, Facts, Precedence and Registered Results",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1108",
+      "order": 7,
+      "title": "Conditions, Loops, Blocks and Error Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1109",
+      "order": 8,
+      "title": "Jinja2 Templates and Configuration Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1110",
+      "order": 9,
+      "title": "Roles, Collections and Reusable Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1111",
+      "order": 10,
+      "title": "Privilege Escalation, Vault and Secret Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1112",
+      "order": 11,
+      "title": "Package, Service, File and User Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1113",
+      "order": 12,
+      "title": "Delegation, Serial Execution and Rolling Updates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1114",
+      "order": 13,
+      "title": "Cloud Provisioning, Network Automation and Dynamic Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1115",
+      "order": 14,
+      "title": "Check Mode, Validation, Testing and Linting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1116",
+      "order": 15,
+      "title": "Execution Environments and Automation Controller",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1117",
+      "order": 16,
+      "title": "Performance, Troubleshooting and Secure Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1118",
+      "order": 17,
+      "title": "End-to-End Ansible Infrastructure Automation Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

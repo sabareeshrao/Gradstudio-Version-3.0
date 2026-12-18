@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-118",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "vector-databases",
+  "title": "Vector Databases",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2171",
+      "order": 1,
+      "title": "Vector Database Foundations and Similarity Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2172",
+      "order": 2,
+      "title": "Embeddings, Vector Representations and Dimensionality",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2173",
+      "order": 3,
+      "title": "Distance Metrics and Similarity Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2174",
+      "order": 4,
+      "title": "Exact Nearest Neighbor Search and Brute-Force Baselines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2175",
+      "order": 5,
+      "title": "Approximate Nearest Neighbor Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2176",
+      "order": 6,
+      "title": "HNSW Graph Indexes and Search Parameters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2177",
+      "order": 7,
+      "title": "Inverted File Indexes and Product Quantization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2178",
+      "order": 8,
+      "title": "Metadata Filtering and Payload Indexing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2179",
+      "order": 9,
+      "title": "Collection Design, Vector Schemas and Data Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2180",
+      "order": 10,
+      "title": "Vector Ingestion, Batch Upserts and Index Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2181",
+      "order": 11,
+      "title": "Hybrid Search, Sparse Vectors and Ranking Fusion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2182",
+      "order": 12,
+      "title": "Multi-Vector Retrieval and Reranking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2183",
+      "order": 13,
+      "title": "Vector Database Interfaces and Platform Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2184",
+      "order": 14,
+      "title": "Retrieval Quality, Recall and Benchmarking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2185",
+      "order": 15,
+      "title": "Memory, Latency, Throughput and Capacity Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2186",
+      "order": 16,
+      "title": "Distributed Vector Storage, Replication and Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2187",
+      "order": 17,
+      "title": "Access Control, Privacy and Multi-Tenant Isolation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2188",
+      "order": 18,
+      "title": "Index Versioning, Monitoring and Production Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2189",
+      "order": 19,
+      "title": "End-to-End Vector Database Retrieval Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

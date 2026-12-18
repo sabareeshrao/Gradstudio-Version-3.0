@@ -5,8 +5,7 @@ const root=new URL("../../",document.currentScript.src),rel=location.pathname.sl
 const routes={home:"templates/homepage-coverflow/",ai:"subjects/explore-intelligence/",eng:"subjects/explore-engineering/",library:"subjects/library/"};
 const current=Object.keys(routes).find(k=>rel===routes[k]||rel===routes[k]+"index.html");
 if(!current)return;window.__gsFooterNav=true;
-const prototype=new URL("https://sabareeshrao.github.io/Gradstudio-Version-2.0/subjects/learning/playground/site/");
-const url=p=>new URL(p,[routes.eng,routes.ai,routes.library].some(route=>p.startsWith(route))?root:prototype).href;
+const url=p=>new URL(p,root).href;
 const home=routes.home;
 const account=home+"?account=1";
 const groups=[

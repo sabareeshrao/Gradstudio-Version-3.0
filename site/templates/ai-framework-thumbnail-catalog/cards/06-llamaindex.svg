@@ -1,0 +1,53 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="LlamaIndex archival knowledge architecture poster">
+<rect width="360" height="480" fill="#F0E9D9"/>
+<rect x="24" y="24" width="312" height="25" fill="#243B76"/>
+<text x="34" y="40" font-size="9" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">KNOWLEDGE INFRASTRUCTURE</text>
+<text x="325" y="40" text-anchor="end" font-size="10" fill="#FFFFFF">06</text>
+<text x="22" y="111" font-size="59" font-weight="750" letter-spacing="-3" fill="#243B76">Llama</text>
+<text x="22" y="166" font-size="59" font-weight="750" letter-spacing="-3" fill="#243B76">Index.</text>
+<text x="333" y="153" text-anchor="end" font-size="10" font-weight="700" fill="#93621D">RAG / DATA</text>
+<path d="M24 184H336" stroke="#BEB39E"/>
+<text x="24" y="204" font-size="9" font-weight="700" letter-spacing="1.3" fill="#243B76">FROM DOCUMENTS TO CONTEXT</text>
+<g transform="translate(36 232)"><rect width="54" height="76" rx="2" fill="#F8F5ED" stroke="#243B76" stroke-width="1.4"/><path d="M10 20H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 29H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 38H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 47H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 56H43" stroke="#B9B8B2" stroke-width="1.4"/><rect x="10" y="9" width="16" height="4" fill="#CC922D"/></g>
+<g transform="translate(55 224)"><rect width="54" height="76" rx="2" fill="#F8F5ED" stroke="#243B76" stroke-width="1.4"/><path d="M10 20H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 29H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 38H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 47H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 56H43" stroke="#B9B8B2" stroke-width="1.4"/><rect x="10" y="9" width="16" height="4" fill="#CC922D"/></g>
+<g transform="translate(74 216)"><rect width="54" height="76" rx="2" fill="#F8F5ED" stroke="#243B76" stroke-width="1.4"/><path d="M10 20H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 29H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 38H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 47H43" stroke="#B9B8B2" stroke-width="1.4"/><path d="M10 56H43" stroke="#B9B8B2" stroke-width="1.4"/><rect x="10" y="9" width="16" height="4" fill="#CC922D"/></g>
+<path d="M140 259H161M156 254L161 259L156 264" fill="none" stroke="#243B76" stroke-width="1.5"/>
+<rect x="170" y="221" width="78" height="78" rx="3" fill="#243B76"/>
+<rect x="180" y="231" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="192" y="231" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="204" y="231" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="216" y="231" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="228" y="231" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="180" y="243" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="192" y="243" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="204" y="243" width="9" height="9" rx="1" fill="#F2B94D"/>
+<rect x="216" y="243" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="228" y="243" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="180" y="255" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="192" y="255" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="204" y="255" width="9" height="9" rx="1" fill="#F2B94D"/>
+<rect x="216" y="255" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="228" y="255" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="180" y="267" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="192" y="267" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="204" y="267" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="216" y="267" width="9" height="9" rx="1" fill="#F2B94D"/>
+<rect x="228" y="267" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="180" y="279" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="192" y="279" width="9" height="9" rx="1" fill="#5D75B3"/>
+<rect x="204" y="279" width="9" height="9" rx="1" fill="#9BAFD6"/>
+<rect x="216" y="279" width="9" height="9" rx="1" fill="#D8DFEC"/>
+<rect x="228" y="279" width="9" height="9" rx="1" fill="#5D75B3"/>
+<path d="M255 259H271M266 254L271 259L266 264" fill="none" stroke="#243B76" stroke-width="1.5"/>
+<rect x="280" y="231" width="49" height="15" rx="2" fill="#D3C6AA"/><path d="M288 238H320" stroke="#8F826C"/>
+<rect x="280" y="252" width="49" height="15" rx="2" fill="#CC922D"/><path d="M288 259H320" stroke="#FFFFFF"/>
+<rect x="280" y="273" width="49" height="15" rx="2" fill="#D3C6AA"/><path d="M288 280H320" stroke="#8F826C"/>
+<g font-size="9" font-weight="700" text-anchor="middle" fill="#243B76"><text x="83" y="328">DOCUMENTS</text><text x="209" y="328">INDEX</text><text x="304" y="328">RETRIEVE</text></g>
+<path d="M304 340V353H180V366" fill="none" stroke="#243B76" stroke-width="1.5"/>
+<path d="M175 361L180 366L185 361" fill="none" stroke="#243B76" stroke-width="1.5"/>
+<rect x="108" y="366" width="144" height="34" rx="17" fill="#243B76"/>
+<text x="180" y="387" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Context → LLM</text>
+<path d="M24 419H336" stroke="#BEB39E"/>
+<text x="24" y="442" font-size="18" font-weight="700" letter-spacing="-.5" fill="#243B76">Connect models to knowledge.</text>
+<text x="24" y="462" font-size="10" letter-spacing=".8" fill="#78684F">INGEST · INDEX · RETRIEVE · GENERATE</text>
+</svg>

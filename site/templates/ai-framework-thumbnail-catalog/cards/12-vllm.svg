@@ -1,0 +1,59 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="vLLM paged KV cache semiconductor engineering poster">
+<rect width="360" height="480" fill="#202421"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.6" fill="#C1BEB1">HIGH-THROUGHPUT INFERENCE</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#C1BEB1">12</text>
+<path d="M24 49H336" stroke="#51564F"/>
+<text x="20" y="143" font-size="100" font-weight="800" letter-spacing="-5" fill="#F5EBD9">vLLM</text>
+<text x="26" y="168" font-size="12" fill="#C1BEB1">Efficient memory. Scalable serving.</text>
+<rect x="24" y="192" width="312" height="211" rx="3" fill="#2C322D" stroke="#51564F"/>
+<text x="39" y="214" font-size="9" font-weight="700" letter-spacing="1.3" fill="#E8B38D">PAGED KV CACHE</text>
+<g font-size="9" fill="#C1BEB1"><text x="39" y="241">Sequence A</text><text x="39" y="271">Sequence B</text><text x="39" y="301">Sequence C</text></g>
+<rect x="139" y="228" width="23" height="21" rx="2" fill="#D48F63"/>
+<rect x="168" y="228" width="23" height="21" rx="2" fill="#D48F63"/>
+<rect x="197" y="228" width="23" height="21" rx="2" fill="#D48F63"/>
+<rect x="226" y="228" width="23" height="21" rx="2" fill="#D48F63"/>
+<rect x="255" y="228" width="23" height="21" rx="2" fill="#414841"/>
+<rect x="284" y="228" width="23" height="21" rx="2" fill="#414841"/>
+<rect x="139" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="168" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="197" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="226" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="255" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="284" y="258" width="23" height="21" rx="2" fill="#E9C7A4"/>
+<rect x="139" y="288" width="23" height="21" rx="2" fill="#8BA58F"/>
+<rect x="168" y="288" width="23" height="21" rx="2" fill="#8BA58F"/>
+<rect x="197" y="288" width="23" height="21" rx="2" fill="#8BA58F"/>
+<rect x="226" y="288" width="23" height="21" rx="2" fill="#414841"/>
+<rect x="255" y="288" width="23" height="21" rx="2" fill="#414841"/>
+<rect x="284" y="288" width="23" height="21" rx="2" fill="#414841"/>
+<path d="M39 320H321" stroke="#51564F"/>
+<text x="39" y="338" font-size="8" font-weight="700" letter-spacing="1.2" fill="#C1BEB1">PHYSICAL MEMORY BLOCKS</text>
+<rect x="39" y="348" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="63" y="348" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="87" y="348" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="111" y="348" width="19" height="17" rx="2" fill="#8BA58F"/>
+<rect x="135" y="348" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="159" y="348" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="183" y="348" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="207" y="348" width="19" height="17" rx="2" fill="#8BA58F"/>
+<rect x="231" y="348" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="255" y="348" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="279" y="348" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="303" y="348" width="19" height="17" rx="2" fill="#8BA58F"/>
+<rect x="39" y="370" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="63" y="370" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="87" y="370" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="111" y="370" width="19" height="17" rx="2" fill="#8BA58F"/>
+<rect x="135" y="370" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="159" y="370" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="183" y="370" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="207" y="370" width="19" height="17" rx="2" fill="#8BA58F"/>
+<rect x="231" y="370" width="19" height="17" rx="2" fill="#E9C7A4"/>
+<rect x="255" y="370" width="19" height="17" rx="2" fill="#D48F63"/>
+<rect x="279" y="370" width="19" height="17" rx="2" fill="#414841"/>
+<rect x="303" y="370" width="19" height="17" rx="2" fill="#8BA58F"/>
+<path d="M24 421H336" stroke="#51564F"/>
+<text x="24" y="445" font-size="20" font-weight="700" letter-spacing="-.5" fill="#F5EBD9">Serve more. Waste less.</text>
+<text x="24" y="464" font-size="9" letter-spacing="1" fill="#C1BEB1">PAGING · BATCHING · GENERATION</text>
+<rect x="325" y="451" width="11" height="11" fill="#D48F63"/>
+</svg>

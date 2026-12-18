@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-46",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "angular",
+  "title": "Angular",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-762",
+      "order": 1,
+      "title": "Angular Foundations and Application Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-763",
+      "order": 2,
+      "title": "TypeScript, CLI and Workspace Structure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-764",
+      "order": 3,
+      "title": "Standalone Components and Templates",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-765",
+      "order": 4,
+      "title": "Data Binding, Events and Template Control Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-766",
+      "order": 5,
+      "title": "Directives, Pipes and Reusable UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-767",
+      "order": 6,
+      "title": "Dependency Injection and Services",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-768",
+      "order": 7,
+      "title": "Signals, Computed State and Effects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-769",
+      "order": 8,
+      "title": "RxJS and Observable-Based Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-770",
+      "order": 9,
+      "title": "Component Lifecycle and Change Detection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-771",
+      "order": 10,
+      "title": "Routing, Guards and Lazy Loading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-772",
+      "order": 11,
+      "title": "Template-Driven and Reactive Forms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-773",
+      "order": 12,
+      "title": "HTTP Client, Interceptors and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-774",
+      "order": 13,
+      "title": "State Management and Application Data Flow",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-775",
+      "order": 14,
+      "title": "Server Rendering, Hydration and Deferred Loading",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-776",
+      "order": 15,
+      "title": "Styling, Accessibility and Component Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-777",
+      "order": 16,
+      "title": "Testing, Debugging and Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-778",
+      "order": 17,
+      "title": "Security, Build and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-779",
+      "order": 18,
+      "title": "End-to-End Angular Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

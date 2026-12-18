@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-130",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "high-performance-computing",
+  "title": "High-Performance Computing (HPC)",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2401",
+      "order": 1,
+      "title": "HPC Foundations and Scientific Computing Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2402",
+      "order": 2,
+      "title": "Compute Nodes, Clusters and Supercomputer Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2403",
+      "order": 3,
+      "title": "CPU, GPU and Heterogeneous Accelerator Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2404",
+      "order": 4,
+      "title": "High-Speed Interconnects and Network Topologies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2405",
+      "order": 5,
+      "title": "Memory Bandwidth, NUMA and Cache-Aware Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2406",
+      "order": 6,
+      "title": "Parallel Programming Models and Hybrid MPI-OpenMP Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2407",
+      "order": 7,
+      "title": "Distributed Domain Decomposition and Collective Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2408",
+      "order": 8,
+      "title": "Job Scheduling, Queues and Resource Allocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2409",
+      "order": 9,
+      "title": "Slurm and Batch Job Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2410",
+      "order": 10,
+      "title": "Parallel File Systems, Storage and High-Throughput I/O",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2411",
+      "order": 11,
+      "title": "Scientific Software Toolchains, Compilers and Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2412",
+      "order": 12,
+      "title": "Dense and Sparse Numerical Linear Algebra",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2413",
+      "order": 13,
+      "title": "Scientific Simulation and Large-Scale Numerical Solvers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2414",
+      "order": 14,
+      "title": "Accelerated Computing and Multi-GPU Workloads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2415",
+      "order": 15,
+      "title": "Strong Scaling, Weak Scaling and Performance Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2416",
+      "order": 16,
+      "title": "Profiling, Benchmarking and Bottleneck Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2417",
+      "order": 17,
+      "title": "Checkpointing, Fault Tolerance and Reproducible Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2418",
+      "order": 18,
+      "title": "Containers, Environment Management and HPC Software Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2419",
+      "order": 19,
+      "title": "Energy Efficiency, Utilization and Operational Economics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2420",
+      "order": 20,
+      "title": "HPC Security, User Access and Research Data Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2421",
+      "order": 21,
+      "title": "End-to-End High-Performance Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

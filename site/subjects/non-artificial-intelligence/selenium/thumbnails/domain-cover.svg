@@ -1,0 +1,97 @@
+<svg viewBox="0 0 720 405" width="720" height="405" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title"><title id="title">Selenium — Optical Verification Atelier</title>
+<defs>
+<linearGradient id="seglass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F9FFF9"/><stop offset=".5" stop-color="#DDE9D9"/><stop offset="1" stop-color="#B2C9B6"/></linearGradient>
+<linearGradient id="serim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E0E8D9"/><stop offset=".48" stop-color="#A7BFA9"/><stop offset="1" stop-color="#628972"/></linearGradient>
+<clipPath id="selens"><circle cx="493" cy="196" r="73"/></clipPath>
+</defs>
+<rect width="720" height="405" fill="#F7F6EE"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="24" width="11" height="11" fill="#348755"/>
+<text x="51" y="33" font-size="9" font-weight="700" letter-spacing="1.8" fill="#465A50">GRADSTUDIO / BROWSER AUTOMATION</text>
+<text x="690" y="33" text-anchor="end" font-size="9" font-weight="700" letter-spacing="1.8" fill="#465A50">SE / 48</text>
+<path d="M30 47H690" stroke="#B8C5B7" stroke-width=".8"/>
+<rect x="31" y="66" width="63" height="63" rx="6" fill="#E4EBDD"/>
+<g transform="translate(40 75) scale(1.875)"><path fill="#348755" d="M23.174 3.468l-7.416 8.322a.228.228 0 0 1-.33 0l-3.786-3.9a.228.228 0 0 1 0-.282L12.872 6a.228.228 0 0 1 .366 0l2.106 2.346a.228.228 0 0 0 .342 0l5.94-8.094A.162.162 0 0 0 21.5 0H.716a.174.174 0 0 0-.174.174v23.652A.174.174 0 0 0 .716 24h22.566a.174.174 0 0 0 .174-.174V3.6a.162.162 0 0 0-.282-.132zM6.932 21.366a5.706 5.706 0 0 1-4.05-1.44.222.222 0 0 1 0-.288l.882-1.236a.222.222 0 0 1 .33-.036 4.338 4.338 0 0 0 2.964 1.158c1.158 0 1.722-.534 1.722-1.098 0-1.752-5.7-.552-5.7-4.278 0-1.65 1.428-3 3.756-3a5.568 5.568 0 0 1 3.708 1.242.222.222 0 0 1 0 .3l-.906 1.2a.222.222 0 0 1-.318.036 4.29 4.29 0 0 0-2.706-.936c-.906 0-1.41.402-1.41.996 0 1.572 5.688.522 5.688 4.2.006 1.812-1.284 3.18-3.96 3.18zm12.438-3.432a.192.192 0 0 1-.192.192h-5.202a.06.06 0 0 0-.06.066 1.986 1.986 0 0 0 2.106 1.638 3.264 3.264 0 0 0 1.8-.6.192.192 0 0 1 .276.042l.636.93a.198.198 0 0 1-.042.264 4.71 4.71 0 0 1-2.892.9 3.726 3.726 0 0 1-3.93-3.87 3.744 3.744 0 0 1 3.81-3.852c2.196 0 3.684 1.644 3.684 4.05zm-3.684-2.748a1.758 1.758 0 0 0-1.8 1.56.06.06 0 0 0 .06.066h3.492a.06.06 0 0 0 .06-.066 1.698 1.698 0 0 0-1.812-1.56Z"/></g>
+<text x="113" y="91" font-size="8.5" font-weight="700" letter-spacing="1.5" fill="#348755">AUTOMATE THE WEB</text>
+<text x="113" y="109" font-size="10" fill="#708277">Inspect. Interact. Verify.</text>
+<text x="29" y="209" font-size="59" font-weight="700" letter-spacing="-2.8" fill="#243D32">Selenium</text>
+<text x="32" y="234" font-size="9" font-weight="700" letter-spacing="1.6" fill="#527C61">PRECISION BROWSER AUTOMATION</text>
+<path d="M32 252H297" stroke="#B8C5B7" stroke-width=".8"/>
+<g transform="translate(32 270)">
+<text x="0" y="0" font-size="8" font-weight="700" letter-spacing="1.3" fill="#708277">WEBDRIVER / COMMAND SPECIMEN</text>
+<rect y="12" width="265" height="72" fill="#E6ECE1"/>
+<rect y="12" width="4" height="72" fill="#348755"/>
+<g font-family="monospace" font-size="9.5">
+<text x="13" y="30" fill="#527C61">driver.find_element(</text>
+<text x="23" y="46" fill="#344D3D">By.ID, "submit"</text>
+<text x="13" y="62" fill="#527C61">).click()</text>
+</g>
+<circle cx="243" cy="65" r="8" fill="#348755"/>
+<path d="M239 65L242 68 247 62" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+<rect x="328" y="65" width="362" height="289" fill="#E9EDE3"/>
+<g stroke="#D1D9CC" stroke-width=".6"><path d="M338 65V354"/><path d="M358 65V354"/><path d="M378 65V354"/><path d="M398 65V354"/><path d="M418 65V354"/><path d="M438 65V354"/><path d="M458 65V354"/><path d="M478 65V354"/><path d="M498 65V354"/><path d="M518 65V354"/><path d="M538 65V354"/><path d="M558 65V354"/><path d="M578 65V354"/><path d="M598 65V354"/><path d="M618 65V354"/><path d="M638 65V354"/><path d="M658 65V354"/><path d="M678 65V354"/><path d="M328 75H690"/><path d="M328 95H690"/><path d="M328 115H690"/><path d="M328 135H690"/><path d="M328 155H690"/><path d="M328 175H690"/><path d="M328 195H690"/><path d="M328 215H690"/><path d="M328 235H690"/><path d="M328 255H690"/><path d="M328 275H690"/><path d="M328 295H690"/><path d="M328 315H690"/><path d="M328 335H690"/></g>
+<text x="342" y="83" font-size="8.5" font-weight="700" letter-spacing="1.3" fill="#5E7565">OPTICAL INSPECTION / DOM ELEMENT</text>
+<g transform="translate(349 102)">
+<rect x="4" y="5" width="305" height="157" rx="5" fill="#C9D4C6"/>
+<rect width="305" height="157" rx="5" fill="#FBFCF8" stroke="#A7B8A5" stroke-width=".8"/>
+<path d="M0 20H305" stroke="#B8C8B5" stroke-width=".8"/>
+<rect width="305" height="20" rx="5" fill="#D7E2D3"/>
+<circle cx="11" cy="10" r="2.5" fill="#A4B49D"/>
+<circle cx="21" cy="10" r="2.5" fill="#B79D66"/>
+<circle cx="31" cy="10" r="2.5" fill="#77A283"/>
+<rect x="49" y="5" width="181" height="10" rx="2" fill="#F4F7F1"/>
+<text x="56" y="12" font-size="6.5" font-family="monospace" fill="#6C8071">https://example.test</text>
+<rect x="16" y="34" width="80" height="105" fill="#ECF0E8"/>
+<g stroke="#A9BDAA" stroke-width="2.3" stroke-linecap="round"><path d="M26 45H80M26 58H65M26 71H77M26 84H60M26 97H73"/></g>
+<rect x="112" y="35" width="176" height="8" fill="#CAD7C8"/>
+<rect x="112" y="52" width="176" height="21" rx="2" fill="#F4F6F0" stroke="#CBD5C7" stroke-width=".7"/>
+<rect x="112" y="81" width="176" height="21" rx="2" fill="#F4F6F0" stroke="#CBD5C7" stroke-width=".7"/>
+<rect x="112" y="115" width="78" height="25" rx="3" fill="#348755"/>
+<text x="151" y="131" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">Submit</text>
+</g>
+<circle cx="496" cy="200" r="84" fill="#4C6856" opacity=".12"/>
+<path d="M550 258L602 310" stroke="#436653" stroke-width="23" stroke-linecap="round"/>
+<path d="M550 258L602 310" stroke="#82A68C" stroke-width="17" stroke-linecap="round"/>
+<path d="M560 268L593 301" stroke="#D2E1CF" stroke-width="2" stroke-linecap="round"/>
+<circle cx="493" cy="196" r="84" fill="url(#serim)" stroke="#628972" stroke-width="1"/>
+<circle cx="493" cy="196" r="75" fill="#F9FCF7" stroke="#F9FCF7" stroke-width="2"/>
+<g clip-path="url(#selens)">
+<rect x="419" y="122" width="148" height="148" fill="url(#seglass)"/>
+<g stroke="#B5CCB5" stroke-width=".6"><path d="M421 122V270M419 125H567"/><path d="M437 122V270M419 141H567"/><path d="M453 122V270M419 157H567"/><path d="M469 122V270M419 173H567"/><path d="M485 122V270M419 189H567"/><path d="M501 122V270M419 205H567"/><path d="M517 122V270M419 221H567"/><path d="M533 122V270M419 237H567"/><path d="M549 122V270M419 253H567"/><path d="M565 122V270M419 269H567"/></g>
+<circle cx="493" cy="196" r="58" fill="none" stroke="#8CA991" stroke-width=".7" stroke-dasharray="3 4"/>
+<path d="M419 196H567M493 122V270" stroke="#8CA991" stroke-width=".7" stroke-dasharray="4 4"/>
+<rect x="446" y="175" width="94" height="42" rx="4" fill="#F9FCF8" stroke="#348755" stroke-width="1" stroke-dasharray="3 2"/>
+<rect x="452" y="181" width="82" height="30" rx="3" fill="#348755"/>
+<text x="493" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">Submit</text>
+<g fill="#F7F6EE" stroke="#348755" stroke-width="1"><rect x="443" y="172" width="6" height="6"/><rect x="537" y="172" width="6" height="6"/><rect x="443" y="214" width="6" height="6"/><rect x="537" y="214" width="6" height="6"/></g>
+<path d="M516 205L527 231 530 221 540 219Z" fill="#263D32" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="493" y="161" text-anchor="middle" font-size="9" font-family="monospace" font-weight="700" fill="#527C61">#submit</text>
+<text x="493" y="243" text-anchor="middle" font-size="7.5" font-weight="700" letter-spacing="1.3" fill="#527C61">ELEMENT LOCATED</text>
+</g>
+<circle cx="493" cy="196" r="73" fill="none" stroke="#8FAD96" stroke-width=".8"/>
+<path d="M493 114V120" transform="rotate(0 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(7.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(15 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(22.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(30 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(37.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(45 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(52.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(60 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(67.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(75 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(82.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(90 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(97.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(105 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(112.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(120 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(127.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(135 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(142.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(150 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(157.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(165 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(172.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(180 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(187.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(195 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(202.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(210 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(217.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(225 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(232.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(240 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(247.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(255 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(262.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(270 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(277.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(285 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(292.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(300 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(307.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(315 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(322.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V120" transform="rotate(330 493 196)" stroke="#526F5B" stroke-width="0.9"/><path d="M493 114V117" transform="rotate(337.5 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(345 493 196)" stroke="#526F5B" stroke-width="0.5"/><path d="M493 114V117" transform="rotate(352.5 493 196)" stroke="#526F5B" stroke-width="0.5"/>
+<path d="M576 159H625V142H669" fill="none" stroke="#7F9781" stroke-width=".8"/>
+<text x="668" y="135" text-anchor="end" font-size="7.5" font-weight="700" letter-spacing=".7" fill="#527C61">DOM TARGET</text>
+<g transform="translate(345 286)">
+<rect width="171" height="51" fill="#F8FAF5" stroke="#BAC9B7" stroke-width=".7"/>
+<text x="10" y="14" font-size="7.5" font-weight="700" letter-spacing="1" fill="#708277">VERIFICATION RESULT</text>
+<circle cx="21" cy="33" r="10" fill="#348755"/>
+<path d="M16 33L20 37 26 29" stroke="#FFFFFF" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="38" y="37" font-size="13" font-weight="700" fill="#348755">PASS</text>
+<path d="M83 22V43" stroke="#CBD7C8" stroke-width=".8"/>
+<text x="94" y="29" font-size="7.5" font-family="monospace" fill="#526F5B">visible</text>
+<text x="94" y="40" font-size="7.5" font-family="monospace" fill="#526F5B">enabled</text>
+</g>
+<g transform="translate(624 291)">
+<circle cx="17" cy="17" r="17" fill="#E3DDC9" stroke="#B59E68" stroke-width=".8"/>
+<circle cx="17" cy="17" r="11" fill="none" stroke="#B59E68" stroke-width=".7"/>
+<path d="M17 17V9M17 17L23 20" stroke="#927B49" stroke-width="1.3" stroke-linecap="round"/>
+<text x="17" y="44" text-anchor="middle" font-size="7" font-weight="700" letter-spacing=".5" fill="#927B49">WAITS</text>
+</g>
+</g>
+<path d="M30 374H690" stroke="#B8C5B7" stroke-width=".8"/>
+<text x="30" y="390" font-size="8" font-weight="700" letter-spacing="1.3" fill="#465A50">WEBDRIVER / LOCATORS / ASSERTIONS</text>
+<text x="690" y="390" text-anchor="end" font-size="8" font-weight="700" letter-spacing="1.4" fill="#465A50">OPTICAL VERIFICATION ATELIER</text>
+</g></svg>

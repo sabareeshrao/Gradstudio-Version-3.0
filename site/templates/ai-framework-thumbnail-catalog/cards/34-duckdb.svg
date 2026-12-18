@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="DuckDB educational poster">
+<rect width="360" height="480" fill="#F5CF42"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.7" fill="#292820">ANALYTICAL DATABASE</text>
+<text x="336" y="32" text-anchor="end" font-size="11" font-weight="700" fill="#292820">34</text>
+<path d="M24 48H336" stroke="#292820"/>
+<text x="20" y="129" font-size="76" font-weight="800" letter-spacing="-4" fill="#22221F">DuckDB</text>
+<text x="25" y="154" font-size="12" font-weight="600" fill="#514725">Analytics inside your application.</text>
+<rect x="24" y="180" width="312" height="226" rx="3" fill="#22221F"/>
+<text x="40" y="202" font-size="9" font-weight="700" letter-spacing="1.4" fill="#F5CF42">EMBEDDED QUERY ENGINE</text>
+<rect x="40" y="218" width="280" height="49" rx="3" fill="#393932"/>
+<text x="51" y="237" font-family="monospace" font-size="11" fill="#F5CF42">SELECT region, SUM(sales)</text>
+<text x="51" y="253" font-family="monospace" font-size="11" fill="#F5F3DF">FROM orders GROUP BY region;</text>
+<path d="M180 267V280M175 275L180 280L185 275" stroke="#F5CF42" stroke-width="1.5" fill="none"/>
+<rect x="40" y="280" width="280" height="82" rx="3" fill="#F4F1DF"/>
+<rect x="40" y="280" width="280" height="22" rx="3" fill="#D8D5C4"/>
+<path d="M174 280V362M40 302H320M40 332H320" stroke="#BCB9A8"/>
+<text x="52" y="295" font-size="9" font-weight="700" fill="#22221F">REGION</text>
+<text x="186" y="295" font-size="9" font-weight="700" fill="#22221F">TOTAL SALES</text>
+<text x="52" y="321" font-size="11" fill="#22221F">East</text>
+<text x="186" y="321" font-size="12" font-weight="700" fill="#22221F">540</text>
+<text x="52" y="351" font-size="11" fill="#22221F">West</text>
+<text x="186" y="351" font-size="12" font-weight="700" fill="#22221F">300</text>
+<text x="40" y="389" font-size="9" letter-spacing="1.2" fill="#F5CF42">SQL / LOCAL EXECUTION</text>
+<path d="M24 423H336" stroke="#292820"/>
+<text x="24" y="446" font-size="20" font-weight="750" fill="#22221F">Small engine. Big analytics.</text>
+<text x="24" y="465" font-size="9" font-weight="600" letter-spacing="1" fill="#514725">OLAP · PARQUET · VECTORIZED SQL</text>
+</svg>

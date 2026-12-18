@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-65",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "bash",
+  "title": "Bash",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1142",
+      "order": 1,
+      "title": "Bash Foundations and Shell Execution Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1143",
+      "order": 2,
+      "title": "Commands, Arguments, Quoting and Word Splitting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1144",
+      "order": 3,
+      "title": "Variables, Environment and Parameter Expansion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1145",
+      "order": 4,
+      "title": "Command Substitution, Arithmetic and Brace Expansion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1146",
+      "order": 5,
+      "title": "Standard Streams, Redirection and Pipelines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1147",
+      "order": 6,
+      "title": "Exit Status, Conditional Expressions and Test Commands",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1148",
+      "order": 7,
+      "title": "If, Case, For, While and Until Control Structures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1149",
+      "order": 8,
+      "title": "Functions, Scope and Script Arguments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1150",
+      "order": 9,
+      "title": "Indexed Arrays, Associative Arrays and Data Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1151",
+      "order": 10,
+      "title": "Globbing, Pattern Matching and Regular Expressions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1152",
+      "order": 11,
+      "title": "Text Processing with Grep, Sed, Awk and Core Utilities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1153",
+      "order": 12,
+      "title": "Files, Paths, Permissions and Safe Temporary Files",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1154",
+      "order": 13,
+      "title": "Processes, Background Jobs, Signals and Traps",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1155",
+      "order": 14,
+      "title": "Error Handling, Strict Mode and Reliable Cleanup",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1156",
+      "order": 15,
+      "title": "Interactive Shell Configuration and Command Completion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1157",
+      "order": 16,
+      "title": "Portable Shell Scripting and Bash-Specific Features",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1158",
+      "order": 17,
+      "title": "Debugging, ShellCheck, Testing and Secure Input Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1159",
+      "order": 18,
+      "title": "System Administration, Build Automation and CI/CD Scripting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1160",
+      "order": 19,
+      "title": "End-to-End Bash Automation Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-26",
+  "domainId": "DOM-AI",
+  "slug": "mlops",
+  "title": "MLOps",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-364",
+      "order": 1,
+      "title": "MLOps Foundations and ML Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-365",
+      "order": 2,
+      "title": "Reproducible Development Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-366",
+      "order": 3,
+      "title": "Data Pipelines, Validation and Versioning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-367",
+      "order": 4,
+      "title": "Feature Engineering Pipelines and Feature Stores",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-368",
+      "order": 5,
+      "title": "Experiment Tracking and Artifact Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-369",
+      "order": 6,
+      "title": "Training Orchestration and Distributed Training Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-370",
+      "order": 7,
+      "title": "Hyperparameter Search and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-371",
+      "order": 8,
+      "title": "Model Registries, Lineage and Approval Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-372",
+      "order": 9,
+      "title": "Model Packaging and Serving Architectures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-373",
+      "order": 10,
+      "title": "Continuous Integration, Delivery and Training",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-374",
+      "order": 11,
+      "title": "Infrastructure as Code and ML Platform Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-375",
+      "order": 12,
+      "title": "Batch, Streaming and Online Inference Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-376",
+      "order": 13,
+      "title": "Model Monitoring, Data Drift and Performance Degradation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-377",
+      "order": 14,
+      "title": "Retraining, Rollback and Release Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-378",
+      "order": 15,
+      "title": "Governance, Security and Responsible ML Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-379",
+      "order": 16,
+      "title": "Cost, Reliability and Operational Incident Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-380",
+      "order": 17,
+      "title": "End-to-End MLOps Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-82",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "computer-hardware",
+  "title": "Computer Hardware",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1489",
+      "order": 1,
+      "title": "Computer Hardware Foundations and System Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1490",
+      "order": 2,
+      "title": "Electricity, Electronic Signals and Semiconductor Devices",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1491",
+      "order": 3,
+      "title": "Transistors, Logic Gates and Integrated Circuits",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1492",
+      "order": 4,
+      "title": "Motherboards, Chipsets, Sockets and Expansion Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1493",
+      "order": 5,
+      "title": "CPU Components, Cores, Clocks and Thermal Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1494",
+      "order": 6,
+      "title": "RAM Modules, Memory Channels and Memory Compatibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1495",
+      "order": 7,
+      "title": "Persistent Storage, HDDs, SSDs and NVMe",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1496",
+      "order": 8,
+      "title": "Graphics Cards, GPUs and Display Hardware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1497",
+      "order": 9,
+      "title": "Power Supplies, Voltage Regulation and Power Delivery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1498",
+      "order": 10,
+      "title": "Cooling Systems, Thermal Management and Enclosures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1499",
+      "order": 11,
+      "title": "USB, PCI Express, SATA and Peripheral Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1500",
+      "order": 12,
+      "title": "Network Adapters, Wireless Radios and Connectivity Hardware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1501",
+      "order": 13,
+      "title": "Firmware, BIOS, UEFI and Hardware Initialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1502",
+      "order": 14,
+      "title": "Displays, Input Devices and Peripheral Hardware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1503",
+      "order": 15,
+      "title": "Servers, Workstations and Data Center Hardware",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1504",
+      "order": 16,
+      "title": "Embedded Systems, Microcontrollers and Single-Board Computers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1505",
+      "order": 17,
+      "title": "Hardware Assembly, Compatibility and Upgrade Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1506",
+      "order": 18,
+      "title": "Hardware Diagnostics, Failure Modes and Troubleshooting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1507",
+      "order": 19,
+      "title": "Hardware Reliability, Energy Efficiency and Physical Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1508",
+      "order": 20,
+      "title": "End-to-End Computer Hardware Labs and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,1474 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-1",
+  "domainId": "DOM-AI",
+  "slug": "machine-learning",
+  "title": "Machine Learning",
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct conceptual steps, prerequisites, worked examples, failure cases and meaningful experiments. Avoid repeating introductory coverage in later chapters; cross-reference instead. Counts are editable planning targets, not generated content. Advanced DL, RL and MLOps treatment belongs in their own subjects. Preserve IDs when counts or display order change.",
+  "totals": {
+    "sections": 15,
+    "chapters": 120,
+    "plannedIdeaCards": 2049,
+    "titledIdeaCards": 2049
+  },
+  "sections": [
+    {
+      "id": "SEC-1",
+      "order": 1,
+      "title": "Machine Learning Foundations",
+      "plannedIdeaCards": 81,
+      "chapters": [
+        {
+          "id": "CH-1",
+          "order": 1,
+          "title": "Introduction to Machine Learning",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "note": "20 cards drafted in chat; publication not verified.",
+          "cardIdRange": {
+            "first": "IC-1",
+            "last": "IC-20"
+          }
+        },
+        {
+          "id": "CH-2",
+          "order": 2,
+          "title": "History and Evolution of Machine Learning",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-21",
+            "last": "IC-28"
+          }
+        },
+        {
+          "id": "CH-3",
+          "order": 3,
+          "title": "Artificial Intelligence vs ML vs Deep Learning",
+          "plannedIdeaCards": 5,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-29",
+            "last": "IC-33"
+          }
+        },
+        {
+          "id": "CH-4",
+          "order": 4,
+          "title": "Traditional Programming vs Machine Learning",
+          "plannedIdeaCards": 6,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-34",
+            "last": "IC-39"
+          }
+        },
+        {
+          "id": "CH-5",
+          "order": 5,
+          "title": "Types of Machine Learning",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-40",
+            "last": "IC-49"
+          }
+        },
+        {
+          "id": "CH-6",
+          "order": 6,
+          "title": "Anatomy of a Machine Learning Model",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-50",
+            "last": "IC-61"
+          }
+        },
+        {
+          "id": "CH-7",
+          "order": 7,
+          "title": "Training, Validation and Inference",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-62",
+            "last": "IC-71"
+          }
+        },
+        {
+          "id": "CH-8",
+          "order": 8,
+          "title": "Machine Learning Lifecycle",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-72",
+            "last": "IC-81"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-1.json"
+    },
+    {
+      "id": "SEC-2",
+      "order": 2,
+      "title": "Mathematics for Machine Learning",
+      "plannedIdeaCards": 184,
+      "chapters": [
+        {
+          "id": "CH-9",
+          "order": 1,
+          "title": "Scalars, Vectors and Tensors",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-82",
+            "last": "IC-97"
+          }
+        },
+        {
+          "id": "CH-10",
+          "order": 2,
+          "title": "Matrices and Matrix Operations",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-98",
+            "last": "IC-115"
+          }
+        },
+        {
+          "id": "CH-11",
+          "order": 3,
+          "title": "Linear Transformations",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-116",
+            "last": "IC-131"
+          }
+        },
+        {
+          "id": "CH-12",
+          "order": 4,
+          "title": "Eigenvalues and Eigenvectors",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-132",
+            "last": "IC-149"
+          }
+        },
+        {
+          "id": "CH-13",
+          "order": 5,
+          "title": "Probability Theory",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-150",
+            "last": "IC-169"
+          }
+        },
+        {
+          "id": "CH-14",
+          "order": 6,
+          "title": "Descriptive and Inferential Statistics",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-170",
+            "last": "IC-193"
+          }
+        },
+        {
+          "id": "CH-15",
+          "order": 7,
+          "title": "Probability Distributions",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-194",
+            "last": "IC-213"
+          }
+        },
+        {
+          "id": "CH-16",
+          "order": 8,
+          "title": "Bayes' Theorem",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-214",
+            "last": "IC-227"
+          }
+        },
+        {
+          "id": "CH-17",
+          "order": 9,
+          "title": "Calculus and Partial Derivatives",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-228",
+            "last": "IC-247"
+          }
+        },
+        {
+          "id": "CH-18",
+          "order": 10,
+          "title": "Gradients and Mathematical Optimization",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-248",
+            "last": "IC-265"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-2.json"
+    },
+    {
+      "id": "SEC-3",
+      "order": 3,
+      "title": "Data Understanding and Preparation",
+      "plannedIdeaCards": 134,
+      "chapters": [
+        {
+          "id": "CH-19",
+          "order": 1,
+          "title": "Data Types and Dataset Structures",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-266",
+            "last": "IC-275"
+          }
+        },
+        {
+          "id": "CH-20",
+          "order": 2,
+          "title": "Data Collection and Sampling",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-276",
+            "last": "IC-289"
+          }
+        },
+        {
+          "id": "CH-21",
+          "order": 3,
+          "title": "Exploratory Data Analysis",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-290",
+            "last": "IC-305"
+          }
+        },
+        {
+          "id": "CH-22",
+          "order": 4,
+          "title": "Data Visualization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-306",
+            "last": "IC-317"
+          }
+        },
+        {
+          "id": "CH-23",
+          "order": 5,
+          "title": "Missing Values and Imputation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-318",
+            "last": "IC-329"
+          }
+        },
+        {
+          "id": "CH-24",
+          "order": 6,
+          "title": "Outlier Detection and Treatment",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-330",
+            "last": "IC-341"
+          }
+        },
+        {
+          "id": "CH-25",
+          "order": 7,
+          "title": "Categorical Data Encoding",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-342",
+            "last": "IC-353"
+          }
+        },
+        {
+          "id": "CH-26",
+          "order": 8,
+          "title": "Normalization and Standardization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-354",
+            "last": "IC-365"
+          }
+        },
+        {
+          "id": "CH-27",
+          "order": 9,
+          "title": "Feature Engineering",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-366",
+            "last": "IC-383"
+          }
+        },
+        {
+          "id": "CH-28",
+          "order": 10,
+          "title": "Feature Selection",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-384",
+            "last": "IC-399"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-3.json"
+    },
+    {
+      "id": "SEC-4",
+      "order": 4,
+      "title": "Learning and Optimization",
+      "plannedIdeaCards": 126,
+      "chapters": [
+        {
+          "id": "CH-29",
+          "order": 1,
+          "title": "Model Parameters and Hyperparameters",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-400",
+            "last": "IC-407"
+          }
+        },
+        {
+          "id": "CH-30",
+          "order": 2,
+          "title": "Objective Functions and Loss Functions",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-408",
+            "last": "IC-425"
+          }
+        },
+        {
+          "id": "CH-31",
+          "order": 3,
+          "title": "Empirical Risk Minimization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-426",
+            "last": "IC-437"
+          }
+        },
+        {
+          "id": "CH-32",
+          "order": 4,
+          "title": "Gradient Descent",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-438",
+            "last": "IC-461"
+          }
+        },
+        {
+          "id": "CH-33",
+          "order": 5,
+          "title": "Stochastic and Mini-Batch Gradient Descent",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-462",
+            "last": "IC-477"
+          }
+        },
+        {
+          "id": "CH-34",
+          "order": 6,
+          "title": "Learning Rate and Convergence",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-478",
+            "last": "IC-491"
+          }
+        },
+        {
+          "id": "CH-35",
+          "order": 7,
+          "title": "Regularization",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-492",
+            "last": "IC-509"
+          }
+        },
+        {
+          "id": "CH-36",
+          "order": 8,
+          "title": "Bias–Variance Tradeoff",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-510",
+            "last": "IC-525"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-4.json"
+    },
+    {
+      "id": "SEC-5",
+      "order": 5,
+      "title": "Supervised Learning — Regression",
+      "plannedIdeaCards": 114,
+      "chapters": [
+        {
+          "id": "CH-37",
+          "order": 1,
+          "title": "Introduction to Regression",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-526",
+            "last": "IC-533"
+          }
+        },
+        {
+          "id": "CH-38",
+          "order": 2,
+          "title": "Simple Linear Regression",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-534",
+            "last": "IC-555"
+          }
+        },
+        {
+          "id": "CH-39",
+          "order": 3,
+          "title": "Multiple Linear Regression",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-556",
+            "last": "IC-573"
+          }
+        },
+        {
+          "id": "CH-40",
+          "order": 4,
+          "title": "Polynomial Regression",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-574",
+            "last": "IC-587"
+          }
+        },
+        {
+          "id": "CH-41",
+          "order": 5,
+          "title": "Ridge Regression",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-588",
+            "last": "IC-601"
+          }
+        },
+        {
+          "id": "CH-42",
+          "order": 6,
+          "title": "Lasso Regression",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-602",
+            "last": "IC-615"
+          }
+        },
+        {
+          "id": "CH-43",
+          "order": 7,
+          "title": "Elastic Net Regression",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-616",
+            "last": "IC-625"
+          }
+        },
+        {
+          "id": "CH-44",
+          "order": 8,
+          "title": "Regression Evaluation Metrics",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-626",
+            "last": "IC-639"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-5.json"
+    },
+    {
+      "id": "SEC-6",
+      "order": 6,
+      "title": "Supervised Learning — Classification",
+      "plannedIdeaCards": 138,
+      "chapters": [
+        {
+          "id": "CH-45",
+          "order": 1,
+          "title": "Introduction to Classification",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-640",
+            "last": "IC-647"
+          }
+        },
+        {
+          "id": "CH-46",
+          "order": 2,
+          "title": "Logistic Regression",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-648",
+            "last": "IC-671"
+          }
+        },
+        {
+          "id": "CH-47",
+          "order": 3,
+          "title": "K-Nearest Neighbors",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-672",
+            "last": "IC-686"
+          }
+        },
+        {
+          "id": "CH-48",
+          "order": 4,
+          "title": "Naive Bayes",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-687",
+            "last": "IC-704"
+          }
+        },
+        {
+          "id": "CH-49",
+          "order": 5,
+          "title": "Support Vector Machines",
+          "plannedIdeaCards": 25,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-705",
+            "last": "IC-729"
+          }
+        },
+        {
+          "id": "CH-50",
+          "order": 6,
+          "title": "Kernel Methods",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-730",
+            "last": "IC-747"
+          }
+        },
+        {
+          "id": "CH-51",
+          "order": 7,
+          "title": "Binary, Multiclass and Multilabel Classification",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-748",
+            "last": "IC-761"
+          }
+        },
+        {
+          "id": "CH-52",
+          "order": 8,
+          "title": "Classification Thresholds and Probability Calibration",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-762",
+            "last": "IC-777"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-6.json"
+    },
+    {
+      "id": "SEC-7",
+      "order": 7,
+      "title": "Decision Trees and Ensemble Learning",
+      "plannedIdeaCards": 196,
+      "chapters": [
+        {
+          "id": "CH-53",
+          "order": 1,
+          "title": "Decision Tree Algorithms",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-778",
+            "last": "IC-799"
+          }
+        },
+        {
+          "id": "CH-54",
+          "order": 2,
+          "title": "Entropy, Information Gain and Gini Impurity",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-800",
+            "last": "IC-817"
+          }
+        },
+        {
+          "id": "CH-55",
+          "order": 3,
+          "title": "Tree Pruning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-818",
+            "last": "IC-829"
+          }
+        },
+        {
+          "id": "CH-56",
+          "order": 4,
+          "title": "Ensemble Learning",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-830",
+            "last": "IC-839"
+          }
+        },
+        {
+          "id": "CH-57",
+          "order": 5,
+          "title": "Bagging and Random Forest",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-840",
+            "last": "IC-861"
+          }
+        },
+        {
+          "id": "CH-58",
+          "order": 6,
+          "title": "AdaBoost",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-862",
+            "last": "IC-879"
+          }
+        },
+        {
+          "id": "CH-59",
+          "order": 7,
+          "title": "Gradient Boosting",
+          "plannedIdeaCards": 26,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-880",
+            "last": "IC-905"
+          }
+        },
+        {
+          "id": "CH-60",
+          "order": 8,
+          "title": "XGBoost",
+          "plannedIdeaCards": 28,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-906",
+            "last": "IC-933"
+          }
+        },
+        {
+          "id": "CH-61",
+          "order": 9,
+          "title": "LightGBM and CatBoost",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-934",
+            "last": "IC-957"
+          }
+        },
+        {
+          "id": "CH-62",
+          "order": 10,
+          "title": "Voting, Stacking and Blending",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-958",
+            "last": "IC-973"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-7.json"
+    },
+    {
+      "id": "SEC-8",
+      "order": 8,
+      "title": "Unsupervised Learning",
+      "plannedIdeaCards": 138,
+      "chapters": [
+        {
+          "id": "CH-63",
+          "order": 1,
+          "title": "Introduction to Unsupervised Learning",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-974",
+            "last": "IC-981"
+          }
+        },
+        {
+          "id": "CH-64",
+          "order": 2,
+          "title": "Clustering Fundamentals",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-982",
+            "last": "IC-993"
+          }
+        },
+        {
+          "id": "CH-65",
+          "order": 3,
+          "title": "K-Means Clustering",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-994",
+            "last": "IC-1013"
+          }
+        },
+        {
+          "id": "CH-66",
+          "order": 4,
+          "title": "Hierarchical Clustering",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1014",
+            "last": "IC-1031"
+          }
+        },
+        {
+          "id": "CH-67",
+          "order": 5,
+          "title": "DBSCAN and HDBSCAN",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1032",
+            "last": "IC-1053"
+          }
+        },
+        {
+          "id": "CH-68",
+          "order": 6,
+          "title": "Gaussian Mixture Models",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1054",
+            "last": "IC-1075"
+          }
+        },
+        {
+          "id": "CH-69",
+          "order": 7,
+          "title": "Expectation-Maximization Algorithm",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1076",
+            "last": "IC-1095"
+          }
+        },
+        {
+          "id": "CH-70",
+          "order": 8,
+          "title": "Association Rule Learning",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1096",
+            "last": "IC-1111"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-8.json"
+    },
+    {
+      "id": "SEC-9",
+      "order": 9,
+      "title": "Dimensionality Reduction",
+      "plannedIdeaCards": 114,
+      "chapters": [
+        {
+          "id": "CH-71",
+          "order": 1,
+          "title": "The Curse of Dimensionality",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1112",
+            "last": "IC-1123"
+          }
+        },
+        {
+          "id": "CH-72",
+          "order": 2,
+          "title": "Principal Component Analysis (PCA)",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1124",
+            "last": "IC-1147"
+          }
+        },
+        {
+          "id": "CH-73",
+          "order": 3,
+          "title": "Singular Value Decomposition (SVD)",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1148",
+            "last": "IC-1169"
+          }
+        },
+        {
+          "id": "CH-74",
+          "order": 4,
+          "title": "Linear Discriminant Analysis (LDA)",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1170",
+            "last": "IC-1187"
+          }
+        },
+        {
+          "id": "CH-75",
+          "order": 5,
+          "title": "t-SNE",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1188",
+            "last": "IC-1205"
+          }
+        },
+        {
+          "id": "CH-76",
+          "order": 6,
+          "title": "UMAP",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1206",
+            "last": "IC-1225"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-9.json"
+    },
+    {
+      "id": "SEC-10",
+      "order": 10,
+      "title": "Model Evaluation and Improvement",
+      "plannedIdeaCards": 142,
+      "chapters": [
+        {
+          "id": "CH-77",
+          "order": 1,
+          "title": "Training, Validation and Test Splits",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1226",
+            "last": "IC-1237"
+          }
+        },
+        {
+          "id": "CH-78",
+          "order": 2,
+          "title": "Confusion Matrix",
+          "plannedIdeaCards": 8,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1238",
+            "last": "IC-1245"
+          }
+        },
+        {
+          "id": "CH-79",
+          "order": 3,
+          "title": "Accuracy, Precision, Recall and F1 Score",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1246",
+            "last": "IC-1261"
+          }
+        },
+        {
+          "id": "CH-80",
+          "order": 4,
+          "title": "ROC-AUC and Precision–Recall Curves",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1262",
+            "last": "IC-1281"
+          }
+        },
+        {
+          "id": "CH-81",
+          "order": 5,
+          "title": "Cross-Validation Techniques",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1282",
+            "last": "IC-1297"
+          }
+        },
+        {
+          "id": "CH-82",
+          "order": 6,
+          "title": "Underfitting and Overfitting",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1298",
+            "last": "IC-1309"
+          }
+        },
+        {
+          "id": "CH-83",
+          "order": 7,
+          "title": "Hyperparameter Tuning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1310",
+            "last": "IC-1321"
+          }
+        },
+        {
+          "id": "CH-84",
+          "order": 8,
+          "title": "Grid Search and Random Search",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1322",
+            "last": "IC-1331"
+          }
+        },
+        {
+          "id": "CH-85",
+          "order": 9,
+          "title": "Bayesian Optimization",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1332",
+            "last": "IC-1351"
+          }
+        },
+        {
+          "id": "CH-86",
+          "order": 10,
+          "title": "Data Leakage and Model Selection",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1352",
+            "last": "IC-1367"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-10.json"
+    },
+    {
+      "id": "SEC-11",
+      "order": 11,
+      "title": "Advanced Learning Paradigms",
+      "plannedIdeaCards": 86,
+      "chapters": [
+        {
+          "id": "CH-87",
+          "order": 1,
+          "title": "Semi-Supervised Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1368",
+            "last": "IC-1379"
+          }
+        },
+        {
+          "id": "CH-88",
+          "order": 2,
+          "title": "Self-Supervised Learning",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1380",
+            "last": "IC-1393"
+          }
+        },
+        {
+          "id": "CH-89",
+          "order": 3,
+          "title": "Active Learning",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1394",
+            "last": "IC-1407"
+          }
+        },
+        {
+          "id": "CH-90",
+          "order": 4,
+          "title": "Transfer Learning",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1408",
+            "last": "IC-1421"
+          }
+        },
+        {
+          "id": "CH-91",
+          "order": 5,
+          "title": "Online and Incremental Learning",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1422",
+            "last": "IC-1437"
+          }
+        },
+        {
+          "id": "CH-92",
+          "order": 6,
+          "title": "Reinforcement Learning Foundations",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1438",
+            "last": "IC-1453"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-11.json"
+    },
+    {
+      "id": "SEC-12",
+      "order": 12,
+      "title": "Applied Machine Learning",
+      "plannedIdeaCards": 162,
+      "chapters": [
+        {
+          "id": "CH-93",
+          "order": 1,
+          "title": "Time Series Analysis",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1454",
+            "last": "IC-1473"
+          }
+        },
+        {
+          "id": "CH-94",
+          "order": 2,
+          "title": "Time Series Forecasting",
+          "plannedIdeaCards": 26,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1474",
+            "last": "IC-1499"
+          }
+        },
+        {
+          "id": "CH-95",
+          "order": 3,
+          "title": "Recommendation Systems",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1500",
+            "last": "IC-1515"
+          }
+        },
+        {
+          "id": "CH-96",
+          "order": 4,
+          "title": "Collaborative and Content-Based Filtering",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1516",
+            "last": "IC-1537"
+          }
+        },
+        {
+          "id": "CH-97",
+          "order": 5,
+          "title": "Anomaly Detection",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1538",
+            "last": "IC-1557"
+          }
+        },
+        {
+          "id": "CH-98",
+          "order": 6,
+          "title": "Imbalanced Learning and Resampling",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1558",
+            "last": "IC-1575"
+          }
+        },
+        {
+          "id": "CH-99",
+          "order": 7,
+          "title": "Text Classification with Classical ML",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1576",
+            "last": "IC-1595"
+          }
+        },
+        {
+          "id": "CH-100",
+          "order": 8,
+          "title": "Image Classification with Classical ML",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1596",
+            "last": "IC-1615"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-12.json"
+    },
+    {
+      "id": "SEC-13",
+      "order": 13,
+      "title": "Explainable and Responsible ML",
+      "plannedIdeaCards": 102,
+      "chapters": [
+        {
+          "id": "CH-101",
+          "order": 1,
+          "title": "Model Interpretability",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1616",
+            "last": "IC-1625"
+          }
+        },
+        {
+          "id": "CH-102",
+          "order": 2,
+          "title": "Feature Importance",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1626",
+            "last": "IC-1639"
+          }
+        },
+        {
+          "id": "CH-103",
+          "order": 3,
+          "title": "Partial Dependence and Individual Conditional Expectation",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1640",
+            "last": "IC-1655"
+          }
+        },
+        {
+          "id": "CH-104",
+          "order": 4,
+          "title": "SHAP and LIME",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1656",
+            "last": "IC-1679"
+          }
+        },
+        {
+          "id": "CH-105",
+          "order": 5,
+          "title": "Fairness and Algorithmic Bias",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1680",
+            "last": "IC-1697"
+          }
+        },
+        {
+          "id": "CH-106",
+          "order": 6,
+          "title": "Model Robustness, Privacy and Responsible ML",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1698",
+            "last": "IC-1717"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-13.json"
+    },
+    {
+      "id": "SEC-14",
+      "order": 14,
+      "title": "Machine Learning Engineering",
+      "plannedIdeaCards": 158,
+      "chapters": [
+        {
+          "id": "CH-107",
+          "order": 1,
+          "title": "Machine Learning with NumPy, Pandas and Scikit-learn",
+          "plannedIdeaCards": 26,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1718",
+            "last": "IC-1743"
+          }
+        },
+        {
+          "id": "CH-108",
+          "order": 2,
+          "title": "Machine Learning Pipelines",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1744",
+            "last": "IC-1765"
+          }
+        },
+        {
+          "id": "CH-109",
+          "order": 3,
+          "title": "Experiment Tracking and Reproducibility",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1766",
+            "last": "IC-1781"
+          }
+        },
+        {
+          "id": "CH-110",
+          "order": 4,
+          "title": "Model Serialization and Versioning",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1782",
+            "last": "IC-1795"
+          }
+        },
+        {
+          "id": "CH-111",
+          "order": 5,
+          "title": "Model Serving with APIs",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1796",
+            "last": "IC-1815"
+          }
+        },
+        {
+          "id": "CH-112",
+          "order": 6,
+          "title": "Batch and Real-Time Inference",
+          "plannedIdeaCards": 18,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1816",
+            "last": "IC-1833"
+          }
+        },
+        {
+          "id": "CH-113",
+          "order": 7,
+          "title": "Model Monitoring and Data Drift",
+          "plannedIdeaCards": 22,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1834",
+            "last": "IC-1855"
+          }
+        },
+        {
+          "id": "CH-114",
+          "order": 8,
+          "title": "Automated Retraining and MLOps Foundations",
+          "plannedIdeaCards": 20,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1856",
+            "last": "IC-1875"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-14.json"
+    },
+    {
+      "id": "SEC-15",
+      "order": 15,
+      "title": "End-to-End Machine Learning Projects",
+      "plannedIdeaCards": 174,
+      "chapters": [
+        {
+          "id": "CH-115",
+          "order": 1,
+          "title": "House Price Prediction",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1876",
+            "last": "IC-1899"
+          }
+        },
+        {
+          "id": "CH-116",
+          "order": 2,
+          "title": "Customer Churn Prediction",
+          "plannedIdeaCards": 26,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1900",
+            "last": "IC-1925"
+          }
+        },
+        {
+          "id": "CH-117",
+          "order": 3,
+          "title": "Credit Card Fraud Detection",
+          "plannedIdeaCards": 30,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1926",
+            "last": "IC-1955"
+          }
+        },
+        {
+          "id": "CH-118",
+          "order": 4,
+          "title": "Customer Segmentation",
+          "plannedIdeaCards": 24,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1956",
+            "last": "IC-1979"
+          }
+        },
+        {
+          "id": "CH-119",
+          "order": 5,
+          "title": "Product Recommendation System",
+          "plannedIdeaCards": 30,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-1980",
+            "last": "IC-2009"
+          }
+        },
+        {
+          "id": "CH-120",
+          "order": 6,
+          "title": "Production ML System",
+          "plannedIdeaCards": 40,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-2010",
+            "last": "IC-2049"
+          }
+        }
+      ],
+      "cardBlueprint": "card-blueprints/SEC-15.json"
+    }
+  ],
+  "blueprintPolicy": "Section blueprint JSON files contain canonical individual card IDs, titles, ordering and planning status. Titles are authoring blueprints, not published lessons. The standalone syllabus page is a generated view of these files. Preserve IDs when revising titles or order."
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-41",
+  "domainId": "DOM-NON-AI",
+  "category": "Programming Languages",
+  "slug": "swift",
+  "title": "Swift",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-662",
+      "order": 1,
+      "title": "Swift Foundations, Toolchain and Program Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-663",
+      "order": 2,
+      "title": "Constants, Variables, Types and Operators",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-664",
+      "order": 3,
+      "title": "Control Flow, Ranges and Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-665",
+      "order": 4,
+      "title": "Strings, Unicode and Collections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-666",
+      "order": 5,
+      "title": "Functions, Parameters and Closures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-667",
+      "order": 6,
+      "title": "Optionals, Optional Binding and Error Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-668",
+      "order": 7,
+      "title": "Structures, Classes and Value Semantics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-669",
+      "order": 8,
+      "title": "Enumerations and Associated Values",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-670",
+      "order": 9,
+      "title": "Properties, Methods and Initialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-671",
+      "order": 10,
+      "title": "Protocols, Extensions and Protocol-Oriented Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-672",
+      "order": 11,
+      "title": "Generics, Associated Types and Opaque Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-673",
+      "order": 12,
+      "title": "Automatic Reference Counting and Memory Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-674",
+      "order": 13,
+      "title": "Error Handling, Defer and Resource Lifetimes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-675",
+      "order": 14,
+      "title": "Concurrency, Async-Await and Structured Tasks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-676",
+      "order": 15,
+      "title": "Actors, Sendable and Data-Race Safety",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-677",
+      "order": 16,
+      "title": "Modules, Swift Package Manager and Build Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-678",
+      "order": 17,
+      "title": "Foundation, File I/O, Codable and Networking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-679",
+      "order": 18,
+      "title": "Testing, Debugging and Performance Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-680",
+      "order": 19,
+      "title": "Swift Interoperability, Macros and Platform APIs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-681",
+      "order": 20,
+      "title": "SwiftUI and Application Development Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-682",
+      "order": 21,
+      "title": "End-to-End Swift Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

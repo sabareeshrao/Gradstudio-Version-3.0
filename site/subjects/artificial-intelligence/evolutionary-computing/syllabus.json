@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-10",
+  "domainId": "DOM-AI",
+  "slug": "evolutionary-computing",
+  "title": "Evolutionary Computing",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs.",
+  "totals": {
+    "sections": 13,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-107",
+      "order": 1,
+      "title": "Evolutionary Computing Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-108",
+      "order": 2,
+      "title": "Search Spaces, Fitness and Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-109",
+      "order": 3,
+      "title": "Genetic Algorithms and Population Dynamics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-110",
+      "order": 4,
+      "title": "Selection, Crossover and Mutation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-111",
+      "order": 5,
+      "title": "Evolution Strategies and Self-Adaptation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-112",
+      "order": 6,
+      "title": "Genetic Programming and Program Evolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-113",
+      "order": 7,
+      "title": "Differential Evolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-114",
+      "order": 8,
+      "title": "Multiobjective Evolutionary Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-115",
+      "order": 9,
+      "title": "Constraint Handling and Feasibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-116",
+      "order": 10,
+      "title": "Diversity Preservation and Niching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-117",
+      "order": 11,
+      "title": "Hybrid Evolutionary and Memetic Algorithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-118",
+      "order": 12,
+      "title": "Experimental Evaluation, Scalability and Reproducibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-119",
+      "order": 13,
+      "title": "End-to-End Evolutionary Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

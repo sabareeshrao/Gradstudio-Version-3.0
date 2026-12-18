@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-17",
+  "domainId": "DOM-AI",
+  "slug": "multimodal-ai",
+  "title": "Multimodal AI",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-212",
+      "order": 1,
+      "title": "Multimodal AI Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-213",
+      "order": 2,
+      "title": "Modality-Specific Data and Representations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-214",
+      "order": 3,
+      "title": "Multimodal Datasets, Synchronization and Alignment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-215",
+      "order": 4,
+      "title": "Vision, Language and Audio Encoders",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-216",
+      "order": 5,
+      "title": "Joint Embedding Spaces and Contrastive Alignment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-217",
+      "order": 6,
+      "title": "Early, Late and Intermediate Fusion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-218",
+      "order": 7,
+      "title": "Cross-Attention and Multimodal Transformers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-219",
+      "order": 8,
+      "title": "Multimodal Pretraining and Adaptation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-220",
+      "order": 9,
+      "title": "Vision-Language Models and Visual Grounding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-221",
+      "order": 10,
+      "title": "Audio-Language and Audio-Visual Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-222",
+      "order": 11,
+      "title": "Video-Language and Temporal Understanding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-223",
+      "order": 12,
+      "title": "Document, Chart and Structured Visual Understanding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-224",
+      "order": 13,
+      "title": "Multimodal Retrieval and Evidence-Grounded Question Answering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-225",
+      "order": 14,
+      "title": "Multimodal Generation and Cross-Modal Translation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-226",
+      "order": 15,
+      "title": "Missing Modalities, Uncertainty and Robustness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-227",
+      "order": 16,
+      "title": "Multimodal Evaluation, Safety and Bias Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-228",
+      "order": 17,
+      "title": "Multimodal Inference and Production Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-229",
+      "order": 18,
+      "title": "End-to-End Multimodal AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

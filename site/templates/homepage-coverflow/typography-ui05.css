@@ -1,0 +1,48 @@
+/* GradStudio UI-05 — playground-only typography. Original artwork, code and embedded lessons remain independent. */
+body.gs-ui05 {
+ --gs-font-text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","Helvetica Neue",Arial,sans-serif;
+ --gs-font-display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","Helvetica Neue",Arial,sans-serif;
+ --gs-type-body:16px;--gs-type-caption:12px;--gs-type-label:13px;
+ --gs-weight-regular:400;--gs-weight-medium:500;--gs-weight-semibold:600;--gs-weight-heading:650;
+ --gs-leading-body:1.55;--gs-leading-title:1.12;
+}
+body.gs-ui05 :is(h1,h2,h3,h4):not(svg *):not(pre *):not(code *){
+ font-family:var(--gs-font-display);font-weight:var(--gs-weight-heading);text-rendering:optimizeLegibility;
+}
+body.gs-ui05 :is(p,label,button,input,select,textarea,summary,th,td,figcaption):not(svg *):not(pre *):not(code *):not(kbd *){
+ font-family:var(--gs-font-text);
+}
+body.gs-ui05 :is(.brand,.learn-brand,.eng-title,.selected-name,.chapter-title,.learn-section-name,.learn-chapter,.learn-crumb,.learn-location,.learn-status,.learn-section-meta,.meta,.crumb,.back,.foot,.eyebrow,.kicker,.count,.fw-category,.fw-detail-copy,.fw-see-all,.fw-link,.tab-description,.tab-action,.gs-global-copy,.gs-global-meta,.gs-global-status):not(svg *){font-family:var(--gs-font-text)}
+body.gs-ui05 :is(.brand,.learn-brand):not(svg *){font-family:var(--gs-font-display);font-weight:700}
+body.gs-ui05 :is(.eng-title,.chapter-title,.learn-section-name,.fw-detail-copy strong,.gs-global-copy strong):not(svg *){font-weight:var(--gs-weight-semibold);line-height:1.35;letter-spacing:-.018em}
+body.gs-ui05 :is(.eyebrow,.kicker,.fw-category):not(svg *){font-weight:var(--gs-weight-semibold);letter-spacing:.1em}
+body.gs-ui05 :is(.sectionhead p:not(.kicker),.hero p,.showcase-intro p,.tab-description,.fw-detail-copy p):not(svg *){line-height:var(--gs-leading-body);font-weight:var(--gs-weight-regular)}
+body.gs-ui05[data-gs-type-page=home] main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-copy h1{font-family:var(--gs-font-display);font-weight:700}
+body.gs-ui05[data-gs-type-page=home] main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-tagline{font-family:var(--gs-font-text);font-weight:600}
+body.gs-ui05[data-gs-type-page=home] main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro{font-family:var(--gs-font-text);line-height:1.6;font-weight:400}
+body.gs-ui05[data-gs-type-page=home] main#top>.hero.gs-hero-ui03.alpha-ready .hero-live-intro strong{font-family:var(--gs-font-display);font-weight:650}
+body.gs-ui05[data-gs-type-page=home] :is(#explore-title,#gs-depth-title,#join-title,#showcase-title,#subjects.intro h2){font-family:var(--gs-font-display);font-size:clamp(28px,3.1vw,44px);font-weight:650;line-height:1.13;letter-spacing:-.045em}
+body.gs-ui05[data-gs-type-page=home] #gs-global-query{font-family:var(--gs-font-text);font-weight:400;font-size:16px}
+body.gs-ui05[data-gs-type-page=home] #id-5 .tech-studio{font-family:var(--gs-font-text)}
+body.gs-ui05[data-gs-type-page=home] #id-5 .tech-heading h3{font-family:var(--gs-font-display);font-weight:650;line-height:1.15}
+body.gs-ui05[data-gs-type-page=home] #id-5 :is(.tech-code pre,.pipeline-log pre,.lab-matrix-grid span,.tensor-equation,.lab-matrix-label,.tensor-op,.ml-formula,.ml-contribution,.ml-feature strong,.ml-weights strong,.pipeline-number,.pipeline-pods>div,.db-result table,.db-result th,.db-result td){font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+body.gs-ui05[data-gs-type-page=explore] h1:not(svg *){font-weight:650;line-height:1.04;letter-spacing:-.055em}
+body.gs-ui05[data-gs-type-page=explore] .sectionhead h2{font-family:var(--gs-font-display);font-size:clamp(28px,3.7vw,50px);font-weight:650;line-height:1.12;letter-spacing:-.045em}
+body.gs-ui05[data-gs-type-page=explore] .sectionhead p:not(.kicker){font-size:16px;line-height:1.55}
+body.gs-ui05[data-gs-type-page=explore] .eng-title{font-size:clamp(14px,1.5vw,20px)}
+body.gs-ui05[data-gs-type-page=explore] .fw-detail-copy p{font-size:13px;line-height:1.5}
+body.gs-ui05[data-gs-type-page=workspace] :is(.hero h1,.detail-head h1){font-family:var(--gs-font-display);font-weight:650;line-height:1.08;letter-spacing:-.05em}
+body.gs-ui05[data-gs-type-page=workspace] .toolbar h2{font-weight:650;line-height:1.15}
+body.gs-ui05[data-gs-type-page=workspace] .learn-sidehead h2{font-weight:650;line-height:1.25}
+body.gs-ui05[data-gs-type-page=workspace] .learn-section-name{font-size:13.5px;line-height:1.45}
+body.gs-ui05[data-gs-type-page=workspace] .learn-chapter{font-size:13px;line-height:1.45}
+body.gs-ui05[data-gs-type-page=workspace] :is(.learn-section-meta,.learn-chapter small){font-size:11px;line-height:1.35}
+body.gs-ui05[data-gs-type-page=workspace] .learn-location{font-size:12.5px;line-height:1.4}
+body.gs-ui05[data-gs-type-page=catalog]{font-family:var(--gs-font-text);font-size:15px;line-height:1.55}
+body.gs-ui05[data-gs-type-page=catalog] h1{font-family:var(--gs-font-display);font-weight:650;letter-spacing:-.04em}
+body.gs-ui05[data-gs-type-page=catalog] td:nth-child(2){font-weight:600}
+@media(max-width:600px){
+ body.gs-ui05[data-gs-type-page=home] :is(#explore-title,#gs-depth-title,#join-title,#showcase-title,#subjects.intro h2){font-size:clamp(25px,6vw,32px)}
+ body.gs-ui05[data-gs-type-page=explore] .sectionhead h2{font-size:clamp(25px,6vw,32px)}
+ body.gs-ui05[data-gs-type-page=explore] .sectionhead p:not(.kicker){font-size:14px}
+}

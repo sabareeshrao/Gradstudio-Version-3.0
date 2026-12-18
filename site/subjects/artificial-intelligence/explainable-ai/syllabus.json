@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-21",
+  "domainId": "DOM-AI",
+  "slug": "explainable-ai",
+  "title": "Explainable AI (XAI)",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-282",
+      "order": 1,
+      "title": "Explainable AI Foundations and Interpretability Goals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-283",
+      "order": 2,
+      "title": "Interpretable Models and Transparent Decision Rules",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-284",
+      "order": 3,
+      "title": "Local and Global Explanation Methods",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-285",
+      "order": 4,
+      "title": "Feature Importance and Permutation-Based Explanations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-286",
+      "order": 5,
+      "title": "Partial Dependence, ICE and Accumulated Local Effects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-287",
+      "order": 6,
+      "title": "Shapley Values and SHAP Explanations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-288",
+      "order": 7,
+      "title": "Local Surrogate Models and LIME",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-289",
+      "order": 8,
+      "title": "Counterfactual Explanations and Algorithmic Recourse",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-290",
+      "order": 9,
+      "title": "Gradient-Based Attribution and Integrated Gradients",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-291",
+      "order": 10,
+      "title": "Visual Explanations and Class Activation Maps",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-292",
+      "order": 11,
+      "title": "Language Model Interpretability and Mechanistic Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-293",
+      "order": 12,
+      "title": "Concept-Based, Prototype and Example-Based Explanations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-294",
+      "order": 13,
+      "title": "Causal Explanations and Limits of Attribution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-295",
+      "order": 14,
+      "title": "Explanation Faithfulness, Stability and Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-296",
+      "order": 15,
+      "title": "Human-Centered Explanation Design and Responsible Use",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-297",
+      "order": 16,
+      "title": "End-to-End Explainable AI Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

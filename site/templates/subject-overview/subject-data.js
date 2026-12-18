@@ -16,11 +16,17 @@ function buildPublished(syllabus){
  validate(sections);return summarize(sections,'published');
 }
 function summarize(sections,state){const chapters=sections.flatMap(s=>s.chapters);return {sections,chapters:chapters.length,available:chapters.filter(c=>c.available).length,state};}
+function buildPlanned(syllabus){
+ const sections=syllabus.sections.map(section=>({...section,chapters:section.chapters.map(chapter=>({...chapter,available:false}))}));
+ validate(sections);
+ return summarize(sections,'syllabus');
+}
+function pending(){return summarize([],'pending');}
 function lessonURL(root,slug,subject,section,chapter){
  const url=new URL('subjects/learning/workspace/',root);
  url.searchParams.set('subject',slug);url.searchParams.set('domain',subject.domain);
  url.searchParams.set('section',section.id);url.searchParams.set('chapter',chapter.id);
  return url.href;
 }
-return {buildPublished,lessonURL};
+return {buildPublished,buildPlanned,pending,lessonURL};
 });

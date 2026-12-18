@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-114",
+  "domainId": "DOM-AI",
+  "category": "AI Engineering and Infrastructure",
+  "slug": "pytorch",
+  "title": "PyTorch",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2097",
+      "order": 1,
+      "title": "PyTorch Foundations and Tensor Computation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2098",
+      "order": 2,
+      "title": "Tensor Creation, Shapes, Dtypes and Devices",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2099",
+      "order": 3,
+      "title": "Indexing, Broadcasting and Tensor Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2100",
+      "order": 4,
+      "title": "Automatic Differentiation and Computational Graphs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2101",
+      "order": 5,
+      "title": "Neural Network Modules and Parameter Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2102",
+      "order": 6,
+      "title": "Loss Functions, Optimizers and Training Loops",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2103",
+      "order": 7,
+      "title": "Datasets, DataLoaders and Data Augmentation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2104",
+      "order": 8,
+      "title": "Convolutional Networks and Vision Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2105",
+      "order": 9,
+      "title": "Sequence Models and Attention Architectures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2106",
+      "order": 10,
+      "title": "Transformer Models and Pretrained Model Adaptation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2107",
+      "order": 11,
+      "title": "Training Stability, Regularization and Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2108",
+      "order": 12,
+      "title": "GPU Execution, Mixed Precision and Memory Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2109",
+      "order": 13,
+      "title": "Distributed Training and Parallelism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2110",
+      "order": 14,
+      "title": "Checkpointing, Serialization and Model Reproducibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2111",
+      "order": 15,
+      "title": "Compilation, Profiling and Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2112",
+      "order": 16,
+      "title": "Quantization, Export and Inference Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2113",
+      "order": 17,
+      "title": "Custom Operators and Extensions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2114",
+      "order": 18,
+      "title": "Testing, Debugging and Production Model Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2115",
+      "order": 19,
+      "title": "End-to-End PyTorch Deep Learning Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

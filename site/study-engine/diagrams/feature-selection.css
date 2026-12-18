@@ -1,0 +1,24 @@
+/* Feature Selection — compact Data Augmentation-inspired diagrams.
+ * One unclipped illustration per question. No forced min-width and no mobile scrolling. */
+.fs-hero,.fs-figure{font-family:inherit;color:#2a5367;min-width:0;max-width:100%;box-sizing:border-box}
+.fs-hero,.fs-figure{background:linear-gradient(145deg,#f6fbfd,#f8fcf8 65%,#fffaf3);border-radius:14px}
+.fs-hero{margin:0 0 18px;padding:clamp(12px,1.8vw,17px);border:1px solid #d5e5e8}
+.fs-figure{padding:clamp(10px,1.65vw,16px);margin:0}
+.fs-eyebrow{font-size:.66rem;letter-spacing:.085em;text-transform:uppercase;font-weight:800;color:#398779;line-height:1.35}
+.fs-hero h2{margin:4px 0 4px;color:#2c566a;font-size:clamp(1.22rem,2.2vw,1.56rem);line-height:1.25}
+.fs-figure h3{font-size:clamp(.98rem,1.6vw,1.12rem);line-height:1.28;margin:3px 0 9px;color:#2d586e;font-weight:780}
+.fs-hero p,.fs-figure p{font-size:.82rem;color:#587484;line-height:1.5}
+.fs-hero>p{margin:4px 0 11px}
+.fs-art{display:block;width:100%;min-width:0;max-width:100%;background:#f8fcfd;border:1px solid #dce9ec;border-radius:10px;overflow:hidden}
+.fs-art>svg{display:block;width:100%!important;min-width:0!important;max-width:100%!important;height:auto!important;shape-rendering:geometricPrecision;text-rendering:geometricPrecision}
+.fs-note{font-size:.79rem!important;color:#5e7784!important;margin:8px 0 0!important;line-height:1.46!important}
+.fs-hero svg,.fs-figure svg{font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+.q-fig:has(> .fs-figure){padding:0;border:0;background:transparent;margin-bottom:13px}
+@media(max-width:440px){
+ .fs-hero,.fs-figure{padding:9px;border-radius:11px}
+ .fs-eyebrow{font-size:.61rem}
+ .fs-figure h3{font-size:.99rem;margin-bottom:6px}
+ .fs-hero h2{font-size:1.2rem}
+ .fs-note{font-size:.77rem!important;margin-top:7px!important}
+}
+@media(prefers-reduced-motion:reduce){.fs-hero *,.fs-figure *{transition:none!important;animation:none!important}}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Polars educational poster">
+
+<rect width="360" height="480" fill="#E4F0EB"/>
+<rect x="24" y="24" width="8" height="8" fill="#367F73"/>
+<text x="42" y="32" font-size="9" font-weight="700" letter-spacing="1.5" fill="#436B63">DATAFRAME ENGINE</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#436B63">27</text>
+<path d="M24 48H336" stroke="#AEC7BD"/>
+<text x="21" y="131" font-size="86" font-weight="800" letter-spacing="-4" fill="#173E39">Polars.</text>
+<text x="26" y="157" font-size="12" fill="#436B63">Fast, expressive data processing.</text>
+<rect x="24" y="184" width="312" height="224" rx="3" fill="#173E39"/>
+<text x="40" y="205" font-size="9" font-weight="700" letter-spacing="1.3" fill="#B2DBCC">COLUMNAR EXECUTION</text>
+<g transform="translate(44 224)"><rect x="0" y="0" width="33" height="15" rx="1" fill="#6CA995" opacity="1"/><rect x="0" y="19" width="33" height="15" rx="1" fill="#6CA995" opacity="0.945"/><rect x="0" y="38" width="33" height="15" rx="1" fill="#6CA995" opacity="0.89"/><rect x="0" y="57" width="33" height="15" rx="1" fill="#6CA995" opacity="0.835"/><rect x="0" y="76" width="33" height="15" rx="1" fill="#6CA995" opacity="0.78"/><rect x="0" y="95" width="33" height="15" rx="1" fill="#6CA995" opacity="0.725"/></g>
+<g transform="translate(87 224)"><rect x="0" y="0" width="33" height="15" rx="1" fill="#B1D6C3" opacity="1"/><rect x="0" y="19" width="33" height="15" rx="1" fill="#B1D6C3" opacity="0.945"/><rect x="0" y="38" width="33" height="15" rx="1" fill="#B1D6C3" opacity="0.89"/><rect x="0" y="57" width="33" height="15" rx="1" fill="#B1D6C3" opacity="0.835"/><rect x="0" y="76" width="33" height="15" rx="1" fill="#B1D6C3" opacity="0.78"/><rect x="0" y="95" width="33" height="15" rx="1" fill="#B1D6C3" opacity="0.725"/></g>
+<g transform="translate(130 224)"><rect x="0" y="0" width="33" height="15" rx="1" fill="#D5E7CB" opacity="1"/><rect x="0" y="19" width="33" height="15" rx="1" fill="#D5E7CB" opacity="0.945"/><rect x="0" y="38" width="33" height="15" rx="1" fill="#D5E7CB" opacity="0.89"/><rect x="0" y="57" width="33" height="15" rx="1" fill="#D5E7CB" opacity="0.835"/><rect x="0" y="76" width="33" height="15" rx="1" fill="#D5E7CB" opacity="0.78"/><rect x="0" y="95" width="33" height="15" rx="1" fill="#D5E7CB" opacity="0.725"/></g>
+<g transform="translate(173 224)"><rect x="0" y="0" width="33" height="15" rx="1" fill="#527B73" opacity="1"/><rect x="0" y="19" width="33" height="15" rx="1" fill="#527B73" opacity="0.945"/><rect x="0" y="38" width="33" height="15" rx="1" fill="#527B73" opacity="0.89"/><rect x="0" y="57" width="33" height="15" rx="1" fill="#527B73" opacity="0.835"/><rect x="0" y="76" width="33" height="15" rx="1" fill="#527B73" opacity="0.78"/><rect x="0" y="95" width="33" height="15" rx="1" fill="#527B73" opacity="0.725"/></g>
+<path d="M213 279H236M230 273L236 279L230 285" stroke="#B2DBCC" stroke-width="1.5" fill="none"/>
+<rect x="249" y="224" width="63" height="110" rx="2" fill="#345E56"/>
+<rect x="261" y="236" width="39" height="19" rx="2" fill="#B1D6C3"/><path d="M268 245H293" stroke="#367F73" stroke-width="1.5"/>
+<rect x="261" y="266" width="39" height="19" rx="2" fill="#B1D6C3"/><path d="M268 275H293" stroke="#367F73" stroke-width="1.5"/>
+<rect x="261" y="296" width="39" height="19" rx="2" fill="#B1D6C3"/><path d="M268 305H293" stroke="#367F73" stroke-width="1.5"/>
+<text x="124" y="355" font-size="9" text-anchor="middle" font-weight="700" letter-spacing="1" fill="#B2DBCC">COLUMNS</text>
+<text x="280" y="355" font-size="9" text-anchor="middle" font-weight="700" letter-spacing="1" fill="#B2DBCC">RESULT</text>
+<path d="M40 368H320" stroke="#527B73"/>
+<text x="40" y="390" font-family="monospace" font-size="11" fill="#D5E7CB">scan → optimize → collect</text>
+<path d="M24 424H336" stroke="#AEC7BD"/>
+<text x="24" y="447" font-size="21" font-weight="700" fill="#173E39">Less work. More throughput.</text>
+<text x="24" y="466" font-size="9" letter-spacing="1" fill="#436B63">LAZY · PARALLEL · COLUMNAR</text>
+</svg>

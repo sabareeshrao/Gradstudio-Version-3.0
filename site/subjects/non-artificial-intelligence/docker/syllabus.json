@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-58",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "docker",
+  "title": "Docker",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1004",
+      "order": 1,
+      "title": "Container Foundations and Operating System Isolation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1005",
+      "order": 2,
+      "title": "Docker Architecture, Engine, CLI and Container Runtime",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1006",
+      "order": 3,
+      "title": "Images, Layers, Registries and Image Distribution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1007",
+      "order": 4,
+      "title": "Container Lifecycle, Processes and Resource Limits",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1008",
+      "order": 5,
+      "title": "Dockerfiles, Build Context and Image Construction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1009",
+      "order": 6,
+      "title": "BuildKit, Build Caching and Multi-Stage Builds",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1010",
+      "order": 7,
+      "title": "Environment Variables, Configuration and Secrets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1011",
+      "order": 8,
+      "title": "Container Networking, Ports and Service Discovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1012",
+      "order": 9,
+      "title": "Volumes, Bind Mounts and Persistent Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1013",
+      "order": 10,
+      "title": "Docker Compose and Multi-Container Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1014",
+      "order": 11,
+      "title": "Image Tagging, Registries and Artifact Promotion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1015",
+      "order": 12,
+      "title": "Multi-Architecture Builds and Platform Compatibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1016",
+      "order": 13,
+      "title": "Container Security, Rootless Execution and Least Privilege",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1017",
+      "order": 14,
+      "title": "Image Scanning, Software Supply Chain and Build Provenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1018",
+      "order": 15,
+      "title": "Logging, Health Checks and Container Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1019",
+      "order": 16,
+      "title": "CI/CD Integration and Reproducible Development Environments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1020",
+      "order": 17,
+      "title": "Image Size, Runtime Performance and Resource Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1021",
+      "order": 18,
+      "title": "Container Deployment, Operational Reliability and Orchestration Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1022",
+      "order": 19,
+      "title": "End-to-End Docker Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

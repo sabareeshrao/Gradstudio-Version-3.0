@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-120",
+  "domainId": "DOM-AI",
+  "category": "AI Engineering and Infrastructure",
+  "slug": "cuda-programming",
+  "title": "CUDA Programming",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2208",
+      "order": 1,
+      "title": "CUDA Foundations and Heterogeneous Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2209",
+      "order": 2,
+      "title": "GPU Execution Architecture and the SIMT Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2210",
+      "order": 3,
+      "title": "CUDA Toolchain, Runtime and Device Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2211",
+      "order": 4,
+      "title": "Host and Device Code, Kernels and Launch Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2212",
+      "order": 5,
+      "title": "Threads, Warps, Blocks and Grid Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2213",
+      "order": 6,
+      "title": "Global, Shared, Local and Constant Memory",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2214",
+      "order": 7,
+      "title": "Memory Allocation, Transfers and Unified Memory",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2215",
+      "order": 8,
+      "title": "Memory Coalescing and Access Pattern Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2216",
+      "order": 9,
+      "title": "Synchronization, Barriers and Atomic Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2217",
+      "order": 10,
+      "title": "Warp Divergence and Warp-Level Primitives",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2218",
+      "order": 11,
+      "title": "Parallel Reduction, Scan and Data-Parallel Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2219",
+      "order": 12,
+      "title": "Tiling, Matrix Multiplication and Shared Memory Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2220",
+      "order": 13,
+      "title": "Streams, Events and Asynchronous Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2221",
+      "order": 14,
+      "title": "Occupancy, Registers and Resource Utilization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2222",
+      "order": 15,
+      "title": "Numerical Precision, Tensor Cores and Mixed Precision",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2223",
+      "order": 16,
+      "title": "CUDA Libraries and GPU-Accelerated Numerical Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2224",
+      "order": 17,
+      "title": "GPU Profiling, Debugging and Compute Sanitizer",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2225",
+      "order": 18,
+      "title": "Multi-GPU Communication and Distributed Computing Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2226",
+      "order": 19,
+      "title": "Custom Deep Learning Operators and Framework Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2227",
+      "order": 20,
+      "title": "End-to-End CUDA Accelerated Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

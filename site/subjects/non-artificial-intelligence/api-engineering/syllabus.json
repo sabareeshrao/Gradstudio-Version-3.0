@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-85",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "api-engineering",
+  "title": "API Engineering",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1554",
+      "order": 1,
+      "title": "API Foundations, Interface Contracts and Consumer Needs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1555",
+      "order": 2,
+      "title": "HTTP Semantics, Methods, Status Codes and Headers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1556",
+      "order": 3,
+      "title": "REST Resource Modeling and Uniform Interfaces",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1557",
+      "order": 4,
+      "title": "Request Validation, Response Models and Error Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1558",
+      "order": 5,
+      "title": "Pagination, Filtering, Sorting and Query Parameters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1559",
+      "order": 6,
+      "title": "API Versioning, Compatibility and Deprecation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1560",
+      "order": 7,
+      "title": "OpenAPI, JSON Schema and Contract Documentation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1561",
+      "order": 8,
+      "title": "Authentication, Authorization and OAuth 2.0",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1562",
+      "order": 9,
+      "title": "API Security, Input Validation and Abuse Prevention",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1563",
+      "order": 10,
+      "title": "Rate Limiting, Quotas and Backpressure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1564",
+      "order": 11,
+      "title": "Caching, Conditional Requests and Idempotency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1565",
+      "order": 12,
+      "title": "GraphQL Schema Design, Queries and Mutations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1566",
+      "order": 13,
+      "title": "RPC, gRPC and Protocol Buffers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1567",
+      "order": 14,
+      "title": "Webhooks, Event Contracts and Asynchronous APIs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1568",
+      "order": 15,
+      "title": "WebSockets, Server-Sent Events and Streaming APIs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1569",
+      "order": 16,
+      "title": "API Gateways, Routing and Traffic Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1570",
+      "order": 17,
+      "title": "SDKs, Client Generation and Developer Experience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1571",
+      "order": 18,
+      "title": "API Testing, Mocking and Contract Verification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1572",
+      "order": 19,
+      "title": "Observability, Performance and Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1573",
+      "order": 20,
+      "title": "API Governance, Lifecycle Management and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1574",
+      "order": 21,
+      "title": "End-to-End API Engineering Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

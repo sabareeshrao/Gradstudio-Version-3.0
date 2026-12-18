@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Plotly educational poster">
+
+<rect width="360" height="480" fill="#EFEDF8"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.5" fill="#655C87">INTERACTIVE VISUALIZATION</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#655C87">26</text>
+<path d="M24 48H336" stroke="#C3BBD8"/>
+<text x="21" y="137" font-size="94" font-weight="800" letter-spacing="-5" fill="#30215D">Plotly.</text>
+<text x="26" y="165" font-size="12" fill="#655C87">Explore data beyond static charts.</text>
+<rect x="24" y="188" width="312" height="220" rx="5" fill="#FFFFFF"/>
+<text x="40" y="211" font-size="9" font-weight="700" letter-spacing="1.1" fill="#655C87">INTERACTIVE SCATTER PLOT</text>
+<path d="M43 237H317" stroke="#E1DDEC"/>
+<path d="M43 267H317" stroke="#E1DDEC"/>
+<path d="M43 297H317" stroke="#E1DDEC"/>
+<path d="M43 327H317" stroke="#E1DDEC"/>
+<path d="M43 357H317" stroke="#E1DDEC"/>
+<path d="M43 228V357H317" fill="none" stroke="#B5ABCD"/>
+<circle cx="63" cy="332" r="5" fill="#7960E3" opacity=".8"/>
+<circle cx="87" cy="306" r="8" fill="#7960E3" opacity=".8"/>
+<circle cx="112" cy="315" r="4" fill="#7960E3" opacity=".8"/>
+<circle cx="129" cy="282" r="9" fill="#7960E3" opacity=".8"/>
+<circle cx="155" cy="290" r="6" fill="#7960E3" opacity=".8"/>
+<circle cx="178" cy="256" r="8" fill="#7960E3" opacity=".8"/>
+<circle cx="207" cy="270" r="6" fill="#7960E3" opacity=".8"/>
+<circle cx="229" cy="241" r="9" fill="#7960E3" opacity=".8"/>
+<circle cx="265" cy="251" r="5" fill="#7960E3" opacity=".8"/>
+<circle cx="299" cy="235" r="7" fill="#7960E3" opacity=".8"/>
+<circle cx="75" cy="346" r="4.5" fill="#E77D71"/>
+<circle cx="106" cy="332" r="4.5" fill="#E77D71"/>
+<circle cx="141" cy="344" r="4.5" fill="#E77D71"/>
+<circle cx="171" cy="310" r="4.5" fill="#E77D71"/>
+<circle cx="198" cy="321" r="4.5" fill="#E77D71"/>
+<circle cx="236" cy="292" r="4.5" fill="#E77D71"/>
+<circle cx="281" cy="306" r="4.5" fill="#E77D71"/>
+<circle cx="303" cy="278" r="4.5" fill="#E77D71"/>
+<circle cx="178" cy="256" r="13" fill="none" stroke="#30215D" stroke-dasharray="3 3"/>
+<rect x="190" y="224" width="73" height="24" rx="3" fill="#30215D"/>
+<text x="226.5" y="239" text-anchor="middle" font-size="9" fill="#FFFFFF">Inspect point</text>
+<circle cx="45" cy="385" r="4" fill="#7960E3"/><text x="56" y="388" font-size="9" fill="#655C87">Series A</text>
+<circle cx="141" cy="385" r="4" fill="#E77D71"/><text x="152" y="388" font-size="9" fill="#655C87">Series B</text>
+<path d="M24 424H336" stroke="#C3BBD8"/>
+<text x="24" y="447" font-size="21" font-weight="700" fill="#30215D">Make data explorable.</text>
+<text x="24" y="466" font-size="9" letter-spacing="1.1" fill="#655C87">HOVER · ZOOM · FILTER</text>
+</svg>

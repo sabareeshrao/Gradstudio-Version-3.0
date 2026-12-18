@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-55",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "aws",
+  "title": "AWS",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 25,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-931",
+      "order": 1,
+      "title": "AWS Cloud Foundations and Shared Responsibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-932",
+      "order": 2,
+      "title": "Global Infrastructure, Regions, Availability Zones and Edge Locations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-933",
+      "order": 3,
+      "title": "Identity and Access Management, Organizations and Governance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-934",
+      "order": 4,
+      "title": "Virtual Private Cloud, Subnets, Routing and Network Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-935",
+      "order": 5,
+      "title": "EC2, AMIs, Instance Types and Elastic Block Store",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-936",
+      "order": 6,
+      "title": "Load Balancing, Auto Scaling and High Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-937",
+      "order": 7,
+      "title": "S3, Object Storage, Lifecycle and Data Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-938",
+      "order": 8,
+      "title": "EFS, FSx and Shared File Storage",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-939",
+      "order": 9,
+      "title": "RDS, Aurora and Managed Relational Databases",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-940",
+      "order": 10,
+      "title": "DynamoDB, ElastiCache and Specialized Data Stores",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-941",
+      "order": 11,
+      "title": "Lambda, API Gateway and Serverless Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-942",
+      "order": 12,
+      "title": "ECS, ECR, Fargate and Container Services",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-943",
+      "order": 13,
+      "title": "EKS and Managed Kubernetes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-944",
+      "order": 14,
+      "title": "Route 53, CloudFront and Global Application Delivery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-945",
+      "order": 15,
+      "title": "SQS, SNS, EventBridge and Step Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-946",
+      "order": 16,
+      "title": "CloudFormation, CDK and Infrastructure as Code",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-947",
+      "order": 17,
+      "title": "CloudWatch, CloudTrail and Operational Observability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-948",
+      "order": 18,
+      "title": "Systems Manager, Automation and Configuration Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-949",
+      "order": 19,
+      "title": "KMS, Secrets Manager, WAF and Cloud Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-950",
+      "order": 20,
+      "title": "Data Analytics, Streaming and Data Integration Services",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-951",
+      "order": 21,
+      "title": "AI and Machine Learning Services on AWS",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-952",
+      "order": 22,
+      "title": "Hybrid Networking, Migration and Disaster Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-953",
+      "order": 23,
+      "title": "Cost Management, Pricing Models and Resource Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-954",
+      "order": 24,
+      "title": "Well-Architected Framework and Production Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-955",
+      "order": 25,
+      "title": "End-to-End AWS Cloud Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

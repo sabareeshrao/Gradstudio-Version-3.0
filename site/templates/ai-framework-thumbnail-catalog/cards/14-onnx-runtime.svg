@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="ONNX Runtime cross-platform inference poster">
+<rect width="360" height="480" fill="#EDF2F5"/>
+<text x="24" y="31" font-size="9" font-weight="700" letter-spacing="1.6" fill="#536777">CROSS-PLATFORM INFERENCE</text>
+<text x="336" y="31" text-anchor="end" font-size="11" fill="#536777">14</text>
+<path d="M24 48H336" stroke="#B5C4CE"/>
+<text x="21" y="130" font-size="88" font-weight="800" letter-spacing="-5" fill="#183244">ONNX</text>
+<text x="24" y="178" font-size="47" font-weight="600" letter-spacing="-2" fill="#183244">Runtime.</text>
+<text x="26" y="201" font-size="12" fill="#536777">One model. Multiple execution targets.</text>
+<g font-size="9" font-weight="700" text-anchor="middle" fill="#183244">
+<rect x="24" y="224" width="100" height="30" rx="3" fill="#D5E1E8"/><text x="74" y="243">PyTorch</text>
+<rect x="130" y="224" width="100" height="30" rx="3" fill="#D5E1E8"/><text x="180" y="243">TensorFlow</text>
+<rect x="236" y="224" width="100" height="30" rx="3" fill="#D5E1E8"/><text x="286" y="243">Other</text>
+</g>
+<path d="M74 254V266H286V254M180 254V278" fill="none" stroke="#7E9AAD" stroke-width="1.5"/>
+<rect x="91" y="278" width="178" height="36" rx="3" fill="#183244"/>
+<text x="180" y="301" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#FFFFFF">ONNX MODEL</text>
+<path d="M180 314V325" stroke="#7E9AAD" stroke-width="1.5"/>
+<rect x="24" y="325" width="312" height="31" rx="3" fill="#F9A15C"/>
+<text x="180" y="345" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1" fill="#183244">EXECUTION PROVIDERS</text>
+<path d="M180 356V369H74V380M180 369V380M180 369H286V380" fill="none" stroke="#7E9AAD" stroke-width="1.5"/>
+<rect x="24" y="380" width="100" height="29" rx="3" fill="#183244"/><text x="74" y="399" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1" fill="#FFFFFF">CPU</text>
+<rect x="130" y="380" width="100" height="29" rx="3" fill="#183244"/><text x="180" y="399" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1" fill="#FFFFFF">GPU</text>
+<rect x="236" y="380" width="100" height="29" rx="3" fill="#183244"/><text x="286" y="399" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1" fill="#FFFFFF">NPU</text>
+<path d="M24 424H336" stroke="#B5C4CE"/>
+<text x="24" y="446" font-size="20" font-weight="700" letter-spacing="-.5" fill="#183244">Export once. Run widely.</text>
+<text x="24" y="465" font-size="9" letter-spacing="1" fill="#536777">PORTABILITY · OPTIMIZATION · INFERENCE</text>
+</svg>

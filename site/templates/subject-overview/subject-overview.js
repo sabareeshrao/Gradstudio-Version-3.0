@@ -12,14 +12,18 @@ function syncExpand(){const visible=records.filter(r=>!r.details.hidden);expand.
 function mount(data){
  records=data.sections.map((section,index)=>{
     const details=create('details','section'),summary=create('summary'),count=section.chapters.length,available=section.chapters.filter(c=>c.available).length;
-    const caption=available===count?count+' chapters':available+' of '+count+' available';
+    const caption=data.state==='syllabus'?(count?count+' planned chapters':'Chapters pending'):available===count?count+' chapters':available+' of '+count+' available';
     summary.append(create('span','section-number',String(section.number||index+1).padStart(2,'0')),create('span','section-title',section.title),create('span','section-count',caption));
     const chevron=create('span','chevron');chevron.setAttribute('aria-hidden','true');summary.append(chevron);details.append(summary);
     const chapters=create('ol','chapter-list'),rows=section.chapters.map(chapter=>{
-      const li=create('li','chapter'),item=create('a',chapter.available?'':'under-construction');
-      item.href=lessonLink(section,chapter);
-      item.setAttribute('aria-label','Open '+chapter.title+(chapter.available?'':' (Under Construction)'));
-      item.append(create('span','chapter-id',chapter.id),create('span','chapter-title',chapter.title),create('span','chapter-meta',chapter.available?'Open lesson':'Under Construction'));
+      const li=create('li','chapter');
+      const item=create(chapter.file?'a':'div',chapter.file?(chapter.available?'':'under-construction'):'planned');
+      if(chapter.file){
+        item.href=lessonLink(section,chapter);
+        item.setAttribute('aria-label','Open '+chapter.title+(chapter.available?'':' (Under Construction)'));
+      }
+      const label=chapter.available?'Open lesson':chapter.file?'Under Construction':'Pending';
+      item.append(create('span','chapter-id',chapter.id),create('span','chapter-title',chapter.title),create('span','chapter-meta',label));
       li.append(item);chapters.append(li);return {chapter,li};
     });
     if(rows.length)details.append(chapters);else details.append(create('div','section-note','Chapters for this section are pending.'));
@@ -51,19 +55,36 @@ $('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true
 async function boot(){
  if(!slug||!/^[a-z0-9-]+$/.test(slug))throw Error('Choose a subject from the GradStudio catalog.');
  const catalog=await getJSON(new URL('catalog.json',location.href));subject=catalog.subjects[slug];if(!subject)throw Error('This subject is not registered in the catalog.');
- const syllabus=await getJSON(new URL('subjects/'+subject.canonical,siteRoot));
- model=modelAPI.buildPublished(syllabus);
+ if(subject.availability==='published'){
+  model=modelAPI.buildPublished(await getJSON(new URL('subjects/'+subject.canonical,siteRoot)));
+ }else if(subject.availability==='syllabus'){
+  model=modelAPI.buildPlanned(await getJSON(new URL('curricula/'+slug+'.json',location.href)));
+ }else model=modelAPI.pending();
  document.title=subject.title+' · GradStudio';$('subject-title').textContent=$('crumb-subject').textContent=subject.title;
  $('category').textContent=subject.category;$('description').textContent=subject.description||'';$('description').hidden=!subject.description;
  const explore=subject.domain==='artificial-intelligence'?'Explore Intelligence':'Explore Engineering',exploreURL=new URL('subjects/'+(subject.domain==='artificial-intelligence'?'explore-intelligence/':'explore-engineering/'),siteRoot);
  for(const a of [$('explore-top'),$('explore-crumb')]){a.href=exploreURL.href;a.textContent=explore;}
  const cover=$('cover');cover.alt=subject.title+' subject cover';cover.addEventListener('load',()=>{cover.hidden=false;$('cover-fallback').hidden=true;window.gsSubjectTheme?.apply(cover);});cover.addEventListener('error',()=>{const alt=new URL(subject.cover,siteRoot).href;if(cover.src!==alt){cover.src=alt;return;}cover.hidden=true;$('cover-fallback').hidden=false;});
- cover.src=new URL(subject.cover,siteRoot).href;
+ if(subject.cover)cover.src=new URL(subject.cover,siteRoot).href;
+ else $('cover-fallback').hidden=false;
  $('section-count').textContent=model.sections.length.toLocaleString();$('chapter-count').textContent=model.chapters.toLocaleString();
- $('curriculum-caption').textContent='Explore the published curriculum.';
+ const planned=model.state==='syllabus';
+ const pending=model.state==='pending';
+ $('chapter-label').textContent=planned?'Planned chapters':'Chapters';
+ $('curriculum-caption').textContent=planned?'AST syllabus · Lesson content pending.':pending?'Syllabus not yet available.':'Explore the published curriculum.';
+ $('availability').hidden=!planned&&!pending;
+ if(planned)$('availability').textContent=model.chapters?'Syllabus available. Lesson content is pending publication.':'Section outline available. Lessons are pending.';
+ if(pending)$('availability').textContent='Syllabus and lesson content are pending.';
+ if(subject.source){$('source-link').href=subject.source;$('source-link').hidden=false;}
  const first=model.sections.find(section=>section.chapters.some(chapter=>chapter.available));
  if(first){$('start').href=lessonLink(first,first.chapters.find(chapter=>chapter.available));}
- else{$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;}
+ else if(planned){
+  $('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;$('syllabus').hidden=true;
+  $('start').addEventListener('click',event=>{event.preventDefault();search.value='';filter();showCurriculum();});
+ }else if(pending){
+  $('start-label').textContent='Syllabus pending';$('start').querySelector('.play').hidden=true;
+  $('start').removeAttribute('href');$('start').setAttribute('aria-disabled','true');$('syllabus').hidden=true;search.disabled=true;
+ }else{$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;}
  search.value=query.get('q')||'';mount(model);$('loading').hidden=true;$('subject-page').hidden=false;
  window.gsPersonalLibrary?.recordSubject({id:'subject:'+subject.domain+'/'+slug,title:subject.title,href:location.href.split('#')[0],image:cover.src});
 }

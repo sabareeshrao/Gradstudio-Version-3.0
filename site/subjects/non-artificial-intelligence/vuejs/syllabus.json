@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-47",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "vuejs",
+  "title": "Vue.js",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-780",
+      "order": 1,
+      "title": "Vue Foundations and Reactive UI",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-781",
+      "order": 2,
+      "title": "Single-File Components and Application Setup",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-782",
+      "order": 3,
+      "title": "Template Syntax, Directives and Event Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-783",
+      "order": 4,
+      "title": "Reactivity, Refs and Computed Properties",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-784",
+      "order": 5,
+      "title": "Composition API and Composables",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-785",
+      "order": 6,
+      "title": "Props, Emits, Slots and Component Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-786",
+      "order": 7,
+      "title": "Lifecycle, Watchers and Side Effects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-787",
+      "order": 8,
+      "title": "Forms, Validation and Two-Way Binding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-788",
+      "order": 9,
+      "title": "Vue Router and Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-789",
+      "order": 10,
+      "title": "Pinia and Shared State Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-790",
+      "order": 11,
+      "title": "Asynchronous Data and API Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-791",
+      "order": 12,
+      "title": "Transitions, Teleport and Dynamic Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-792",
+      "order": 13,
+      "title": "TypeScript Integration and Component Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-793",
+      "order": 14,
+      "title": "Server Rendering, Hydration and Nuxt Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-794",
+      "order": 15,
+      "title": "Accessibility, Styling and Design Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-795",
+      "order": 16,
+      "title": "Testing, Debugging and Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-796",
+      "order": 17,
+      "title": "Build, Security and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-797",
+      "order": 18,
+      "title": "End-to-End Vue Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-100",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "xml",
+  "title": "XML",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1839",
+      "order": 1,
+      "title": "XML Foundations and Structured Document Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1840",
+      "order": 2,
+      "title": "Elements, Attributes, Names and Document Structure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1841",
+      "order": 3,
+      "title": "Well-Formed XML, Entities and Character Encoding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1842",
+      "order": 4,
+      "title": "Namespaces and Qualified Names",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1843",
+      "order": 5,
+      "title": "DTD, XML Schema and Document Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1844",
+      "order": 6,
+      "title": "XPath and Document Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1845",
+      "order": 7,
+      "title": "XSLT and XML Transformation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1846",
+      "order": 8,
+      "title": "DOM, SAX and Streaming XML Parsers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1847",
+      "order": 9,
+      "title": "XML Serialization, Deserialization and Data Binding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1848",
+      "order": 10,
+      "title": "XML Integration with Programming Languages",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1849",
+      "order": 11,
+      "title": "SOAP, XML-RPC and Enterprise Data Exchange",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1850",
+      "order": 12,
+      "title": "RSS, Atom and XML-Based Document Formats",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1851",
+      "order": 13,
+      "title": "XML Security, Safe Parsing and External Entity Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1852",
+      "order": 14,
+      "title": "Large Documents, Performance and Schema Evolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1853",
+      "order": 15,
+      "title": "XML and JSON Interoperability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1854",
+      "order": 16,
+      "title": "End-to-End XML Processing and Integration Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

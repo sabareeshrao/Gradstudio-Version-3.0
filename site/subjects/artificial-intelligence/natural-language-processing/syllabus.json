@@ -1,0 +1,750 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-4",
+  "domainId": "DOM-AI",
+  "slug": "natural-language-processing",
+  "title": "Natural Language Processing",
+  "prerequisiteSubjectIds": [
+    "SUB-1",
+    "SUB-2"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct language problems, conceptual mechanisms, worked examples, experiments and failure modes. Build on ML and DL, emphasizing language-specific applications instead of repeating mathematical and neural architecture fundamentals. Dedicated LLM, RAG, speech and audio subjects will address those areas in depth. Counts are planning targets, not completed lessons.",
+  "blueprintPolicy": "Canonical section blueprints contain permanent card IDs, titles, order and planning status. Preserve IDs during revisions.",
+  "totals": {
+    "sections": 10,
+    "chapters": 58,
+    "plannedIdeaCards": 697,
+    "titledIdeaCards": 697
+  },
+  "sections": [
+    {
+      "id": "SEC-38",
+      "order": 1,
+      "title": "Language and NLP Foundations",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-38.json",
+      "chapters": [
+        {
+          "id": "CH-277",
+          "order": 1,
+          "title": "Introduction to Natural Language Processing",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3957",
+            "last": "IC-3968"
+          }
+        },
+        {
+          "id": "CH-278",
+          "order": 2,
+          "title": "Linguistic Units and Morphology",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3969",
+            "last": "IC-3979"
+          }
+        },
+        {
+          "id": "CH-279",
+          "order": 3,
+          "title": "Syntax and Grammatical Structure",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3980",
+            "last": "IC-3990"
+          }
+        },
+        {
+          "id": "CH-280",
+          "order": 4,
+          "title": "Semantics and Pragmatics",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3991",
+            "last": "IC-4002"
+          }
+        },
+        {
+          "id": "CH-281",
+          "order": 5,
+          "title": "Language Corpora and Annotation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4003",
+            "last": "IC-4014"
+          }
+        },
+        {
+          "id": "CH-282",
+          "order": 6,
+          "title": "NLP Task Taxonomy and Baselines",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4015",
+            "last": "IC-4025"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-39",
+      "order": 2,
+      "title": "Text Processing and Tokenization",
+      "plannedIdeaCards": 71,
+      "cardBlueprint": "card-blueprints/SEC-39.json",
+      "chapters": [
+        {
+          "id": "CH-283",
+          "order": 1,
+          "title": "Unicode and Text Normalization",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4026",
+            "last": "IC-4036"
+          }
+        },
+        {
+          "id": "CH-284",
+          "order": 2,
+          "title": "Text Cleaning and Document Extraction",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4037",
+            "last": "IC-4048"
+          }
+        },
+        {
+          "id": "CH-285",
+          "order": 3,
+          "title": "Sentence and Word Segmentation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4049",
+            "last": "IC-4059"
+          }
+        },
+        {
+          "id": "CH-286",
+          "order": 4,
+          "title": "Stemming, Lemmatization and Stopwords",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4060",
+            "last": "IC-4070"
+          }
+        },
+        {
+          "id": "CH-287",
+          "order": 5,
+          "title": "Subword Tokenization",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4071",
+            "last": "IC-4084"
+          }
+        },
+        {
+          "id": "CH-288",
+          "order": 6,
+          "title": "Text Preprocessing Pipelines",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4085",
+            "last": "IC-4096"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-40",
+      "order": 3,
+      "title": "Statistical Language and Classical Representations",
+      "plannedIdeaCards": 75,
+      "cardBlueprint": "card-blueprints/SEC-40.json",
+      "chapters": [
+        {
+          "id": "CH-289",
+          "order": 1,
+          "title": "Bag-of-Words and Sparse Text Features",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4097",
+            "last": "IC-4108"
+          }
+        },
+        {
+          "id": "CH-290",
+          "order": 2,
+          "title": "TF-IDF and Lexical Similarity",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4109",
+            "last": "IC-4120"
+          }
+        },
+        {
+          "id": "CH-291",
+          "order": 3,
+          "title": "N-Gram Language Models",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4121",
+            "last": "IC-4134"
+          }
+        },
+        {
+          "id": "CH-292",
+          "order": 4,
+          "title": "Statistical Tagging and Sequence Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4135",
+            "last": "IC-4146"
+          }
+        },
+        {
+          "id": "CH-293",
+          "order": 5,
+          "title": "Word Embeddings",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4147",
+            "last": "IC-4159"
+          }
+        },
+        {
+          "id": "CH-294",
+          "order": 6,
+          "title": "Topic Modeling and Document Representation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4160",
+            "last": "IC-4171"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-41",
+      "order": 4,
+      "title": "Neural Language Representations",
+      "plannedIdeaCards": 71,
+      "cardBlueprint": "card-blueprints/SEC-41.json",
+      "chapters": [
+        {
+          "id": "CH-295",
+          "order": 1,
+          "title": "Contextual Word Representations",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4172",
+            "last": "IC-4182"
+          }
+        },
+        {
+          "id": "CH-296",
+          "order": 2,
+          "title": "Neural Language Modeling",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4183",
+            "last": "IC-4195"
+          }
+        },
+        {
+          "id": "CH-297",
+          "order": 3,
+          "title": "Sentence and Document Embeddings",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4196",
+            "last": "IC-4207"
+          }
+        },
+        {
+          "id": "CH-298",
+          "order": 4,
+          "title": "Pretrained Language Encoders",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4208",
+            "last": "IC-4219"
+          }
+        },
+        {
+          "id": "CH-299",
+          "order": 5,
+          "title": "Encoder, Decoder and Sequence-to-Sequence NLP",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4220",
+            "last": "IC-4230"
+          }
+        },
+        {
+          "id": "CH-300",
+          "order": 6,
+          "title": "Adapting Language Models to NLP Tasks",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4231",
+            "last": "IC-4242"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-42",
+      "order": 5,
+      "title": "Language Understanding and Structured Prediction",
+      "plannedIdeaCards": 74,
+      "cardBlueprint": "card-blueprints/SEC-42.json",
+      "chapters": [
+        {
+          "id": "CH-301",
+          "order": 1,
+          "title": "Text Classification and Sentiment Analysis",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4243",
+            "last": "IC-4254"
+          }
+        },
+        {
+          "id": "CH-302",
+          "order": 2,
+          "title": "Part-of-Speech Tagging",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4255",
+            "last": "IC-4265"
+          }
+        },
+        {
+          "id": "CH-303",
+          "order": 3,
+          "title": "Named Entity Recognition",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4266",
+            "last": "IC-4278"
+          }
+        },
+        {
+          "id": "CH-304",
+          "order": 4,
+          "title": "Constituency and Dependency Parsing",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4279",
+            "last": "IC-4291"
+          }
+        },
+        {
+          "id": "CH-305",
+          "order": 5,
+          "title": "Semantic Role Labeling and Relation Extraction",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4292",
+            "last": "IC-4304"
+          }
+        },
+        {
+          "id": "CH-306",
+          "order": 6,
+          "title": "Coreference, Entity Linking and Discourse",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4305",
+            "last": "IC-4316"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-43",
+      "order": 6,
+      "title": "Semantic Matching, Retrieval and Question Answering",
+      "plannedIdeaCards": 74,
+      "cardBlueprint": "card-blueprints/SEC-43.json",
+      "chapters": [
+        {
+          "id": "CH-307",
+          "order": 1,
+          "title": "Information Retrieval Foundations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4317",
+            "last": "IC-4328"
+          }
+        },
+        {
+          "id": "CH-308",
+          "order": 2,
+          "title": "Semantic Search and Neural Retrieval",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4329",
+            "last": "IC-4341"
+          }
+        },
+        {
+          "id": "CH-309",
+          "order": 3,
+          "title": "Text Similarity and Paraphrase Detection",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4342",
+            "last": "IC-4353"
+          }
+        },
+        {
+          "id": "CH-310",
+          "order": 4,
+          "title": "Natural Language Inference",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4354",
+            "last": "IC-4365"
+          }
+        },
+        {
+          "id": "CH-311",
+          "order": 5,
+          "title": "Extractive Question Answering",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4366",
+            "last": "IC-4378"
+          }
+        },
+        {
+          "id": "CH-312",
+          "order": 6,
+          "title": "Open-Domain and Multi-Hop Question Answering",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4379",
+            "last": "IC-4390"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-44",
+      "order": 7,
+      "title": "Natural Language Generation and Translation",
+      "plannedIdeaCards": 73,
+      "cardBlueprint": "card-blueprints/SEC-44.json",
+      "chapters": [
+        {
+          "id": "CH-313",
+          "order": 1,
+          "title": "Text Generation Foundations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4391",
+            "last": "IC-4402"
+          }
+        },
+        {
+          "id": "CH-314",
+          "order": 2,
+          "title": "Machine Translation",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4403",
+            "last": "IC-4415"
+          }
+        },
+        {
+          "id": "CH-315",
+          "order": 3,
+          "title": "Text Summarization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4416",
+            "last": "IC-4427"
+          }
+        },
+        {
+          "id": "CH-316",
+          "order": 4,
+          "title": "Dialogue Systems",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4428",
+            "last": "IC-4439"
+          }
+        },
+        {
+          "id": "CH-317",
+          "order": 5,
+          "title": "Text Editing and Controlled Generation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4440",
+            "last": "IC-4451"
+          }
+        },
+        {
+          "id": "CH-318",
+          "order": 6,
+          "title": "Generation Evaluation and Failure Modes",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4452",
+            "last": "IC-4463"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-45",
+      "order": 8,
+      "title": "Multilingual and Low-Resource NLP",
+      "plannedIdeaCards": 42,
+      "cardBlueprint": "card-blueprints/SEC-45.json",
+      "chapters": [
+        {
+          "id": "CH-319",
+          "order": 1,
+          "title": "Multilingual Text Representation",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4464",
+            "last": "IC-4473"
+          }
+        },
+        {
+          "id": "CH-320",
+          "order": 2,
+          "title": "Cross-Lingual Transfer",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4474",
+            "last": "IC-4484"
+          }
+        },
+        {
+          "id": "CH-321",
+          "order": 3,
+          "title": "Low-Resource and Domain-Specific NLP",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4485",
+            "last": "IC-4495"
+          }
+        },
+        {
+          "id": "CH-322",
+          "order": 4,
+          "title": "Multilingual Evaluation and Localization",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4496",
+            "last": "IC-4505"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-46",
+      "order": 9,
+      "title": "NLP Evaluation, Engineering and Responsible Deployment",
+      "plannedIdeaCards": 71,
+      "cardBlueprint": "card-blueprints/SEC-46.json",
+      "chapters": [
+        {
+          "id": "CH-323",
+          "order": 1,
+          "title": "Dataset Splits and Benchmark Design",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4506",
+            "last": "IC-4516"
+          }
+        },
+        {
+          "id": "CH-324",
+          "order": 2,
+          "title": "Classification, Tagging and Retrieval Metrics",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4517",
+            "last": "IC-4528"
+          }
+        },
+        {
+          "id": "CH-325",
+          "order": 3,
+          "title": "Error Analysis and Robustness",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4529",
+            "last": "IC-4540"
+          }
+        },
+        {
+          "id": "CH-326",
+          "order": 4,
+          "title": "Privacy, Fairness and Responsible NLP",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4541",
+            "last": "IC-4552"
+          }
+        },
+        {
+          "id": "CH-327",
+          "order": 5,
+          "title": "NLP Libraries and Pipeline Implementation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4553",
+            "last": "IC-4564"
+          }
+        },
+        {
+          "id": "CH-328",
+          "order": 6,
+          "title": "Serving and Monitoring NLP Systems",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4565",
+            "last": "IC-4576"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-47",
+      "order": 10,
+      "title": "End-to-End NLP Projects",
+      "plannedIdeaCards": 77,
+      "cardBlueprint": "card-blueprints/SEC-47.json",
+      "chapters": [
+        {
+          "id": "CH-329",
+          "order": 1,
+          "title": "Project: Sentiment and Intent Classification",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4577",
+            "last": "IC-4588"
+          }
+        },
+        {
+          "id": "CH-330",
+          "order": 2,
+          "title": "Project: Entity and Relation Extraction",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4589",
+            "last": "IC-4600"
+          }
+        },
+        {
+          "id": "CH-331",
+          "order": 3,
+          "title": "Project: Semantic Document Search",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4601",
+            "last": "IC-4613"
+          }
+        },
+        {
+          "id": "CH-332",
+          "order": 4,
+          "title": "Project: Evidence-Grounded Question Answering",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4614",
+            "last": "IC-4625"
+          }
+        },
+        {
+          "id": "CH-333",
+          "order": 5,
+          "title": "Project: Multilingual Translation and Summarization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4626",
+            "last": "IC-4637"
+          }
+        },
+        {
+          "id": "CH-334",
+          "order": 6,
+          "title": "Project: Production NLP Capstone",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4638",
+            "last": "IC-4653"
+          }
+        }
+      ]
+    }
+  ]
+}

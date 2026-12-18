@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-113",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "playwright",
+  "title": "Playwright",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2079",
+      "order": 1,
+      "title": "Playwright Foundations and Browser Automation Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2080",
+      "order": 2,
+      "title": "Installation, Test Runner and Project Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2081",
+      "order": 3,
+      "title": "Browser, Context and Page Lifecycles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2082",
+      "order": 4,
+      "title": "Locators, Selectors and Accessibility-Based Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2083",
+      "order": 5,
+      "title": "User Actions, Forms and Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2084",
+      "order": 6,
+      "title": "Assertions, Auto-Waiting and Web-First Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2085",
+      "order": 7,
+      "title": "Fixtures, Hooks and Test Isolation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2086",
+      "order": 8,
+      "title": "Authentication, Storage State and Session Reuse",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2087",
+      "order": 9,
+      "title": "Network Interception, Mocking and API Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2088",
+      "order": 10,
+      "title": "Multiple Tabs, Frames, Downloads and Uploads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2089",
+      "order": 11,
+      "title": "Cross-Browser and Mobile Emulation Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2090",
+      "order": 12,
+      "title": "Screenshots, Traces and Visual Regression",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2091",
+      "order": 13,
+      "title": "Parallel Execution, Sharding and Test Retries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2092",
+      "order": 14,
+      "title": "Page Objects and Maintainable Test Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2093",
+      "order": 15,
+      "title": "CI/CD Integration, Reporting and Artifacts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2094",
+      "order": 16,
+      "title": "Debugging, Flakiness and Test Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2095",
+      "order": 17,
+      "title": "Secure Test Data and Environment Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2096",
+      "order": 18,
+      "title": "End-to-End Playwright Testing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

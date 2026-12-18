@@ -1,0 +1,858 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-5",
+  "domainId": "DOM-AI",
+  "slug": "computer-vision",
+  "title": "Computer Vision",
+  "prerequisiteSubjectIds": [
+    "SUB-1",
+    "SUB-2"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct visual problems, geometric mechanisms, worked examples, experiments and failure modes. Cover classical image processing and geometry before learned recognition, video, 3D and deployment. Build on ML and DL rather than repeating their general mathematical and neural foundations. Counts are planning targets, not completed lessons.",
+  "blueprintPolicy": "Canonical section blueprints contain permanent card IDs, titles, order and planning status. Preserve IDs during revisions.",
+  "totals": {
+    "sections": 11,
+    "chapters": 67,
+    "plannedIdeaCards": 794,
+    "titledIdeaCards": 794
+  },
+  "sections": [
+    {
+      "id": "SEC-48",
+      "order": 1,
+      "title": "Visual Computing Foundations",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-48.json",
+      "chapters": [
+        {
+          "id": "CH-335",
+          "order": 1,
+          "title": "Introduction to Computer Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4654",
+            "last": "IC-4665"
+          }
+        },
+        {
+          "id": "CH-336",
+          "order": 2,
+          "title": "Image Formation and Cameras",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4666",
+            "last": "IC-4676"
+          }
+        },
+        {
+          "id": "CH-337",
+          "order": 3,
+          "title": "Digital Images and Color",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4677",
+            "last": "IC-4688"
+          }
+        },
+        {
+          "id": "CH-338",
+          "order": 4,
+          "title": "Spatial Coordinates and Image Geometry",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4689",
+            "last": "IC-4700"
+          }
+        },
+        {
+          "id": "CH-339",
+          "order": 5,
+          "title": "Vision Datasets and Annotation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4701",
+            "last": "IC-4712"
+          }
+        },
+        {
+          "id": "CH-340",
+          "order": 6,
+          "title": "Visual Task Design and Baselines",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4713",
+            "last": "IC-4722"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-49",
+      "order": 2,
+      "title": "Image Processing and Signal Analysis",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-49.json",
+      "chapters": [
+        {
+          "id": "CH-341",
+          "order": 1,
+          "title": "Intensity and Histogram Transformations",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4723",
+            "last": "IC-4733"
+          }
+        },
+        {
+          "id": "CH-342",
+          "order": 2,
+          "title": "Spatial Filtering and Noise Reduction",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4734",
+            "last": "IC-4744"
+          }
+        },
+        {
+          "id": "CH-343",
+          "order": 3,
+          "title": "Edges and Gradient Operators",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4745",
+            "last": "IC-4756"
+          }
+        },
+        {
+          "id": "CH-344",
+          "order": 4,
+          "title": "Frequency-Domain Image Processing",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4757",
+            "last": "IC-4768"
+          }
+        },
+        {
+          "id": "CH-345",
+          "order": 5,
+          "title": "Morphological Image Processing",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4769",
+            "last": "IC-4779"
+          }
+        },
+        {
+          "id": "CH-346",
+          "order": 6,
+          "title": "Image Resizing, Restoration and Quality",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4780",
+            "last": "IC-4791"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-50",
+      "order": 3,
+      "title": "Classical Features and Geometric Vision",
+      "plannedIdeaCards": 73,
+      "cardBlueprint": "card-blueprints/SEC-50.json",
+      "chapters": [
+        {
+          "id": "CH-347",
+          "order": 1,
+          "title": "Corners, Keypoints and Local Descriptors",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4792",
+            "last": "IC-4804"
+          }
+        },
+        {
+          "id": "CH-348",
+          "order": 2,
+          "title": "Feature Matching and Robust Estimation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4805",
+            "last": "IC-4816"
+          }
+        },
+        {
+          "id": "CH-349",
+          "order": 3,
+          "title": "Homographies and Image Stitching",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4817",
+            "last": "IC-4828"
+          }
+        },
+        {
+          "id": "CH-350",
+          "order": 4,
+          "title": "Shape, Texture and Classical Recognition",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4829",
+            "last": "IC-4840"
+          }
+        },
+        {
+          "id": "CH-351",
+          "order": 5,
+          "title": "Camera Calibration and Projective Geometry",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4841",
+            "last": "IC-4852"
+          }
+        },
+        {
+          "id": "CH-352",
+          "order": 6,
+          "title": "Epipolar Geometry and Stereo Foundations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4853",
+            "last": "IC-4864"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-51",
+      "order": 4,
+      "title": "Image Recognition and Visual Representations",
+      "plannedIdeaCards": 70,
+      "cardBlueprint": "card-blueprints/SEC-51.json",
+      "chapters": [
+        {
+          "id": "CH-353",
+          "order": 1,
+          "title": "Image Classification",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4865",
+            "last": "IC-4876"
+          }
+        },
+        {
+          "id": "CH-354",
+          "order": 2,
+          "title": "Convolutional Feature Extraction for Vision",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4877",
+            "last": "IC-4887"
+          }
+        },
+        {
+          "id": "CH-355",
+          "order": 3,
+          "title": "Vision Transformers and Patch Representations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4888",
+            "last": "IC-4899"
+          }
+        },
+        {
+          "id": "CH-356",
+          "order": 4,
+          "title": "Transfer Learning for Visual Tasks",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4900",
+            "last": "IC-4910"
+          }
+        },
+        {
+          "id": "CH-357",
+          "order": 5,
+          "title": "Visual Self-Supervision and Image Embeddings",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4911",
+            "last": "IC-4922"
+          }
+        },
+        {
+          "id": "CH-358",
+          "order": 6,
+          "title": "Fine-Grained, Few-Shot and Open-Set Recognition",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4923",
+            "last": "IC-4934"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-52",
+      "order": 5,
+      "title": "Object Detection and Spatial Localization",
+      "plannedIdeaCards": 73,
+      "cardBlueprint": "card-blueprints/SEC-52.json",
+      "chapters": [
+        {
+          "id": "CH-359",
+          "order": 1,
+          "title": "Bounding Boxes and Localization Geometry",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4935",
+            "last": "IC-4946"
+          }
+        },
+        {
+          "id": "CH-360",
+          "order": 2,
+          "title": "Two-Stage Object Detectors",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4947",
+            "last": "IC-4958"
+          }
+        },
+        {
+          "id": "CH-361",
+          "order": 3,
+          "title": "One-Stage and Anchor-Free Detection",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4959",
+            "last": "IC-4970"
+          }
+        },
+        {
+          "id": "CH-362",
+          "order": 4,
+          "title": "Transformer-Based Object Detection",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4971",
+            "last": "IC-4982"
+          }
+        },
+        {
+          "id": "CH-363",
+          "order": 5,
+          "title": "Detection Postprocessing and Evaluation",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4983",
+            "last": "IC-4995"
+          }
+        },
+        {
+          "id": "CH-364",
+          "order": 6,
+          "title": "Small Objects, Crowds and Domain Adaptation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-4996",
+            "last": "IC-5007"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-53",
+      "order": 6,
+      "title": "Segmentation, Pose and Structured Vision",
+      "plannedIdeaCards": 72,
+      "cardBlueprint": "card-blueprints/SEC-53.json",
+      "chapters": [
+        {
+          "id": "CH-365",
+          "order": 1,
+          "title": "Semantic Segmentation",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5008",
+            "last": "IC-5020"
+          }
+        },
+        {
+          "id": "CH-366",
+          "order": 2,
+          "title": "Instance and Panoptic Segmentation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5021",
+            "last": "IC-5032"
+          }
+        },
+        {
+          "id": "CH-367",
+          "order": 3,
+          "title": "Interactive and Promptable Segmentation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5033",
+            "last": "IC-5044"
+          }
+        },
+        {
+          "id": "CH-368",
+          "order": 4,
+          "title": "Human Pose and Landmark Estimation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5045",
+            "last": "IC-5056"
+          }
+        },
+        {
+          "id": "CH-369",
+          "order": 5,
+          "title": "Optical Character Recognition and Document Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5057",
+            "last": "IC-5068"
+          }
+        },
+        {
+          "id": "CH-370",
+          "order": 6,
+          "title": "Boundary, Saliency and Visual Quality Estimation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5069",
+            "last": "IC-5079"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-54",
+      "order": 7,
+      "title": "Video Understanding and Visual Tracking",
+      "plannedIdeaCards": 66,
+      "cardBlueprint": "card-blueprints/SEC-54.json",
+      "chapters": [
+        {
+          "id": "CH-371",
+          "order": 1,
+          "title": "Video Representation and Temporal Sampling",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5080",
+            "last": "IC-5089"
+          }
+        },
+        {
+          "id": "CH-372",
+          "order": 2,
+          "title": "Optical Flow and Motion Estimation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5090",
+            "last": "IC-5101"
+          }
+        },
+        {
+          "id": "CH-373",
+          "order": 3,
+          "title": "Single-Object Visual Tracking",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5102",
+            "last": "IC-5111"
+          }
+        },
+        {
+          "id": "CH-374",
+          "order": 4,
+          "title": "Multi-Object Tracking",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5112",
+            "last": "IC-5123"
+          }
+        },
+        {
+          "id": "CH-375",
+          "order": 5,
+          "title": "Action Recognition and Video Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5124",
+            "last": "IC-5134"
+          }
+        },
+        {
+          "id": "CH-376",
+          "order": 6,
+          "title": "Video Analytics and Event Detection",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5135",
+            "last": "IC-5145"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-55",
+      "order": 8,
+      "title": "Three-Dimensional Vision and Scene Reconstruction",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-55.json",
+      "chapters": [
+        {
+          "id": "CH-377",
+          "order": 1,
+          "title": "Stereo Depth Estimation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5146",
+            "last": "IC-5157"
+          }
+        },
+        {
+          "id": "CH-378",
+          "order": 2,
+          "title": "Monocular Depth Estimation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5158",
+            "last": "IC-5168"
+          }
+        },
+        {
+          "id": "CH-379",
+          "order": 3,
+          "title": "Point Clouds and 3D Representations",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5169",
+            "last": "IC-5179"
+          }
+        },
+        {
+          "id": "CH-380",
+          "order": 4,
+          "title": "Structure from Motion",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5180",
+            "last": "IC-5190"
+          }
+        },
+        {
+          "id": "CH-381",
+          "order": 5,
+          "title": "Visual Odometry and SLAM",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5191",
+            "last": "IC-5202"
+          }
+        },
+        {
+          "id": "CH-382",
+          "order": 6,
+          "title": "Neural Scene Representations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5203",
+            "last": "IC-5214"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-56",
+      "order": 9,
+      "title": "Image Restoration, Generation and Multimodal Vision",
+      "plannedIdeaCards": 70,
+      "cardBlueprint": "card-blueprints/SEC-56.json",
+      "chapters": [
+        {
+          "id": "CH-383",
+          "order": 1,
+          "title": "Image Super-Resolution",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5215",
+            "last": "IC-5225"
+          }
+        },
+        {
+          "id": "CH-384",
+          "order": 2,
+          "title": "Denoising, Deblurring and Inpainting",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5226",
+            "last": "IC-5236"
+          }
+        },
+        {
+          "id": "CH-385",
+          "order": 3,
+          "title": "Image Generation and Editing for Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5237",
+            "last": "IC-5248"
+          }
+        },
+        {
+          "id": "CH-386",
+          "order": 4,
+          "title": "Vision-Language Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5249",
+            "last": "IC-5260"
+          }
+        },
+        {
+          "id": "CH-387",
+          "order": 5,
+          "title": "Visual Anomaly Detection and Inspection",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5261",
+            "last": "IC-5272"
+          }
+        },
+        {
+          "id": "CH-388",
+          "order": 6,
+          "title": "Robustness and Domain Generalization in Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5273",
+            "last": "IC-5284"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-57",
+      "order": 10,
+      "title": "Computer Vision Engineering and Evaluation",
+      "plannedIdeaCards": 72,
+      "cardBlueprint": "card-blueprints/SEC-57.json",
+      "chapters": [
+        {
+          "id": "CH-389",
+          "order": 1,
+          "title": "OpenCV and Image Processing Pipelines",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5285",
+            "last": "IC-5296"
+          }
+        },
+        {
+          "id": "CH-390",
+          "order": 2,
+          "title": "Vision Data Loaders and Augmentation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5297",
+            "last": "IC-5308"
+          }
+        },
+        {
+          "id": "CH-391",
+          "order": 3,
+          "title": "Training and Evaluating Visual Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5309",
+            "last": "IC-5320"
+          }
+        },
+        {
+          "id": "CH-392",
+          "order": 4,
+          "title": "Explainability and Responsible Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5321",
+            "last": "IC-5332"
+          }
+        },
+        {
+          "id": "CH-393",
+          "order": 5,
+          "title": "Real-Time and Edge Vision",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5333",
+            "last": "IC-5344"
+          }
+        },
+        {
+          "id": "CH-394",
+          "order": 6,
+          "title": "Production Vision Monitoring",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5345",
+            "last": "IC-5356"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-58",
+      "order": 11,
+      "title": "End-to-End Computer Vision Projects",
+      "plannedIdeaCards": 91,
+      "cardBlueprint": "card-blueprints/SEC-58.json",
+      "chapters": [
+        {
+          "id": "CH-395",
+          "order": 1,
+          "title": "Project: Classical Document Scanner",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5357",
+            "last": "IC-5368"
+          }
+        },
+        {
+          "id": "CH-396",
+          "order": 2,
+          "title": "Project: Image Classification and Defect Inspection",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5369",
+            "last": "IC-5381"
+          }
+        },
+        {
+          "id": "CH-397",
+          "order": 3,
+          "title": "Project: Object Detection in Images",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5382",
+            "last": "IC-5394"
+          }
+        },
+        {
+          "id": "CH-398",
+          "order": 4,
+          "title": "Project: Semantic Segmentation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5395",
+            "last": "IC-5406"
+          }
+        },
+        {
+          "id": "CH-399",
+          "order": 5,
+          "title": "Project: Video Tracking and Counting",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5407",
+            "last": "IC-5419"
+          }
+        },
+        {
+          "id": "CH-400",
+          "order": 6,
+          "title": "Project: Stereo Reconstruction and Visual Measurement",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5420",
+            "last": "IC-5431"
+          }
+        },
+        {
+          "id": "CH-401",
+          "order": 7,
+          "title": "Project: Production Computer Vision Capstone",
+          "plannedIdeaCards": 16,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-5432",
+            "last": "IC-5447"
+          }
+        }
+      ]
+    }
+  ]
+}

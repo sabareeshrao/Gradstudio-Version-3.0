@@ -1,0 +1,12 @@
+A model learns patterns from examples.
+A dataset contains observations and labels.
+A neural network transforms input into output.
+A generator produces new samples from noise.
+A discriminator compares real and generated samples.
+An encoder maps observations into a latent space.
+A decoder reconstructs observations from latent vectors.
+A token represents a unit of text.
+A transformer attends to relationships between tokens.
+A validation set evaluates a model on unseen examples.
+A seed makes a random experiment reproducible.
+A good experiment records its data and configuration.

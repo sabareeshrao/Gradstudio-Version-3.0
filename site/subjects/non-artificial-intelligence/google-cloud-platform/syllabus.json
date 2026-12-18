@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-57",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "google-cloud-platform",
+  "title": "Google Cloud Platform",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 24,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-980",
+      "order": 1,
+      "title": "Google Cloud Foundations and Shared Responsibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-981",
+      "order": 2,
+      "title": "Regions, Zones, Projects and Resource Hierarchy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-982",
+      "order": 3,
+      "title": "Cloud IAM, Service Accounts and Organization Policies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-983",
+      "order": 4,
+      "title": "VPC Networks, Subnets, Routing and Firewall Rules",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-984",
+      "order": 5,
+      "title": "Compute Engine, Images, Disks and Instance Groups",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-985",
+      "order": 6,
+      "title": "Cloud Load Balancing, Cloud DNS and Cloud CDN",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-986",
+      "order": 7,
+      "title": "Cloud Storage and Object Lifecycle Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-987",
+      "order": 8,
+      "title": "Cloud SQL, AlloyDB and Spanner",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-988",
+      "order": 9,
+      "title": "Firestore, Bigtable and Memorystore",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-989",
+      "order": 10,
+      "title": "Cloud Run and Serverless Container Applications",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-990",
+      "order": 11,
+      "title": "Cloud Run Functions and Event-Driven Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-991",
+      "order": 12,
+      "title": "Artifact Registry and Container Image Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-992",
+      "order": 13,
+      "title": "Google Kubernetes Engine (GKE)",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-993",
+      "order": 14,
+      "title": "Pub/Sub, Eventarc, Workflows and Cloud Tasks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-994",
+      "order": 15,
+      "title": "API Gateway and Service Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-995",
+      "order": 16,
+      "title": "BigQuery and Data Warehouse Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-996",
+      "order": 17,
+      "title": "Dataflow, Dataproc and Data Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-997",
+      "order": 18,
+      "title": "Vertex AI and Managed AI Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-998",
+      "order": 19,
+      "title": "Infrastructure as Code and Cloud Deployment Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-999",
+      "order": 20,
+      "title": "Cloud Logging, Monitoring, Tracing and Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1000",
+      "order": 21,
+      "title": "Secret Manager, Cloud KMS and Security Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1001",
+      "order": 22,
+      "title": "Hybrid Connectivity, Migration and Disaster Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1002",
+      "order": 23,
+      "title": "Billing, Quotas and Cloud Cost Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1003",
+      "order": 24,
+      "title": "Google Cloud Well-Architected Design and End-to-End Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

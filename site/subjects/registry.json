@@ -1,0 +1,1168 @@
+{
+  "schemaVersion": 1,
+  "identityPolicy": "Globally unique type-prefixed increasing integers without zero padding. IDs never change or get reused; display order is separate. Allocate new IDs only after checking the latest registry; serialize registry updates to avoid collisions.",
+  "nextIds": {
+    "subject": 156,
+    "section": 2456,
+    "chapter": 986,
+    "ideaCard": 6690,
+    "simulation": 1
+  },
+  "subjects": [
+    {
+      "id": "SUB-1",
+      "domainId": "DOM-AI",
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "syllabus": "artificial-intelligence/machine-learning/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-1",
+        "last": "IC-2049",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-2",
+      "domainId": "DOM-AI",
+      "slug": "deep-learning",
+      "title": "Deep Learning",
+      "syllabus": "artificial-intelligence/deep-learning/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-2050",
+        "last": "IC-3257",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-3",
+      "domainId": "DOM-AI",
+      "slug": "reinforcement-learning",
+      "title": "Reinforcement Learning",
+      "syllabus": "artificial-intelligence/reinforcement-learning/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-3258",
+        "last": "IC-3956",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-4",
+      "domainId": "DOM-AI",
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing",
+      "syllabus": "artificial-intelligence/natural-language-processing/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-3957",
+        "last": "IC-4653",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-5",
+      "domainId": "DOM-AI",
+      "slug": "computer-vision",
+      "title": "Computer Vision",
+      "syllabus": "artificial-intelligence/computer-vision/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-4654",
+        "last": "IC-5447",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-6",
+      "domainId": "DOM-AI",
+      "slug": "speech-and-audio-ai",
+      "title": "Speech and Audio AI",
+      "syllabus": "artificial-intelligence/speech-and-audio-ai/syllabus.json",
+      "ideaCardIdRange": {
+        "first": "IC-5448",
+        "last": "IC-6075",
+        "status": "allocated"
+      }
+    },
+    {
+      "id": "SUB-8",
+      "domainId": "DOM-AI",
+      "slug": "expert-systems",
+      "title": "Expert Systems",
+      "syllabus": "artificial-intelligence/expert-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-9",
+      "domainId": "DOM-AI",
+      "slug": "knowledge-representation-and-reasoning",
+      "title": "Knowledge Representation and Reasoning",
+      "syllabus": "artificial-intelligence/knowledge-representation-and-reasoning/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-10",
+      "domainId": "DOM-AI",
+      "slug": "evolutionary-computing",
+      "title": "Evolutionary Computing",
+      "syllabus": "artificial-intelligence/evolutionary-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-11",
+      "domainId": "DOM-AI",
+      "slug": "fuzzy-logic",
+      "title": "Fuzzy Logic",
+      "syllabus": "artificial-intelligence/fuzzy-logic/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-12",
+      "domainId": "DOM-AI",
+      "slug": "probabilistic-ai",
+      "title": "Probabilistic AI",
+      "syllabus": "artificial-intelligence/probabilistic-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-13",
+      "domainId": "DOM-AI",
+      "slug": "automated-planning-and-scheduling",
+      "title": "Automated Planning and Scheduling",
+      "syllabus": "artificial-intelligence/automated-planning-and-scheduling/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-14",
+      "domainId": "DOM-AI",
+      "slug": "computational-intelligence",
+      "title": "Computational Intelligence",
+      "syllabus": "artificial-intelligence/computational-intelligence/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-15",
+      "domainId": "DOM-AI",
+      "slug": "generative-ai",
+      "title": "Generative AI",
+      "syllabus": "artificial-intelligence/generative-ai/syllabus.json",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-814",
+        "last": "CH-866",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 53
+    },
+    {
+      "id": "SUB-16",
+      "domainId": "DOM-AI",
+      "slug": "large-language-models",
+      "title": "Large Language Models",
+      "syllabus": "artificial-intelligence/large-language-models/syllabus.json",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-867",
+        "last": "CH-928",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 62
+    },
+    {
+      "id": "SUB-17",
+      "domainId": "DOM-AI",
+      "slug": "multimodal-ai",
+      "title": "Multimodal AI",
+      "syllabus": "artificial-intelligence/multimodal-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-18",
+      "domainId": "DOM-AI",
+      "slug": "agentic-ai",
+      "title": "Agentic AI",
+      "syllabus": "artificial-intelligence/agentic-ai/syllabus.json",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-513",
+        "last": "CH-615",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 103
+    },
+    {
+      "id": "SUB-19",
+      "domainId": "DOM-AI",
+      "slug": "multi-agent-systems",
+      "title": "Multi-Agent Systems",
+      "syllabus": "artificial-intelligence/multi-agent-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-20",
+      "domainId": "DOM-AI",
+      "slug": "retrieval-augmented-generation",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "syllabus": "artificial-intelligence/retrieval-augmented-generation/syllabus.json",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-929",
+        "last": "CH-985",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 57
+    },
+    {
+      "id": "SUB-21",
+      "domainId": "DOM-AI",
+      "slug": "explainable-ai",
+      "title": "Explainable AI (XAI)",
+      "syllabus": "artificial-intelligence/explainable-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-23",
+      "domainId": "DOM-AI",
+      "slug": "embodied-ai",
+      "title": "Embodied AI",
+      "syllabus": "artificial-intelligence/embodied-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-24",
+      "domainId": "DOM-AI",
+      "slug": "artificial-general-intelligence",
+      "title": "Artificial General Intelligence (AGI)",
+      "syllabus": "artificial-intelligence/artificial-general-intelligence/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-25",
+      "domainId": "DOM-AI",
+      "slug": "ai-engineering",
+      "title": "AI Engineering",
+      "syllabus": "artificial-intelligence/ai-engineering/syllabus.json",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "chapterIdRange": {
+        "first": "CH-616",
+        "last": "CH-813",
+        "status": "allocated"
+      },
+      "allocatedRoadmapChapters": 198
+    },
+    {
+      "id": "SUB-26",
+      "domainId": "DOM-AI",
+      "slug": "mlops",
+      "title": "MLOps",
+      "syllabus": "artificial-intelligence/mlops/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-27",
+      "domainId": "DOM-AI",
+      "slug": "llmops",
+      "title": "LLMOps",
+      "syllabus": "artificial-intelligence/llmops/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-28",
+      "domainId": "DOM-AI",
+      "slug": "edge-ai",
+      "title": "Edge AI",
+      "syllabus": "artificial-intelligence/edge-ai/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-29",
+      "domainId": "DOM-AI",
+      "slug": "ai-infrastructure-and-accelerated-computing",
+      "title": "AI Infrastructure and Accelerated Computing",
+      "syllabus": "artificial-intelligence/ai-infrastructure-and-accelerated-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-30",
+      "domainId": "DOM-AI",
+      "slug": "ai-safety-security-and-alignment",
+      "title": "AI Safety, Security and Alignment",
+      "syllabus": "artificial-intelligence/ai-safety-security-and-alignment/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-31",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "python",
+      "title": "Python",
+      "syllabus": "non-artificial-intelligence/python/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-32",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "java",
+      "title": "Java",
+      "syllabus": "non-artificial-intelligence/java/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-33",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "javascript",
+      "title": "JavaScript",
+      "syllabus": "non-artificial-intelligence/javascript/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-34",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "typescript",
+      "title": "TypeScript",
+      "syllabus": "non-artificial-intelligence/typescript/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-35",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "c",
+      "title": "C",
+      "syllabus": "non-artificial-intelligence/c/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-36",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "cpp",
+      "title": "C++",
+      "syllabus": "non-artificial-intelligence/cpp/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-37",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "csharp",
+      "title": "C#",
+      "syllabus": "non-artificial-intelligence/csharp/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-38",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "go",
+      "title": "Go",
+      "syllabus": "non-artificial-intelligence/go/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-39",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "rust",
+      "title": "Rust",
+      "syllabus": "non-artificial-intelligence/rust/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-40",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "kotlin",
+      "title": "Kotlin",
+      "syllabus": "non-artificial-intelligence/kotlin/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-41",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "swift",
+      "title": "Swift",
+      "syllabus": "non-artificial-intelligence/swift/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-42",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "php",
+      "title": "PHP",
+      "syllabus": "non-artificial-intelligence/php/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-43",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "html",
+      "title": "HTML",
+      "syllabus": "non-artificial-intelligence/html/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-44",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "css",
+      "title": "CSS",
+      "syllabus": "non-artificial-intelligence/css/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-45",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "react",
+      "title": "React",
+      "syllabus": "non-artificial-intelligence/react/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-46",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "angular",
+      "title": "Angular",
+      "syllabus": "non-artificial-intelligence/angular/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-47",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "vuejs",
+      "title": "Vue.js",
+      "syllabus": "non-artificial-intelligence/vuejs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-48",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "nextjs",
+      "title": "Next.js",
+      "syllabus": "non-artificial-intelligence/nextjs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-49",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "nodejs",
+      "title": "Node.js",
+      "syllabus": "non-artificial-intelligence/nodejs/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-50",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "spring-boot",
+      "title": "Spring Boot",
+      "syllabus": "non-artificial-intelligence/spring-boot/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-51",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "django",
+      "title": "Django",
+      "syllabus": "non-artificial-intelligence/django/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-52",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "fastapi",
+      "title": "FastAPI",
+      "syllabus": "non-artificial-intelligence/fastapi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-53",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "dotnet",
+      "title": ".NET",
+      "syllabus": "non-artificial-intelligence/dotnet/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-54",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "flutter",
+      "title": "Flutter",
+      "syllabus": "non-artificial-intelligence/flutter/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-55",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "aws",
+      "title": "AWS",
+      "syllabus": "non-artificial-intelligence/aws/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-56",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "azure",
+      "title": "Microsoft Azure",
+      "syllabus": "non-artificial-intelligence/azure/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-57",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "google-cloud-platform",
+      "title": "Google Cloud Platform",
+      "syllabus": "non-artificial-intelligence/google-cloud-platform/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-58",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "docker",
+      "title": "Docker",
+      "syllabus": "non-artificial-intelligence/docker/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-59",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "syllabus": "non-artificial-intelligence/kubernetes/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-60",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "terraform",
+      "title": "Terraform",
+      "syllabus": "non-artificial-intelligence/terraform/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-61",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "jenkins",
+      "title": "Jenkins",
+      "syllabus": "non-artificial-intelligence/jenkins/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-62",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "github-actions",
+      "title": "GitHub Actions",
+      "syllabus": "non-artificial-intelligence/github-actions/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-63",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "ansible",
+      "title": "Ansible",
+      "syllabus": "non-artificial-intelligence/ansible/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-64",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "linux",
+      "title": "Linux",
+      "syllabus": "non-artificial-intelligence/linux/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-65",
+      "domainId": "DOM-NON-AI",
+      "category": "Cloud and DevOps",
+      "slug": "bash",
+      "title": "Bash",
+      "syllabus": "non-artificial-intelligence/bash/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-66",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "sql",
+      "title": "SQL",
+      "syllabus": "non-artificial-intelligence/sql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-67",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "postgresql",
+      "title": "PostgreSQL",
+      "syllabus": "non-artificial-intelligence/postgresql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-68",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "mysql",
+      "title": "MySQL",
+      "syllabus": "non-artificial-intelligence/mysql/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-69",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "mongodb",
+      "title": "MongoDB",
+      "syllabus": "non-artificial-intelligence/mongodb/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-70",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "redis",
+      "title": "Redis",
+      "syllabus": "non-artificial-intelligence/redis/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-71",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "apache-kafka",
+      "title": "Apache Kafka",
+      "syllabus": "non-artificial-intelligence/apache-kafka/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-72",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "apache-spark",
+      "title": "Apache Spark",
+      "syllabus": "non-artificial-intelligence/apache-spark/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-73",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "elasticsearch",
+      "title": "Elasticsearch",
+      "syllabus": "non-artificial-intelligence/elasticsearch/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-74",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "snowflake",
+      "title": "Snowflake",
+      "syllabus": "non-artificial-intelligence/snowflake/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-75",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "data-engineering",
+      "title": "Data Engineering",
+      "syllabus": "non-artificial-intelligence/data-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-76",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "data-analytics",
+      "title": "Data Analytics",
+      "syllabus": "non-artificial-intelligence/data-analytics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-77",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "data-structures-and-algorithms",
+      "title": "Data Structures and Algorithms",
+      "syllabus": "non-artificial-intelligence/data-structures-and-algorithms/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-78",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "system-design",
+      "title": "System Design",
+      "syllabus": "non-artificial-intelligence/system-design/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-79",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-networking",
+      "title": "Computer Networking",
+      "syllabus": "non-artificial-intelligence/computer-networking/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-80",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "operating-systems",
+      "title": "Operating Systems",
+      "syllabus": "non-artificial-intelligence/operating-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-81",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-architecture",
+      "title": "Computer Architecture",
+      "syllabus": "non-artificial-intelligence/computer-architecture/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-82",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "computer-hardware",
+      "title": "Computer Hardware",
+      "syllabus": "non-artificial-intelligence/computer-hardware/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-83",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "distributed-systems",
+      "title": "Distributed Systems",
+      "syllabus": "non-artificial-intelligence/distributed-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-84",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "microservices",
+      "title": "Microservices",
+      "syllabus": "non-artificial-intelligence/microservices/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-85",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "api-engineering",
+      "title": "API Engineering",
+      "syllabus": "non-artificial-intelligence/api-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-86",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "cybersecurity",
+      "title": "Cybersecurity",
+      "syllabus": "non-artificial-intelligence/cybersecurity/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-87",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "software-testing",
+      "title": "Software Testing",
+      "syllabus": "non-artificial-intelligence/software-testing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-88",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "git-and-github",
+      "title": "Git & GitHub",
+      "syllabus": "non-artificial-intelligence/git-and-github/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-89",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "site-reliability-engineering",
+      "title": "Site Reliability Engineering (SRE)",
+      "syllabus": "non-artificial-intelligence/site-reliability-engineering/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-90",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "software-architecture",
+      "title": "Software Architecture",
+      "syllabus": "non-artificial-intelligence/software-architecture/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-91",
+      "domainId": "DOM-NON-AI",
+      "category": "Programming Languages",
+      "slug": "r",
+      "title": "R",
+      "syllabus": "non-artificial-intelligence/r/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-93",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "bootstrap",
+      "title": "Bootstrap",
+      "syllabus": "non-artificial-intelligence/bootstrap/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-94",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "sass",
+      "title": "Sass",
+      "syllabus": "non-artificial-intelligence/sass/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-95",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "jquery",
+      "title": "jQuery",
+      "syllabus": "non-artificial-intelligence/jquery/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-99",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "sqlite",
+      "title": "SQLite",
+      "syllabus": "non-artificial-intelligence/sqlite/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-100",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "xml",
+      "title": "XML",
+      "syllabus": "non-artificial-intelligence/xml/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-101",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "json",
+      "title": "JSON",
+      "syllabus": "non-artificial-intelligence/json/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-102",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "data-science",
+      "title": "Data Science",
+      "syllabus": "non-artificial-intelligence/data-science/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-103",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "numpy",
+      "title": "NumPy",
+      "syllabus": "non-artificial-intelligence/numpy/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-104",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "pandas",
+      "title": "Pandas",
+      "syllabus": "non-artificial-intelligence/pandas/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-105",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "scipy",
+      "title": "SciPy",
+      "syllabus": "non-artificial-intelligence/scipy/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-106",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "matplotlib",
+      "title": "Matplotlib",
+      "syllabus": "non-artificial-intelligence/matplotlib/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-107",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "statistics",
+      "title": "Statistics",
+      "syllabus": "non-artificial-intelligence/statistics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-108",
+      "domainId": "DOM-NON-AI",
+      "category": "Data Science and Scientific Computing",
+      "slug": "mathematics",
+      "title": "Mathematics",
+      "syllabus": "non-artificial-intelligence/mathematics/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-109",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "microsoft-excel",
+      "title": "Microsoft Excel",
+      "syllabus": "non-artificial-intelligence/microsoft-excel/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-110",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "power-bi",
+      "title": "Power BI",
+      "syllabus": "non-artificial-intelligence/power-bi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-111",
+      "domainId": "DOM-NON-AI",
+      "category": "Business Intelligence and Productivity",
+      "slug": "google-sheets",
+      "title": "Google Sheets",
+      "syllabus": "non-artificial-intelligence/google-sheets/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-112",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "raspberry-pi",
+      "title": "Raspberry Pi",
+      "syllabus": "non-artificial-intelligence/raspberry-pi/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-113",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "playwright",
+      "title": "Playwright",
+      "syllabus": "non-artificial-intelligence/playwright/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-114",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "pytorch",
+      "title": "PyTorch",
+      "syllabus": "artificial-intelligence/pytorch/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-115",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "tensorflow",
+      "title": "TensorFlow",
+      "syllabus": "artificial-intelligence/tensorflow/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-116",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "hugging-face",
+      "title": "Hugging Face",
+      "syllabus": "artificial-intelligence/hugging-face/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-117",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "langchain",
+      "title": "LangChain",
+      "syllabus": "artificial-intelligence/langchain/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-118",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "vector-databases",
+      "title": "Vector Databases",
+      "syllabus": "non-artificial-intelligence/vector-databases/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-119",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "graph-databases",
+      "title": "Graph Databases",
+      "syllabus": "non-artificial-intelligence/graph-databases/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-120",
+      "domainId": "DOM-AI",
+      "category": "AI Engineering and Infrastructure",
+      "slug": "cuda-programming",
+      "title": "CUDA Programming",
+      "syllabus": "artificial-intelligence/cuda-programming/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-122",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "internet-of-things",
+      "title": "Internet of Things (IoT)",
+      "syllabus": "non-artificial-intelligence/internet-of-things/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-123",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "embedded-systems",
+      "title": "Embedded Systems",
+      "syllabus": "non-artificial-intelligence/embedded-systems/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-124",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "blockchain",
+      "title": "Blockchain",
+      "syllabus": "non-artificial-intelligence/blockchain/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-126",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "cryptography",
+      "title": "Cryptography",
+      "syllabus": "non-artificial-intelligence/cryptography/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-127",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "ui-ux-design",
+      "title": "UI/UX Design",
+      "syllabus": "non-artificial-intelligence/ui-ux-design/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-128",
+      "domainId": "DOM-NON-AI",
+      "category": "Web and Application Development",
+      "slug": "game-development",
+      "title": "Game Development",
+      "syllabus": "non-artificial-intelligence/game-development/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-129",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "parallel-computing",
+      "title": "Parallel Computing",
+      "syllabus": "non-artificial-intelligence/parallel-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-130",
+      "domainId": "DOM-NON-AI",
+      "category": "Computer Science and Engineering",
+      "slug": "high-performance-computing",
+      "title": "High-Performance Computing (HPC)",
+      "syllabus": "non-artificial-intelligence/high-performance-computing/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-154",
+      "domainId": "DOM-NON-AI",
+      "category": "Security and Software Engineering",
+      "slug": "selenium",
+      "title": "Selenium",
+      "syllabus": "non-artificial-intelligence/selenium/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    },
+    {
+      "id": "SUB-155",
+      "domainId": "DOM-NON-AI",
+      "category": "Databases and Data Engineering",
+      "slug": "big-data-and-hadoop",
+      "title": "Big Data & Hadoop",
+      "syllabus": "non-artificial-intelligence/big-data-and-hadoop/syllabus.json",
+      "allocationStatus": "section-titles-planned"
+    }
+  ],
+  "reservedIds": {
+    "ideaCard": [],
+    "simulation": [],
+    "subject": [
+      "SUB-22",
+      "SUB-92",
+      "SUB-96",
+      "SUB-97",
+      "SUB-98",
+      "SUB-121",
+      "SUB-125"
+    ]
+  }
+}

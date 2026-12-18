@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-13",
+  "domainId": "DOM-AI",
+  "slug": "automated-planning-and-scheduling",
+  "title": "Automated Planning and Scheduling",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 14,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-147",
+      "order": 1,
+      "title": "Foundations of Automated Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-148",
+      "order": 2,
+      "title": "State Spaces, Actions and Goal Representation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-149",
+      "order": 3,
+      "title": "Classical Planning and STRIPS",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-150",
+      "order": 4,
+      "title": "PDDL and Planning Domain Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-151",
+      "order": 5,
+      "title": "Forward, Backward and Heuristic Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-152",
+      "order": 6,
+      "title": "Planning Graphs and Relaxed Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-153",
+      "order": 7,
+      "title": "Constraint-Based Planning and Scheduling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-154",
+      "order": 8,
+      "title": "Temporal Planning and Resource Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-155",
+      "order": 9,
+      "title": "Job-Shop, Project and Workforce Scheduling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-156",
+      "order": 10,
+      "title": "Hierarchical Task Network Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-157",
+      "order": 11,
+      "title": "Conditional, Contingent and Probabilistic Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-158",
+      "order": 12,
+      "title": "Online Planning, Replanning and Execution Monitoring",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-159",
+      "order": 13,
+      "title": "Multi-Agent Planning and Coordination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-160",
+      "order": 14,
+      "title": "Planning System Evaluation and End-to-End Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

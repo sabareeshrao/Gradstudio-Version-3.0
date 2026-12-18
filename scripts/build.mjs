@@ -70,6 +70,7 @@ await rm(temporary, { recursive: true, force: true });
 await cp(join(project, "site"), temporary, { recursive: true });
 const files = [];
 const subjectsPublished = {};
+const lessonIndex = {};
 
 for (const [slug, subject] of Object.entries(subjects)) {
   const definition = await readJSON(join(project, "scripts/curricula", slug+".json"));
@@ -136,7 +137,20 @@ for (const [slug, subject] of Object.entries(subjects)) {
   await mkdir(dirname(destination), { recursive: true });
   await writeFile(destination, JSON.stringify(syllabus)+"\n");
   subjectsPublished[slug] = { sections: sections.length, lessons: order, placeholders };
+  lessonIndex[slug] = { domain: subject.domain, sections: publishedSections.map(section => ({
+    id: section.id, number: section.number, title: section.title,
+    topics: section.chapters.map(({id,title,status}) => ({id,title,status})),
+  })) };
 }
+
+const prototypeCatalog = await readJSON(join(project, "site/templates/subject-overview/prototype-catalog.json"));
+const stagedCatalog = Object.fromEntries(Object.entries(subjects).map(([slug, subject]) =>
+  [slug, { ...subject, availability: "published" }]));
+await writeFile(join(temporary, "templates/subject-overview/catalog.json"),
+  JSON.stringify({ subjects: { ...prototypeCatalog.subjects, ...stagedCatalog } })+"\n");
+await rm(join(temporary, "templates/subject-overview/prototype-catalog.json"));
+await writeFile(join(temporary, "templates/homepage-coverflow/published-learning-lessons.json"),
+  JSON.stringify({ sourceCommit: commit, subjects: lessonIndex })+"\n");
 
 const sections = Object.values(subjectsPublished).reduce((total, subject) => total + subject.sections, 0);
 const release = { repository: pinnedRelease.repository, commit, subjects: subjectsPublished,

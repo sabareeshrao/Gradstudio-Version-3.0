@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-90",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "software-architecture",
+  "title": "Software Architecture",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1661",
+      "order": 1,
+      "title": "Software Architecture Foundations and Architectural Thinking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1662",
+      "order": 2,
+      "title": "Functional Requirements, Quality Attributes and Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1663",
+      "order": 3,
+      "title": "Architectural Drivers, Tradeoff Analysis and Design Decisions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1664",
+      "order": 4,
+      "title": "Modularity, Coupling, Cohesion and Abstraction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1665",
+      "order": 5,
+      "title": "Layered Architecture and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1666",
+      "order": 6,
+      "title": "Hexagonal Architecture, Clean Architecture and Ports and Adapters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1667",
+      "order": 7,
+      "title": "Domain-Driven Design and Bounded Contexts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1668",
+      "order": 8,
+      "title": "Monoliths, Modular Monoliths and Microservices",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1669",
+      "order": 9,
+      "title": "Event-Driven Architecture and Asynchronous Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1670",
+      "order": 10,
+      "title": "Service-Oriented Architecture and Distributed Service Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1671",
+      "order": 11,
+      "title": "Data Architecture, Persistence Boundaries and Consistency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1672",
+      "order": 12,
+      "title": "API Contracts, Integration Patterns and Interoperability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1673",
+      "order": 13,
+      "title": "Design Patterns, Architectural Patterns and Anti-Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1674",
+      "order": 14,
+      "title": "Scalability, Performance and Capacity-Aware Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1675",
+      "order": 15,
+      "title": "Availability, Resilience and Fault-Tolerant Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1676",
+      "order": 16,
+      "title": "Security Architecture, Trust Boundaries and Privacy by Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1677",
+      "order": 17,
+      "title": "Cloud-Native Architecture and Deployment Topologies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1678",
+      "order": 18,
+      "title": "Observability, Operability and Maintainability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1679",
+      "order": 19,
+      "title": "Architecture Documentation, C4 Models and Decision Records",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1680",
+      "order": 20,
+      "title": "Architecture Evaluation, Fitness Functions and Governance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1681",
+      "order": 21,
+      "title": "Legacy Modernization, Migration and Evolutionary Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1682",
+      "order": 22,
+      "title": "Architecture Economics, Technical Debt and Team Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1683",
+      "order": 23,
+      "title": "End-to-End Software Architecture Case Studies and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

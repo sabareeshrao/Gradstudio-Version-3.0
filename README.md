@@ -1,6 +1,6 @@
 # GradStudio V3
 
-The staging site opens Explore Engineering, Explore Intelligence, the subject library, and the published curricula from Gradstudio-Content. Subjects without an integrated curriculum open in the existing prototype. The JSON files in scripts/curricula record source paths and map each subject to its original syllabus sections and lesson IDs.
+The Cloudflare staging site hosts the public GradStudio homepage, discovery, library, subject overviews, Shorts, archive, and project demos. Published lessons come from Gradstudio-Content. Other subject overviews use the pinned prototype catalog and available syllabus outlines. The JSON files in scripts/curricula record source paths and map each installed subject to its syllabus sections and lesson IDs.
 
 Build with Node.js 22 or later. Check out the content commit from `content-release.json` alongside this repository and pass that checkout to the build.
 
@@ -8,9 +8,9 @@ Build with Node.js 22 or later. Check out the content commit from `content-relea
 npm run build -- ../Gradstudio-Content
 ```
 
-Serve `dist` with a static HTTP server. The public entry point is `/subjects/explore-engineering/`.
+Serve `dist` with a static HTTP server. The public entry point is `/`.
 
-The Cloudflare configuration targets `gradstudio-v3-staging`. The pilot uses static assets and has no account, payment, or admin bindings.
+The Cloudflare configuration targets `gradstudio-v3-staging`. The site uses static assets. The account preview stores its state in the browser.
 
 
 ## Staging deployments

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="NetworkX educational poster">
+<rect width="360" height="480" fill="#EAF0F5"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.6" fill="#546F84">GRAPH AND NETWORK SCIENCE</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#546F84">36</text>
+<path d="M24 48H336" stroke="#B3C6D3"/>
+<text x="21" y="123" font-size="61" font-weight="800" letter-spacing="-3" fill="#193A53">NetworkX</text>
+<text x="25" y="151" font-size="12" fill="#546F84">Discover the structure of connections.</text>
+<rect x="24" y="179" width="312" height="229" rx="3" fill="#193A53"/>
+<text x="40" y="200" font-size="9" font-weight="700" letter-spacing="1.2" fill="#C0D6E5">NETWORK TOPOLOGY</text>
+<g stroke="#65879D" stroke-width="1.3" fill="none"><path d="M59 248L106 230"/><path d="M59 248L121 282"/><path d="M59 248L65 318"/><path d="M106 230L121 282"/><path d="M106 230L180 287"/><path d="M121 282L65 318"/><path d="M121 282L180 287"/><path d="M65 318L180 287"/><path d="M180 287L240 231"/><path d="M180 287L291 267"/><path d="M180 287L242 322"/><path d="M240 231L291 267"/><path d="M240 231L300 335"/><path d="M291 267L242 322"/><path d="M291 267L300 335"/><path d="M242 322L300 335"/><path d="M300 335L270 365"/></g>
+<path d="M59 248L121 282L180 287L242 322L300 335L270 365" fill="none" stroke="#F4B75D" stroke-width="2.6"/>
+<circle cx="59" cy="248" r="7" fill="#F4B75D" stroke="#193A53" stroke-width="2"/><circle cx="106" cy="230" r="7" fill="#A9CADC" stroke="#193A53" stroke-width="2"/><circle cx="121" cy="282" r="7" fill="#F4B75D" stroke="#193A53" stroke-width="2"/><circle cx="65" cy="318" r="7" fill="#A9CADC" stroke="#193A53" stroke-width="2"/><circle cx="180" cy="287" r="11" fill="#F4B75D" stroke="#193A53" stroke-width="2"/><circle cx="240" cy="231" r="7" fill="#A9CADC" stroke="#193A53" stroke-width="2"/><circle cx="291" cy="267" r="7" fill="#A9CADC" stroke="#193A53" stroke-width="2"/><circle cx="242" cy="322" r="7" fill="#F4B75D" stroke="#193A53" stroke-width="2"/><circle cx="300" cy="335" r="7" fill="#F4B75D" stroke="#193A53" stroke-width="2"/><circle cx="270" cy="365" r="7" fill="#F4B75D" stroke="#193A53" stroke-width="2"/>
+<path d="M40 381H320" stroke="#65879D"/>
+<path d="M40 393H58" stroke="#F4B75D" stroke-width="2"/>
+<text x="66" y="396" font-size="9" fill="#C0D6E5">Highlighted path</text>
+<path d="M24 424H336" stroke="#B3C6D3"/>
+<text x="24" y="447" font-size="20" font-weight="700" fill="#193A53">Everything is connected.</text>
+<text x="24" y="466" font-size="9" letter-spacing="1" fill="#546F84">NODES · EDGES · GRAPH ALGORITHMS</text>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "batches": [
+    {
+      "id": 1,
+      "title": "Batch 1",
+      "expectedTopics": 5,
+      "lessons": [
+        {
+          "id": "api-design-1",
+          "subject": "API Design",
+          "title": "Learn the Basics of API Design",
+          "href": "../api-design/index.html"
+        },
+        {
+          "id": "aws-1",
+          "subject": "AWS",
+          "title": "Introduction",
+          "href": "../aws/index.html"
+        },
+        {
+          "id": "linux-1",
+          "subject": "Linux",
+          "title": "Navigation Basics",
+          "href": "../linux/batch-1/index.html"
+        },
+        {
+          "id": "ai-agents-1",
+          "subject": "AI Agents",
+          "title": "Basic Backend Development",
+          "href": "../ai-agents/batch-1/index.html"
+        },
+        {
+          "id": "css-1",
+          "subject": "CSS",
+          "title": "Frontend Development",
+          "href": "../css/batch-1/index.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Batch 2",
+      "expectedTopics": 5,
+      "lessons": [
+        {
+          "id": "api-design-2",
+          "subject": "API Design",
+          "title": "What are APIs",
+          "href": "../api-design/batch-2/index.html"
+        },
+        {
+          "id": "aws-2",
+          "subject": "AWS",
+          "title": "What Is Cloud Computing",
+          "href": "../aws/batch-2/index.html"
+        }
+      ]
+    }
+  ]
+}

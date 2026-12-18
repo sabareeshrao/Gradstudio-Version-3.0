@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-69",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "mongodb",
+  "title": "MongoDB",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1227",
+      "order": 1,
+      "title": "MongoDB Foundations and the Document Data Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1228",
+      "order": 2,
+      "title": "BSON, Collections, Documents and Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1229",
+      "order": 3,
+      "title": "Installation, Database Tools and MongoDB Shell",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1230",
+      "order": 4,
+      "title": "CRUD Operations, Query Filters and Projections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1231",
+      "order": 5,
+      "title": "Update Operators, Arrays and Nested Documents",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1232",
+      "order": 6,
+      "title": "Document Schema Design, Embedding and Referencing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1233",
+      "order": 7,
+      "title": "Schema Validation, Constraints and Data Integrity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1234",
+      "order": 8,
+      "title": "Aggregation Pipeline and Data Transformations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1235",
+      "order": 9,
+      "title": "Indexes, Compound Keys and Index Selection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1236",
+      "order": 10,
+      "title": "Query Execution Plans and Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1237",
+      "order": 11,
+      "title": "Transactions, Atomicity and Concurrency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1238",
+      "order": 12,
+      "title": "Read Concern, Write Concern and Consistency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1239",
+      "order": 13,
+      "title": "Replica Sets, Elections and Failover",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1240",
+      "order": 14,
+      "title": "Sharding, Shard Keys and Distributed Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1241",
+      "order": 15,
+      "title": "Change Streams and Event-Driven Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1242",
+      "order": 16,
+      "title": "Full-Text, Geospatial and Vector Search Capabilities",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1243",
+      "order": 17,
+      "title": "Drivers, Connection Pools and Application Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1244",
+      "order": 18,
+      "title": "Authentication, Authorization and Data Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1245",
+      "order": 19,
+      "title": "Backup, Restore, Monitoring and Operational Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1246",
+      "order": 20,
+      "title": "Managed MongoDB, Capacity Planning and Production Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1247",
+      "order": 21,
+      "title": "End-to-End MongoDB Document Database Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

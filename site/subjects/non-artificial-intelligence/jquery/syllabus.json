@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-95",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "jquery",
+  "title": "jQuery",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1754",
+      "order": 1,
+      "title": "jQuery Foundations and DOM Abstraction",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1755",
+      "order": 2,
+      "title": "Installation, Document Ready and Compatibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1756",
+      "order": 3,
+      "title": "Selectors, Traversal and Element Collections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1757",
+      "order": 4,
+      "title": "DOM Manipulation, Attributes and Data",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1758",
+      "order": 5,
+      "title": "CSS Classes, Styles and Dimensions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1759",
+      "order": 6,
+      "title": "Events, Delegation and Event Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1760",
+      "order": 7,
+      "title": "Forms, Input Handling and Serialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1761",
+      "order": 8,
+      "title": "Effects, Animation and Animation Queues",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1762",
+      "order": 9,
+      "title": "AJAX Requests, Responses and Error Handling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1763",
+      "order": 10,
+      "title": "Deferred Objects and Asynchronous Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1764",
+      "order": 11,
+      "title": "Utilities and Collection Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1765",
+      "order": 12,
+      "title": "Plugin Architecture and Reusable Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1766",
+      "order": 13,
+      "title": "Security, Safe DOM Updates and Dependency Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1767",
+      "order": 14,
+      "title": "Performance, Debugging and Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1768",
+      "order": 15,
+      "title": "Legacy Application Maintenance and Native JavaScript Migration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1769",
+      "order": 16,
+      "title": "End-to-End jQuery Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-109",
+  "domainId": "DOM-NON-AI",
+  "category": "Business Intelligence and Productivity",
+  "slug": "microsoft-excel",
+  "title": "Microsoft Excel",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2006",
+      "order": 1,
+      "title": "Excel Foundations, Workbooks and Worksheet Navigation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2007",
+      "order": 2,
+      "title": "Cells, Ranges, Tables and Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2008",
+      "order": 3,
+      "title": "Formatting, Number Formats and Conditional Formatting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2009",
+      "order": 4,
+      "title": "Formulas, Operators and Cell References",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2010",
+      "order": 5,
+      "title": "Logical, Mathematical and Statistical Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2011",
+      "order": 6,
+      "title": "Text, Date and Time Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2012",
+      "order": 7,
+      "title": "Lookup and Reference Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2013",
+      "order": 8,
+      "title": "Dynamic Arrays and Array Formulas",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2014",
+      "order": 9,
+      "title": "Data Validation, Sorting and Filtering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2015",
+      "order": 10,
+      "title": "Data Cleaning and Transformation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2016",
+      "order": 11,
+      "title": "PivotTables, PivotCharts and Slicers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2017",
+      "order": 12,
+      "title": "Charts, Sparklines and Dashboard Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2018",
+      "order": 13,
+      "title": "Power Query and Data Import Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2019",
+      "order": 14,
+      "title": "Data Models, Relationships and Power Pivot",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2020",
+      "order": 15,
+      "title": "DAX Foundations for Excel Analytics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2021",
+      "order": 16,
+      "title": "What-If Analysis, Goal Seek and Solver",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2022",
+      "order": 17,
+      "title": "Financial and Business Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2023",
+      "order": 18,
+      "title": "Workbook Collaboration, Protection and Accessibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2024",
+      "order": 19,
+      "title": "Macros, VBA and Office Scripts Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2025",
+      "order": 20,
+      "title": "Auditing, Error Handling and Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2026",
+      "order": 21,
+      "title": "End-to-End Excel Business Analysis Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

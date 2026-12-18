@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-62",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "github-actions",
+  "title": "GitHub Actions",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1085",
+      "order": 1,
+      "title": "GitHub Actions Foundations and Workflow Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1086",
+      "order": 2,
+      "title": "Workflow YAML, Events and Trigger Filters",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1087",
+      "order": 3,
+      "title": "Jobs, Steps, Actions and Execution Dependencies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1088",
+      "order": 4,
+      "title": "GitHub-Hosted and Self-Hosted Runners",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1089",
+      "order": 5,
+      "title": "Expressions, Contexts, Variables and Workflow Inputs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1090",
+      "order": 6,
+      "title": "Secrets, Token Permissions and OpenID Connect",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1091",
+      "order": 7,
+      "title": "Matrix Strategies, Concurrency and Conditional Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1092",
+      "order": 8,
+      "title": "Dependency Caching, Build Artifacts and Job Outputs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1093",
+      "order": 9,
+      "title": "Reusable Workflows and Composite Actions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1094",
+      "order": 10,
+      "title": "Custom JavaScript and Container Actions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1095",
+      "order": 11,
+      "title": "Automated Tests, Quality Checks and Pull Request Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1096",
+      "order": 12,
+      "title": "Container Builds, Registries and Package Publishing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1097",
+      "order": 13,
+      "title": "Environments, Deployment Protection and Release Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1098",
+      "order": 14,
+      "title": "Workflow Security, Untrusted Inputs and Supply-Chain Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1099",
+      "order": 15,
+      "title": "Logs, Debugging, Runtime and Cost Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1100",
+      "order": 16,
+      "title": "Runner Administration, Governance and Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1101",
+      "order": 17,
+      "title": "End-to-End GitHub Actions CI/CD Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

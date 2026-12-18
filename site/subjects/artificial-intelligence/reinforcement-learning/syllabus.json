@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-3",
+  "domainId": "DOM-AI",
+  "slug": "reinforcement-learning",
+  "title": "Reinforcement Learning",
+  "prerequisiteSubjectIds": [
+    "SUB-1",
+    "SUB-2"
+  ],
+  "allocationStatus": "individual-card-titles-planned",
+  "allocationPolicy": "Allocate by distinct conceptual steps, mathematical mechanisms, worked examples, simulations and failure modes. Build on ML and DL; ML fundamentals and DL training mechanics remain in their original subjects. Cover classical and deep RL, evaluation, and safety. Counts are planning targets, not completed lessons.",
+  "blueprintPolicy": "Canonical section blueprints contain permanent card IDs, titles, order and planning status. Preserve IDs during revisions.",
+  "totals": {
+    "sections": 10,
+    "chapters": 60,
+    "plannedIdeaCards": 699,
+    "titledIdeaCards": 699
+  },
+  "sections": [
+    {
+      "id": "SEC-28",
+      "order": 1,
+      "title": "Reinforcement Learning Foundations",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-28.json",
+      "chapters": [
+        {
+          "id": "CH-217",
+          "order": 1,
+          "title": "Introduction to Reinforcement Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3258",
+            "last": "IC-3269"
+          }
+        },
+        {
+          "id": "CH-218",
+          "order": 2,
+          "title": "Agent–Environment Interaction",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3270",
+            "last": "IC-3280"
+          }
+        },
+        {
+          "id": "CH-219",
+          "order": 3,
+          "title": "Rewards, Returns and Horizons",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3281",
+            "last": "IC-3292"
+          }
+        },
+        {
+          "id": "CH-220",
+          "order": 4,
+          "title": "Policies and Trajectories",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3293",
+            "last": "IC-3303"
+          }
+        },
+        {
+          "id": "CH-221",
+          "order": 5,
+          "title": "Exploration and Exploitation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3304",
+            "last": "IC-3314"
+          }
+        },
+        {
+          "id": "CH-222",
+          "order": 6,
+          "title": "Reward Design and Credit Assignment",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3315",
+            "last": "IC-3326"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-29",
+      "order": 2,
+      "title": "Bandits and Decision Under Uncertainty",
+      "plannedIdeaCards": 63,
+      "cardBlueprint": "card-blueprints/SEC-29.json",
+      "chapters": [
+        {
+          "id": "CH-223",
+          "order": 1,
+          "title": "Multi-Armed Bandit Problem",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3327",
+            "last": "IC-3336"
+          }
+        },
+        {
+          "id": "CH-224",
+          "order": 2,
+          "title": "Greedy and Epsilon-Greedy Bandits",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3337",
+            "last": "IC-3346"
+          }
+        },
+        {
+          "id": "CH-225",
+          "order": 3,
+          "title": "Upper Confidence Bound",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3347",
+            "last": "IC-3356"
+          }
+        },
+        {
+          "id": "CH-226",
+          "order": 4,
+          "title": "Thompson Sampling",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3357",
+            "last": "IC-3366"
+          }
+        },
+        {
+          "id": "CH-227",
+          "order": 5,
+          "title": "Contextual Bandits",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3367",
+            "last": "IC-3378"
+          }
+        },
+        {
+          "id": "CH-228",
+          "order": 6,
+          "title": "Nonstationary Bandits and Evaluation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3379",
+            "last": "IC-3389"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-30",
+      "order": 3,
+      "title": "Markov Decision Processes and Planning",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-30.json",
+      "chapters": [
+        {
+          "id": "CH-229",
+          "order": 1,
+          "title": "Markov Property and State Representation",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3390",
+            "last": "IC-3399"
+          }
+        },
+        {
+          "id": "CH-230",
+          "order": 2,
+          "title": "Markov Decision Processes",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3400",
+            "last": "IC-3411"
+          }
+        },
+        {
+          "id": "CH-231",
+          "order": 3,
+          "title": "State and Action Value Functions",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3412",
+            "last": "IC-3422"
+          }
+        },
+        {
+          "id": "CH-232",
+          "order": 4,
+          "title": "Bellman Equations",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3423",
+            "last": "IC-3434"
+          }
+        },
+        {
+          "id": "CH-233",
+          "order": 5,
+          "title": "Dynamic Programming and Policy Iteration",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3435",
+            "last": "IC-3446"
+          }
+        },
+        {
+          "id": "CH-234",
+          "order": 6,
+          "title": "Value Iteration and Planning Limits",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3447",
+            "last": "IC-3458"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-31",
+      "order": 4,
+      "title": "Model-Free Tabular Learning",
+      "plannedIdeaCards": 67,
+      "cardBlueprint": "card-blueprints/SEC-31.json",
+      "chapters": [
+        {
+          "id": "CH-235",
+          "order": 1,
+          "title": "Monte Carlo Prediction",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3459",
+            "last": "IC-3469"
+          }
+        },
+        {
+          "id": "CH-236",
+          "order": 2,
+          "title": "Monte Carlo Control",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3470",
+            "last": "IC-3480"
+          }
+        },
+        {
+          "id": "CH-237",
+          "order": 3,
+          "title": "Temporal-Difference Prediction",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3481",
+            "last": "IC-3490"
+          }
+        },
+        {
+          "id": "CH-238",
+          "order": 4,
+          "title": "SARSA",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3491",
+            "last": "IC-3501"
+          }
+        },
+        {
+          "id": "CH-239",
+          "order": 5,
+          "title": "Q-Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3502",
+            "last": "IC-3513"
+          }
+        },
+        {
+          "id": "CH-240",
+          "order": 6,
+          "title": "Multi-Step Returns and Eligibility Traces",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3514",
+            "last": "IC-3525"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-32",
+      "order": 5,
+      "title": "Function Approximation and Deep Q-Learning",
+      "plannedIdeaCards": 71,
+      "cardBlueprint": "card-blueprints/SEC-32.json",
+      "chapters": [
+        {
+          "id": "CH-241",
+          "order": 1,
+          "title": "Value Function Approximation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3526",
+            "last": "IC-3536"
+          }
+        },
+        {
+          "id": "CH-242",
+          "order": 2,
+          "title": "Instability and the Deadly Triad",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3537",
+            "last": "IC-3547"
+          }
+        },
+        {
+          "id": "CH-243",
+          "order": 3,
+          "title": "Deep Q-Networks",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3548",
+            "last": "IC-3560"
+          }
+        },
+        {
+          "id": "CH-244",
+          "order": 4,
+          "title": "Experience Replay and Target Networks",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3561",
+            "last": "IC-3573"
+          }
+        },
+        {
+          "id": "CH-245",
+          "order": 5,
+          "title": "DQN Improvements",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3574",
+            "last": "IC-3584"
+          }
+        },
+        {
+          "id": "CH-246",
+          "order": 6,
+          "title": "Distributional Reinforcement Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3585",
+            "last": "IC-3596"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-33",
+      "order": 6,
+      "title": "Policy Gradients and Actor–Critic Methods",
+      "plannedIdeaCards": 76,
+      "cardBlueprint": "card-blueprints/SEC-33.json",
+      "chapters": [
+        {
+          "id": "CH-247",
+          "order": 1,
+          "title": "Direct Policy Optimization",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3597",
+            "last": "IC-3607"
+          }
+        },
+        {
+          "id": "CH-248",
+          "order": 2,
+          "title": "REINFORCE",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3608",
+            "last": "IC-3619"
+          }
+        },
+        {
+          "id": "CH-249",
+          "order": 3,
+          "title": "Actor–Critic",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3620",
+            "last": "IC-3631"
+          }
+        },
+        {
+          "id": "CH-250",
+          "order": 4,
+          "title": "Advantage Estimation and A2C",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3632",
+            "last": "IC-3643"
+          }
+        },
+        {
+          "id": "CH-251",
+          "order": 5,
+          "title": "TRPO and Proximal Policy Optimization",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3644",
+            "last": "IC-3657"
+          }
+        },
+        {
+          "id": "CH-252",
+          "order": 6,
+          "title": "Continuous Control with DDPG, TD3 and SAC",
+          "plannedIdeaCards": 15,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3658",
+            "last": "IC-3672"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-34",
+      "order": 7,
+      "title": "Model-Based Reinforcement Learning",
+      "plannedIdeaCards": 68,
+      "cardBlueprint": "card-blueprints/SEC-34.json",
+      "chapters": [
+        {
+          "id": "CH-253",
+          "order": 1,
+          "title": "Learning Environment Models",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3673",
+            "last": "IC-3683"
+          }
+        },
+        {
+          "id": "CH-254",
+          "order": 2,
+          "title": "Dyna and Integrated Planning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3684",
+            "last": "IC-3694"
+          }
+        },
+        {
+          "id": "CH-255",
+          "order": 3,
+          "title": "Monte Carlo Tree Search",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3695",
+            "last": "IC-3706"
+          }
+        },
+        {
+          "id": "CH-256",
+          "order": 4,
+          "title": "Model Predictive Control",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3707",
+            "last": "IC-3718"
+          }
+        },
+        {
+          "id": "CH-257",
+          "order": 5,
+          "title": "Latent Dynamics and World Models",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3719",
+            "last": "IC-3730"
+          }
+        },
+        {
+          "id": "CH-258",
+          "order": 6,
+          "title": "Model-Based Evaluation and Hybrid Methods",
+          "plannedIdeaCards": 10,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3731",
+            "last": "IC-3740"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-35",
+      "order": 8,
+      "title": "Advanced Reinforcement Learning Paradigms",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-35.json",
+      "chapters": [
+        {
+          "id": "CH-259",
+          "order": 1,
+          "title": "Partial Observability and POMDPs",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3741",
+            "last": "IC-3752"
+          }
+        },
+        {
+          "id": "CH-260",
+          "order": 2,
+          "title": "Hierarchical Reinforcement Learning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3753",
+            "last": "IC-3763"
+          }
+        },
+        {
+          "id": "CH-261",
+          "order": 3,
+          "title": "Multi-Agent Reinforcement Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3764",
+            "last": "IC-3775"
+          }
+        },
+        {
+          "id": "CH-262",
+          "order": 4,
+          "title": "Exploration Bonuses and Intrinsic Motivation",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3776",
+            "last": "IC-3786"
+          }
+        },
+        {
+          "id": "CH-263",
+          "order": 5,
+          "title": "Goal-Conditioned and Transfer RL",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3787",
+            "last": "IC-3797"
+          }
+        },
+        {
+          "id": "CH-264",
+          "order": 6,
+          "title": "Risk-Sensitive and Constrained RL",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3798",
+            "last": "IC-3809"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-36",
+      "order": 9,
+      "title": "Offline RL, Imitation and Preference Learning",
+      "plannedIdeaCards": 69,
+      "cardBlueprint": "card-blueprints/SEC-36.json",
+      "chapters": [
+        {
+          "id": "CH-265",
+          "order": 1,
+          "title": "Imitation Learning and Behavior Cloning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3810",
+            "last": "IC-3820"
+          }
+        },
+        {
+          "id": "CH-266",
+          "order": 2,
+          "title": "Inverse Reinforcement Learning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3821",
+            "last": "IC-3831"
+          }
+        },
+        {
+          "id": "CH-267",
+          "order": 3,
+          "title": "Offline Reinforcement Learning",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3832",
+            "last": "IC-3843"
+          }
+        },
+        {
+          "id": "CH-268",
+          "order": 4,
+          "title": "Off-Policy Evaluation",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3844",
+            "last": "IC-3855"
+          }
+        },
+        {
+          "id": "CH-269",
+          "order": 5,
+          "title": "Preference-Based Reinforcement Learning",
+          "plannedIdeaCards": 11,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3856",
+            "last": "IC-3866"
+          }
+        },
+        {
+          "id": "CH-270",
+          "order": 6,
+          "title": "RLHF, RLAIF and Direct Preference Optimization",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3867",
+            "last": "IC-3878"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SEC-37",
+      "order": 10,
+      "title": "Implementation, Evaluation and Projects",
+      "plannedIdeaCards": 78,
+      "cardBlueprint": "card-blueprints/SEC-37.json",
+      "chapters": [
+        {
+          "id": "CH-271",
+          "order": 1,
+          "title": "Environment Interfaces and Reproducible Experiments",
+          "plannedIdeaCards": 12,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3879",
+            "last": "IC-3890"
+          }
+        },
+        {
+          "id": "CH-272",
+          "order": 2,
+          "title": "Building and Debugging an RL Training Loop",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3891",
+            "last": "IC-3903"
+          }
+        },
+        {
+          "id": "CH-273",
+          "order": 3,
+          "title": "RL Evaluation and Benchmarking",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3904",
+            "last": "IC-3916"
+          }
+        },
+        {
+          "id": "CH-274",
+          "order": 4,
+          "title": "Project: Grid World and Tabular Control",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3917",
+            "last": "IC-3929"
+          }
+        },
+        {
+          "id": "CH-275",
+          "order": 5,
+          "title": "Project: Deep RL in Discrete and Continuous Environments",
+          "plannedIdeaCards": 14,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3930",
+            "last": "IC-3943"
+          }
+        },
+        {
+          "id": "CH-276",
+          "order": 6,
+          "title": "Project: Offline and Safe Decision System",
+          "plannedIdeaCards": 13,
+          "contentStatus": "planned",
+          "cardIdRange": {
+            "first": "IC-3944",
+            "last": "IC-3956"
+          }
+        }
+      ]
+    }
+  ]
+}

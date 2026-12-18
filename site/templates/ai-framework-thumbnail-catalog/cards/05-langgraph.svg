@@ -1,0 +1,49 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="LangGraph stateful agent workflow poster">
+<rect width="360" height="480" fill="#102B2D"/>
+<text x="24" y="30" font-size="9" font-weight="700" letter-spacing="2" fill="#9BC4BB">AGENT ORCHESTRATION</text>
+<text x="336" y="30" text-anchor="end" font-size="11" fill="#9BC4BB">05</text>
+<path d="M24 45H336" stroke="#41615E"/>
+<text x="22" y="101" font-size="51" font-weight="750" letter-spacing="-2.5" fill="#F1F6E8">LangGraph</text>
+<text x="25" y="125" font-size="11" fill="#9BC4BB">Stateful, controllable AI workflows.</text>
+<path d="M24 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M50 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M76 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M102 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M128 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M154 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M180 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M206 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M232 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M258 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M284 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M310 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M336 148V390" stroke="#294748" stroke-width=".6"/>
+<path d="M24 148H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 174H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 200H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 226H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 252H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 278H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 304H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 330H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 356H336" stroke="#294748" stroke-width=".6"/>
+<path d="M24 382H336" stroke="#294748" stroke-width=".6"/>
+<g fill="none" stroke="#6FD3BE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><path d="M180 178V206"/><path d="M180 240V254H86V277"/><path d="M180 240V254H274V277"/><path d="M86 311V331H180V352"/><path d="M274 311V331H180"/><path d="M176 199L180 206L184 199M82 270L86 277L90 270M270 270L274 277L278 270M176 345L180 352L184 345"/></g>
+<path d="M323 294H333V223Q333 215 325 215H241" fill="none" stroke="#E4F674" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M247 211L240 215L247 219" fill="none" stroke="#E4F674" stroke-width="2"/>
+<rect x="145" y="151" width="70" height="27" rx="13.5" fill="#E4F674"/>
+<text x="180" y="168" text-anchor="middle" font-size="10" font-weight="700" fill="#102B2D">START</text>
+<rect x="122" y="206" width="116" height="34" rx="5" fill="#CDEDE0"/>
+<text x="180" y="227" text-anchor="middle" font-size="12" font-weight="700" fill="#102B2D">Agent</text>
+<rect x="37" y="277" width="98" height="34" rx="5" fill="#1F5550" stroke="#6FD3BE"/>
+<text x="86" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#F1F6E8">Tools</text>
+<rect x="225" y="277" width="98" height="34" rx="5" fill="#1F5550" stroke="#6FD3BE"/>
+<text x="274" y="298" text-anchor="middle" font-size="11" font-weight="600" fill="#F1F6E8">Review</text>
+<rect x="145" y="352" width="70" height="27" rx="13.5" fill="#102B2D" stroke="#E4F674"/>
+<text x="180" y="369" text-anchor="middle" font-size="10" font-weight="700" fill="#E4F674">END</text>
+<text x="317" y="204" text-anchor="end" font-size="8" letter-spacing="1" fill="#E4F674">RETRY LOOP</text>
+<path d="M24 400H336" stroke="#41615E"/>
+<g font-size="9" letter-spacing="1" fill="#9BC4BB"><text x="24" y="419">01 / STATE</text><text x="130" y="419">02 / ROUTING</text><text x="241" y="419">03 / MEMORY</text></g>
+<text x="24" y="452" font-size="22" font-weight="650" letter-spacing="-.6" fill="#F1F6E8">Beyond linear chains.</text>
+<circle cx="329" cy="446" r="7" fill="#E4F674"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ashishpatel26/500-AI-Agents-Projects.git",
+  "revision": "e48f78ccf182746d4f01e2093fe2ccd884269656",
+  "root_license": "MIT",
+  "inspected_example": "agents/01-web-research-agent",
+  "baseline_path": null,
+  "run_command": null,
+  "dataset_revision": null,
+  "baseline_status": "not-run",
+  "metrics": null
+}

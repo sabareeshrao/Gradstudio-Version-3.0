@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-94",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "sass",
+  "title": "Sass",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 16,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1738",
+      "order": 1,
+      "title": "Sass Foundations and CSS Preprocessing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1739",
+      "order": 2,
+      "title": "SCSS Syntax, Compilation and Toolchain",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1740",
+      "order": 3,
+      "title": "Variables, Values and CSS Interoperability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1741",
+      "order": 4,
+      "title": "Nesting, Selectors and Parent References",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1742",
+      "order": 5,
+      "title": "Modules, Use and Forward",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1743",
+      "order": 6,
+      "title": "Partials and Stylesheet Organization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1744",
+      "order": 7,
+      "title": "Mixins, Arguments and Reusable Rules",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1745",
+      "order": 8,
+      "title": "Functions, Return Values and Built-In Modules",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1746",
+      "order": 9,
+      "title": "Lists, Maps and Color Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1747",
+      "order": 10,
+      "title": "Conditional Logic and Iteration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1748",
+      "order": 11,
+      "title": "Interpolation, Operators and Dynamic CSS",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1749",
+      "order": 12,
+      "title": "Extend, Placeholders and Selector Composition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1750",
+      "order": 13,
+      "title": "Design Tokens, Themes and Component Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1751",
+      "order": 14,
+      "title": "Build Integration, Source Maps and Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1752",
+      "order": 15,
+      "title": "Migration, Maintainability and Modern CSS Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1753",
+      "order": 16,
+      "title": "End-to-End Sass Design System Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

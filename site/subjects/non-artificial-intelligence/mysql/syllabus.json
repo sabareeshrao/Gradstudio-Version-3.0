@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-68",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "mysql",
+  "title": "MySQL",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1206",
+      "order": 1,
+      "title": "MySQL Foundations and Server Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1207",
+      "order": 2,
+      "title": "Installation, Configuration, Clients and Database Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1208",
+      "order": 3,
+      "title": "MySQL Data Types, Character Sets and Collations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1209",
+      "order": 4,
+      "title": "Tables, Constraints, Keys and Schema Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1210",
+      "order": 5,
+      "title": "MySQL Querying, Expressions and SQL Dialect Features",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1211",
+      "order": 6,
+      "title": "Views, Stored Procedures, Functions, Triggers and Events",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1212",
+      "order": 7,
+      "title": "Storage Engines and InnoDB Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1213",
+      "order": 8,
+      "title": "Transactions, MVCC and Isolation Levels",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1214",
+      "order": 9,
+      "title": "Row Locks, Gap Locks and Deadlock Diagnostics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1215",
+      "order": 10,
+      "title": "B-Tree Indexes, Composite Indexes and Index Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1216",
+      "order": 11,
+      "title": "Query Optimizer, Execution Plans and Statistics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1217",
+      "order": 12,
+      "title": "InnoDB Buffer Pool, Redo Logs and Undo Logs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1218",
+      "order": 13,
+      "title": "Table Partitioning and Large Dataset Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1219",
+      "order": 14,
+      "title": "JSON, Generated Columns and Full-Text Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1220",
+      "order": 15,
+      "title": "Users, Privileges, Authentication and Secure Connections",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1221",
+      "order": 16,
+      "title": "Application Connectivity, Connection Pools and Transactions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1222",
+      "order": 17,
+      "title": "Binary Logging, Backup, Restore and Point-in-Time Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1223",
+      "order": 18,
+      "title": "Replication, GTIDs and High Availability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1224",
+      "order": 19,
+      "title": "Performance Schema, Monitoring and Server Tuning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1225",
+      "order": 20,
+      "title": "Schema Migrations, Online DDL and Operational Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1226",
+      "order": 21,
+      "title": "End-to-End MySQL Database Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Seaborn educational poster">
+
+<rect x="0" y="0" width="360" height="480" fill="#E7F0F0" />
+<text x="24" y="31" font-size="9" fill="#406B74" font-weight="700" letter-spacing="1.6">STATISTICAL GRAPHICS</text><text x="336" y="31" font-size="11" fill="#406B74" font-weight="600" text-anchor="end">25</text>
+<path d="M24 48H336" fill="none" stroke="#A8C3C7" stroke-width="1" />
+<text x="21" y="126" font-size="70" fill="#154653" font-weight="800" letter-spacing="-3.5">Seaborn</text>
+<text x="25" y="154" font-size="12" fill="#406B74" font-weight="400" >Reveal distributions and relationships.</text>
+<rect x="24" y="181" width="312" height="225" fill="#F7FAF8" rx="3"/>
+<text x="40" y="203" font-size="9" fill="#406B74" font-weight="700" letter-spacing="1">DISTRIBUTION / EXAMPLE</text>
+<path d="M42 227H318" fill="none" stroke="#D6E4E5" stroke-width="0.8" /><path d="M42 259H318" fill="none" stroke="#D6E4E5" stroke-width="0.8" /><path d="M42 291H318" fill="none" stroke="#D6E4E5" stroke-width="0.8" /><path d="M42 323H318" fill="none" stroke="#D6E4E5" stroke-width="0.8" /><path d="M42 355H318" fill="none" stroke="#D6E4E5" stroke-width="0.8" />
+<path d="M42 224V356H318" fill="none" stroke="#74979E" stroke-width="1.2" />
+<path d="M42 356C66 356 82 345 100 312S139 231 161 248S193 325 218 343S248 356 276 356Z" fill="#82B8B4" fill-opacity=".65" stroke="#378B88" stroke-width="2"/>
+<path d="M85 356C110 356 130 349 155 329S199 241 222 244S257 312 278 336S302 356 318 356Z" fill="#D8A79F" fill-opacity=".57" stroke="#AD625A" stroke-width="2"/>
+<circle cx="49" cy="382" r="4" fill="#378B88"/><text x="60" y="385" font-size="10" fill="#406B74" font-weight="400" >Group A</text><circle cx="150" cy="382" r="4" fill="#AD625A"/><text x="161" y="385" font-size="10" fill="#406B74" font-weight="400" >Group B</text>
+<path d="M24 423H336" fill="none" stroke="#A8C3C7" stroke-width="1" /><text x="24" y="446" font-size="21" fill="#154653" font-weight="700" letter-spacing="-.5">See patterns in variation.</text><text x="24" y="465" font-size="9" fill="#406B74" font-weight="600" letter-spacing="1">DENSITY · CORRELATION · GROUPS</text>
+
+</svg>

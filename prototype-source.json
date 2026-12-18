@@ -12,5 +12,19 @@
       "subjects/explore-intelligence/index.html",
       "subjects/library/index.html"
     ]
+  },
+  "publicSite": {
+    "commit": "c06ba8d724c92a519edb482599f3c1a5b1f85ab0",
+    "homepage": "templates/homepage-coverflow/index.html",
+    "routes": [
+      "subjects/index.html",
+      "subjects/library/index.html",
+      "subjects/shorts/index.html",
+      "subjects/archive-subjects/index.html",
+      "subjects/batch-cards/index.html",
+      "templates/homepage-coverflow/explore.html",
+      "Projects/index.html",
+      "github-timestamps/rag/index.html"
+    ]
   }
 }

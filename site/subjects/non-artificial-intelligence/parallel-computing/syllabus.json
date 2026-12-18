@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-129",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "parallel-computing",
+  "title": "Parallel Computing",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2381",
+      "order": 1,
+      "title": "Parallel Computing Foundations and Work Decomposition",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2382",
+      "order": 2,
+      "title": "Concurrency, Parallelism and Execution Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2383",
+      "order": 3,
+      "title": "Task Parallelism and Data Parallelism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2384",
+      "order": 4,
+      "title": "Threads, Processes and Shared-Memory Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2385",
+      "order": 5,
+      "title": "Synchronization, Locks, Atomics and Memory Ordering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2386",
+      "order": 6,
+      "title": "Race Conditions, Deadlocks and Correctness",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2387",
+      "order": 7,
+      "title": "Parallel Loops, Work Sharing and Scheduling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2388",
+      "order": 8,
+      "title": "Parallel Reduction, Prefix Scan and Collective Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2389",
+      "order": 9,
+      "title": "SIMD, Vectorization and Instruction-Level Parallelism",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2390",
+      "order": 10,
+      "title": "Memory Hierarchy, Cache Locality and False Sharing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2391",
+      "order": 11,
+      "title": "OpenMP and Shared-Memory Parallel Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2392",
+      "order": 12,
+      "title": "MPI and Distributed-Memory Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2393",
+      "order": 13,
+      "title": "GPU and Heterogeneous Parallel Computing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2394",
+      "order": 14,
+      "title": "Task Graphs, Dependencies and Work Stealing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2395",
+      "order": 15,
+      "title": "Parallel Sorting, Searching and Graph Algorithms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2396",
+      "order": 16,
+      "title": "Load Balancing, Communication Overhead and Granularity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2397",
+      "order": 17,
+      "title": "Amdahl's Law, Gustafson's Law and Scalability Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2398",
+      "order": 18,
+      "title": "Profiling, Benchmarking and Parallel Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2399",
+      "order": 19,
+      "title": "Reproducibility, Numerical Accuracy and Fault Tolerance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2400",
+      "order": 20,
+      "title": "End-to-End Parallel Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-50",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "spring-boot",
+  "title": "Spring Boot",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula. Use Java 21 and IntelliJ IDEA as the teaching baseline.",
+  "totals": {
+    "sections": 24,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-835",
+      "order": 1,
+      "title": "Spring Boot Foundations and Java 21 Development Environment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-836",
+      "order": 2,
+      "title": "Spring Core, IoC and Dependency Injection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-837",
+      "order": 3,
+      "title": "Beans, Configuration and Application Context",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-838",
+      "order": 4,
+      "title": "Auto-Configuration, Starters and Application Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-839",
+      "order": 5,
+      "title": "Properties, Profiles and External Configuration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-840",
+      "order": 6,
+      "title": "Spring MVC and HTTP Request Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-841",
+      "order": 7,
+      "title": "REST Controllers, DTOs and API Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-842",
+      "order": 8,
+      "title": "Validation, Exception Handling and Error Responses",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-843",
+      "order": 9,
+      "title": "Spring Data JPA, Hibernate and Entity Mapping",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-844",
+      "order": 10,
+      "title": "Repositories, Queries, Pagination and Persistence Context",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-845",
+      "order": 11,
+      "title": "Transactions, Isolation and Concurrency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-846",
+      "order": 12,
+      "title": "Database Migrations and Connection Pool Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-847",
+      "order": 13,
+      "title": "Spring Security, Authentication and Authorization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-848",
+      "order": 14,
+      "title": "OAuth 2.0, Resource Servers and JWT Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-849",
+      "order": 15,
+      "title": "Caching and Application Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-850",
+      "order": 16,
+      "title": "Asynchronous Processing, Scheduling and Virtual Threads",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-851",
+      "order": 17,
+      "title": "Messaging, Events and Integration Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-852",
+      "order": 18,
+      "title": "External API Clients, Timeouts and Resilience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-853",
+      "order": 19,
+      "title": "Microservice Architecture and Distributed Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-854",
+      "order": 20,
+      "title": "Actuator, Metrics, Logging and Distributed Tracing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-855",
+      "order": 21,
+      "title": "Unit, Integration and Contract Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-856",
+      "order": 22,
+      "title": "Build, Packaging, Containers and Cloud Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-857",
+      "order": 23,
+      "title": "Production Security, Reliability and Troubleshooting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-858",
+      "order": 24,
+      "title": "End-to-End Enterprise Spring Boot Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

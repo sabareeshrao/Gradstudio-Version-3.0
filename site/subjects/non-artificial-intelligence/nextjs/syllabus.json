@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-48",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "nextjs",
+  "title": "Next.js",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-798",
+      "order": 1,
+      "title": "Next.js Foundations and Full-Stack React Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-799",
+      "order": 2,
+      "title": "Project Structure, App Router and File-Based Routing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-800",
+      "order": 3,
+      "title": "Layouts, Pages, Navigation and Route Groups",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-801",
+      "order": 4,
+      "title": "Dynamic Routes, Loading States and Error Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-802",
+      "order": 5,
+      "title": "Server Components and Client Components",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-803",
+      "order": 6,
+      "title": "Data Fetching and Server-Side Data Access",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-804",
+      "order": 7,
+      "title": "Caching, Revalidation and Rendering Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-805",
+      "order": 8,
+      "title": "Static Generation, Dynamic Rendering and Streaming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-806",
+      "order": 9,
+      "title": "Server Actions, Mutations and Form Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-807",
+      "order": 10,
+      "title": "Route Handlers and API Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-808",
+      "order": 11,
+      "title": "Authentication, Authorization and Session Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-809",
+      "order": 12,
+      "title": "Request Interception and Runtime Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-810",
+      "order": 13,
+      "title": "Images, Fonts, Metadata and Search Discoverability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-811",
+      "order": 14,
+      "title": "Styling, Accessible UI and Component Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-812",
+      "order": 15,
+      "title": "Database Integration and Full-Stack Application Patterns",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-813",
+      "order": 16,
+      "title": "Testing, Debugging and Performance Profiling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-814",
+      "order": 17,
+      "title": "Deployment, Observability, Security and Scaling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-815",
+      "order": 18,
+      "title": "End-to-End Next.js Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

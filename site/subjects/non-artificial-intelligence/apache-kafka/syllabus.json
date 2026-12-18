@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-71",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "apache-kafka",
+  "title": "Apache Kafka",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1268",
+      "order": 1,
+      "title": "Event Streaming Foundations and Kafka Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1269",
+      "order": 2,
+      "title": "Topics, Partitions, Records and Offsets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1270",
+      "order": 3,
+      "title": "Brokers, Replication and KRaft Metadata Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1271",
+      "order": 4,
+      "title": "Producers, Serialization and Partitioning Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1272",
+      "order": 5,
+      "title": "Consumers, Consumer Groups and Rebalancing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1273",
+      "order": 6,
+      "title": "Delivery Semantics, Idempotence and Transactions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1274",
+      "order": 7,
+      "title": "Retention, Log Compaction and Storage Internals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1275",
+      "order": 8,
+      "title": "Schema Evolution and Data Contracts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1276",
+      "order": 9,
+      "title": "Kafka Connect and Source-Sink Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1277",
+      "order": 10,
+      "title": "Kafka Streams and Stateful Stream Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1278",
+      "order": 11,
+      "title": "Event-Time, Windowing and Stream Joins",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1279",
+      "order": 12,
+      "title": "Security, Authentication, Authorization and Encryption",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1280",
+      "order": 13,
+      "title": "Cluster Deployment, Configuration and Capacity Planning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1281",
+      "order": 14,
+      "title": "Monitoring, Consumer Lag and Performance Tuning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1282",
+      "order": 15,
+      "title": "Fault Tolerance, Disaster Recovery and Multi-Cluster Replication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1283",
+      "order": 16,
+      "title": "Testing, Debugging and Operational Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1284",
+      "order": 17,
+      "title": "End-to-End Kafka Event Streaming Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

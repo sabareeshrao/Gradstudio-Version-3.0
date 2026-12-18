@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-119",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "graph-databases",
+  "title": "Graph Databases",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2190",
+      "order": 1,
+      "title": "Graph Database Foundations and Connected Data Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2191",
+      "order": 2,
+      "title": "Property Graphs, Nodes, Relationships and Properties",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2192",
+      "order": 3,
+      "title": "RDF, Triples and Semantic Graph Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2193",
+      "order": 4,
+      "title": "Graph Schema Design and Domain Modeling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2194",
+      "order": 5,
+      "title": "Cypher and Declarative Pattern Matching",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2195",
+      "order": 6,
+      "title": "SPARQL and Semantic Graph Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2196",
+      "order": 7,
+      "title": "Graph Traversals, Paths and Relationship Exploration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2197",
+      "order": 8,
+      "title": "Constraints, Indexes and Data Integrity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2198",
+      "order": 9,
+      "title": "Graph Import, Transformation and Data Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2199",
+      "order": 10,
+      "title": "Graph Transactions, Concurrency and Consistency",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2200",
+      "order": 11,
+      "title": "Graph Algorithms and Network Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2201",
+      "order": 12,
+      "title": "Centrality, Community Detection and Graph Similarity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2202",
+      "order": 13,
+      "title": "Knowledge Graphs, Ontologies and Entity Resolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2203",
+      "order": 14,
+      "title": "Graph Embeddings and Graph-Based Retrieval",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2204",
+      "order": 15,
+      "title": "Query Planning and Graph Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2205",
+      "order": 16,
+      "title": "Distributed Graph Storage and Scaling Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2206",
+      "order": 17,
+      "title": "Security, Backup and Production Graph Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2207",
+      "order": 18,
+      "title": "End-to-End Graph Database Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

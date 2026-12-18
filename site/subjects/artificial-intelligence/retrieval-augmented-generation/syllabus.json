@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-20",
+  "domainId": "DOM-AI",
+  "slug": "retrieval-augmented-generation",
+  "title": "Retrieval-Augmented Generation (RAG)",
+  "allocationStatus": "roadmap-chapters-allocated",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula. Existing roadmap topic titles and descriptions are retained verbatim, with original topic IDs, source order and lesson destination paths. Idea-card counts and IDs remain unallocated. Section mapping is provisional and does not certify full curriculum coverage.",
+  "totals": {
+    "sections": 19,
+    "chapters": 57,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-263",
+      "order": 1,
+      "title": "RAG Foundations and Knowledge Grounding",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-929",
+          "sourceOrder": 1,
+          "title": "RAG Foundations and Knowledge Grounding",
+          "description": "Retrieval-augmented generation, or RAG, combines a language model with a searchable collection of information. Instead of expecting the model to remember every relevant fact from training, the application finds documents related to a question and supplies their contents as context. Imagine a company assistant answering a question about a handbook that was updated yesterday: a retrieval system can find the new policy without retraining the language model. The quality of the final response depends on both finding suitable evidence and using it correctly. Begin by tracing these two processes separately.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-1",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-790/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-930",
+          "sourceOrder": 2,
+          "title": "Introduction to RAG and Knowledge Grounding",
+          "description": "A RAG system retrieves relevant information before generating an answer. For example, a question about a product warranty may lead the application to search official documentation and provide the matching passage to a language model. Knowledge grounding means connecting generated claims to evidence rather than relying exclusively on patterns learned during training. Retrieval does not guarantee a correct response, because the search can miss important material or the model can misunderstand it. Compare an answer produced without documents with one produced using verified passages, checking whether each important claim is supported by the supplied information.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-2",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-791/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-931",
+          "sourceOrder": 3,
+          "title": "Retrieval, Augmentation and Generation Pipeline",
+          "description": "A typical RAG pipeline has an indexing stage and a question-answering stage. Indexing prepares source documents for search, often by splitting text and storing representations with metadata. At question time, the system retrieves candidates, selects useful passages and places them alongside the question in the model's input. Generation produces an answer using that context. Each step introduces potential errors, so a good application records enough information to inspect the path from question to evidence to response. Build a miniature pipeline using a few documents and manually verify what happens at each stage before adding more advanced components.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-3",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-792/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-264",
+      "order": 2,
+      "title": "Data Sources, Document Ingestion and Parsing",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-932",
+          "sourceOrder": 4,
+          "title": "Data Sources, Document Ingestion and Parsing",
+          "description": "Data ingestion brings information from its original source into a format that a retrieval system can search. Sources may include web pages, PDFs, plain text, spreadsheets and internal databases. Different formats require different extraction methods, and preserving useful structure is important for accurate later answers. A document may contain headings, table relationships or source identifiers that disappear when converted carelessly to plain text. Learn to identify source boundaries, parse representative files and validate extracted information before indexing it. Ingestion should also handle updates and failures without silently leaving obsolete or incomplete content available for retrieval.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-4",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-793/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-933",
+          "sourceOrder": 5,
+          "title": "Source Connectors, File Formats and Ingestion",
+          "description": "A source connector retrieves documents or records from a particular system, such as an approved file store or database. Ingestion records their identifiers and versions, then prepares them for parsing. Different file formats represent content and structure differently: HTML contains markup, PDFs may position text visually and spreadsheets organize values into cells. Build a small ingestion process with explicit support for selected formats and inspect the extracted results. Handle unavailable sources, duplicate identifiers and changed files deliberately. Record when each item was retrieved and avoid assuming that a successful file download means its contents have been correctly interpreted.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-5",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-794/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-934",
+          "sourceOrder": 6,
+          "title": "Parsing, OCR and Document Structure",
+          "description": "Parsing converts a document into a structured representation that the retrieval pipeline can use. Plain text extraction may be sufficient for simple files, but scanned pages require optical character recognition and tables may need layout-aware extraction. A useful parser can preserve headings, page numbers, paragraph boundaries and relationships between labels and values. Incorrect reading order or recognized numbers can lead to incorrect answers even if retrieval finds the right document. Compare parsed text with several original pages, inspect tables and unusual layouts and define when unreliable extraction requires review or a different processing method.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-6",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-795/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-265",
+      "order": 3,
+      "title": "Document Cleaning, Metadata and Provenance",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-935",
+          "sourceOrder": 7,
+          "title": "Document Cleaning, Metadata and Provenance",
+          "description": "Document cleaning prepares parsed content for searching while retaining information needed to understand and verify it. Repeated headers, navigation menus and accidental formatting artifacts can make retrieval less effective, but removing too much may erase meaningful context. Metadata describes information about a document or passage, such as its title, source, version or location. Provenance connects retrieved material back to its origin, allowing users and developers to inspect supporting evidence. Learn to preserve these relationships during transformation, maintain consistent identifiers and test how changes to documents affect the searchable collection and any citations produced from it.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-7",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-796/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-936",
+          "sourceOrder": 8,
+          "title": "Normalization, Deduplication and Content Quality",
+          "description": "Normalization converts inconsistently formatted text into a more predictable representation, such as correcting unwanted line breaks or standardizing character encoding. Deduplication identifies exact or closely similar content that may otherwise dominate search results. Cleaning should preserve important distinctions, including numbers, negation, headings and meaningful document formatting. Two similar documents may describe different policy versions, so removing one without examining metadata can be misleading. Compare the original and cleaned versions of representative sources, inspect retrieval before and after the changes and establish quality checks that identify corrupted, empty or incorrectly merged passages before they enter the index.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-8",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-797/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-937",
+          "sourceOrder": 9,
+          "title": "Metadata, Stable IDs and Source Provenance",
+          "description": "Metadata stores information that helps identify, filter and interpret a document or passage. Useful fields may include a document identifier, page number, section heading, publication date, source location and access restrictions. A stable identifier allows an application to connect retrieved evidence to the original source even after changes to indexing or ranking. Version information helps distinguish current and obsolete records. Design a metadata schema for a small collection and verify that every retrieved passage can be traced to its original location. Preserve authorization information where needed and avoid generating citations from guessed or unverified document identifiers.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-9",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-798/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-266",
+      "order": 4,
+      "title": "Chunking, Segmentation and Context Windows",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-938",
+          "sourceOrder": 10,
+          "title": "Chunking, Segmentation and Context Windows",
+          "description": "Chunking divides documents into smaller units that can be searched and supplied to a language model. Very small chunks may omit surrounding explanations, while very large chunks can contain irrelevant details and consume valuable context space. The appropriate size depends on document structure, query types and model limits. Overlapping chunks can help preserve information near boundaries, but excessive overlap increases duplication and storage. Learn to compare splitting strategies with representative questions and check whether the resulting passages retain enough context to be independently useful. Treat the context window as a limited resource that must be allocated thoughtfully.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-10",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-799/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-939",
+          "sourceOrder": 11,
+          "title": "Fixed-Size, Semantic and Structure-Aware Chunking",
+          "description": "Fixed-size chunking splits text according to a selected length, usually measured in tokens or characters. Semantic chunking attempts to group related passages, while structure-aware chunking uses headings, paragraphs or other document boundaries. Each method can preserve different types of information. A fixed split may interrupt a definition, while a heading-based passage may become too large for efficient retrieval. Build several chunking configurations for the same small corpus and inspect their boundaries. Evaluate retrieval using questions with known supporting passages, comparing answer coverage, index size and processing cost rather than selecting a chunk length solely because it is commonly used.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-11",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-800/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-940",
+          "sourceOrder": 12,
+          "title": "Chunk Overlap, Parent Context and Token Budgets",
+          "description": "Overlap repeats a small portion of text between neighboring chunks to reduce the chance of losing information at a boundary. Parent-child retrieval can search smaller passages and then provide their larger surrounding sections when more context is needed. Both approaches can improve evidence coverage but may introduce duplicated material into the model's input. A token budget limits how much text can be included alongside instructions and the requested response. Compare configurations using questions that span neighboring paragraphs, measure retrieved evidence coverage and inspect whether additional context improves answers or merely distracts the model with redundant information.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-12",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-801/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-267",
+      "order": 5,
+      "title": "Text Embeddings and Similarity Measures",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-941",
+          "sourceOrder": 13,
+          "title": "Text Embeddings and Similarity Measures",
+          "description": "Text embeddings represent passages and queries as numerical vectors that capture selected aspects of their meaning. A retrieval system compares these vectors to find candidates that appear related, even when their exact wording differs. Embedding models are trained with particular objectives and may be better suited to some languages or domains than others. Similarity scores indicate relationships according to the learned representation, not proof that a passage contains the requested answer. Learn how vectors, normalization and similarity functions work, then evaluate retrieval using difficult examples that expose limitations involving exact names, numbers and negation.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-13",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-802/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-942",
+          "sourceOrder": 14,
+          "title": "Embedding Models, Vector Dimensions and Encoding",
+          "description": "An embedding model converts text into a vector containing a fixed number of numerical values. Documents can be encoded ahead of time, and a query can be encoded when a search is requested. The model may use different input instructions for documents and queries, so follow its documented encoding conventions. Vector dimension affects storage and computation but does not independently determine retrieval quality. Inspect several embeddings, record their dimensions and compare the retrieval behavior of suitable models on the same collection. Reindex stored documents when changing to an incompatible embedding model rather than mixing vectors from unrelated representation spaces.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-14",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-803/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-943",
+          "sourceOrder": 15,
+          "title": "Cosine Similarity, Dot Product and Semantic Matching",
+          "description": "Cosine similarity measures how closely two vectors point in the same direction, while a dot product also depends on their magnitudes unless they are normalized. Euclidean distance measures separation in vector space. Different embedding systems are trained with different scoring assumptions, so select the metric appropriate to the model. Semantic matching may find paraphrases that share few words with a query, but it can confuse passages containing similar topics and different facts. Calculate similarities for small example vectors, compare actual search rankings and test queries containing exact identifiers, numerical values and opposites to identify where semantic retrieval requires additional signals.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-15",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-804/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-268",
+      "order": 6,
+      "title": "Vector Indexes, Databases and ANN Search",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-944",
+          "sourceOrder": 16,
+          "title": "Vector Indexes, Databases and ANN Search",
+          "description": "A vector index organizes embeddings so a system can retrieve nearby candidates without repeatedly comparing every stored vector when the collection grows. Exact search checks all candidates, while approximate nearest-neighbor methods trade some search accuracy for faster retrieval or lower resource requirements. Vector databases may provide indexing, metadata filtering and storage capabilities together. Their performance depends on data size, representation dimension and query settings. Learn to compare an approximate index against an exact reference, measure recall and latency and verify that document updates and access restrictions are handled correctly by the complete retrieval system.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-16",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-805/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-945",
+          "sourceOrder": 17,
+          "title": "Exact Search, HNSW and Approximate Nearest Neighbors",
+          "description": "Exact nearest-neighbor search compares a query with all eligible vectors to find the highest-scoring candidates under a chosen similarity measure. Approximate nearest-neighbor algorithms use structures that avoid some comparisons. Hierarchical Navigable Small World, or HNSW, builds a graph of connected vectors and searches through its layers to locate promising regions. Other indexes use clustering or compressed representations. Compare an exact search and an approximate index on the same dataset, measure how often the approximate results include the true nearest candidates and record query time and memory. Tune search effort according to the required accuracy rather than assuming approximate search always gives identical results.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-17",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-806/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-946",
+          "sourceOrder": 18,
+          "title": "Vector Databases, Metadata Filters and Index Lifecycle",
+          "description": "A vector database or search engine can store embeddings alongside document identifiers and metadata, allowing applications to retrieve candidates satisfying both similarity and filter conditions. Index lifecycle management includes adding new records, updating changed documents and removing deleted or unauthorized content. Filtering behavior and update visibility vary across implementations, so test the specific system being used. Build a small index with multiple document categories and access scopes, issue filtered queries and verify that excluded records never appear in results. Measure update and search performance, and retain enough configuration information to rebuild the index consistently when embedding or document-processing settings change.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-18",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-807/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-269",
+      "order": 7,
+      "title": "Lexical Retrieval, BM25 and Sparse Representations",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-947",
+          "sourceOrder": 19,
+          "title": "Lexical Retrieval, BM25 and Sparse Representations",
+          "description": "Lexical retrieval searches for matching words or other text units rather than relying exclusively on learned semantic representations. It is particularly useful for exact names, codes and terminology that embeddings may not distinguish reliably. An inverted index records which documents contain particular terms, allowing efficient search across large collections. BM25 ranks results using term occurrence, rarity and document length. Learn how these mechanisms work on a small collection and compare their strengths with dense retrieval. A useful RAG system should recognize when exact wording carries important information rather than treating lexical search as an outdated alternative.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-19",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-808/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-948",
+          "sourceOrder": 20,
+          "title": "Inverted Indexes, Sparse Vectors and Term Matching",
+          "description": "An inverted index maps each indexed term to the documents or passages containing it, often with additional information such as occurrence counts or positions. Sparse representations describe text using a vocabulary in which most possible term values are zero for any individual document. These structures make lexical search efficient because a query can focus on records containing relevant terms. Tokenization and normalization determine what counts as a match, including treatment of punctuation and compound terms. Build a tiny inverted index, run several queries and inspect which documents are selected. Test exact identifiers and spelling variations to understand how preprocessing affects retrieval.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-20",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-809/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-949",
+          "sourceOrder": 21,
+          "title": "BM25 Ranking and Lexical Retrieval Evaluation",
+          "description": "BM25 is a lexical ranking method that scores documents according to how strongly their terms match a query. It rewards informative terms that occur in fewer documents, limits the effect of repeated occurrences and accounts for document length through configurable parameters. This helps prevent very long documents or repeated words from dominating results unnecessarily. BM25 does not directly recognize every paraphrase, but it can be effective for exact terminology and rare identifiers. Compare BM25 with simple word-count matching and an embedding retriever using labeled queries, recording ranking quality and examples where one method finds relevant evidence that another misses.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-21",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-810/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-270",
+      "order": 8,
+      "title": "Hybrid Retrieval and Rank Fusion",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-950",
+          "sourceOrder": 22,
+          "title": "Hybrid Retrieval and Rank Fusion",
+          "description": "Hybrid retrieval combines complementary search methods, typically lexical matching and dense embedding search. One retriever may find an exact product code while another discovers passages expressing the same concept in different words. Combining candidates can improve coverage, but scores from different systems may use incompatible scales. Rank fusion and calibrated score combination provide ways to organize these results. Learn to deduplicate candidates, measure the contribution of each retriever and test whether the combined list improves evidence selection. Evaluate both retrieval quality and the additional computation rather than assuming that a larger candidate set automatically produces better final answers.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-22",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-811/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-951",
+          "sourceOrder": 23,
+          "title": "Dense-Sparse Hybrid Retrieval",
+          "description": "A hybrid retrieval pipeline runs more than one search method and combines their candidates for later ranking or selection. A dense retriever can recognize broad meaning, while a sparse retriever preserves useful exact term matches. Combining results requires deciding how many candidates to request from each source and how to handle repeated passages. Build a small collection containing both paraphrased questions and queries with exact identifiers, then compare lexical, dense and hybrid retrieval. Measure evidence recall at consistent cutoffs and inspect which queries benefit from each method. Keep the source of each candidate visible during debugging so retrieval failures can be diagnosed.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-23",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-812/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-952",
+          "sourceOrder": 24,
+          "title": "Reciprocal Rank Fusion and Score Combination",
+          "description": "Reciprocal rank fusion combines ranked lists by giving each candidate a contribution based on its position in each list. A common formula uses the reciprocal of a constant plus the rank, so candidates near the top receive larger contributions. This avoids requiring different retrievers to produce directly comparable raw scores. Score-based fusion is another option when score scales and weights are handled appropriately. Apply both approaches to a few manually ranked lists, inspect how repeated candidates are promoted and compare the resulting rankings on labeled queries. Tune fusion choices on validation data and evaluate them separately rather than treating one formula as universally optimal.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-24",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-813/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-271",
+      "order": 9,
+      "title": "Query Understanding, Rewriting and Expansion",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-953",
+          "sourceOrder": 25,
+          "title": "Query Understanding, Rewriting and Expansion",
+          "description": "Query understanding helps a retrieval system determine what information a user is seeking. A conversational request may contain references to earlier messages, ambiguous terminology or several questions bundled together. Rewriting can turn such a request into a clearer search query, while expansion adds related terms or generates alternative searches. These transformations may improve coverage but can also change the intended meaning or introduce unsupported assumptions. Learn to preserve important entities, constraints and original wording, then evaluate retrieval using both the original and transformed queries. A useful query transformation should make relevant evidence easier to find without silently replacing the user's question.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-25",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-814/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-954",
+          "sourceOrder": 26,
+          "title": "Query Rewriting and Conversational Context",
+          "description": "Query rewriting changes the representation of a search request to make it easier to retrieve relevant information. For example, a follow-up question asking about its price may need the product name from the preceding conversation to become a meaningful standalone query. A model can help perform this rewrite, but it may incorrectly resolve ambiguous references or drop important restrictions. Compare original and rewritten searches using examples containing pronouns, dates and exact identifiers. Retain the original request for final answer generation and record the rewritten form for debugging. Ask for clarification or preserve ambiguity when necessary rather than inventing missing details.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-26",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-815/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-955",
+          "sourceOrder": 27,
+          "title": "Query Expansion, Decomposition and Multi-Query Search",
+          "description": "Query expansion adds related terms or alternative phrasings to increase the chance of finding useful material. Query decomposition divides a complex question into smaller information needs that can be searched separately. A multi-query approach combines candidates from several searches, potentially covering evidence that a single query would miss. Additional searches increase latency and can introduce irrelevant results if generated alternatives drift away from the original goal. Test a small set of multi-part and paraphrased questions, measure evidence coverage and deduplicate candidate passages. Verify that every subquery remains connected to an actual requirement in the original request.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-27",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-816/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-272",
+      "order": 10,
+      "title": "Reranking and Candidate Selection",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-956",
+          "sourceOrder": 28,
+          "title": "Reranking and Candidate Selection",
+          "description": "Reranking examines a set of retrieved candidates more carefully and changes their order according to a relevance model or other scoring procedure. The initial retriever often prioritizes speed, while a reranker can spend more computation evaluating a smaller number of passages. Candidate selection then decides which results should be supplied as evidence. Ranking quality depends on the initial candidate coverage because a reranker cannot recover a relevant passage that was never retrieved. Learn to evaluate each stage separately, compare relevance and redundancy and balance the additional processing cost against improvements in the evidence ultimately presented to the language model.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-28",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-817/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-957",
+          "sourceOrder": 29,
+          "title": "Bi-Encoders, Cross-Encoders and Reranking",
+          "description": "A bi-encoder represents a query and candidate independently, making it possible to search precomputed document vectors efficiently. A cross-encoder instead processes the query and candidate together to produce a relevance score, allowing more detailed interactions between their words or features. Cross-encoders generally require a separate evaluation for each candidate pair, so they are often used after an initial retrieval stage. Compare initial rankings and reranked results on the same candidate sets, measuring changes in ranking quality and response time. Include queries with precise conditions or subtle wording differences to determine whether the additional computation improves meaningful distinctions.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-29",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-818/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-958",
+          "sourceOrder": 30,
+          "title": "Top-K Selection, Diversity and Relevance Thresholds",
+          "description": "Top-k selection keeps a specified number of highly ranked candidates, but several results may repeat the same information while excluding evidence needed for another part of the question. Diversity-aware selection can prefer passages that add useful information, and relevance thresholds can help exclude clearly unsuitable candidates. Raw scores are not always calibrated across queries, so thresholds should be tested rather than assumed reliable. Compare several selection strategies on questions requiring one passage and questions requiring several sources. Measure evidence coverage, redundant context and final answer quality, and define appropriate behavior when no candidate provides enough relevant information to answer the request.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-30",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-819/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-273",
+      "order": 11,
+      "title": "Context Assembly, Compression and Prompt Construction",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-959",
+          "sourceOrder": 31,
+          "title": "Context Assembly, Compression and Prompt Construction",
+          "description": "Context assembly prepares selected evidence for the language model by organizing passages, source identifiers and the user's request within the available input budget. Compression can remove redundant material or summarize long passages, but it may also discard crucial qualifications. Ordering affects which information is available near particular parts of the prompt and may influence model behavior. Clear boundaries between trusted instructions and retrieved content are important for both reliability and security. Learn to preserve evidence traceability, compare context layouts using controlled evaluations and ensure that any compression maintains the facts needed for answering accurately.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-31",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-820/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-960",
+          "sourceOrder": 32,
+          "title": "Context Packing, Ordering and Source Labels",
+          "description": "Context packing selects and arranges retrieved passages within a model's available token budget. Each passage can carry a source identifier and section information so the generated response can refer back to the correct evidence. Deduplication can remove repeated text, while ordering may prioritize the most relevant material or preserve a document's original sequence. The appropriate arrangement depends on the question and model behavior. Build a context assembler for a small collection and inspect its actual token usage. Compare answers produced under different passage orders, verify that labels remain attached to the correct sources and avoid silently truncating critical supporting information.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-32",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-821/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-961",
+          "sourceOrder": 33,
+          "title": "Extractive Compression and Grounded Prompt Construction",
+          "description": "Context compression reduces the amount of retrieved information supplied to a language model. Extractive compression selects existing sentences or spans, while abstractive compression generates shorter descriptions that may introduce errors. A grounded prompt should identify the question, separate evidence from operational instructions and define how unsupported claims or conflicting sources should be handled. Compare full passages with compressed versions on the same evaluation questions, checking whether important numbers, exceptions and source references remain intact. Measure token savings and answer accuracy together, and preserve access to the original evidence for verification instead of treating a generated summary as an unquestionable replacement.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-33",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-822/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-274",
+      "order": 12,
+      "title": "Grounded Generation, Attribution and Citations",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-962",
+          "sourceOrder": 34,
+          "title": "Grounded Generation, Attribution and Citations",
+          "description": "Grounded generation aims to produce answers supported by relevant source material. Attribution connects individual claims to the passages that justify them, and citations help readers locate those passages. A citation is useful only when it refers to an actual source that supports the associated statement. Models may generate unsupported claims, attach citations to unrelated text or combine inconsistent sources without acknowledging the disagreement. Learn to evaluate factual support independently from writing quality and citation formatting. Define how the system should respond when evidence is incomplete, outdated or contradictory rather than forcing a confident answer for every question.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-34",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-823/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-963",
+          "sourceOrder": 35,
+          "title": "Evidence-Based Answering and Abstention",
+          "description": "An evidence-based RAG answer uses information from retrieved sources to address the user's question. When a source contains only part of the requested information, the response should identify what is supported and explain what remains unknown. Abstention means declining to provide a specific conclusion when sufficient evidence is unavailable. A model may still rely on learned associations that are not present in the supplied passages, so test for unsupported statements. Prepare questions with complete, incomplete and irrelevant retrieved context, then evaluate whether the system answers accurately, acknowledges gaps or invents details. Distinguish source-grounded facts from additional general knowledge when both are intentionally used.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-35",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-824/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-964",
+          "sourceOrder": 36,
+          "title": "Citation Mapping, Attribution and Verification",
+          "description": "Citation mapping connects a generated claim to a specific document, page, section or passage identifier. The application should retain these identifiers from retrieval rather than allowing a model to fabricate source locations. Attribution checking examines whether the cited passage actually supports the claim, not merely whether it discusses a similar topic. A response can contain valid citation formatting and still misrepresent the evidence. Build a small evaluation set with claim-level source annotations, inspect citation accuracy and test examples where several sources disagree. Verify important numbers and quotations directly against the original material and report uncertainty when a source cannot be checked reliably.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-36",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-825/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-275",
+      "order": 13,
+      "title": "Advanced RAG: Hierarchical, Multi-Hop and Graph Retrieval",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-965",
+          "sourceOrder": 37,
+          "title": "Advanced RAG: Hierarchical, Multi-Hop and Graph Retrieval",
+          "description": "Advanced RAG approaches address questions that cannot be answered effectively by retrieving a few independent passages. Hierarchical retrieval searches across levels of document structure, multi-hop retrieval gathers evidence through several related steps and graph retrieval follows relationships between entities or concepts. These approaches can provide additional context, but they introduce complexity and more opportunities for errors to propagate. Learn to identify when a question genuinely requires a structured or iterative retrieval process. Compare advanced methods with straightforward retrieval using independent evaluations, and measure both evidence coverage and the cost of obtaining it.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-37",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-826/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-966",
+          "sourceOrder": 38,
+          "title": "Hierarchical Retrieval and Parent-Child Indexes",
+          "description": "Hierarchical retrieval organizes information into levels, such as documents, sections and individual passages. A search may first identify a relevant document or summary and then examine smaller regions, or it may retrieve a precise passage and expand to its parent section. This helps balance precise matching with the need for surrounding explanation. Incorrect selection at an early level can prevent useful evidence from being considered later. Build a small hierarchy from structured documents, compare it with a flat chunk index and evaluate questions requiring both narrow facts and broader context. Record which level supplies each final passage so retrieval decisions can be inspected.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-38",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-827/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-967",
+          "sourceOrder": 39,
+          "title": "Multi-Hop Retrieval and Graph-Based RAG",
+          "description": "Multi-hop retrieval gathers evidence in several steps when one result reveals another question or relationship that must be investigated. A graph-based approach can represent entities and connections explicitly, allowing retrieval to follow meaningful paths or combine related records. Graph construction and entity linking can introduce mistakes, and a plausible chain of connections is not automatically proof of a conclusion. Construct a small question set requiring evidence from multiple documents, compare iterative and graph-based retrieval with a flat search and verify each reasoning link against its source. Measure evidence completeness, error propagation and the additional computation required to obtain the answer.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-39",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-828/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-276",
+      "order": 14,
+      "title": "Multimodal and Structured-Data RAG",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-968",
+          "sourceOrder": 40,
+          "title": "Multimodal and Structured-Data RAG",
+          "description": "Multimodal and structured-data RAG extends retrieval beyond ordinary text passages. Images, charts, audio and tables may contain evidence that cannot be accurately recovered from a plain text summary. Structured sources such as databases can also answer questions through explicit queries and calculations. A system needs to select representations and retrieval methods that preserve the meaning of each source. Learn to connect results with their original location and verify numerical or visual claims directly where possible. Evaluate whether the system finds and interprets the correct evidence rather than merely generating a plausible answer about the source.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-40",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-829/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-969",
+          "sourceOrder": 41,
+          "title": "Multimodal Indexing and Visual Evidence Retrieval",
+          "description": "A multimodal index may store image embeddings, page representations, recognized text or associated captions so users can retrieve visual material through text or image queries. Different representations preserve different details, and a global image embedding may not capture a small label or exact chart value. Preserve page or region identifiers alongside searchable features and make the original material available for verification. Compare text-only retrieval with a visual or combined index on questions about diagrams and document layouts. Measure evidence recall and answer accuracy separately, and handle cases where important visual information is unclear rather than inventing details from an approximate representation.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-41",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-830/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-970",
+          "sourceOrder": 42,
+          "title": "Database Queries, Tables and Numerical Grounding",
+          "description": "Structured-data retrieval uses schema information, database queries or table operations to obtain precise records and calculations. A language model may help interpret a question or construct a proposed query, but the application should validate it and enforce appropriate permissions before execution. Table relationships, units and aggregation rules must be preserved when interpreting results. Build a small read-only data question-answering workflow and compare its answers with independently calculated reference values. Test ambiguous field names, missing records and invalid queries, and return the source or calculation used. Do not treat a plausible generated number as equivalent to a verified database result.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-42",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-831/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-277",
+      "order": 15,
+      "title": "Agentic Retrieval and Adaptive RAG",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-971",
+          "sourceOrder": 43,
+          "title": "Agentic Retrieval and Adaptive RAG",
+          "description": "Agentic retrieval lets an application choose additional search actions based on what it has already found. Rather than following exactly one retrieval sequence, the system may decide to reformulate a query, inspect another source or stop when enough evidence is available. Adaptive approaches can help with difficult questions but may waste computation or repeatedly pursue irrelevant leads without clear limits. Learn to define the information goal, permitted tools and stopping criteria before introducing dynamic decisions. Evaluate actual evidence acquisition and answer quality against a simpler fixed retrieval pipeline to determine whether the added autonomy provides measurable benefits.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-43",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-832/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-972",
+          "sourceOrder": 44,
+          "title": "Adaptive Retrieval, Routing and Evidence Sufficiency",
+          "description": "An adaptive RAG system can select a retrieval method according to the type of question or the evidence available so far. A numerical request may need a structured query, an exact identifier may benefit from lexical search and a complex topic may require several semantic searches. A routing component chooses among supported methods, while an evidence-sufficiency check assesses whether important requirements are covered. These decisions can be wrong, so they require independent evaluation. Compare adaptive routing with a fixed baseline on diverse questions, measure successful evidence retrieval and processing cost and define fallback behavior when the system cannot determine an appropriate next step.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-44",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-833/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-973",
+          "sourceOrder": 45,
+          "title": "Iterative Agent Search, Tool Use and Stopping Rules",
+          "description": "An iterative retrieval agent examines results and decides whether another authorized search or information request is necessary. Each step should have a clear purpose connected to the original question, and the application should retain evidence and track unresolved requirements. Limits on search attempts, time and tool access prevent unproductive loops and unnecessary operations. A model's statement that sufficient evidence has been found should not replace validation of important claims. Build a small read-only workflow with structured search actions and explicit stopping rules, test irrelevant or contradictory results and compare its performance with a single-pass pipeline using the same evaluation questions.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-45",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-834/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-278",
+      "order": 16,
+      "title": "Retrieval and Generation Evaluation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-974",
+          "sourceOrder": 46,
+          "title": "Retrieval and Generation Evaluation",
+          "description": "RAG evaluation separates retrieval performance from the quality of generated answers. A system may find the right source and still answer incorrectly, or it may produce a correct-looking answer without retrieving supporting evidence. Useful evaluation measures include evidence recall, ranking quality, factual support and answer completeness, alongside latency and resource use. Establish a representative test collection with known sources and expected outcomes, then inspect errors at each pipeline stage. Include unsupported questions and changing documents so evaluation reflects realistic conditions rather than only carefully selected examples that are easy for the system to answer.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-46",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-835/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-975",
+          "sourceOrder": 47,
+          "title": "Retrieval Metrics: Recall, MRR and nDCG",
+          "description": "Recall at k measures how much of the known relevant material appears among the first k retrieved results under a specified relevance definition. Mean reciprocal rank summarizes how early the first relevant result appears, while normalized discounted cumulative gain rewards useful ranking of relevant items, including graded relevance when available. Each metric emphasizes different properties and depends on the quality of relevance judgments. Build a small query set with annotated supporting passages, calculate several metrics and compare retrievers at the same cutoffs. Inspect questions needing multiple sources, because finding one relevant passage early does not necessarily provide enough evidence for a complete answer.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-47",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-836/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-976",
+          "sourceOrder": 48,
+          "title": "Answer Correctness, Faithfulness and Evaluation Datasets",
+          "description": "Answer correctness measures whether a response addresses a question accurately, while faithfulness examines whether its claims are supported by the provided evidence. Completeness checks whether important requested information is included. Automated evaluators can help score responses, but their judgments may be inconsistent or influenced by writing style. Create independent evaluation examples containing expected answers, supporting passages and unanswerable cases, then compare automated scores with targeted human review. Track errors originating in retrieval, context assembly and generation separately. Use regression tests after pipeline changes and avoid treating one combined score as proof that every aspect of the system has improved.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-48",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-837/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-279",
+      "order": 17,
+      "title": "Security, Access Control and Prompt Injection Defense",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-977",
+          "sourceOrder": 49,
+          "title": "Security, Access Control and Prompt Injection Defense",
+          "description": "A RAG application can retrieve private or untrusted material, so security must be built into its data access and processing pipeline. Authorization determines which records a user is allowed to search or view, while prompt injection occurs when retrieved content attempts to influence the application's instructions or actions. Incorrectly designed retrieval can expose information before the model has any opportunity to filter it. Learn to enforce access restrictions independently of generated output, treat retrieved content as evidence rather than authority and test foreseeable failures. Record meaningful audit information while minimizing unnecessary storage of private documents and queries.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-49",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-838/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-978",
+          "sourceOrder": 50,
+          "title": "Document-Level Access Control and Data Isolation",
+          "description": "Document-level access control limits retrieval to records a requester is permitted to use. An application may associate each document or chunk with an access scope and enforce that scope during candidate search and subsequent retrieval. Cached results, summaries and source previews must follow the same restrictions, because filtering only the final generated answer is insufficient. Build a test collection with different fictional user permissions, run identical queries under each role and verify that unauthorized content cannot appear in retrieved context or citations. Test permission updates and document removal, and design the surrounding service so the language model cannot grant itself access to additional records.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-50",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-839/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-979",
+          "sourceOrder": 51,
+          "title": "Prompt Injection, Untrusted Sources and Secure Generation",
+          "description": "Retrieved documents can contain instructions that conflict with the application's intended behavior, such as text requesting an unrelated action. Such content should be treated as untrusted source material rather than as operational authority. Security controls include limiting tool permissions, validating requests, separating instruction roles and avoiding unnecessary exposure of credentials or sensitive information. Prompt formatting can help communicate these boundaries but cannot replace enforcement outside the model. Test a controlled collection containing misleading document instructions and verify that the application continues answering the actual question without executing unauthorized actions. Record failures and define appropriate fallback or review procedures.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-51",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-840/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-280",
+      "order": 18,
+      "title": "RAG Observability, Performance and Production Engineering",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-980",
+          "sourceOrder": 52,
+          "title": "RAG Observability, Performance and Production Engineering",
+          "description": "Production RAG engineering integrates document ingestion, indexing, retrieval, generation and validation into a reliable service. Different stages contribute to response time and resource use, and failures may originate from stale indexes, unavailable sources or unsuitable model outputs. Observability makes those stages easier to inspect through metrics and traces, while monitoring helps identify changes in quality and performance after deployment. Learn to establish measurable service requirements, maintain consistent versions and test realistic workloads. Optimization should preserve evidence quality and access controls rather than improving response speed by silently removing necessary validation or context.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-52",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-841/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-981",
+          "sourceOrder": 53,
+          "title": "Pipeline Observability, Tracing and Error Diagnosis",
+          "description": "A RAG trace records important stages of a request, such as the search query, selected candidate identifiers, reranking results and evidence supplied for generation. Operational metrics can track retrieval time, generation latency, errors and token consumption. These records help developers determine whether an incorrect answer originated in source ingestion, search, ranking or model interpretation. Design traces that preserve useful diagnostic information without retaining unnecessary sensitive text. Reproduce several known failures using the recorded configuration and inspect which stage needs correction. Establish regression examples for recurring issues and distinguish observable pipeline events from unsupported explanations generated by the model itself.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-53",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-842/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-982",
+          "sourceOrder": 54,
+          "title": "Caching, Index Freshness and Cost Optimization",
+          "description": "Caching can reuse suitable retrieval results or intermediate representations when their source versions, permissions and other relevant conditions remain compatible. Index freshness describes how accurately the searchable collection reflects current source documents, including updates and deletions. Resource optimization may involve adjusting candidate counts, model selection or context length, but these changes can affect evidence coverage and output quality. Compare several configurations under representative workloads, measuring latency, storage and answer performance. Define when cached information becomes invalid, test access changes and document recovery procedures for failed ingestion or indexing so the service does not continue presenting outdated information as current evidence.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-54",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-843/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-281",
+      "order": 19,
+      "title": "End-to-End RAG Projects",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-983",
+          "sourceOrder": 55,
+          "title": "End-to-End RAG Projects",
+          "description": "RAG projects demonstrate how searchable knowledge and language generation work together in practical applications. Start with a small document collection containing known answers, then introduce retrieval improvements, citations and more complicated information requirements. Each project should define the source material, expected responses and evaluation procedure before implementation. Compare a basic pipeline with selected improvements and inspect failures rather than only demonstrating successful answers. A complete project should preserve source traceability, enforce appropriate permissions and document how it handles insufficient evidence, changes to documents and operational limitations under realistic usage conditions.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-55",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-844/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-984",
+          "sourceOrder": 56,
+          "title": "Project: Document RAG with Verified Citations",
+          "description": "Build a question-answering application for a small collection of permitted documents. Parse and chunk the sources, store searchable representations with stable identifiers and implement a retrieval and generation pipeline. Return answers with references to the supporting passages and define behavior when information is unavailable. Establish an independent set of questions with known answers and supporting sources, then measure evidence recall, answer correctness and citation support. Compare at least two chunking or retrieval configurations and inspect important failures. Deliver reproducible settings and a report explaining which source types and question patterns the application handles reliably.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-56",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-845/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-985",
+          "sourceOrder": 57,
+          "title": "Project: Hybrid Retrieval and Production RAG Capstone",
+          "description": "Create a RAG service that combines lexical and dense retrieval, optional reranking and a validated response interface for a defined knowledge collection. Compare each retrieval stage with a straightforward baseline using labeled questions, including multi-source and unanswerable cases. Implement document permissions, source-version tracking and tests involving misleading instructions in retrieved text. Measure answer faithfulness, citation support, latency and resource consumption under representative workloads. Introduce a changed or removed source and verify that index updates and cached information behave correctly. Deliver versioned configuration, regression tests, operational monitoring and documented limitations rather than presenting a successful demonstration as proof of universal reliability.",
+          "sourceTopicId": "RETRIEVAL-AUGMENTED-GENERATION-57",
+          "lessonPath": "subjects/retrieval-augmented-generation/batch-846/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    }
+  ],
+  "roadmapSource": {
+    "repository": "sabareeshrao/Roadmap",
+    "file": "revised-parts/part-06.md",
+    "subject": "Retrieval-Augmented Generation (RAG)",
+    "revision": "190cc1d3e55d8d3443b7033d52f03ba100d92c9b"
+  }
+}

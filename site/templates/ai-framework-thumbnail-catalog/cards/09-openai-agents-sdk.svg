@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="OpenAI Agents SDK minimalist agent architecture">
+<rect width="360" height="480" fill="#F7F8F5"/>
+<text x="24" y="30" font-size="9" font-weight="700" letter-spacing="1.8" fill="#64716B">AGENT DEVELOPMENT</text>
+<text x="336" y="30" font-size="11" text-anchor="end" fill="#64716B">09</text>
+<path d="M24 46H336" stroke="#CFD6CF"/>
+<text x="24" y="85" font-size="25" font-weight="600" letter-spacing="-1" fill="#192720">OpenAI</text>
+<text x="21" y="139" font-size="65" font-weight="750" letter-spacing="-3.5" fill="#192720">Agents</text>
+<text x="21" y="194" font-size="65" font-weight="750" letter-spacing="-3.5" fill="#192720">SDK.</text>
+<circle cx="300" cy="165" r="26" fill="#DCECE3"/>
+<path d="M286 165H314M300 151V179" stroke="#287E59" stroke-width="2"/>
+<g fill="none" stroke="#BCCBC1" stroke-width="1.3"><circle cx="180" cy="312" r="79" stroke-dasharray="3 5"/><circle cx="180" cy="312" r="58"/><path d="M180 254V236M122 312H99M238 312H261M180 370V388"/></g>
+<circle cx="180" cy="312" r="39" fill="#192720"/>
+<circle cx="180" cy="303" r="10" fill="none" stroke="#B6E6C9" stroke-width="2"/>
+<path d="M162 328Q180 314 198 328" stroke="#B6E6C9" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="146" y="220" width="68" height="27" rx="13.5" fill="#287E59"/>
+<text x="180" y="237" font-size="10" font-weight="700" text-anchor="middle" fill="#FFFFFF">TOOLS</text>
+<rect x="24" y="298" width="86" height="28" rx="14" fill="#E1EBE4" stroke="#BCCBC1"/>
+<text x="67" y="316" font-size="10" font-weight="600" text-anchor="middle" fill="#192720">HANDOFFS</text>
+<rect x="250" y="298" width="86" height="28" rx="14" fill="#E1EBE4" stroke="#BCCBC1"/>
+<text x="293" y="316" font-size="9" font-weight="600" text-anchor="middle" fill="#192720">GUARDRAILS</text>
+<rect x="143" y="378" width="74" height="27" rx="13.5" fill="#E1EBE4" stroke="#BCCBC1"/>
+<text x="180" y="395" font-size="10" font-weight="600" text-anchor="middle" fill="#192720">TRACING</text>
+<path d="M24 421H336" stroke="#CFD6CF"/>
+<text x="24" y="444" font-size="19" font-weight="700" letter-spacing="-.5" fill="#192720">Build agents that act.</text>
+<text x="24" y="463" font-size="9" font-weight="600" letter-spacing="1.1" fill="#64716B">ORCHESTRATE · EXECUTE · OBSERVE</text>
+<circle cx="329" cy="458" r="5" fill="#287E59"/>
+</svg>

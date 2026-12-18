@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="SymPy educational poster">
+
+<rect width="360" height="480" fill="#F6F0DF"/>
+<rect x="12" y="12" width="336" height="456" fill="none" stroke="#C9B898"/>
+<text x="27" y="35" font-size="9" font-weight="700" letter-spacing="1.8" fill="#78654C">SYMBOLIC MATHEMATICS</text>
+<text x="333" y="35" text-anchor="end" font-size="11" fill="#78654C">28</text>
+<path d="M27 50H333" stroke="#C9B898"/>
+<text x="24" y="132" font-family="Georgia, serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#602D3D">SymPy.</text>
+<text x="28" y="158" font-size="12" fill="#78654C">Compute with mathematical expressions.</text>
+<rect x="28" y="181" width="304" height="98" fill="#E9DEC4"/>
+<text x="43" y="201" font-size="9" font-weight="700" letter-spacing="1.3" fill="#78654C">01 / DIFFERENTIATION</text>
+<text x="180" y="248" text-anchor="middle" font-family="Georgia, serif" font-size="29" fill="#602D3D">d(x³)/dx = 3x²</text>
+<path d="M180 280V293M175 288L180 293L185 288" stroke="#A48A55" stroke-width="1.5" fill="none"/>
+<rect x="28" y="302" width="304" height="98" fill="#602D3D"/>
+<text x="43" y="322" font-size="9" font-weight="700" letter-spacing="1.3" fill="#E5CDA5">02 / INTEGRATION</text>
+<text x="180" y="371" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F6F0DF">∫ 2x dx = x² + C</text>
+<path d="M28 416H332" stroke="#C9B898"/>
+<text x="28" y="441" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#602D3D">Exact mathematics in Python.</text>
+<text x="28" y="459" font-size="9" letter-spacing=".9" fill="#78654C">SIMPLIFY · DIFFERENTIATE · SOLVE</text>
+</svg>

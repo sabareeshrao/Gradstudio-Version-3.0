@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-56",
+  "domainId": "DOM-NON-AI",
+  "category": "Cloud and DevOps",
+  "slug": "azure",
+  "title": "Microsoft Azure",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 24,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-956",
+      "order": 1,
+      "title": "Azure Cloud Foundations and Shared Responsibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-957",
+      "order": 2,
+      "title": "Regions, Availability Zones and Resource Hierarchy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-958",
+      "order": 3,
+      "title": "Microsoft Entra ID, Managed Identities and Role-Based Access Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-959",
+      "order": 4,
+      "title": "Subscriptions, Resource Groups, Azure Policy and Governance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-960",
+      "order": 5,
+      "title": "Virtual Networks, Subnets, Routing and Network Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-961",
+      "order": 6,
+      "title": "Virtual Machines, Scale Sets and Managed Disks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-962",
+      "order": 7,
+      "title": "Load Balancer, Application Gateway and Front Door",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-963",
+      "order": 8,
+      "title": "Blob Storage, Files, Queues and Storage Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-964",
+      "order": 9,
+      "title": "Azure SQL, Managed Databases and Cosmos DB",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-965",
+      "order": 10,
+      "title": "App Service and Managed Web Application Hosting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-966",
+      "order": 11,
+      "title": "Azure Functions and Serverless Application Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-967",
+      "order": 12,
+      "title": "Container Registry, Container Apps and Container Instances",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-968",
+      "order": 13,
+      "title": "Azure Kubernetes Service (AKS)",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-969",
+      "order": 14,
+      "title": "Service Bus, Event Grid and Event Hubs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-970",
+      "order": 15,
+      "title": "API Management and Application Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-971",
+      "order": 16,
+      "title": "ARM Templates, Bicep and Infrastructure as Code",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-972",
+      "order": 17,
+      "title": "Azure Monitor, Log Analytics and Application Insights",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-973",
+      "order": 18,
+      "title": "Key Vault, Defender for Cloud and Security Controls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-974",
+      "order": 19,
+      "title": "Data Integration, Analytics and Streaming Services",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-975",
+      "order": 20,
+      "title": "AI and Machine Learning Services on Azure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-976",
+      "order": 21,
+      "title": "Hybrid Cloud, Private Connectivity and Migration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-977",
+      "order": 22,
+      "title": "Backup, Disaster Recovery and Business Continuity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-978",
+      "order": 23,
+      "title": "Cost Management, Budgets and Resource Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-979",
+      "order": 24,
+      "title": "Azure Well-Architected Design and End-to-End Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

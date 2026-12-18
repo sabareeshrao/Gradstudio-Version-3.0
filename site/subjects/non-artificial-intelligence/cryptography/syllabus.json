@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-126",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "cryptography",
+  "title": "Cryptography",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2322",
+      "order": 1,
+      "title": "Cryptography Foundations and Security Goals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2323",
+      "order": 2,
+      "title": "Mathematical Foundations and Modular Arithmetic",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2324",
+      "order": 3,
+      "title": "Randomness, Entropy and Cryptographic Random Number Generation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2325",
+      "order": 4,
+      "title": "Symmetric Encryption and Block Cipher Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2326",
+      "order": 5,
+      "title": "Stream Ciphers, Nonces and Keystream Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2327",
+      "order": 6,
+      "title": "Cipher Modes and Authenticated Encryption",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2328",
+      "order": 7,
+      "title": "Cryptographic Hash Functions and Collision Resistance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2329",
+      "order": 8,
+      "title": "Message Authentication Codes and Integrity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2330",
+      "order": 9,
+      "title": "Public-Key Cryptography and Hardness Assumptions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2331",
+      "order": 10,
+      "title": "RSA, Diffie-Hellman and Elliptic-Curve Cryptography",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2332",
+      "order": 11,
+      "title": "Digital Signatures and Signature Verification",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2333",
+      "order": 12,
+      "title": "Key Derivation and Password Hashing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2334",
+      "order": 13,
+      "title": "Certificates, Public Key Infrastructure and Trust",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2335",
+      "order": 14,
+      "title": "TLS and Secure Communication Protocols",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2336",
+      "order": 15,
+      "title": "Secret Sharing and Threshold Cryptography",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2337",
+      "order": 16,
+      "title": "Zero-Knowledge Proofs and Privacy-Preserving Protocols",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2338",
+      "order": 17,
+      "title": "Post-Quantum Cryptography Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2339",
+      "order": 18,
+      "title": "Key Management, Rotation and Cryptographic Agility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2340",
+      "order": 19,
+      "title": "Implementation Safety, Side Channels and Defensive Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2341",
+      "order": 20,
+      "title": "End-to-End Secure Cryptographic Application Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-30",
+  "domainId": "DOM-AI",
+  "slug": "ai-safety-security-and-alignment",
+  "title": "AI Safety, Security and Alignment",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 19,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-434",
+      "order": 1,
+      "title": "AI Safety Foundations and Risk Taxonomy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-435",
+      "order": 2,
+      "title": "Specification, Objectives and Alignment Challenges",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-436",
+      "order": 3,
+      "title": "Human Preferences, Feedback and Alignment Training",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-437",
+      "order": 4,
+      "title": "Robustness, Distribution Shift and Uncertainty",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-438",
+      "order": 5,
+      "title": "Adversarial Machine Learning and Defensive Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-439",
+      "order": 6,
+      "title": "Training Data Integrity and Model Supply-Chain Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-440",
+      "order": 7,
+      "title": "Prompt Injection and Untrusted Context Defense",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-441",
+      "order": 8,
+      "title": "Agent Tool Permissions, Sandboxing and Trust Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-442",
+      "order": 9,
+      "title": "Privacy, Memorization and Sensitive Data Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-443",
+      "order": 10,
+      "title": "Fairness, Bias and Human-Centered Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-444",
+      "order": 11,
+      "title": "Interpretability, Transparency and Model Behavior Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-445",
+      "order": 12,
+      "title": "Safety Evaluations, Red Teaming and Capability Assessments",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-446",
+      "order": 13,
+      "title": "Hallucination, Grounding and Reliability Controls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-447",
+      "order": 14,
+      "title": "Human Oversight, Intervention and Fail-Safe Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-448",
+      "order": 15,
+      "title": "Misuse Prevention and Responsible Capability Release",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-449",
+      "order": 16,
+      "title": "Governance, Documentation and Risk Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-450",
+      "order": 17,
+      "title": "Monitoring, Incident Response and Post-Deployment Safety",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-451",
+      "order": 18,
+      "title": "Advanced Alignment Research and Open Problems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-452",
+      "order": 19,
+      "title": "End-to-End AI Safety and Security Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

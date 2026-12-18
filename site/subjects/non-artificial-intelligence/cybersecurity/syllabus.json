@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-86",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "cybersecurity",
+  "title": "Cybersecurity",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 23,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1575",
+      "order": 1,
+      "title": "Cybersecurity Foundations, Threat Models and Security Principles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1576",
+      "order": 2,
+      "title": "Assets, Risk Assessment and Security Controls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1577",
+      "order": 3,
+      "title": "Networking, Protocol Security and Network Segmentation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1578",
+      "order": 4,
+      "title": "Operating System Security and Endpoint Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1579",
+      "order": 5,
+      "title": "Identity, Authentication and Access Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1580",
+      "order": 6,
+      "title": "Cryptography, Hashing and Public-Key Infrastructure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1581",
+      "order": 7,
+      "title": "Application Security and Secure Software Development",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1582",
+      "order": 8,
+      "title": "Web Application Security and Defensive Testing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1583",
+      "order": 9,
+      "title": "API Security and Service Trust Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1584",
+      "order": 10,
+      "title": "Cloud Security and Shared Responsibility",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1585",
+      "order": 11,
+      "title": "Container, Kubernetes and Infrastructure Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1586",
+      "order": 12,
+      "title": "Data Protection, Privacy and Secret Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1587",
+      "order": 13,
+      "title": "Vulnerability Management and Security Assessment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1588",
+      "order": 14,
+      "title": "Authorized Penetration Testing and Safe Lab Practices",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1589",
+      "order": 15,
+      "title": "Security Monitoring, SIEM and Detection Engineering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1590",
+      "order": 16,
+      "title": "Incident Response, Digital Forensics and Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1591",
+      "order": 17,
+      "title": "Malware Analysis Foundations and Defensive Sandboxing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1592",
+      "order": 18,
+      "title": "Social Engineering Awareness and Human-Centered Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1593",
+      "order": 19,
+      "title": "Software Supply Chain Security and Dependency Risk",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1594",
+      "order": 20,
+      "title": "Security Architecture, Zero Trust and Defense in Depth",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1595",
+      "order": 21,
+      "title": "Governance, Compliance and Security Auditing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1596",
+      "order": 22,
+      "title": "Business Continuity and Cyber Resilience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1597",
+      "order": 23,
+      "title": "End-to-End Defensive Cybersecurity Labs and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

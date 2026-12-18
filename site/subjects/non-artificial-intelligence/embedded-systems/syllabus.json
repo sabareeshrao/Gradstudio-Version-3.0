@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-123",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "embedded-systems",
+  "title": "Embedded Systems",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-2263",
+      "order": 1,
+      "title": "Embedded Systems Foundations and Hardware-Software Co-Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2264",
+      "order": 2,
+      "title": "Microcontroller Architecture and Processor Peripherals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2265",
+      "order": 3,
+      "title": "Embedded C and Low-Level Programming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2266",
+      "order": 4,
+      "title": "Memory Maps, Registers and Memory-Mapped I/O",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2267",
+      "order": 5,
+      "title": "GPIO, Timers, Counters and PWM",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2268",
+      "order": 6,
+      "title": "Interrupts, Exceptions and Interrupt Service Routines",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2269",
+      "order": 7,
+      "title": "Analog-to-Digital and Digital-to-Analog Conversion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2270",
+      "order": 8,
+      "title": "UART, SPI, I2C and Peripheral Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2271",
+      "order": 9,
+      "title": "Sensors, Actuators and Signal Conditioning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2272",
+      "order": 10,
+      "title": "Embedded Scheduling and Real-Time Operating Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2273",
+      "order": 11,
+      "title": "Tasks, Synchronization and Inter-Task Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2274",
+      "order": 12,
+      "title": "Embedded Memory Management and Resource Constraints",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2275",
+      "order": 13,
+      "title": "Device Drivers, Hardware Abstraction and Board Support",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2276",
+      "order": 14,
+      "title": "Bootloaders, Firmware and Secure Update Mechanisms",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2277",
+      "order": 15,
+      "title": "Power Management and Low-Power Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2278",
+      "order": 16,
+      "title": "Embedded Networking and Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2279",
+      "order": 17,
+      "title": "Debugging, JTAG, Testing and Hardware-in-the-Loop Validation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2280",
+      "order": 18,
+      "title": "Safety, Reliability and Embedded Security",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2281",
+      "order": 19,
+      "title": "Build Toolchains, Cross-Compilation and Deployment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-2282",
+      "order": 20,
+      "title": "End-to-End Embedded Systems Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

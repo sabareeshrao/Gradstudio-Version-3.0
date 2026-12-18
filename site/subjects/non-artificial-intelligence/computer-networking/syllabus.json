@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-79",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "computer-networking",
+  "title": "Computer Networking",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1424",
+      "order": 1,
+      "title": "Networking Foundations, Network Topologies and Layered Models",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1425",
+      "order": 2,
+      "title": "Physical Layer, Transmission Media and Signal Fundamentals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1426",
+      "order": 3,
+      "title": "Data Link Layer, Ethernet and MAC Addressing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1427",
+      "order": 4,
+      "title": "Switching, VLANs and Local Area Networks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1428",
+      "order": 5,
+      "title": "IP Addressing, Subnetting and CIDR",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1429",
+      "order": 6,
+      "title": "ARP, Neighbor Discovery and Local Network Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1430",
+      "order": 7,
+      "title": "Routing, Forwarding and Routing Protocol Foundations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1431",
+      "order": 8,
+      "title": "IPv4, IPv6, ICMP and Packet Delivery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1432",
+      "order": 9,
+      "title": "Transport Layer, TCP and UDP",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1433",
+      "order": 10,
+      "title": "TCP Reliability, Flow Control and Congestion Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1434",
+      "order": 11,
+      "title": "DNS, DHCP and Network Configuration Services",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1435",
+      "order": 12,
+      "title": "HTTP, HTTPS and Application-Layer Protocols",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1436",
+      "order": 13,
+      "title": "TLS, Certificates and Secure Communication",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1437",
+      "order": 14,
+      "title": "NAT, Proxies, Load Balancers and Firewalls",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1438",
+      "order": 15,
+      "title": "Wireless Networking and Mobile Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1439",
+      "order": 16,
+      "title": "VPNs, Tunnels and Private Network Connectivity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1440",
+      "order": 17,
+      "title": "Data Center, Cloud and Software-Defined Networking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1441",
+      "order": 18,
+      "title": "Network Security, Segmentation and Access Control",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1442",
+      "order": 19,
+      "title": "Network Diagnostics, Packet Analysis and Troubleshooting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1443",
+      "order": 20,
+      "title": "Network Performance, Quality of Service and Reliability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1444",
+      "order": 21,
+      "title": "End-to-End Computer Networking Labs and Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

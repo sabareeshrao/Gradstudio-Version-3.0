@@ -1,0 +1,29 @@
+{
+  "dataset": "dataset.jsonl",
+  "mode": "fixture",
+  "cases": 4,
+  "passed": 4,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "known-uv",
+      "answer_ok": true,
+      "evidence_ok": true
+    },
+    {
+      "id": "known-lock",
+      "answer_ok": true,
+      "evidence_ok": true
+    },
+    {
+      "id": "normalized",
+      "answer_ok": true,
+      "evidence_ok": true
+    },
+    {
+      "id": "unknown",
+      "answer_ok": true,
+      "evidence_ok": true
+    }
+  ]
+}

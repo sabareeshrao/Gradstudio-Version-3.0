@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-72",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "apache-spark",
+  "title": "Apache Spark",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1285",
+      "order": 1,
+      "title": "Distributed Data Processing Foundations and Spark Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1286",
+      "order": 2,
+      "title": "Driver, Executors, Cluster Managers and Application Lifecycle",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1287",
+      "order": 3,
+      "title": "RDDs, Transformations, Actions and Lazy Evaluation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1288",
+      "order": 4,
+      "title": "DataFrames, Schemas and Spark SQL",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1289",
+      "order": 5,
+      "title": "Data Sources, File Formats and Partitioned Datasets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1290",
+      "order": 6,
+      "title": "Column Expressions, Aggregations and Joins",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1291",
+      "order": 7,
+      "title": "Catalyst Optimizer, Query Plans and Tungsten Execution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1292",
+      "order": 8,
+      "title": "Partitions, Shuffles, Skew and Data Distribution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1293",
+      "order": 9,
+      "title": "Caching, Persistence and Checkpointing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1294",
+      "order": 10,
+      "title": "Structured Streaming and Incremental Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1295",
+      "order": 11,
+      "title": "Event-Time, Watermarks, Windows and Stateful Streaming",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1296",
+      "order": 12,
+      "title": "PySpark and Cross-Language Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1297",
+      "order": 13,
+      "title": "MLlib and Distributed Machine Learning Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1298",
+      "order": 14,
+      "title": "Lakehouse Integration and Transactional Table Formats",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1299",
+      "order": 15,
+      "title": "Resource Configuration, Cluster Deployment and Scaling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1300",
+      "order": 16,
+      "title": "Testing, Debugging, Monitoring and Performance Optimization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1301",
+      "order": 17,
+      "title": "Security, Governance and Production Data Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1302",
+      "order": 18,
+      "title": "End-to-End Apache Spark Data Processing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

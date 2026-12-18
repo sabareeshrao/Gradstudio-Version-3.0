@@ -1,0 +1,14 @@
+/* TensorFlow v3: diagrams explain one concept with modest typography and generous whitespace */
+.tf-hero,.tf-figure{color:#29485b;min-width:0;max-width:100%;box-sizing:border-box;overflow:hidden;border:1px solid #d6e6ea;border-radius:17px;background:linear-gradient(145deg,#fcfeff,#f5faf8);margin:22px 0}
+.tf-hero{padding:clamp(16px,2.8vw,27px)}.tf-overline{font-weight:800;font-size:11px;letter-spacing:.14em;color:#138b80}
+.tf-hero h2{font-size:clamp(19px,2.2vw,28px);line-height:1.3;letter-spacing:-.025em;margin:8px 0 5px;color:#27465a}
+.tf-hero>p{font-size:14px;line-height:1.65;color:#526c7d;max-width:720px;margin:0 0 10px}
+.tf-fig-heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:18px 20px 0}
+.tf-fig-heading strong{font-size:clamp(14px,1.8vw,17px);line-height:1.4;color:#28465c;font-weight:750}
+.tf-fig-n{font-size:10px;letter-spacing:.09em;font-weight:850;color:#198d87;white-space:nowrap}
+.tf-art{max-width:900px;width:100%;min-width:0;margin:11px auto 1px}
+.tf-art svg.tf-scene{display:block;width:100%;height:auto;min-width:0;max-width:100%;overflow:hidden}
+.tf-caption{font-size:clamp(12px,1.6vw,13px);line-height:1.6;color:#547183;max-width:80ch;margin:0;padding:9px 18px 18px}
+.tf-hero .tf-caption{padding:9px 0 0}.tf-hero .tf-art{margin-top:14px}
+@media(max-width:580px){.tf-hero{padding:12px}.tf-hero h2{font-size:20px}.tf-hero>p{font-size:13px}.tf-fig-heading{padding:13px 13px 0;gap:3px}.tf-fig-heading strong{width:100%;font-size:14px}.tf-art{margin:7px 0 0}.tf-caption{font-size:12px;padding:8px 12px 14px}.tf-hero .tf-caption{padding:8px 0 1px}}
+@media(prefers-reduced-motion:reduce){.tf-art *{animation:none!important;transition:none!important}}

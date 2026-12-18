@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-44",
+  "domainId": "DOM-NON-AI",
+  "category": "Web and Application Development",
+  "slug": "css",
+  "title": "CSS",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 20,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-720",
+      "order": 1,
+      "title": "CSS Foundations, Stylesheets and Browser Rendering",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-721",
+      "order": 2,
+      "title": "Selectors, Combinators and Pseudo-Classes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-722",
+      "order": 3,
+      "title": "Cascade, Specificity, Inheritance and Layers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-723",
+      "order": 4,
+      "title": "Values, Units, Custom Properties and Mathematical Functions",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-724",
+      "order": 5,
+      "title": "Box Model, Sizing, Overflow and Containment",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-725",
+      "order": 6,
+      "title": "Display, Normal Flow and Formatting Contexts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-726",
+      "order": 7,
+      "title": "Positioning, Stacking Contexts and Z-Index",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-727",
+      "order": 8,
+      "title": "Flexbox Layout",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-728",
+      "order": 9,
+      "title": "Grid Layout and Subgrid",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-729",
+      "order": 10,
+      "title": "Responsive Design, Media Queries and Container Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-730",
+      "order": 11,
+      "title": "Typography, Text Layout and Writing Modes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-731",
+      "order": 12,
+      "title": "Colors, Gradients, Backgrounds and Borders",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-732",
+      "order": 13,
+      "title": "Transforms, Transitions and Keyframe Animations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-733",
+      "order": 14,
+      "title": "Filters, Shadows, Masks and Visual Effects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-734",
+      "order": 15,
+      "title": "Logical Properties and Internationalized Layouts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-735",
+      "order": 16,
+      "title": "Accessibility, Focus, Reduced Motion and Color Schemes",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-736",
+      "order": 17,
+      "title": "Modern Selectors, Nesting and Component Styles",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-737",
+      "order": 18,
+      "title": "Design Tokens, CSS Architecture and Maintainability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-738",
+      "order": 19,
+      "title": "Browser DevTools, Compatibility and Rendering Performance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-739",
+      "order": 20,
+      "title": "End-to-End Responsive CSS Design Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

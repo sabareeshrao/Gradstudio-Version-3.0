@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="XGBoost sequential tree ensemble poster">
+<rect width="360" height="480" fill="#F0F3E9"/>
+<rect x="24" y="24" width="6" height="25" fill="#23734D"/>
+<text x="42" y="34" font-size="9" font-weight="700" letter-spacing="1.5" fill="#315541">MACHINE LEARNING</text>
+<text x="42" y="47" font-size="9" fill="#62776A">Gradient boosting</text>
+<text x="336" y="35" text-anchor="end" font-size="11" fill="#315541">04</text>
+<text x="21" y="113" font-size="62" font-weight="800" letter-spacing="-4" fill="#173C2B">XGBoost</text>
+<text x="25" y="136" font-size="11" fill="#486651">Build stronger predictions, one tree at a time.</text>
+<rect x="24" y="158" width="312" height="231" rx="3" fill="#173C2B"/>
+<text x="39" y="180" font-size="9" font-weight="700" letter-spacing="1.4" fill="#BBDAC4">SEQUENTIAL ENSEMBLE</text>
+<g transform="translate(43 202)"><path d="M34 12V25M10 45V34H58V45M34 25V34M10 45V57M58 45V57M0 70V57H20V70M48 70V57H68V70" fill="none" stroke="#A4CBB2" stroke-width="1.2"/><rect x="22" y="0" width="24" height="14" rx="2" fill="#E1EBCD"/><rect x="0" y="36" width="20" height="13" rx="2" fill="#63A983"/><rect x="48" y="36" width="20" height="13" rx="2" fill="#63A983"/><circle cx="0" cy="75" r="5" fill="#D2E7BC"/><circle cx="20" cy="75" r="5" fill="#D2E7BC"/><circle cx="48" cy="75" r="5" fill="#D2E7BC"/><circle cx="68" cy="75" r="5" fill="#D2E7BC"/><text x="34" y="101" text-anchor="middle" font-size="9" letter-spacing="1" fill="#D2E7BC">TREE 1</text></g>
+<g transform="translate(141 202)"><path d="M34 12V25M10 45V34H58V45M34 25V34M10 45V57M58 45V57M0 70V57H20V70M48 70V57H68V70" fill="none" stroke="#A4CBB2" stroke-width="1.2"/><rect x="22" y="0" width="24" height="14" rx="2" fill="#E1EBCD"/><rect x="0" y="36" width="20" height="13" rx="2" fill="#63A983"/><rect x="48" y="36" width="20" height="13" rx="2" fill="#63A983"/><circle cx="0" cy="75" r="5" fill="#D2E7BC"/><circle cx="20" cy="75" r="5" fill="#D2E7BC"/><circle cx="48" cy="75" r="5" fill="#D2E7BC"/><circle cx="68" cy="75" r="5" fill="#D2E7BC"/><text x="34" y="101" text-anchor="middle" font-size="9" letter-spacing="1" fill="#D2E7BC">TREE 2</text></g>
+<g transform="translate(239 202)"><path d="M34 12V25M10 45V34H58V45M34 25V34M10 45V57M58 45V57M0 70V57H20V70M48 70V57H68V70" fill="none" stroke="#A4CBB2" stroke-width="1.2"/><rect x="22" y="0" width="24" height="14" rx="2" fill="#E1EBCD"/><rect x="0" y="36" width="20" height="13" rx="2" fill="#63A983"/><rect x="48" y="36" width="20" height="13" rx="2" fill="#63A983"/><circle cx="0" cy="75" r="5" fill="#D2E7BC"/><circle cx="20" cy="75" r="5" fill="#D2E7BC"/><circle cx="48" cy="75" r="5" fill="#D2E7BC"/><circle cx="68" cy="75" r="5" fill="#D2E7BC"/><text x="34" y="101" text-anchor="middle" font-size="9" letter-spacing="1" fill="#D2E7BC">TREE 3</text></g>
+<g fill="#D2E7BC" font-size="18" text-anchor="middle"><text x="126" y="250">+</text><text x="224" y="250">+</text></g>
+<path d="M39 323H321" stroke="#527962"/>
+<text x="39" y="341" font-size="8" letter-spacing="1" fill="#BBDAC4">ILLUSTRATIVE TRAINING ERROR</text>
+<rect x="40" y="353" width="30" height="22" fill="#92B9A0"/><rect x="78" y="361" width="30" height="14" fill="#B7D4B5"/><rect x="116" y="368" width="30" height="7" fill="#E1EBCD"/>
+<path d="M183 349L223 359L260 365L308 370" fill="none" stroke="#D2E7BC" stroke-width="1.8"/>
+<circle cx="183" cy="349" r="2.8" fill="#D2E7BC"/><circle cx="223" cy="359" r="2.8" fill="#D2E7BC"/><circle cx="260" cy="365" r="2.8" fill="#D2E7BC"/><circle cx="308" cy="370" r="2.8" fill="#D2E7BC"/>
+<text x="24" y="414" font-size="10" font-weight="700" letter-spacing="1.1" fill="#486651">ADDITIVE MODEL</text>
+<text x="24" y="441" font-size="21" font-weight="700" fill="#173C2B">F(x) = f₁(x) + f₂(x) + …</text>
+<path d="M24 453H336" stroke="#A2B5A6"/>
+<text x="24" y="470" font-size="9" font-weight="600" fill="#315541" letter-spacing=".9">TREES · OPTIMIZATION · REGULARIZATION</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 480" width="360" height="480" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Ray distributed systems cartography poster">
+<rect width="360" height="480" fill="#E5EFF4"/>
+<text x="24" y="32" font-size="9" font-weight="700" letter-spacing="1.6" fill="#45677C">DISTRIBUTED AI COMPUTING</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#45677C">16</text>
+<path d="M24 48H336" stroke="#AAC3D0"/>
+<text x="20" y="145" font-size="112" font-weight="800" letter-spacing="-6" fill="#153C55">Ray.</text>
+<text x="26" y="174" font-size="12" fill="#45677C">Scale Python across machines.</text>
+<rect x="24" y="198" width="312" height="209" rx="4" fill="#153C55"/>
+<text x="39" y="218" font-size="9" font-weight="700" letter-spacing="1.3" fill="#B4D9EA">DISTRIBUTED CLUSTER</text>
+<g stroke="#70BBDD" stroke-width="1.5" fill="none">
+<path d="M180 263V280H84V300"/><path d="M180 280V300"/><path d="M180 280H276V300"/>
+</g>
+<rect x="124" y="233" width="112" height="30" rx="3" fill="#C8E7F4"/>
+<text x="180" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#153C55">HEAD NODE</text>
+<rect x="42" y="300" width="84" height="64" rx="3" fill="#244E68" stroke="#649DB9"/><rect x="53" y="310" width="27" height="10" rx="1" fill="#F5E3AC"/><rect x="85" y="310" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="53" y="325" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="85" y="325" width="27" height="10" rx="1" fill="#70BBDD"/><text x="84" y="353" text-anchor="middle" font-size="9" font-weight="600" fill="#E5EFF4">Worker 1</text>
+<rect x="138" y="300" width="84" height="64" rx="3" fill="#244E68" stroke="#649DB9"/><rect x="149" y="310" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="181" y="310" width="27" height="10" rx="1" fill="#F5E3AC"/><rect x="149" y="325" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="181" y="325" width="27" height="10" rx="1" fill="#70BBDD"/><text x="180" y="353" text-anchor="middle" font-size="9" font-weight="600" fill="#E5EFF4">Worker 2</text>
+<rect x="234" y="300" width="84" height="64" rx="3" fill="#244E68" stroke="#649DB9"/><rect x="245" y="310" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="277" y="310" width="27" height="10" rx="1" fill="#70BBDD"/><rect x="245" y="325" width="27" height="10" rx="1" fill="#F5E3AC"/><rect x="277" y="325" width="27" height="10" rx="1" fill="#70BBDD"/><text x="276" y="353" text-anchor="middle" font-size="9" font-weight="600" fill="#E5EFF4">Worker 3</text>
+<path d="M39 378H321" stroke="#45677C"/>
+<text x="39" y="394" font-size="9" fill="#B4D9EA">CPU / GPU RESOURCES</text>
+<circle cx="316" cy="391" r="4" fill="#F5E3AC"/>
+<path d="M24 423H336" stroke="#AAC3D0"/>
+<text x="24" y="446" font-size="20" font-weight="700" letter-spacing="-.5" fill="#153C55">One program. Many machines.</text>
+<text x="24" y="465" font-size="9" font-weight="600" letter-spacing="1" fill="#45677C">TASKS · ACTORS · CLUSTERS</text>
+</svg>

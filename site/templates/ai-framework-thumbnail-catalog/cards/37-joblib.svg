@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Joblib educational poster">
+<rect width="360" height="480" fill="#EFE7E4"/>
+<rect x="24" y="24" width="9" height="9" fill="#A44954"/>
+<text x="43" y="32" font-size="9" font-weight="700" letter-spacing="1.5" fill="#805A60">PYTHON COMPUTING UTILITIES</text>
+<text x="336" y="32" text-anchor="end" font-size="11" fill="#805A60">37</text>
+<path d="M24 48H336" stroke="#CEB8B8"/>
+<text x="20" y="138" font-size="94" font-weight="800" letter-spacing="-5" fill="#502833">Joblib.</text>
+<text x="26" y="164" font-size="12" fill="#805A60">Parallel execution and smart caching.</text>
+<rect x="24" y="189" width="312" height="219" rx="3" fill="#502833"/>
+<text x="40" y="211" font-size="9" font-weight="700" letter-spacing="1.1" fill="#E7CBD0">PARALLEL EXECUTION TIMELINE</text>
+<path d="M111 230V346" stroke="#80515D" stroke-width=".7"/><path d="M136 230V346" stroke="#80515D" stroke-width=".7"/><path d="M161 230V346" stroke="#80515D" stroke-width=".7"/><path d="M186 230V346" stroke="#80515D" stroke-width=".7"/><path d="M211 230V346" stroke="#80515D" stroke-width=".7"/><path d="M236 230V346" stroke="#80515D" stroke-width=".7"/><path d="M261 230V346" stroke="#80515D" stroke-width=".7"/><path d="M286 230V346" stroke="#80515D" stroke-width=".7"/><path d="M311 230V346" stroke="#80515D" stroke-width=".7"/>
+<text x="40" y="248" font-size="9" fill="#E7CBD0">Worker 1</text><rect x="111" y="236" width="200" height="18" rx="2" fill="#693D48"/><rect x="111" y="236" width="76" height="18" rx="2" fill="#DCA3A3"/><rect x="193" y="236" width="55" height="18" rx="2" fill="#AF697A"/>
+<text x="40" y="276" font-size="9" fill="#E7CBD0">Worker 2</text><rect x="111" y="264" width="200" height="18" rx="2" fill="#693D48"/><rect x="131" y="264" width="105" height="18" rx="2" fill="#E4C294"/><rect x="242" y="264" width="53" height="18" rx="2" fill="#AF697A"/>
+<text x="40" y="304" font-size="9" fill="#E7CBD0">Worker 3</text><rect x="111" y="292" width="200" height="18" rx="2" fill="#693D48"/><rect x="116" y="292" width="61" height="18" rx="2" fill="#BB8898"/><rect x="183" y="292" width="91" height="18" rx="2" fill="#AF697A"/>
+<text x="40" y="332" font-size="9" fill="#E7CBD0">Worker 4</text><rect x="111" y="320" width="200" height="18" rx="2" fill="#693D48"/><rect x="146" y="320" width="85" height="18" rx="2" fill="#DCA3A3"/><rect x="237" y="320" width="40" height="18" rx="2" fill="#AF697A"/>
+<path d="M111 355H311M306 350L311 355L306 360" stroke="#D9B9BF" stroke-width="1.2" fill="none"/>
+<text x="211" y="371" text-anchor="middle" font-size="9" letter-spacing="1" fill="#E7CBD0">TIME</text>
+<rect x="40" y="385" width="9" height="9" fill="#E4C294"/>
+<text x="56" y="393" font-size="9" fill="#E7CBD0">Concurrent tasks</text>
+<path d="M24 424H336" stroke="#CEB8B8"/>
+<text x="24" y="447" font-size="21" font-weight="700" fill="#502833">Compute once. Reuse results.</text>
+<text x="24" y="466" font-size="9" letter-spacing="1" fill="#805A60">PARALLEL · CACHE · PERSIST</text>
+</svg>

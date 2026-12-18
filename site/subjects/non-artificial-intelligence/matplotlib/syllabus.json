@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-106",
+  "domainId": "DOM-NON-AI",
+  "category": "Data Science and Scientific Computing",
+  "slug": "matplotlib",
+  "title": "Matplotlib",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1943",
+      "order": 1,
+      "title": "Matplotlib Foundations and the Figure-Axes Model",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1944",
+      "order": 2,
+      "title": "Pyplot and Object-Oriented Plotting",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1945",
+      "order": 3,
+      "title": "Line, Scatter and Bar Charts",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1946",
+      "order": 4,
+      "title": "Histograms, Box Plots and Distribution Visualization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1947",
+      "order": 5,
+      "title": "Axes, Scales, Ticks and Coordinate Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1948",
+      "order": 6,
+      "title": "Labels, Titles, Legends and Annotations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1949",
+      "order": 7,
+      "title": "Colors, Colormaps and Normalization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1950",
+      "order": 8,
+      "title": "Subplots, Layouts and Multi-Axes Figures",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1951",
+      "order": 9,
+      "title": "Styles, Themes and Publication-Ready Typography",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1952",
+      "order": 10,
+      "title": "Images, Heatmaps and Contour Plots",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1953",
+      "order": 11,
+      "title": "Time Series and Statistical Visualizations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1954",
+      "order": 12,
+      "title": "Three-Dimensional and Specialized Plots",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1955",
+      "order": 13,
+      "title": "Artists, Transforms and Custom Plot Elements",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1956",
+      "order": 14,
+      "title": "Interactive Events, Animation and GUI Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1957",
+      "order": 15,
+      "title": "Export, Resolution and Accessible Visualization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1958",
+      "order": 16,
+      "title": "Performance, Large Datasets and Reusable Plotting Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1959",
+      "order": 17,
+      "title": "End-to-End Matplotlib Visualization Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

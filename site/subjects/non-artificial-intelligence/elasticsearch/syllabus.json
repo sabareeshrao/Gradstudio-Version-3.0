@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-73",
+  "domainId": "DOM-NON-AI",
+  "category": "Databases and Data Engineering",
+  "slug": "elasticsearch",
+  "title": "Elasticsearch",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 18,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1303",
+      "order": 1,
+      "title": "Search Engine Foundations and Elasticsearch Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1304",
+      "order": 2,
+      "title": "Documents, Indices, Shards and Replicas",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1305",
+      "order": 3,
+      "title": "Mappings, Field Types and Dynamic Schema Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1306",
+      "order": 4,
+      "title": "Text Analysis, Tokenizers and Analyzers",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1307",
+      "order": 5,
+      "title": "Document Indexing, CRUD and Bulk Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1308",
+      "order": 6,
+      "title": "Query DSL, Filters and Boolean Search",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1309",
+      "order": 7,
+      "title": "Full-Text Search, Relevance and BM25",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1310",
+      "order": 8,
+      "title": "Aggregations and Analytical Queries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1311",
+      "order": 9,
+      "title": "Pagination, Sorting and Large Result Sets",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1312",
+      "order": 10,
+      "title": "Autocomplete, Fuzzy Search and Search Experience",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1313",
+      "order": 11,
+      "title": "Vector Search, Semantic Retrieval and Hybrid Ranking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1314",
+      "order": 12,
+      "title": "Ingest Pipelines and Data Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1315",
+      "order": 13,
+      "title": "Cluster Architecture, Node Roles and Shard Allocation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1316",
+      "order": 14,
+      "title": "Index Lifecycle Management and Data Streams",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1317",
+      "order": 15,
+      "title": "Security, Access Control and Multi-Tenancy",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1318",
+      "order": 16,
+      "title": "Snapshots, Restore and Cluster Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1319",
+      "order": 17,
+      "title": "Monitoring, Query Profiling and Performance Tuning",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1320",
+      "order": 18,
+      "title": "End-to-End Elasticsearch Search and Analytics Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

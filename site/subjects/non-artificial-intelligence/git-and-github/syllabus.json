@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-88",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "git-and-github",
+  "title": "Git & GitHub",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1619",
+      "order": 1,
+      "title": "Version Control Foundations and Distributed Repositories",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1620",
+      "order": 2,
+      "title": "Git Installation, Configuration and Repository Initialization",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1621",
+      "order": 3,
+      "title": "Working Tree, Staging Area and Commit History",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1622",
+      "order": 4,
+      "title": "Diffs, File Tracking, Ignore Rules and Change Inspection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1623",
+      "order": 5,
+      "title": "Branches, References, HEAD and Commit Graphs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1624",
+      "order": 6,
+      "title": "Merging, Fast-Forward Updates and Conflict Resolution",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1625",
+      "order": 7,
+      "title": "Rebasing, Cherry-Picking and History Integration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1626",
+      "order": 8,
+      "title": "Reset, Restore, Revert and Safe History Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1627",
+      "order": 9,
+      "title": "Stashing, Worktrees and Parallel Development",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1628",
+      "order": 10,
+      "title": "Remote Repositories, Fetch, Pull and Push",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1629",
+      "order": 11,
+      "title": "GitHub Repositories, Issues and Project Collaboration",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1630",
+      "order": 12,
+      "title": "Pull Requests, Reviews and Branch Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1631",
+      "order": 13,
+      "title": "Forks, Upstream Synchronization and Open-Source Workflows",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1632",
+      "order": 14,
+      "title": "Tags, Releases and Versioning Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1633",
+      "order": 15,
+      "title": "Git Objects, Trees, Blobs and Internal Storage",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1634",
+      "order": 16,
+      "title": "Git Hooks, Submodules and Large File Storage",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1635",
+      "order": 17,
+      "title": "Git Bisect, Blame and Repository Debugging",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1636",
+      "order": 18,
+      "title": "GitHub Authentication, Permissions and Secret Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1637",
+      "order": 19,
+      "title": "GitHub Actions Integration and Repository Automation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1638",
+      "order": 20,
+      "title": "Repository Governance, Documentation and Maintenance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1639",
+      "order": 21,
+      "title": "End-to-End Git and GitHub Collaboration Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

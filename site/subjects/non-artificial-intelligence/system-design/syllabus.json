@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-78",
+  "domainId": "DOM-NON-AI",
+  "category": "Computer Science and Engineering",
+  "slug": "system-design",
+  "title": "System Design",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 22,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1402",
+      "order": 1,
+      "title": "System Design Foundations and Requirements Analysis",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1403",
+      "order": 2,
+      "title": "Capacity Estimation, Throughput, Latency and Scalability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1404",
+      "order": 3,
+      "title": "Client-Server Architecture and API Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1405",
+      "order": 4,
+      "title": "Load Balancing, Reverse Proxies and Traffic Routing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1406",
+      "order": 5,
+      "title": "Caching, Content Delivery Networks and Cache Invalidation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1407",
+      "order": 6,
+      "title": "Relational, NoSQL and Polyglot Persistence",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1408",
+      "order": 7,
+      "title": "Indexing, Data Partitioning and Sharding",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1409",
+      "order": 8,
+      "title": "Replication, Consistency and Distributed Data Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1410",
+      "order": 9,
+      "title": "Message Queues, Event Streaming and Asynchronous Processing",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1411",
+      "order": 10,
+      "title": "Service Decomposition and Microservice Boundaries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1412",
+      "order": 11,
+      "title": "Distributed Transactions, Idempotency and Workflow Coordination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1413",
+      "order": 12,
+      "title": "Rate Limiting, Backpressure and Overload Protection",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1414",
+      "order": 13,
+      "title": "Search Systems, Indexing and Ranking Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1415",
+      "order": 14,
+      "title": "Real-Time Communication and Notification Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1416",
+      "order": 15,
+      "title": "File Storage, Media Delivery and Object Storage Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1417",
+      "order": 16,
+      "title": "Authentication, Authorization and Security Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1418",
+      "order": 17,
+      "title": "Availability, Redundancy and Disaster Recovery",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1419",
+      "order": 18,
+      "title": "Observability, SLOs and Incident-Aware Design",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1420",
+      "order": 19,
+      "title": "Performance Modeling, Cost and Infrastructure Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1421",
+      "order": 20,
+      "title": "Designing Multi-Tenant and Geographically Distributed Systems",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1422",
+      "order": 21,
+      "title": "Architecture Documentation, Evolution and Migration Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1423",
+      "order": 22,
+      "title": "End-to-End Large-Scale System Design Case Studies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

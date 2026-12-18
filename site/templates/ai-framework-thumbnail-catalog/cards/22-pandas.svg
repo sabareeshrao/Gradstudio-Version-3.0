@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Pandas educational poster">
+
+<rect x="0" y="0" width="360" height="480" fill="#F4EDE5" />
+<rect x="0" y="0" width="360" height="165" fill="#39294D" />
+<text x="24" y="31" font-size="9" fill="#E1D5EB" font-weight="700" letter-spacing="2">DATA ANALYSIS</text><text x="336" y="31" font-size="11" fill="#E1D5EB" font-weight="600" text-anchor="end">22</text>
+<text x="22" y="116" font-size="73" fill="#FFFFFF" font-weight="800" letter-spacing="-4">Pandas</text>
+<text x="26" y="143" font-size="11" fill="#E1D5EB" font-weight="400" >Turn raw records into structured insights.</text>
+<text x="24" y="193" font-size="9" fill="#65516D" font-weight="700" letter-spacing="1.3">DATAFRAME / EXAMPLE</text>
+<rect x="24" y="207" width="312" height="154" fill="#FFFFFF" rx="3"/>
+<rect x="24" y="207" width="312" height="28" fill="#DBCFDF" rx="3"/>
+<path d="M24 235H336" fill="none" stroke="#E1D8DE" stroke-width="1" /><path d="M24 266H336" fill="none" stroke="#E1D8DE" stroke-width="1" /><path d="M24 297H336" fill="none" stroke="#E1D8DE" stroke-width="1" /><path d="M24 328H336" fill="none" stroke="#E1D8DE" stroke-width="1" />
+<path d="M68 207V359" fill="none" stroke="#E1D8DE" stroke-width="1" /><path d="M166 207V359" fill="none" stroke="#E1D8DE" stroke-width="1" /><path d="M253 207V359" fill="none" stroke="#E1D8DE" stroke-width="1" />
+<text x="34" y="225" font-size="9" fill="#39294D" font-weight="700" >ID</text><text x="80" y="225" font-size="9" fill="#39294D" font-weight="700" >REGION</text><text x="178" y="225" font-size="9" fill="#39294D" font-weight="700" >SALES</text><text x="265" y="225" font-size="9" fill="#39294D" font-weight="700" >QTY</text>
+<text x="34" y="255" font-size="11" fill="#39294D" font-weight="400" >01</text><text x="80" y="255" font-size="11" fill="#39294D" font-weight="400" >West</text><text x="178" y="255" font-size="11" fill="#39294D" font-weight="700" >120</text><text x="265" y="255" font-size="11" fill="#39294D" font-weight="400" >3</text><text x="34" y="286" font-size="11" fill="#39294D" font-weight="400" >02</text><text x="80" y="286" font-size="11" fill="#39294D" font-weight="400" >East</text><text x="178" y="286" font-size="11" fill="#39294D" font-weight="700" >240</text><text x="265" y="286" font-size="11" fill="#39294D" font-weight="400" >6</text><rect x="25" y="297" width="310" height="31" fill="#F0E8F2" /><text x="34" y="317" font-size="11" fill="#39294D" font-weight="400" >03</text><text x="80" y="317" font-size="11" fill="#39294D" font-weight="400" >West</text><text x="178" y="317" font-size="11" fill="#39294D" font-weight="700" >180</text><text x="265" y="317" font-size="11" fill="#39294D" font-weight="400" >4</text><text x="34" y="348" font-size="11" fill="#39294D" font-weight="400" >04</text><text x="80" y="348" font-size="11" fill="#39294D" font-weight="400" >East</text><text x="178" y="348" font-size="11" fill="#39294D" font-weight="700" >300</text><text x="265" y="348" font-size="11" fill="#39294D" font-weight="400" >8</text>
+<text x="24" y="387" font-size="9" fill="#65516D" font-weight="700" letter-spacing="1">SELECT</text><text x="132" y="387" font-size="9" fill="#65516D" font-weight="700" letter-spacing="1">GROUP</text><text x="240" y="387" font-size="9" fill="#65516D" font-weight="700" letter-spacing=".6">AGGREGATE</text>
+<rect x="24" y="395" width="96" height="5" fill="#A67DA5" /><rect x="132" y="395" width="96" height="5" fill="#D0A05B" /><rect x="240" y="395" width="96" height="5" fill="#39294D" />
+<path d="M24 422H336" fill="none" stroke="#C9BACD" stroke-width="1" /><text x="24" y="446" font-size="22" fill="#39294D" font-weight="700" letter-spacing="-.5">Make data make sense.</text><text x="24" y="465" font-size="9" fill="#65516D" font-weight="600" letter-spacing="1">SERIES · DATAFRAMES · GROUPBY</text>
+
+</svg>

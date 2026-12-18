@@ -1,0 +1,814 @@
+{
+  "modules": [
+    {
+      "slug": "transformer",
+      "title": "Transformer",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00879"
+    },
+    {
+      "slug": "rag",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "domain": "Information Retrieval and RAG",
+      "catalogId": "AI-01286"
+    },
+    {
+      "slug": "deep-learning",
+      "title": "Deep Learning",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00676"
+    },
+    {
+      "slug": "neural-network",
+      "title": "Neural Network",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00678"
+    },
+    {
+      "slug": "artificial-intelligence",
+      "title": "Artificial Intelligence (AI)",
+      "domain": "AI Foundations",
+      "catalogId": "AI-00001"
+    },
+    {
+      "slug": "prompt-engineering",
+      "title": "Prompt Engineering",
+      "domain": "Prompt Engineering",
+      "catalogId": "AI-01417"
+    },
+    {
+      "slug": "attention-mechanism",
+      "title": "Attention Mechanism",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00885"
+    },
+    {
+      "slug": "self-attention",
+      "title": "Self-Attention",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00886"
+    },
+    {
+      "slug": "backpropagation",
+      "title": "Backpropagation",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00694"
+    },
+    {
+      "slug": "gradient-descent",
+      "title": "Gradient Descent",
+      "domain": "Optimization",
+      "catalogId": "AI-00294"
+    },
+    {
+      "slug": "generative-model",
+      "title": "Generative Model",
+      "domain": "Generative Modeling",
+      "catalogId": "AI-01158"
+    },
+    {
+      "slug": "tokenization",
+      "title": "Tokenization",
+      "domain": "Natural Language Processing",
+      "catalogId": "AI-01035"
+    },
+    {
+      "slug": "embedding-vector",
+      "title": "Embedding Vector",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00725"
+    },
+    {
+      "slug": "vector-database",
+      "title": "Vector Database",
+      "domain": "Information Retrieval and RAG",
+      "catalogId": "AI-01315"
+    },
+    {
+      "slug": "ai-agent-framework",
+      "title": "AI Agent Framework",
+      "domain": "AI Agents and Tool Use",
+      "catalogId": "AI-01499"
+    },
+    {
+      "slug": "supervised-learning",
+      "title": "Supervised Learning",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00483"
+    },
+    {
+      "slug": "reinforcement-learning",
+      "title": "Reinforcement Learning",
+      "domain": "Reinforcement Learning",
+      "catalogId": "AI-01623"
+    },
+    {
+      "slug": "computer-vision",
+      "title": "Computer Vision",
+      "domain": "Computer Vision",
+      "catalogId": "AI-01759"
+    },
+    {
+      "slug": "natural-language-processing",
+      "title": "Natural Language Processing (NLP)",
+      "domain": "Natural Language Processing",
+      "catalogId": "AI-01031"
+    },
+    {
+      "slug": "diffusion-model",
+      "title": "Diffusion Model",
+      "domain": "Generative Modeling",
+      "catalogId": "AI-01205"
+    },
+    {
+      "slug": "large-vision-language-model",
+      "title": "Large Vision-Language Model (LVLM)",
+      "domain": "Multimodal AI",
+      "catalogId": "AI-02089"
+    },
+    {
+      "slug": "multimodal-learning",
+      "title": "Multimodal Learning",
+      "domain": "Multimodal AI",
+      "catalogId": "AI-02068"
+    },
+    {
+      "slug": "generative-adversarial-network",
+      "title": "Generative Adversarial Network (GAN)",
+      "domain": "Generative Modeling",
+      "catalogId": "AI-01159"
+    },
+    {
+      "slug": "training-step",
+      "title": "Training Step",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00754"
+    },
+    {
+      "slug": "loss-function",
+      "title": "Loss Function",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00739"
+    },
+    {
+      "slug": "activation-function",
+      "title": "Activation Function",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00702"
+    },
+    {
+      "slug": "softmax",
+      "title": "Softmax",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "AI-00717"
+    },
+    {
+      "slug": "residual-connection",
+      "title": "Residual Connection",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00957"
+    },
+    {
+      "slug": "positional-encoding",
+      "title": "Positional Encoding",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00931"
+    },
+    {
+      "slug": "rotary-position-embedding",
+      "title": "Rotary Position Embedding (RoPE)",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00935"
+    },
+    {
+      "slug": "query-projection",
+      "title": "Query Projection",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00891"
+    },
+    {
+      "slug": "key-projection",
+      "title": "Key Projection",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00892"
+    },
+    {
+      "slug": "value-projection",
+      "title": "Value Projection",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00893"
+    },
+    {
+      "slug": "multi-head-attention",
+      "title": "Multi-Head Attention",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00898"
+    },
+    {
+      "slug": "transformer-encoder",
+      "title": "Transformer Encoder",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00880"
+    },
+    {
+      "slug": "transformer-decoder",
+      "title": "Transformer Decoder",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00881"
+    },
+    {
+      "slug": "context-window",
+      "title": "Context Window",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00942"
+    },
+    {
+      "slug": "autoregressive-language-model",
+      "title": "Autoregressive Language Model",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00966"
+    },
+    {
+      "slug": "next-token-prediction",
+      "title": "Next-Token Prediction",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "AI-00970"
+    },
+    {
+      "slug": "neural-network-pruning",
+      "title": "Neural Network Pruning",
+      "domain": "Efficient and Edge AI",
+      "catalogId": "AI-04081"
+    },
+    {
+      "slug": "quantization",
+      "title": "Quantization",
+      "domain": "Efficient and Edge AI",
+      "catalogId": "AI-04096"
+    },
+    {
+      "slug": "knowledge-distillation",
+      "title": "Knowledge Distillation",
+      "domain": "Efficient and Edge AI",
+      "catalogId": "AI-04128"
+    },
+    {
+      "slug": "convolutional-neural-network",
+      "title": "Convolutional Neural Network (CNN)",
+      "domain": "Neural Network Architectures",
+      "catalogId": "AI-00796"
+    },
+    {
+      "slug": "recurrent-neural-network",
+      "title": "Recurrent Neural Network (RNN)",
+      "domain": "Neural Network Architectures",
+      "catalogId": "AI-00820"
+    },
+    {
+      "slug": "long-short-term-memory",
+      "title": "Long Short-Term Memory (LSTM)",
+      "domain": "Neural Network Architectures",
+      "catalogId": "AI-00822"
+    },
+    {
+      "slug": "random-forest",
+      "title": "Random Forest",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00520"
+    },
+    {
+      "slug": "decision-tree-classifier",
+      "title": "Decision Tree Classifier",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00514"
+    },
+    {
+      "slug": "logistic-regression",
+      "title": "Logistic Regression",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00497"
+    },
+    {
+      "slug": "linear-regression",
+      "title": "Linear Regression",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00491"
+    },
+    {
+      "slug": "k-means-clustering",
+      "title": "K-Means Clustering",
+      "domain": "Unsupervised and Self-Supervised Learning",
+      "catalogId": "AI-00592"
+    },
+    {
+      "slug": "principal-component-analysis",
+      "title": "Principal Component Analysis (PCA)",
+      "domain": "Unsupervised and Self-Supervised Learning",
+      "catalogId": "AI-00622"
+    },
+    {
+      "slug": "stochastic-gradient-descent",
+      "title": "Stochastic Gradient Descent (SGD)",
+      "domain": "Optimization",
+      "catalogId": "AI-00296"
+    },
+    {
+      "slug": "adam-optimizer",
+      "title": "Adam Optimizer",
+      "domain": "Optimization",
+      "catalogId": "AI-00303"
+    },
+    {
+      "slug": "learning-rate",
+      "title": "Learning Rate",
+      "domain": "Optimization",
+      "catalogId": "AI-00315"
+    },
+    {
+      "slug": "overfitting",
+      "title": "Overfitting",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00577"
+    },
+    {
+      "slug": "generalization",
+      "title": "Generalization",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "AI-00578"
+    },
+    {
+      "slug": "train-validation-test-split",
+      "title": "Train-Validation-Test Split",
+      "domain": "Data Preprocessing and Feature Engineering",
+      "catalogId": "AI-00439"
+    },
+    {
+      "slug": "cross-validation-evaluation",
+      "title": "Cross-Validation Evaluation",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "AI-03482"
+    },
+    {
+      "slug": "mlops",
+      "title": "Machine Learning Operations (MLOps)",
+      "domain": "Managing the Machine Learning Lifecycle · MLOps",
+      "catalogId": "PENDING-MLOPS"
+    },
+    {
+      "slug": "feature-selection",
+      "title": "Feature Selection",
+      "domain": "Data Preprocessing and Feature Engineering",
+      "catalogId": "PENDING-FEATURE-SELECTION"
+    },
+    {
+      "slug": "model-evaluation",
+      "title": "Model Evaluation",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-MODEL-EVALUATION"
+    },
+    {
+      "slug": "tensorflow",
+      "title": "TensorFlow",
+      "domain": "Machine Learning",
+      "catalogId": "PENDING-TENSORFLOW"
+    },
+    {
+      "slug": "mcp-server",
+      "title": "MCP Server",
+      "domain": "Agentic AI",
+      "catalogId": "PENDING-MCP-SERVER"
+    },
+    {
+      "slug": "rmsnorm",
+      "title": "RMSNorm",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "PENDING-RMSNORM"
+    },
+    {
+      "slug": "batch-normalization",
+      "title": "Batch Normalization",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-BATCH-NORMALIZATION"
+    },
+    {
+      "slug": "dropout",
+      "title": "Dropout",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-DROPOUT"
+    },
+    {
+      "slug": "stochastic-depth",
+      "title": "Stochastic Depth",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-STOCHASTIC-DEPTH"
+    },
+    {
+      "slug": "tensor-parallelism",
+      "title": "Tensor Parallelism",
+      "domain": "Distributed AI Training",
+      "catalogId": "PENDING-TENSOR-PARALLELISM"
+    },
+    {
+      "slug": "weight-decay",
+      "title": "Weight Decay",
+      "domain": "Optimization",
+      "catalogId": "PENDING-WEIGHT-DECAY"
+    },
+    {
+      "slug": "early-stopping",
+      "title": "Early Stopping",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-EARLY-STOPPING"
+    },
+    {
+      "slug": "pipeline-parallelism",
+      "title": "Pipeline Parallelism",
+      "domain": "Distributed AI Training",
+      "catalogId": "PENDING-PIPELINE-PARALLELISM"
+    },
+    {
+      "slug": "gradient-clipping",
+      "title": "Gradient Clipping",
+      "domain": "Optimization",
+      "catalogId": "PENDING-GRADIENT-CLIPPING"
+    },
+    {
+      "slug": "loss-landscape",
+      "title": "Loss Landscape",
+      "domain": "Optimization",
+      "catalogId": "PENDING-LOSS-LANDSCAPE"
+    },
+    {
+      "slug": "flops",
+      "title": "FLOPs",
+      "domain": "Efficient and Edge AI",
+      "catalogId": "PENDING-FLOPS"
+    },
+    {
+      "slug": "learning-rate-schedule",
+      "title": "Learning Rate Schedule",
+      "domain": "Optimization",
+      "catalogId": "PENDING-LEARNING-RATE-SCHEDULE"
+    },
+    {
+      "slug": "mixture-of-experts-architecture",
+      "title": "Mixture-of-Experts Architecture",
+      "domain": "Neural Network Architectures",
+      "catalogId": "PENDING-MIXTURE-OF-EXPERTS"
+    },
+    {
+      "slug": "cosine-annealing",
+      "title": "Cosine Annealing",
+      "domain": "Optimization",
+      "catalogId": "PENDING-COSINE-ANNEALING"
+    },
+    {
+      "slug": "adamw",
+      "title": "AdamW",
+      "domain": "Optimization",
+      "catalogId": "PENDING-ADAMW"
+    },
+    {
+      "slug": "mixture-of-experts-transformer",
+      "title": "Mixture-of-Experts Transformer",
+      "domain": "Transformers and LLM Architecture",
+      "catalogId": "PENDING-MOE-TRANSFORMER"
+    },
+    {
+      "slug": "categorical-cross-entropy-loss",
+      "title": "Categorical Cross-Entropy Loss",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-CATEGORICAL-CROSS-ENTROPY-LOSS"
+    },
+    {
+      "slug": "binary-cross-entropy-loss",
+      "title": "Binary Cross-Entropy Loss",
+      "domain": "Deep Learning Foundations",
+      "catalogId": "PENDING-BINARY-CROSS-ENTROPY-LOSS"
+    },
+    {
+      "slug": "qlora",
+      "title": "QLoRA",
+      "domain": "Efficient and Edge AI",
+      "catalogId": "PENDING-QLORA"
+    },
+    {
+      "slug": "binary-classification",
+      "title": "Binary Classification",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-BINARY-CLASSIFICATION"
+    },
+    {
+      "slug": "retrieval-recall",
+      "title": "Retrieval Recall",
+      "domain": "Information Retrieval and RAG",
+      "catalogId": "PENDING-RETRIEVAL-RECALL"
+    },
+    {
+      "slug": "multiclass-classification",
+      "title": "Multiclass Classification",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-MULTICLASS-CLASSIFICATION"
+    },
+    {
+      "slug": "context-precision",
+      "title": "Context Precision",
+      "domain": "Information Retrieval and RAG",
+      "catalogId": "PENDING-CONTEXT-PRECISION"
+    },
+    {
+      "slug": "regression",
+      "title": "Regression",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-REGRESSION"
+    },
+    {
+      "slug": "classification",
+      "title": "Classification",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-CLASSIFICATION"
+    },
+    {
+      "slug": "answer-faithfulness",
+      "title": "Answer Faithfulness",
+      "domain": "Information Retrieval and RAG",
+      "catalogId": "PENDING-ANSWER-FAITHFULNESS"
+    },
+    {
+      "slug": "underfitting",
+      "title": "Underfitting",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-UNDERFITTING"
+    },
+    {
+      "slug": "semantic-textual-similarity",
+      "title": "Semantic Textual Similarity",
+      "domain": "Natural Language Processing",
+      "catalogId": "PENDING-SEMANTIC-TEXTUAL-SIMILARITY"
+    },
+    {
+      "slug": "bias-variance-tradeoff",
+      "title": "Bias–Variance Tradeoff",
+      "domain": "Supervised Machine Learning",
+      "catalogId": "PENDING-BIAS-VARIANCE-TRADEOFF"
+    },
+    {
+      "slug": "precision-score",
+      "title": "Precision Score",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-PRECISION-SCORE"
+    },
+    {
+      "slug": "image-classification",
+      "title": "Image Classification",
+      "domain": "Computer Vision",
+      "catalogId": "PENDING-IMAGE-CLASSIFICATION"
+    },
+    {
+      "slug": "recall-score",
+      "title": "Recall Score",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-RECALL-SCORE"
+    },
+    {
+      "slug": "f1-score",
+      "title": "F1 Score",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-F1-SCORE"
+    },
+    {
+      "slug": "object-detection",
+      "title": "Object Detection",
+      "domain": "Computer Vision",
+      "catalogId": "PENDING-OBJECT-DETECTION"
+    },
+    {
+      "slug": "confusion-matrix",
+      "title": "Confusion Matrix",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-CONFUSION-MATRIX"
+    },
+    {
+      "slug": "classification-accuracy",
+      "title": "Classification Accuracy",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-CLASSIFICATION-ACCURACY"
+    },
+    {
+      "slug": "area-under-roc-curve",
+      "title": "Area Under the ROC Curve",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-AREA-UNDER-ROC-CURVE"
+    },
+    {
+      "slug": "semantic-segmentation",
+      "title": "Semantic Segmentation",
+      "domain": "Computer Vision",
+      "catalogId": "PENDING-SEMANTIC-SEGMENTATION"
+    },
+    {
+      "slug": "mean-squared-error",
+      "title": "Mean Squared Error",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-MEAN-SQUARED-ERROR"
+    },
+    {
+      "slug": "vision-transformer",
+      "title": "Vision Transformer (ViT)",
+      "domain": "Computer Vision",
+      "catalogId": "PENDING-VISION-TRANSFORMER"
+    },
+    {
+      "slug": "r-squared",
+      "title": "R-squared",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-R-SQUARED"
+    },
+    {
+      "slug": "speech-recognition",
+      "title": "Speech Recognition (ASR)",
+      "domain": "Speech and Audio AI",
+      "catalogId": "PENDING-SPEECH-RECOGNITION"
+    },
+    {
+      "slug": "model-monitoring",
+      "title": "Model Monitoring",
+      "domain": "MLOps",
+      "catalogId": "PENDING-MODEL-MONITORING"
+    },
+    {
+      "slug": "text-to-speech",
+      "title": "Text-to-Speech (TTS)",
+      "domain": "Speech and Audio AI",
+      "catalogId": "PENDING-TEXT-TO-SPEECH"
+    },
+    {
+      "slug": "data-drift-monitoring",
+      "title": "Data Drift Monitoring",
+      "domain": "MLOps",
+      "catalogId": "PENDING-DATA-DRIFT-MONITORING"
+    },
+    {
+      "slug": "concept-drift-monitoring",
+      "title": "Concept Drift Monitoring",
+      "domain": "MLOps",
+      "catalogId": "PENDING-CONCEPT-DRIFT-MONITORING"
+    },
+    {
+      "slug": "text-to-image-generation",
+      "title": "Text-to-Image Generation",
+      "domain": "Generative Modeling",
+      "catalogId": "PENDING-TEXT-TO-IMAGE-GENERATION"
+    },
+    {
+      "slug": "benchmark",
+      "title": "Benchmark",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-BENCHMARK"
+    },
+    {
+      "slug": "text-to-video-generation",
+      "title": "Text-to-Video Generation",
+      "domain": "Multimodal AI",
+      "catalogId": "PENDING-TEXT-TO-VIDEO-GENERATION"
+    },
+    {
+      "slug": "llm-as-a-judge",
+      "title": "LLM-as-a-Judge",
+      "domain": "AI Evaluation and Benchmarking",
+      "catalogId": "PENDING-LLM-AS-A-JUDGE"
+    },
+    {
+      "slug": "variational-autoencoder",
+      "title": "Variational Autoencoder (VAE)",
+      "domain": "Generative Modeling",
+      "catalogId": "PENDING-VARIATIONAL-AUTOENCODER"
+    },
+    {
+      "slug": "perplexity",
+      "title": "Perplexity",
+      "domain": "Natural Language Processing",
+      "catalogId": "PENDING-PERPLEXITY"
+    },
+    {
+      "slug": "chain-of-thought-prompting",
+      "title": "Chain-of-Thought Prompting",
+      "domain": "Prompt Engineering",
+      "catalogId": "PENDING-CHAIN-OF-THOUGHT-PROMPTING"
+    },
+    {
+      "slug": "classifier-free-guidance",
+      "title": "Classifier-Free Guidance (CFG)",
+      "domain": "Generative Modeling",
+      "catalogId": "PENDING-CLASSIFIER-FREE-GUIDANCE"
+    },
+    {
+      "slug": "few-shot-prompting",
+      "title": "Few-shot Prompting",
+      "domain": "Prompt Engineering",
+      "catalogId": "PENDING-FEW-SHOT-PROMPTING"
+    },
+    {
+      "slug": "latent-diffusion-model",
+      "title": "Latent Diffusion Model (LDM)",
+      "domain": "Generative Modeling",
+      "catalogId": "PENDING-LATENT-DIFFUSION-MODEL"
+    },
+    {
+      "slug": "zero-shot-prompting",
+      "title": "Zero-shot Prompting",
+      "domain": "Prompt Engineering",
+      "catalogId": "PENDING-ZERO-SHOT-PROMPTING"
+    },
+    {
+      "slug": "markov-decision-process",
+      "title": "Markov Decision Process (MDP)",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-MARKOV-DECISION-PROCESS"
+    },
+    {
+      "slug": "structured-output",
+      "title": "Structured Output",
+      "domain": "Prompt Engineering",
+      "catalogId": "PENDING-STRUCTURED-OUTPUT"
+    },
+    {
+      "slug": "prompt-chaining",
+      "title": "Prompt Chaining",
+      "domain": "Prompt Engineering",
+      "catalogId": "PENDING-PROMPT-CHAINING"
+    },
+    {
+      "slug": "q-learning",
+      "title": "Q-Learning",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-Q-LEARNING"
+    },
+    {
+      "slug": "deep-q-network",
+      "title": "Deep Q-Network (DQN)",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-DEEP-Q-NETWORK"
+    },
+    {
+      "slug": "proximal-policy-optimization",
+      "title": "Proximal Policy Optimization (PPO)",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-PROXIMAL-POLICY-OPTIMIZATION"
+    },
+    {
+      "slug": "policy-gradient",
+      "title": "Policy Gradient",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-POLICY-GRADIENT"
+    },
+    {
+      "slug": "actor-critic",
+      "title": "Actor–Critic",
+      "domain": "Reinforcement Learning",
+      "catalogId": "PENDING-ACTOR-CRITIC"
+    },
+    {
+      "slug": "uncertainty-quantification",
+      "title": "Uncertainty Quantification",
+      "domain": "Bayesian and Probabilistic Modeling",
+      "catalogId": "PENDING-UNCERTAINTY-QUANTIFICATION"
+    },
+    {
+      "slug": "bayesian-inference",
+      "title": "Bayesian Inference",
+      "domain": "Bayesian and Probabilistic Modeling",
+      "catalogId": "PENDING-BAYESIAN-INFERENCE"
+    },
+    {
+      "slug": "bayes-theorem",
+      "title": "Bayes’ Theorem",
+      "domain": "Probability and Statistics",
+      "catalogId": "PENDING-BAYES-THEOREM"
+    },
+    {
+      "slug": "probability-density-function",
+      "title": "Probability Density Function (PDF)",
+      "domain": "Probability and Statistics",
+      "catalogId": "PENDING-PROBABILITY-DENSITY-FUNCTION"
+    },
+    {
+      "slug": "normal-distribution",
+      "title": "Normal Distribution",
+      "domain": "Probability and Statistics",
+      "catalogId": "PENDING-NORMAL-DISTRIBUTION"
+    },
+    {
+      "slug": "matrix-multiplication",
+      "title": "Matrix Multiplication",
+      "domain": "Mathematics for AI",
+      "catalogId": "PENDING-MATRIX-MULTIPLICATION"
+    },
+    {
+      "slug": "vector",
+      "title": "Vector",
+      "domain": "Mathematics for AI",
+      "catalogId": "PENDING-VECTOR"
+    }
+  ]
+}

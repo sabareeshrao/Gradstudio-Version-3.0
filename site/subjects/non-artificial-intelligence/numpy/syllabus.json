@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-103",
+  "domainId": "DOM-NON-AI",
+  "category": "Data Science and Scientific Computing",
+  "slug": "numpy",
+  "title": "NumPy",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 17,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1890",
+      "order": 1,
+      "title": "NumPy Foundations and the Multidimensional Array",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1891",
+      "order": 2,
+      "title": "Array Creation, Shape, Rank and Data Types",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1892",
+      "order": 3,
+      "title": "Indexing, Slicing and Boolean Masks",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1893",
+      "order": 4,
+      "title": "Views, Copies, Strides and Memory Layout",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1894",
+      "order": 5,
+      "title": "Broadcasting and Vectorized Array Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1895",
+      "order": 6,
+      "title": "Universal Functions and Elementwise Computation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1896",
+      "order": 7,
+      "title": "Reductions, Aggregations and Axis Semantics",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1897",
+      "order": 8,
+      "title": "Reshaping, Transposing and Axis Manipulation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1898",
+      "order": 9,
+      "title": "Concatenation, Stacking and Splitting Arrays",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1899",
+      "order": 10,
+      "title": "Sorting, Searching and Set Operations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1900",
+      "order": 11,
+      "title": "Linear Algebra and Matrix Computations",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1901",
+      "order": 12,
+      "title": "Random Number Generation and Reproducible Sampling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1902",
+      "order": 13,
+      "title": "Statistical Operations and Numerical Stability",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1903",
+      "order": 14,
+      "title": "Structured Arrays, Missing Values and Data Conversion",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1904",
+      "order": 15,
+      "title": "File I/O and Interoperability with Scientific Libraries",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1905",
+      "order": 16,
+      "title": "Performance Profiling and Memory-Efficient Computation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1906",
+      "order": 17,
+      "title": "End-to-End NumPy Numerical Computing Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+/ /templates/homepage-coverflow/ 302
+/subjects/learning/playground /templates/homepage-coverflow/ 302
+/subjects/learning/playground/site/* /:splat 302

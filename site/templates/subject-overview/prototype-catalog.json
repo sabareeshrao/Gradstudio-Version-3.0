@@ -1,0 +1,1076 @@
+{
+  "subjects": {
+    "machine-learning": {
+      "title": "Machine Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/machine-learning/thumbnails/domain-cover.svg",
+      "description": "Machine learning develops models that learn patterns from data to make predictions or decisions. It brings together statistics, algorithms and evaluation to solve problems without explicitly programming every rule.",
+      "availability": "syllabus"
+    },
+    "deep-learning": {
+      "title": "Deep Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/deep-learning/thumbnails/domain-cover.svg",
+      "description": "Deep learning uses neural networks with multiple layers to learn useful representations from data. It powers many modern advances in language, vision and speech.",
+      "availability": "syllabus"
+    },
+    "reinforcement-learning": {
+      "title": "Reinforcement Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/reinforcement-learning/thumbnails/domain-cover.svg",
+      "description": "Reinforcement learning studies how an agent learns to make decisions through interaction with an environment. Rewards provide feedback about which actions lead to better long-term outcomes.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Reinforcement%20Learning.md",
+      "availability": "syllabus"
+    },
+    "natural-language-processing": {
+      "title": "Natural Language Processing",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/natural-language-processing/thumbnails/domain-cover.svg",
+      "description": "Natural language processing enables computers to analyze, understand and generate human language. It connects linguistic structure with statistical and neural methods.",
+      "availability": "syllabus"
+    },
+    "computer-vision": {
+      "title": "Computer Vision",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/computer-vision/thumbnails/domain-cover.svg",
+      "description": "Computer vision develops methods for interpreting images and video. Its applications include recognition, detection, segmentation and visual measurement.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Computer%20Vision.md",
+      "availability": "syllabus"
+    },
+    "speech-and-audio-ai": {
+      "title": "Speech and Audio AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/domain-cover.svg",
+      "description": "Speech and audio AI applies computational models to sound. It covers speech recognition, synthesis, audio classification and the analysis of acoustic signals.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Speech%20and%20Audio%20AI.md",
+      "availability": "syllabus"
+    },
+    "expert-systems": {
+      "title": "Expert Systems",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/expert-systems/thumbnails/domain-cover.svg",
+      "description": "Expert systems encode specialized knowledge and inference rules to assist decision-making. They aim to reproduce aspects of human expertise in a defined domain.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Expert%20Systems.md",
+      "availability": "syllabus"
+    },
+    "knowledge-representation-and-reasoning": {
+      "title": "Knowledge Representation and Reasoning",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/knowledge-representation-and-reasoning/thumbnails/domain-cover.svg",
+      "description": "Knowledge representation and reasoning studies how facts, relationships and rules can be expressed so computers can draw conclusions and answer questions.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Knowledge%20Representation%20and%20Reasoning.md",
+      "availability": "syllabus"
+    },
+    "evolutionary-computing": {
+      "title": "Evolutionary Computing",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/evolutionary-computing/thumbnails/domain-cover.svg",
+      "description": "Evolutionary computing uses populations of candidate solutions, variation and selection to search for effective answers to optimization problems.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Evolutionary%20Computing.md",
+      "availability": "syllabus"
+    },
+    "automated-planning-and-scheduling": {
+      "title": "Automated Planning and Scheduling",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/automated-planning-and-scheduling/thumbnails/domain-cover.svg",
+      "description": "Automated planning and scheduling determines which actions should occur, in what order and under which constraints, to achieve a goal efficiently.",
+      "availability": "pending"
+    },
+    "generative-ai": {
+      "title": "Generative AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg",
+      "description": "Generative AI learns patterns in existing data and uses them to create new text, images, audio, code and other content.",
+      "availability": "syllabus"
+    },
+    "large-language-models": {
+      "title": "Large Language Models",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg",
+      "description": "Large language models learn statistical patterns in text and other token sequences. They can generate language, answer questions and support a wide range of language-based tasks.",
+      "availability": "syllabus"
+    },
+    "multimodal-ai": {
+      "title": "Multimodal AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/multimodal-ai/thumbnails/domain-cover.svg",
+      "description": "Multimodal AI combines information from different kinds of inputs, such as text, images, audio and video, to build richer representations and responses.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Multimodal%20AI.md",
+      "availability": "syllabus"
+    },
+    "multi-agent-systems": {
+      "title": "Multi-Agent Systems",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/multi-agent-systems/thumbnails/domain-cover.svg",
+      "description": "Multi-agent systems study how multiple autonomous agents cooperate, compete and coordinate. Their collective behavior can solve problems that are difficult for a single agent.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Multi-Agent%20Systems.md",
+      "availability": "syllabus"
+    },
+    "retrieval-augmented-generation": {
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/retrieval-augmented-generation/thumbnails/domain-cover.svg",
+      "description": "Retrieval-augmented generation combines information retrieval with generative models. Relevant external material is supplied to the model to help ground its responses.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Retrieval-Augmented%20Generation%20(RAG).md",
+      "availability": "syllabus"
+    },
+    "explainable-ai": {
+      "title": "Explainable AI (XAI)",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/explainable-ai/thumbnails/domain-cover.svg",
+      "description": "Explainable AI develops ways to understand and communicate how AI models produce their outputs, helping people examine behavior, limitations and potential failures.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Explainable%20AI%20(XAI).md",
+      "availability": "syllabus"
+    },
+    "embodied-ai": {
+      "title": "Embodied AI",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/embodied-ai/thumbnails/domain-cover.svg",
+      "description": "Embodied AI studies intelligent behavior through interaction between an agent, its body and its environment. Perception and action form a continuous feedback loop.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Embodied%20AI.md",
+      "availability": "syllabus"
+    },
+    "artificial-general-intelligence": {
+      "title": "Artificial General Intelligence (AGI)",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/artificial-general-intelligence/thumbnails/domain-cover.svg",
+      "description": "Artificial general intelligence refers to hypothetical AI with broad capabilities across many intellectual tasks. Research explores generalization, reasoning and adaptation beyond narrow applications.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Artificial%20General%20Intelligence%20(AGI).md",
+      "availability": "syllabus"
+    },
+    "ai-engineering": {
+      "title": "AI Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg",
+      "description": "AI engineering turns AI models into useful, dependable software systems. It integrates data, model development, evaluation, deployment and product requirements.",
+      "availability": "syllabus"
+    },
+    "mlops": {
+      "title": "MLOps",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/mlops/thumbnails/domain-cover.svg",
+      "description": "MLOps applies engineering practices to the machine learning lifecycle, including experimentation, deployment, monitoring, reproducibility and model maintenance.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/MLOps.md",
+      "availability": "syllabus"
+    },
+    "llmops": {
+      "title": "LLMOps",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg",
+      "description": "LLMOps focuses on operating language-model applications reliably, including prompt and model versioning, evaluation, observability, cost and deployment.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/LLMOps.md",
+      "availability": "syllabus"
+    },
+    "edge-ai": {
+      "title": "Edge AI",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/edge-ai/thumbnails/domain-cover.svg",
+      "description": "Edge AI runs AI workloads close to where data is produced, such as phones, sensors or embedded devices, reducing network dependence and often improving latency.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Edge%20AI.md",
+      "availability": "syllabus"
+    },
+    "ai-infrastructure-and-accelerated-computing": {
+      "title": "AI Infrastructure and Accelerated Computing",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-infrastructure-and-accelerated-computing/thumbnails/domain-cover.svg",
+      "description": "AI infrastructure provides the compute, storage and networking needed to train and serve models. Accelerated computing uses specialized hardware and parallel execution to improve performance.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/AI%20Infrastructure%20and%20Accelerated%20Computing.md",
+      "availability": "syllabus"
+    },
+    "ai-safety-security-and-alignment": {
+      "title": "AI Safety, Security and Alignment",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-safety-security-and-alignment/thumbnails/domain-cover.svg",
+      "description": "AI safety, security and alignment study how to build AI systems that behave as intended, resist misuse and reduce harmful or unintended outcomes.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/AI%20Safety%2C%20Security%20and%20Alignment.md",
+      "availability": "syllabus"
+    },
+    "python": {
+      "title": "Python",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/python/thumbnails/domain-cover.svg",
+      "description": "Python is a general-purpose programming language known for readable syntax and a rich library ecosystem. It is widely used in automation, backend development, data science and AI.",
+      "availability": "syllabus"
+    },
+    "java": {
+      "title": "Java",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/java/thumbnails/domain-cover.svg",
+      "description": "Java is a general-purpose, statically typed programming language that runs on the Java Virtual Machine. It is widely used for backend services, enterprise applications and large software systems.",
+      "availability": "syllabus"
+    },
+    "kotlin": {
+      "title": "Kotlin",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/kotlin/thumbnails/domain-cover.svg",
+      "description": "Kotlin is a statically typed language with concise syntax and null-safety features. It is widely used for Android development and JVM-based applications.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Kotlin.md",
+      "availability": "syllabus"
+    },
+    "swift": {
+      "title": "Swift",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/swift/thumbnails/domain-cover.svg",
+      "description": "Swift is a compiled programming language used especially in Apple-platform development. It emphasizes expressive syntax, type safety and performance.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Swift.md",
+      "availability": "syllabus"
+    },
+    "html": {
+      "title": "HTML",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/html/thumbnails/domain-cover.svg",
+      "description": "HTML defines the structure and meaning of web documents using elements such as headings, links, forms and images. Browsers interpret this markup to present pages.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/HTML.md",
+      "availability": "syllabus"
+    },
+    "css": {
+      "title": "CSS",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/css/thumbnails/domain-cover.svg",
+      "description": "CSS controls the appearance and layout of web documents. It enables responsive designs, typography, spacing, colors and visual presentation across screen sizes.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/CSS.md",
+      "availability": "syllabus"
+    },
+    "react": {
+      "title": "React",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/react/thumbnails/domain-cover.svg",
+      "description": "React is a JavaScript library for building user interfaces from reusable components. It uses state and declarative rendering to keep the interface synchronized with data.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/React.md",
+      "availability": "syllabus"
+    },
+    "angular": {
+      "title": "Angular",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/angular/thumbnails/domain-cover.svg",
+      "description": "Angular is a TypeScript-based web application framework offering components, routing, dependency injection and tools for building structured applications.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Angular.md",
+      "availability": "syllabus"
+    },
+    "vuejs": {
+      "title": "Vue.js",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/vuejs/thumbnails/domain-cover.svg",
+      "description": "Vue.js is a progressive JavaScript framework for building reactive user interfaces. It combines declarative templates, components and state-driven updates.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Vue.js.md",
+      "availability": "syllabus"
+    },
+    "nextjs": {
+      "title": "Next.js",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/nextjs/thumbnails/domain-cover.svg",
+      "description": "Next.js is a React framework for building web applications with routing, server rendering, static generation and full-stack capabilities.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Next.js.md",
+      "availability": "syllabus"
+    },
+    "spring-boot": {
+      "title": "Spring Boot",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/spring-boot/thumbnails/domain-cover.svg",
+      "description": "Spring Boot simplifies building Spring-based Java applications through auto-configuration and integrated application tooling. It is widely used for backend services and APIs.",
+      "availability": "syllabus"
+    },
+    "dotnet": {
+      "title": ".NET",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/dotnet/thumbnails/domain-cover.svg",
+      "description": ".NET is a software development platform providing runtimes, libraries and tools for web, desktop, cloud and other applications across multiple languages.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/.NET.md",
+      "availability": "syllabus"
+    },
+    "flutter": {
+      "title": "Flutter",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/flutter/thumbnails/domain-cover.svg",
+      "description": "Flutter is a UI toolkit for building applications across multiple platforms from a shared Dart codebase. It provides its own rendering system and composable widgets.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Flutter.md",
+      "availability": "syllabus"
+    },
+    "aws": {
+      "title": "AWS",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/aws/thumbnails/domain-cover.svg",
+      "description": "Amazon Web Services is a cloud computing platform offering on-demand compute, storage, databases, networking and managed services.",
+      "availability": "syllabus"
+    },
+    "azure": {
+      "title": "Microsoft Azure",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/azure/thumbnails/domain-cover.svg",
+      "description": "Microsoft Azure is a cloud computing platform for hosting applications, managing data and operating infrastructure and managed services.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Azure.md",
+      "availability": "syllabus"
+    },
+    "google-cloud-platform": {
+      "title": "Google Cloud Platform",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/google-cloud-platform/thumbnails/domain-cover.svg",
+      "description": "Google Cloud Platform provides cloud infrastructure, data processing, application hosting and machine learning services for building and operating software.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Google%20Cloud.md",
+      "availability": "syllabus"
+    },
+    "docker": {
+      "title": "Docker",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/docker/thumbnails/domain-cover.svg",
+      "description": "Docker packages applications and their dependencies into containers. It helps reproduce environments and distribute software consistently across development and deployment.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Docker.md",
+      "availability": "syllabus"
+    },
+    "kubernetes": {
+      "title": "Kubernetes",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/kubernetes/thumbnails/domain-cover.svg",
+      "description": "Kubernetes orchestrates containerized applications across clusters of machines. It manages deployment, scaling, networking and recovery from failures.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Kubernetes.md",
+      "availability": "syllabus"
+    },
+    "terraform": {
+      "title": "Terraform",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/terraform/thumbnails/domain-cover.svg",
+      "description": "Terraform is an infrastructure-as-code tool that defines and manages infrastructure using declarative configuration. It plans changes before applying them to providers.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Terraform.md",
+      "availability": "syllabus"
+    },
+    "jenkins": {
+      "title": "Jenkins",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/jenkins/thumbnails/domain-cover.svg",
+      "description": "Jenkins is an automation server commonly used to build, test and deliver software through configurable continuous integration and delivery pipelines.",
+      "availability": "pending"
+    },
+    "github-actions": {
+      "title": "GitHub Actions",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/github-actions/thumbnails/domain-cover.svg",
+      "description": "GitHub Actions automates repository workflows such as testing, building and deployment using events, jobs and reusable actions.",
+      "availability": "pending"
+    },
+    "ansible": {
+      "title": "Ansible",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/ansible/thumbnails/domain-cover.svg",
+      "description": "Ansible automates configuration, application deployment and infrastructure tasks. Its playbooks describe repeatable operations across managed systems.",
+      "availability": "pending"
+    },
+    "bash": {
+      "title": "Bash",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/bash/thumbnails/domain-cover.svg",
+      "description": "Bash is a command-line shell and scripting language used to run programs, manipulate files and automate repetitive tasks on Unix-like systems.",
+      "availability": "pending"
+    },
+    "sql": {
+      "title": "SQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/sql/thumbnails/domain-cover.svg",
+      "description": "SQL (Structured Query Language) is a language for working with relational databases. It lets you retrieve, filter, combine and modify structured data, define database schemas and manage transactions.",
+      "availability": "syllabus"
+    },
+    "postgresql": {
+      "title": "PostgreSQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/postgresql/thumbnails/domain-cover.svg",
+      "description": "PostgreSQL is an open-source relational database system with strong SQL support, transactions, extensibility and advanced data types.",
+      "availability": "pending"
+    },
+    "mysql": {
+      "title": "MySQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/mysql/thumbnails/domain-cover.svg",
+      "description": "MySQL is a relational database management system widely used for web applications and business software. It organizes data into tables and supports SQL queries and transactions.",
+      "availability": "pending"
+    },
+    "mongodb": {
+      "title": "MongoDB",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/mongodb/thumbnails/domain-cover.svg",
+      "description": "MongoDB is a document-oriented database that stores flexible, structured documents. It supports indexing, aggregation and distributed deployments.",
+      "availability": "pending"
+    },
+    "redis": {
+      "title": "Redis",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/redis/thumbnails/domain-cover.svg",
+      "description": "Redis is an in-memory data store offering structures such as strings, hashes, lists and sorted sets. It is often used for caching, coordination and fast data access.",
+      "availability": "pending"
+    },
+    "apache-kafka": {
+      "title": "Apache Kafka",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/apache-kafka/thumbnails/domain-cover.svg",
+      "description": "Apache Kafka is a distributed event-streaming platform. It stores streams of records and lets producers and consumers exchange events at scale.",
+      "availability": "pending"
+    },
+    "apache-spark": {
+      "title": "Apache Spark",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/apache-spark/thumbnails/domain-cover.svg",
+      "description": "Apache Spark is a distributed computing engine for processing large datasets. It supports batch processing, SQL, streaming and machine learning workloads.",
+      "availability": "pending"
+    },
+    "elasticsearch": {
+      "title": "Elasticsearch",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/elasticsearch/thumbnails/domain-cover.svg",
+      "description": "Elasticsearch is a distributed search and analytics engine built around inverted indexes. It supports full-text retrieval, filtering and aggregation over large datasets.",
+      "availability": "pending"
+    },
+    "snowflake": {
+      "title": "Snowflake",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/snowflake/thumbnails/domain-cover.svg",
+      "description": "Snowflake provides a cloud data platform for storing, querying and sharing data. Its architecture separates storage from compute for analytical workloads.",
+      "availability": "pending"
+    },
+    "system-design": {
+      "title": "System Design",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/system-design/thumbnails/domain-cover.svg",
+      "description": "System design translates requirements into an architecture of components, interfaces and data flows. It balances scalability, reliability, performance and maintainability.",
+      "availability": "pending"
+    },
+    "computer-networking": {
+      "title": "Computer Networking",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/computer-networking/thumbnails/domain-cover.svg",
+      "description": "Computer networking studies how devices exchange information through protocols and communication links. It covers addressing, routing, transport and application communication.",
+      "availability": "pending"
+    },
+    "computer-hardware": {
+      "title": "Computer Hardware",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/computer-hardware/thumbnails/domain-cover.svg",
+      "description": "Computer hardware covers the physical components of computing systems, including processors, memory, storage, interfaces and peripherals.",
+      "availability": "pending"
+    },
+    "distributed-systems": {
+      "title": "Distributed Systems",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/distributed-systems/thumbnails/domain-cover.svg",
+      "description": "Distributed systems coordinate multiple computers to provide a shared service or complete a task. They must handle communication delays, concurrency and partial failures.",
+      "availability": "pending"
+    },
+    "microservices": {
+      "title": "Microservices",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/microservices/thumbnails/domain-cover.svg",
+      "description": "Microservices organize software as independently deployable services that communicate through interfaces. They introduce trade-offs in coordination, data consistency and operations.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Microservices.md",
+      "availability": "syllabus"
+    },
+    "api-engineering": {
+      "title": "API Engineering",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/api-engineering/thumbnails/domain-cover.svg",
+      "description": "API engineering designs and maintains interfaces through which software components communicate. It includes contracts, authentication, versioning, error handling and reliability.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/API%20Engineering.md",
+      "availability": "syllabus"
+    },
+    "cybersecurity": {
+      "title": "Cybersecurity",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/cybersecurity/thumbnails/domain-cover.svg",
+      "description": "Cybersecurity protects systems, networks and data against unauthorized access, disruption and misuse. It combines technical controls, monitoring and risk management.",
+      "availability": "pending"
+    },
+    "software-testing": {
+      "title": "Software Testing",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/software-testing/thumbnails/domain-cover.svg",
+      "description": "Software testing evaluates whether software behaves as expected and reveals defects. It includes unit, integration, end-to-end and other verification techniques.",
+      "availability": "pending"
+    },
+    "git-and-github": {
+      "title": "Git & GitHub",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/git-and-github/thumbnails/domain-cover.svg",
+      "description": "Git tracks changes to source code and supports branching and collaboration. GitHub provides a platform for hosting Git repositories, reviewing code and coordinating development.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Git%20and%20GitHub.md",
+      "availability": "syllabus"
+    },
+    "site-reliability-engineering": {
+      "title": "Site Reliability Engineering (SRE)",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/site-reliability-engineering/thumbnails/domain-cover.svg",
+      "description": "Site reliability engineering applies software engineering to operating dependable services. It uses monitoring, service objectives, automation and incident response to manage reliability.",
+      "availability": "pending"
+    },
+    "software-architecture": {
+      "title": "Software Architecture",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/software-architecture/thumbnails/domain-cover.svg",
+      "description": "Software architecture defines the major structures and design decisions of a software system, including components, dependencies, interfaces and quality trade-offs.",
+      "availability": "pending"
+    },
+    "bootstrap": {
+      "title": "Bootstrap",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/bootstrap/thumbnails/domain-cover.svg",
+      "description": "Bootstrap is a frontend toolkit offering responsive layout utilities and reusable interface components for developing websites.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Bootstrap.md",
+      "availability": "syllabus"
+    },
+    "sass": {
+      "title": "Sass",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/sass/thumbnails/domain-cover.svg",
+      "description": "Sass extends CSS with features such as variables, nesting and mixins, then compiles to standard CSS for the browser.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Sass.md",
+      "availability": "syllabus"
+    },
+    "jquery": {
+      "title": "jQuery",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/jquery/thumbnails/domain-cover.svg",
+      "description": "jQuery is a JavaScript library that simplifies DOM manipulation, events and asynchronous web requests. It remains common in many established web applications.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/jQuery.md",
+      "availability": "syllabus"
+    },
+    "sqlite": {
+      "title": "SQLite",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/sqlite/thumbnails/domain-cover.svg",
+      "description": "SQLite is an embedded relational database engine that stores a database in a file. It provides SQL and transactions without a separate database server.",
+      "availability": "pending"
+    },
+    "xml": {
+      "title": "XML",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg",
+      "description": "XML is a markup language for representing structured information using nested elements and attributes. It is used for documents, configuration and data exchange.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/XML.md",
+      "availability": "syllabus"
+    },
+    "data-science": {
+      "title": "Data Science",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/data-science/thumbnails/domain-cover.svg",
+      "description": "Data science combines statistics, computation and domain knowledge to extract insights from data. It includes exploration, modeling, experimentation and communication.",
+      "availability": "pending"
+    },
+    "numpy": {
+      "title": "NumPy",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/numpy/thumbnails/domain-cover.svg",
+      "description": "NumPy is a Python library for numerical computing based on multidimensional arrays. It provides efficient array operations, broadcasting and mathematical routines.",
+      "availability": "pending"
+    },
+    "pandas": {
+      "title": "Pandas",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/pandas/thumbnails/domain-cover.svg",
+      "description": "Pandas is a Python library for manipulating and analyzing structured data. Its Series and DataFrame objects support filtering, grouping, joining and data cleaning.",
+      "availability": "pending"
+    },
+    "scipy": {
+      "title": "SciPy",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/scipy/thumbnails/domain-cover.svg",
+      "description": "SciPy provides scientific computing routines for Python, including optimization, integration, interpolation, signal processing and statistical methods.",
+      "availability": "pending"
+    },
+    "matplotlib": {
+      "title": "Matplotlib",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/matplotlib/thumbnails/domain-cover.svg",
+      "description": "Matplotlib is a Python plotting library for creating statistical charts, scientific figures and customized visualizations.",
+      "availability": "pending"
+    },
+    "statistics": {
+      "title": "Statistics",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/statistics/thumbnails/domain-cover.svg",
+      "description": "Statistics studies how to collect, summarize and interpret data under uncertainty. It provides methods for estimation, hypothesis testing and drawing evidence-based conclusions.",
+      "availability": "pending"
+    },
+    "mathematics": {
+      "title": "Mathematics",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/mathematics/thumbnails/domain-cover.svg",
+      "description": "Mathematics studies patterns, quantities, structures and logical relationships. It provides foundations for computation, modeling, optimization and scientific reasoning.",
+      "availability": "pending"
+    },
+    "microsoft-excel": {
+      "title": "Microsoft Excel",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/microsoft-excel/thumbnails/domain-cover.svg",
+      "description": "Microsoft Excel is a spreadsheet application for organizing data, performing calculations and creating reports and charts using formulas, tables and analytical tools.",
+      "availability": "pending"
+    },
+    "power-bi": {
+      "title": "Power BI",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/power-bi/thumbnails/domain-cover.svg",
+      "description": "Power BI is a business intelligence platform for connecting data sources, building data models and creating interactive reports and dashboards.",
+      "availability": "pending"
+    },
+    "google-sheets": {
+      "title": "Google Sheets",
+      "domain": "non-artificial-intelligence",
+      "category": "Business Intelligence and Productivity",
+      "cover": "subjects/non-artificial-intelligence/google-sheets/thumbnails/domain-cover.svg",
+      "description": "",
+      "availability": "pending"
+    },
+    "raspberry-pi": {
+      "title": "Raspberry Pi",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/raspberry-pi/thumbnails/domain-cover.svg",
+      "description": "Raspberry Pi is a family of compact computers used for learning, prototyping and embedded projects. It supports general-purpose computing and hardware interfacing.",
+      "availability": "pending"
+    },
+    "playwright": {
+      "title": "Playwright",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/playwright/thumbnails/domain-cover.svg",
+      "description": "Playwright is a browser automation framework for testing web applications across browser engines. It supports interacting with pages, assertions and automated workflows.",
+      "availability": "pending"
+    },
+    "pytorch": {
+      "title": "PyTorch",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/pytorch/thumbnails/domain-cover.svg",
+      "description": "PyTorch is a machine learning framework for tensor computation, automatic differentiation and neural network development. It supports research, training and deployment.",
+      "availability": "syllabus"
+    },
+    "tensorflow": {
+      "title": "TensorFlow",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/tensorflow/thumbnails/domain-cover.svg",
+      "description": "TensorFlow is a machine learning framework for building, training and deploying models using numerical computation and automatic differentiation.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/TensorFlow.md",
+      "availability": "syllabus"
+    },
+    "hugging-face": {
+      "title": "Hugging Face",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/hugging-face/thumbnails/domain-cover.svg",
+      "description": "Hugging Face provides tools and a community platform for sharing models, datasets and machine learning applications, including transformer-based models.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Hugging%20Face.md",
+      "availability": "syllabus"
+    },
+    "langchain": {
+      "title": "LangChain",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/langchain/thumbnails/domain-cover.svg",
+      "description": "LangChain provides components for building language-model applications that connect models to data, tools and multi-step workflows.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/LangChain.md",
+      "availability": "syllabus"
+    },
+    "vector-databases": {
+      "title": "Vector Databases",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/vector-databases/thumbnails/domain-cover.svg",
+      "description": "Vector databases store numerical embeddings and support similarity searches. They help retrieve semantically related content in applications such as recommendations and RAG.",
+      "availability": "pending"
+    },
+    "graph-databases": {
+      "title": "Graph Databases",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/graph-databases/thumbnails/domain-cover.svg",
+      "description": "Graph databases represent entities as nodes and relationships as edges. They support queries that explore connections, paths and patterns between related data.",
+      "availability": "pending"
+    },
+    "cuda-programming": {
+      "title": "CUDA Programming",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/cuda-programming/thumbnails/domain-cover.svg",
+      "description": "CUDA is a parallel computing platform and programming model for NVIDIA GPUs. It enables developers to execute many computational operations concurrently on graphics processors.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/CUDA%20Programming.md",
+      "availability": "syllabus"
+    },
+    "internet-of-things": {
+      "title": "Internet of Things (IoT)",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/internet-of-things/thumbnails/domain-cover.svg",
+      "description": "The Internet of Things connects physical devices, sensors and actuators to software and networks. It enables monitoring, data collection and automated actions.",
+      "availability": "pending"
+    },
+    "embedded-systems": {
+      "title": "Embedded Systems",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/embedded-systems/thumbnails/domain-cover.svg",
+      "description": "Embedded systems are computers integrated into devices to perform specific functions, often under constraints on timing, memory, power and hardware resources.",
+      "availability": "pending"
+    },
+    "blockchain": {
+      "title": "Blockchain",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/blockchain/thumbnails/domain-cover.svg",
+      "description": "Blockchain records transactions or other data in linked blocks maintained through network protocols. It explores distributed trust, consensus and tamper-evident records.",
+      "availability": "pending"
+    },
+    "cryptography": {
+      "title": "Cryptography",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/cryptography/thumbnails/domain-cover.svg",
+      "description": "Cryptography develops mathematical techniques for protecting information. It supports confidentiality, integrity, authentication and secure communication.",
+      "availability": "pending"
+    },
+    "ui-ux-design": {
+      "title": "UI/UX Design",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/ui-ux-design/thumbnails/domain-cover.svg",
+      "description": "UI and UX design focus on how interfaces look, behave and support user goals. They combine interaction design, accessibility, usability and research.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/UI%20UX%20Design.md",
+      "availability": "syllabus"
+    },
+    "game-development": {
+      "title": "Game Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/game-development/thumbnails/domain-cover.svg",
+      "description": "Game development combines programming, graphics, design and audio to create interactive experiences. It includes game loops, physics, input, assets and player interaction.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Game%20Development.md",
+      "availability": "syllabus"
+    },
+    "parallel-computing": {
+      "title": "Parallel Computing",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/parallel-computing/thumbnails/domain-cover.svg",
+      "description": "Parallel computing divides work into operations that execute concurrently. It seeks to improve performance while managing coordination and shared resources.",
+      "availability": "pending"
+    },
+    "high-performance-computing": {
+      "title": "High-Performance Computing (HPC)",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/high-performance-computing/thumbnails/domain-cover.svg",
+      "description": "High-performance computing uses powerful processors, accelerators and clusters to solve computationally demanding problems through parallelism and efficient resource use.",
+      "availability": "pending"
+    },
+    "selenium": {
+      "title": "Selenium",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/selenium/thumbnails/domain-cover.svg",
+      "description": "",
+      "availability": "pending"
+    },
+    "big-data-and-hadoop": {
+      "title": "Big Data & Hadoop",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/big-data-and-hadoop/thumbnails/domain-cover.svg",
+      "description": "",
+      "availability": "pending"
+    },
+    "frontend": {
+      "title": "Frontend Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/frontend-development/thumbnails/domain-cover.svg",
+      "description": "Frontend development builds the part of an application users interact with. It combines web standards, interface components, accessibility, state management and performance.",
+      "availability": "pending"
+    },
+    "backend-development": {
+      "title": "Backend Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/backend-development/thumbnails/domain-cover.svg",
+      "description": "Backend development builds the server-side systems behind applications, including APIs, databases, authentication, business logic and reliable infrastructure.",
+      "availability": "pending"
+    },
+    "full-stack-development": {
+      "title": "Full Stack Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/full-stack-development/thumbnails/domain-cover.svg",
+      "description": "Full stack development connects user interfaces, server-side logic, databases and deployment. It focuses on delivering complete applications across the layers of a software system.",
+      "availability": "pending"
+    },
+    "computer-science": {
+      "title": "Computer Science",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/computer-science/thumbnails/domain-cover.svg",
+      "description": "Computer science studies computation, algorithms, information and computing systems. It provides theoretical and practical foundations for solving problems with computers.",
+      "availability": "pending"
+    },
+    "bi-analyst": {
+      "title": "BI Analyst",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/bi-analyst/thumbnails/domain-cover.svg",
+      "description": "Business intelligence analysts transform organizational data into reports, dashboards and insights that support business decisions and performance measurement.",
+      "availability": "pending"
+    },
+    "product-manager": {
+      "title": "Product Management",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/product-management/thumbnails/domain-cover.svg",
+      "description": "Product management guides a product from problem discovery through prioritization, development and evaluation. It balances user needs, business goals and technical feasibility.",
+      "availability": "pending"
+    },
+    "forward-deployed-engineer": {
+      "title": "Forward Deployed Engineer",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/forward-deployed-engineer/thumbnails/domain-cover.svg",
+      "description": "Forward deployed engineers work closely with customers to adapt, integrate and deliver technical solutions in real operational environments.",
+      "availability": "pending"
+    },
+    "claude-code": {
+      "title": "Claude Code",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/non-artificial-intelligence/claude-code/thumbnails/domain-cover.svg",
+      "description": "Claude Code is an AI coding tool designed to help developers understand codebases, make edits, run commands and work through software development tasks.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Claude%20Code.md",
+      "availability": "syllabus"
+    },
+    "codex": {
+      "title": "Codex",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/non-artificial-intelligence/codex/thumbnails/domain-cover.svg",
+      "description": "Codex is an AI coding system from OpenAI that assists with understanding, writing and modifying software, including working through tasks in repositories.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Codex.md",
+      "availability": "syllabus"
+    },
+    "vibe-coding": {
+      "title": "Vibe Coding",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/vibe-coding/thumbnails/domain-cover.svg",
+      "description": "Vibe coding is an AI-assisted approach in which developers describe intended software behavior in natural language and iteratively refine generated code.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Vibe%20Coding.md",
+      "availability": "syllabus"
+    },
+    "prompt-engineering": {
+      "title": "Prompt Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/prompt-engineering/thumbnails/domain-cover.svg",
+      "description": "Prompt engineering designs instructions and context for generative AI models to guide outputs. It involves testing, refining and evaluating prompts for particular tasks.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Prompt%20Engineering.md",
+      "availability": "syllabus"
+    },
+    "inference-engineering": {
+      "title": "Inference Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/inference-engineering/thumbnails/domain-cover.svg",
+      "description": "Inference engineering focuses on running trained models efficiently in production, balancing latency, throughput, memory consumption, cost and output quality.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Inference%20Engineering.md",
+      "availability": "syllabus"
+    },
+    "android": {
+      "title": "Android",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/android/thumbnails/domain-cover.svg",
+      "description": "Android is a mobile operating system and application platform. Android development covers interfaces, lifecycle, device services, data storage and application delivery.",
+      "availability": "pending"
+    },
+    "ios": {
+      "title": "iOS",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ios/thumbnails/domain-cover.svg",
+      "description": "iOS is Apple's mobile operating system for iPhone. iOS development covers native interfaces, app lifecycle, device capabilities and distribution.",
+      "availability": "pending"
+    },
+    "react-native": {
+      "title": "React Native",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/react-native/thumbnails/domain-cover.svg",
+      "description": "React Native is a framework for building mobile applications using React and JavaScript or TypeScript, with interfaces backed by native platform components.",
+      "availability": "pending"
+    },
+    "swift-ui": {
+      "title": "SwiftUI",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/swift-ui/thumbnails/domain-cover.svg",
+      "description": "SwiftUI is Apple's declarative framework for building user interfaces across its platforms. Views describe how the interface should respond to changes in state.",
+      "availability": "pending"
+    },
+    "aspnet-core": {
+      "title": "ASP.NET Core",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/aspnet-core/thumbnails/domain-cover.svg",
+      "description": "ASP.NET Core is a cross-platform .NET framework for building web applications and APIs. It includes middleware, routing, dependency injection and hosting infrastructure.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/ASP.NET%20Core.md",
+      "availability": "syllabus"
+    },
+    "laravel": {
+      "title": "Laravel",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/laravel/thumbnails/domain-cover.svg",
+      "description": "Laravel is a PHP web framework offering routing, database access, templating, authentication and application tooling for structured web development.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Laravel.md",
+      "availability": "syllabus"
+    },
+    "ruby": {
+      "title": "Ruby",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ruby/thumbnails/domain-cover.svg",
+      "description": "Ruby is a dynamic, object-oriented programming language designed for expressive and readable code. It is used in scripting, automation and web applications.",
+      "availability": "pending"
+    },
+    "ruby-on-rails": {
+      "title": "Ruby on Rails",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ruby-on-rails/thumbnails/domain-cover.svg",
+      "description": "Ruby on Rails is a web application framework that emphasizes convention over configuration. It provides integrated tools for routing, database models, views and testing.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Ruby%20on%20Rails.md",
+      "availability": "syllabus"
+    },
+    "graphql": {
+      "title": "GraphQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/graphql/thumbnails/domain-cover.svg",
+      "description": "GraphQL is a query language and execution model for APIs. Clients request the fields they need through a typed schema rather than fixed response shapes.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/GraphQL.md",
+      "availability": "syllabus"
+    },
+    "design-system": {
+      "title": "Design Systems",
+      "domain": "non-artificial-intelligence",
+      "category": "Design & Software Practices",
+      "cover": "subjects/non-artificial-intelligence/design-system/thumbnails/domain-cover.svg",
+      "description": "Design systems define reusable interface components, design tokens, patterns and guidelines to make products consistent, accessible and easier to maintain.",
+      "availability": "pending"
+    },
+    "seo": {
+      "title": "SEO",
+      "domain": "non-artificial-intelligence",
+      "category": "Design & Software Practices",
+      "cover": "subjects/non-artificial-intelligence/seo/thumbnails/domain-cover.svg",
+      "description": "Search engine optimization improves how web content can be discovered and understood by search engines through technical quality, structure and relevant content.",
+      "availability": "pending"
+    },
+    "software-design-architecture": {
+      "title": "Software Design & Architecture",
+      "domain": "non-artificial-intelligence",
+      "category": "Design & Software Practices",
+      "cover": "subjects/non-artificial-intelligence/software-design-architecture/thumbnails/domain-cover.svg",
+      "description": "Software design and architecture study how to structure software, assign responsibilities and select abstractions that support changing requirements and long-term maintainability.",
+      "availability": "pending"
+    },
+    "python-data-analysis": {
+      "title": "Python Data Analysis",
+      "domain": "non-artificial-intelligence",
+      "category": "Specialized Data Analysis",
+      "cover": "subjects/non-artificial-intelligence/python-data-analysis/thumbnails/domain-cover.svg",
+      "description": "Python data analysis uses libraries such as pandas, NumPy and Matplotlib to clean, transform, explore and visualize datasets.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Python%20for%20Data%20Analysis.md",
+      "availability": "syllabus"
+    },
+    "r-programming": {
+      "title": "R Programming",
+      "domain": "non-artificial-intelligence",
+      "category": "Specialized Data Analysis",
+      "cover": "subjects/non-artificial-intelligence/r-programming/thumbnails/domain-cover.svg",
+      "description": "R programming focuses on writing statistical and analytical workflows using R, including data manipulation, visualization, modeling and reproducible reports.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/R.md",
+      "availability": "syllabus"
+    }
+  }
+}

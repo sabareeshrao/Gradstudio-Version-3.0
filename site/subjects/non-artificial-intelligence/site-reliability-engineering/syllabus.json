@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-89",
+  "domainId": "DOM-NON-AI",
+  "category": "Security and Software Engineering",
+  "slug": "site-reliability-engineering",
+  "title": "Site Reliability Engineering (SRE)",
+  "allocationStatus": "section-titles-planned",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula.",
+  "totals": {
+    "sections": 21,
+    "chapters": 0,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-1640",
+      "order": 1,
+      "title": "SRE Foundations and the Reliability Engineering Mindset",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1641",
+      "order": 2,
+      "title": "Service Level Indicators, Objectives and Agreements",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1642",
+      "order": 3,
+      "title": "Error Budgets and Reliability-Feature Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1643",
+      "order": 4,
+      "title": "Service Health, Monitoring and the Four Golden Signals",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1644",
+      "order": 5,
+      "title": "Metrics, Logs, Traces and Observability Architecture",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1645",
+      "order": 6,
+      "title": "Alert Design, On-Call Workflows and Alert Fatigue",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1646",
+      "order": 7,
+      "title": "Incident Detection, Triage and Response Coordination",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1647",
+      "order": 8,
+      "title": "Blameless Postmortems and Corrective Action Tracking",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1648",
+      "order": 9,
+      "title": "Toil Reduction, Automation and Operational Tooling",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1649",
+      "order": 10,
+      "title": "Capacity Planning, Demand Forecasting and Resource Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1650",
+      "order": 11,
+      "title": "Performance Engineering, Latency and Throughput",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1651",
+      "order": 12,
+      "title": "Overload Protection, Load Shedding and Backpressure",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1652",
+      "order": 13,
+      "title": "Resilience Patterns, Redundancy and Graceful Degradation",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1653",
+      "order": 14,
+      "title": "Safe Releases, Canary Deployments and Rollback Strategies",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1654",
+      "order": 15,
+      "title": "Distributed System Reliability and Dependency Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1655",
+      "order": 16,
+      "title": "Chaos Engineering, Fault Injection and Recovery Exercises",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1656",
+      "order": 17,
+      "title": "Backup, Disaster Recovery and Business Continuity",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1657",
+      "order": 18,
+      "title": "Infrastructure Reliability, Configuration and Change Management",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1658",
+      "order": 19,
+      "title": "Security, Operational Risk and Access Governance",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1659",
+      "order": 20,
+      "title": "Reliability Reviews, Production Readiness and Cost Tradeoffs",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    },
+    {
+      "id": "SEC-1660",
+      "order": 21,
+      "title": "End-to-End Site Reliability Engineering Projects",
+      "allocationStatus": "chapters-pending",
+      "plannedIdeaCards": 0,
+      "chapters": []
+    }
+  ]
+}

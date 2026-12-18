@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "id": "SUB-16",
+  "domainId": "DOM-AI",
+  "slug": "large-language-models",
+  "title": "Large Language Models",
+  "allocationStatus": "roadmap-chapters-allocated",
+  "allocationPolicy": "Section-first planning. Chapters and individual card titles will be allocated in a later pass. Empty chapter arrays and zero counts indicate no allocation yet, not an estimate of final curriculum size. Preserve existing subject and section IDs. Cross-reference foundational subjects rather than duplicating their full curricula. Existing roadmap topic titles and descriptions are retained verbatim, with original topic IDs, source order and lesson destination paths. Idea-card counts and IDs remain unallocated. Section mapping is provisional and does not certify full curriculum coverage.",
+  "totals": {
+    "sections": 20,
+    "chapters": 62,
+    "plannedIdeaCards": 0,
+    "titledIdeaCards": 0
+  },
+  "sections": [
+    {
+      "id": "SEC-192",
+      "order": 1,
+      "title": "Large Language Model Foundations",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-867",
+          "sourceOrder": 1,
+          "title": "Large Language Model Foundations",
+          "description": "Large language models are computer systems trained to learn relationships between pieces of language from large collections of examples. They can generate responses, summarize documents, translate text and support many other tasks without requiring a separate model for every application. Their behavior depends on training data, model architecture and the information supplied during use. Although their responses can sound knowledgeable, the models can make mistakes or generate unsupported statements. Begin by understanding what a language model predicts, how it is trained and how its outputs differ from verified knowledge before studying larger architectures and practical applications.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-1",
+          "lessonPath": "subjects/large-language-models/batch-634/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-868",
+          "sourceOrder": 2,
+          "title": "Introduction to Large Language Models",
+          "description": "A large language model, or LLM, is a neural network trained to represent patterns in language at substantial scale. When given a passage or question, a generative LLM predicts pieces of text that could follow the supplied context and combines those predictions into a response. The same underlying ability can support writing, translation, programming assistance and other tasks. Model size is only one factor influencing performance; data quality, training methods and available computation also matter. Explore a small language-model example to distinguish learned language patterns, contextual information and factual verification rather than assuming every generated answer reflects reliable stored knowledge.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-2",
+          "lessonPath": "subjects/large-language-models/batch-635/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-869",
+          "sourceOrder": 3,
+          "title": "Tokens, Model Parameters and Context",
+          "description": "Language models process text as tokens, which are units such as words, word fragments or punctuation. Model parameters are numerical values adjusted during training that determine how the network processes those tokens and predicts outputs. Context is the information supplied to the model for a particular request, including instructions and preceding text. These concepts serve different purposes: adding information to the context does not ordinarily change the trained parameters. Compare several inputs using a tokenizer and inspect how their token counts differ. Understanding the relationship between tokens, parameters and context helps explain why models have input limits and why relevant information must be provided explicitly.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-3",
+          "lessonPath": "subjects/large-language-models/batch-636/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-193",
+      "order": 2,
+      "title": "Text Data, Corpus Preparation and Tokenization",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-870",
+          "sourceOrder": 4,
+          "title": "Text Data, Corpus Preparation and Tokenization",
+          "description": "Language models depend on training corpora, which are collections of text and sometimes other data converted into a suitable representation. Preparing those collections involves handling documents, removing problematic duplicates, selecting useful examples and recording their sources. Tokenization turns text into numerical identifiers that a model can process. Different tokenizers represent the same text using different numbers of tokens, affecting training and generation costs. Learn how raw documents become training sequences, how dataset splits protect evaluation and why consistent tokenization matters. Data preparation decisions influence both what a model can learn and which languages or kinds of content it handles effectively.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-4",
+          "lessonPath": "subjects/large-language-models/batch-637/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-871",
+          "sourceOrder": 5,
+          "title": "Corpus Preparation, Filtering and Deduplication",
+          "description": "A corpus provides the language examples from which a model learns. Preparation may involve extracting useful text, correcting encoding problems, removing corrupted records and identifying exact or near duplicates. Filtering can improve some aspects of data quality, but it can also exclude useful material or reduce representation of particular languages. Document boundaries and source information help organize examples and prevent accidental overlap between training and evaluation. Construct a small permitted corpus, inspect its contents and compare preprocessing choices using representative documents. Record source permissions and transformations, and avoid assuming that increasing the amount of collected text automatically improves the quality or reliability of the resulting model.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-5",
+          "lessonPath": "subjects/large-language-models/batch-638/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-872",
+          "sourceOrder": 6,
+          "title": "Subword Tokenization and Vocabulary Design",
+          "description": "A tokenizer converts text into a sequence of numerical token identifiers using a defined vocabulary and segmentation procedure. Subword methods such as byte-pair encoding and unigram tokenization help represent unfamiliar words by combining smaller pieces. Vocabulary size affects how efficiently different languages, code and unusual strings are represented, while special tokens can mark document boundaries or other structural information. Train or inspect a small tokenizer and compare its output for ordinary sentences, names, numbers and multilingual text. Use the exact tokenizer associated with a pretrained model, because mismatched token identifiers or special-token conventions can make otherwise correct model inputs meaningless.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-6",
+          "lessonPath": "subjects/large-language-models/batch-639/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-194",
+      "order": 3,
+      "title": "Transformer Architecture for Language Modeling",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-873",
+          "sourceOrder": 7,
+          "title": "Transformer Architecture for Language Modeling",
+          "description": "Transformers are neural network architectures that process tokens through repeated layers of attention and other numerical transformations. Their attention mechanism allows information from different token positions to influence each other, helping the model interpret words within their surrounding context. A language model combines these representations with an output layer that predicts possible tokens. Different transformer arrangements serve different tasks, including understanding input text and generating new sequences. Learn the components of a small transformer before exploring larger networks, and trace how token identifiers become numerical representations, interact through attention layers and produce predictions used during training or generation.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-7",
+          "lessonPath": "subjects/large-language-models/batch-640/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-874",
+          "sourceOrder": 8,
+          "title": "Transformer Blocks, Embeddings and Residual Connections",
+          "description": "A transformer begins by converting token identifiers into numerical vectors called embeddings. Each transformer block then applies attention to exchange information between token positions and a feed-forward network to transform their features. Residual connections allow information to bypass individual transformations, helping the model train across many layers, while normalization manages the scale of intermediate values. Several blocks can be stacked to build progressively more useful representations. Implement or inspect a small block and track the dimensions of its inputs and outputs. This makes it easier to understand how changing model width, depth or layer design affects both learning and computation.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-8",
+          "lessonPath": "subjects/large-language-models/batch-641/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-875",
+          "sourceOrder": 9,
+          "title": "Encoder-Only, Decoder-Only and Encoder-Decoder Models",
+          "description": "Encoder-only transformers commonly build contextual representations using information from both directions in an input sequence, making them useful for tasks such as classification or extraction. Decoder-only models typically use causal attention to predict subsequent tokens and generate text. Encoder-decoder architectures process source information separately and let a decoder attend to it while producing an output, which is useful for conditional sequence tasks. These designs differ in how information moves and which training objectives are appropriate. Compare them using a classification task and a translation example, examining what each architecture receives, what it predicts and how it prevents unavailable target information from leaking into its predictions.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-9",
+          "lessonPath": "subjects/large-language-models/batch-642/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-195",
+      "order": 4,
+      "title": "Attention Mechanisms, Positional Encoding and Context",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-876",
+          "sourceOrder": 10,
+          "title": "Attention Mechanisms, Positional Encoding and Context",
+          "description": "Attention allows a transformer to combine information from different token positions according to learned relationships. Positional representations supply information about order because basic attention does not independently know where each token appears. Masks restrict which positions a calculation may use, which is particularly important when predicting future text. As the amount of available context increases, attention calculations can require substantially more memory and processing. Learn to inspect small attention matrices and positional examples before studying efficient implementations, and distinguish a model's ability to accept a long input from its ability to reliably find and use relevant information within that input.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-10",
+          "lessonPath": "subjects/large-language-models/batch-643/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-877",
+          "sourceOrder": 11,
+          "title": "Queries, Keys, Values and Multi-Head Attention",
+          "description": "An attention mechanism creates numerical representations called queries, keys and values from the information it receives. A query represents what a position is looking for, keys help determine which other positions are relevant and values contain information to be combined. Scaled dot-product attention calculates similarity scores, converts them into weights and uses those weights to combine value vectors. Multi-head attention performs several learned versions of this operation in parallel. Work through a small numerical example and inspect how changing a query influences its output. Attention weights show aspects of the calculation but should not automatically be treated as a complete explanation of a model's reasoning.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-11",
+          "lessonPath": "subjects/large-language-models/batch-644/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-878",
+          "sourceOrder": 12,
+          "title": "Positional Encoding, Attention Masks and Context Windows",
+          "description": "Positional encoding helps a transformer distinguish the order of tokens, allowing it to interpret sequences whose meanings would change if the same words were rearranged. Learned positions, relative position methods and rotary position embeddings provide different ways to represent order. A causal mask prevents a next-token prediction from using future tokens, while padding masks help exclude artificial tokens added when batching inputs. The context window limits how much token information a model can receive or process in a particular setup. Test how ordering and masking affect a small model, then examine the consequences of exceeding context limits or placing important evidence far from the relevant question.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-12",
+          "lessonPath": "subjects/large-language-models/batch-645/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-196",
+      "order": 5,
+      "title": "Pretraining Objectives and Scaling Laws",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-879",
+          "sourceOrder": 13,
+          "title": "Pretraining Objectives and Scaling Laws",
+          "description": "Pretraining teaches a language model broad patterns by optimizing an objective over a large collection of examples before adapting the model to particular uses. Next-token prediction is a common objective for generative LLMs, while other architectures can use different methods. Scaling laws describe empirical relationships between model performance and factors such as parameter count, data and training computation under particular experimental conditions. These relationships can guide resource planning but do not guarantee that increasing every resource produces better practical outcomes. Learn to distinguish training loss from task performance and examine why data quality, architectural choices and evaluation requirements remain important when models grow.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-13",
+          "lessonPath": "subjects/large-language-models/batch-646/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-880",
+          "sourceOrder": 14,
+          "title": "Next-Token Prediction, Loss and Perplexity",
+          "description": "Next-token prediction trains a language model to assign high probability to the token that actually follows an observed sequence. For each prediction, cross-entropy loss penalizes the model for assigning low probability to the correct token. Training adjusts model parameters to reduce this loss across many examples. Perplexity expresses average prediction uncertainty on a compatible evaluation setup, and lower perplexity generally indicates better prediction of the evaluated text. It does not establish that a model produces accurate answers to every question. Train a small next-token model, inspect its predictions and compare held-out loss with the quality and limitations of text produced through free generation.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-14",
+          "lessonPath": "subjects/large-language-models/batch-647/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-881",
+          "sourceOrder": 15,
+          "title": "Scaling Laws and Compute-Data Tradeoffs",
+          "description": "Scaling laws describe observed relationships between model loss or other measured performance and resources such as training computation, parameter count and data quantity. Under particular modeling assumptions, these relationships can help estimate how resources might be allocated efficiently. A larger model may require more training data or computation to use its capacity effectively, and repeating low-quality examples may not provide the same benefit as useful new data. Examine published scaling experiments and identify their model families, objectives and limitations. Compare resource allocations for a small educational experiment, documenting why improvements in predictive loss do not automatically translate into equal improvements in every practical capability.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-15",
+          "lessonPath": "subjects/large-language-models/batch-648/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-197",
+      "order": 6,
+      "title": "Data Mixtures, Curriculum and Training Quality",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-882",
+          "sourceOrder": 16,
+          "title": "Data Mixtures, Curriculum and Training Quality",
+          "description": "Large language models often train on mixtures of documents from different domains, languages and sources rather than one uniform collection. The proportions of those sources affect which patterns the model encounters most frequently. Curriculum and data-ordering strategies control how examples are presented, while training-quality checks aim to identify corrupted data, unwanted repetition or other problems. These choices interact with the training objective and intended applications. Learn to construct documented data mixtures, measure coverage and compare alternative sampling strategies. Evaluate resulting behavior on independent tasks and avoid assuming that one data composition or training sequence is best for every language model.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-16",
+          "lessonPath": "subjects/large-language-models/batch-649/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-883",
+          "sourceOrder": 17,
+          "title": "Data Mixtures, Sampling and Curriculum Design",
+          "description": "A data mixture defines how examples from different collections are combined or sampled during training. A model might receive general prose, technical documents and programming examples in selected proportions to support several intended capabilities. Oversampling can give a smaller collection greater influence, while a curriculum may change example selection over the course of training. These choices can improve some skills while reducing others, especially when sources vary in quality or difficulty. Design a small experiment with clearly labeled data groups, vary their sampling proportions and compare performance on independent evaluation groups. Record the exact mixture and training order so observed changes can be investigated rather than attributed to vague claims about better data.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-17",
+          "lessonPath": "subjects/large-language-models/batch-650/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-884",
+          "sourceOrder": 18,
+          "title": "Data Contamination, Quality Audits and Training Diagnostics",
+          "description": "Data contamination occurs when training examples overlap with evaluation material in a way that makes measured performance less informative about generalization. Exact matching can identify some overlaps, but paraphrases and closely related documents may require additional checks. Quality audits examine properties such as corruption, repetition, source coverage and labeling reliability. During training, loss curves and numerical diagnostics help detect problems such as unstable updates or unusual behavior across data groups. Build a documented evaluation split and test for obvious overlaps before training. Inspect performance on genuinely independent examples and record remaining uncertainty instead of claiming that a benchmark result proves complete understanding of the task.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-18",
+          "lessonPath": "subjects/large-language-models/batch-651/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-198",
+      "order": 7,
+      "title": "Distributed LLM Training and Compute Infrastructure",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-885",
+          "sourceOrder": 19,
+          "title": "Distributed LLM Training and Compute Infrastructure",
+          "description": "Training large language models can require more memory and processing power than a single device provides. Distributed training divides data, model computations or stored parameters across multiple devices, allowing larger workloads to be processed. These approaches also require communication, synchronization and careful coordination, which can reduce the efficiency gained from additional hardware. Training infrastructure includes data delivery, checkpoint storage, monitoring and recovery procedures. Learn how model parameters, gradients, intermediate values and optimizer state consume memory, then examine how different parallel strategies distribute those requirements while preserving the intended training behavior.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-19",
+          "lessonPath": "subjects/large-language-models/batch-652/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-886",
+          "sourceOrder": 20,
+          "title": "Data, Tensor and Pipeline Parallelism",
+          "description": "Data parallelism trains copies of a model on different portions of a batch and combines their gradients. Tensor parallelism divides individual mathematical operations across devices, while pipeline parallelism assigns different model layers or stages to separate devices. Parameter-sharding methods can distribute stored model weights, gradients and optimizer information to reduce per-device memory. Each approach trades memory and computation against communication requirements, and combinations are common in large training systems. Trace the movement of data and gradients in a small distributed example, compare memory requirements and measure communication overhead. Verify that the chosen arrangement performs the intended updates rather than simply increasing device utilization.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-20",
+          "lessonPath": "subjects/large-language-models/batch-653/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-887",
+          "sourceOrder": 21,
+          "title": "Training Memory, Checkpoints and Infrastructure Reliability",
+          "description": "Training memory includes model parameters, gradients, optimizer statistics and intermediate activations retained for gradient calculations. Techniques such as lower-precision arithmetic and activation checkpointing can reduce some of these requirements, although they introduce numerical or computational tradeoffs. Saved training checkpoints preserve information needed to resume experiments after interruptions, including model and optimizer states and relevant progress information. Reliable infrastructure must also deliver data efficiently and detect invalid losses, hardware errors or communication failures. Estimate memory for a small model, test checkpoint restoration and compare predictions or training updates after resuming. Record hardware, software and training configuration to make experiments easier to reproduce and troubleshoot.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-21",
+          "lessonPath": "subjects/large-language-models/batch-654/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-199",
+      "order": 8,
+      "title": "Supervised Fine-Tuning and Instruction Tuning",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-888",
+          "sourceOrder": 22,
+          "title": "Supervised Fine-Tuning and Instruction Tuning",
+          "description": "Supervised fine-tuning adapts a pretrained language model using examples of desired inputs and outputs. Instruction tuning focuses on examples that teach the model how to respond to requests rather than simply continue arbitrary text. A well-prepared dataset may include questions, explanations, structured responses or demonstrations of appropriate behavior. The resulting model's quality depends on the consistency of the training examples and how closely they match intended uses. Learn to prepare instruction data, define which output tokens contribute to training and compare the adapted model with its original version. Evaluate both new capabilities and possible regressions in previously useful behavior.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-22",
+          "lessonPath": "subjects/large-language-models/batch-655/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-889",
+          "sourceOrder": 23,
+          "title": "Supervised Fine-Tuning and Instruction Datasets",
+          "description": "Supervised fine-tuning, often shortened to SFT, continues training a pretrained model on examples that show desired responses to particular inputs. An instruction dataset may contain a request, relevant context and an example answer. Consistent formatting and accurate answers help the model learn the intended behavior rather than accidental patterns in the dataset. Some setups calculate training loss primarily on the assistant's response rather than every supplied token. Build a small instruction dataset with clear quality criteria, inspect examples and compare an adapted model with the unchanged base model on separate requests. Include cases where the desired response is uncertain or requires information not supplied in the prompt.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-23",
+          "lessonPath": "subjects/large-language-models/batch-656/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-890",
+          "sourceOrder": 24,
+          "title": "Conversation Formatting, Fine-Tuning and Regression Testing",
+          "description": "Conversation-oriented models often use special formatting to distinguish system instructions, user messages and assistant responses. During fine-tuning, this structure helps define how inputs and expected outputs are presented to the model. Incorrect formatting or inconsistent role boundaries can teach undesirable behavior or make evaluation misleading. Adaptation can also reduce previously learned capabilities, a problem commonly associated with forgetting or overfitting. Compare model behavior before and after fine-tuning using independent conversation examples, including ordinary requests, unfamiliar wording and important edge cases. Record the chat template, learning settings and dataset version, and keep regression tests that reveal unwanted changes rather than measuring only performance on the new task.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-24",
+          "lessonPath": "subjects/large-language-models/batch-657/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-200",
+      "order": 9,
+      "title": "Parameter-Efficient Adaptation and LoRA",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-891",
+          "sourceOrder": 25,
+          "title": "Parameter-Efficient Adaptation and LoRA",
+          "description": "Parameter-efficient adaptation modifies a smaller portion of a pretrained model rather than updating every existing weight. This can make fine-tuning more practical when hardware, time or storage is limited. Low-rank adaptation, known as LoRA, introduces trainable components that represent selected weight changes in a compact form. Other approaches use different adapter structures or trainable input representations. Although these techniques can reduce training requirements, the quality of the resulting model still depends on task data and configuration. Learn how adapters interact with a base model and compare their accuracy, memory requirements and operational convenience against other adaptation methods.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-25",
+          "lessonPath": "subjects/large-language-models/batch-658/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-892",
+          "sourceOrder": 26,
+          "title": "LoRA and Low-Rank Weight Updates",
+          "description": "Low-rank adaptation represents a change to an existing weight matrix using the product of two smaller trainable matrices. Instead of updating every value in the original matrix, the training process usually keeps those weights fixed and learns the smaller components. The selected rank controls the size and flexibility of the update, while other settings influence its effective strength. This can reduce the number of trainable parameters and the storage needed for an adapted model. Inspect which layers receive adapters, compare several rank settings using the same data and evaluate whether the resulting model meets the task's requirements without causing unacceptable changes in other behavior.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-26",
+          "lessonPath": "subjects/large-language-models/batch-659/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-893",
+          "sourceOrder": 27,
+          "title": "QLoRA, Adapter Management and Adaptation Tradeoffs",
+          "description": "QLoRA combines low-rank adaptation with a quantized representation of the frozen base model, reducing memory requirements for certain fine-tuning workflows. Adapter artifacts are often stored separately from the original model and must be loaded with compatible weights, configuration and tokenizer settings. Merging adapters into a model can simplify some deployment arrangements, while keeping them separate can make it easier to switch between tasks. Different approaches have numerical and operational limitations. Compare ordinary LoRA and a supported quantized adaptation setup using representative inputs, measuring training memory, prediction quality and serving requirements. Document the exact model and adapter versions so results can be reproduced reliably.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-27",
+          "lessonPath": "subjects/large-language-models/batch-660/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-201",
+      "order": 10,
+      "title": "Preference Learning, RLHF and Alignment",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-894",
+          "sourceOrder": 28,
+          "title": "Preference Learning, RLHF and Alignment",
+          "description": "Preference learning trains systems using judgments about which responses are better according to defined criteria. Alignment methods aim to make a model's behavior more consistent with intended instructions, preferences and safety requirements. Reinforcement learning from human feedback uses preference-related signals to guide policy updates, while direct preference methods can optimize selected responses without running the same reinforcement learning procedure. These approaches depend on the quality and representativeness of the feedback. Learn to distinguish preference prediction from factual correctness and evaluate aligned models using independent criteria rather than assuming a higher preference score proves that every response is appropriate.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-28",
+          "lessonPath": "subjects/large-language-models/batch-661/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-895",
+          "sourceOrder": 29,
+          "title": "Preference Data and Reward Modeling",
+          "description": "Preference data records comparisons between alternative model responses, such as which explanation is clearer or which answer better follows a request. A reward model can learn to estimate these judgments from paired examples, creating a numerical signal that may guide later training. The collected preferences depend on the evaluation criteria and the people or systems providing feedback. Inconsistent judgments, narrow coverage and misleading surface features can reduce reward-model reliability. Build a small comparison dataset with explicit guidelines, measure performance on separate pairs and inspect disagreements. Evaluate important response properties independently, because a model can receive favorable preference predictions while still making factual or practical mistakes.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-29",
+          "lessonPath": "subjects/large-language-models/batch-662/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-896",
+          "sourceOrder": 30,
+          "title": "Reinforcement Learning from Human Feedback",
+          "description": "Reinforcement learning from human feedback, or RLHF, uses feedback from people to help optimize a language model's behavior. A common workflow begins with a model adapted to instructions, trains a reward model from comparisons and then updates a response-generating policy using rewards and additional constraints. Regularization toward a reference model can limit excessive behavior changes. Methods such as PPO are used in some formulations, but implementation details differ. Study the roles of the policy, reward signal and reference model using a small example. Examine how reward optimization can exploit weaknesses in the evaluation model, and measure real response quality separately from the reward achieved during training.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-30",
+          "lessonPath": "subjects/large-language-models/batch-663/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-897",
+          "sourceOrder": 31,
+          "title": "Direct Preference Optimization and Alignment Evaluation",
+          "description": "Direct Preference Optimization, or DPO, trains a model using pairs of preferred and rejected responses through an objective involving their relative probabilities and a reference model. In its standard formulation, it avoids a separate explicit reward-model training and online reinforcement learning optimization stage. Related preference methods use different objectives and assumptions about the available feedback. None guarantees that a model will behave correctly in unfamiliar situations. Compare instruction-tuned and preference-adapted models using independent prompts, factual checks and relevant safety tests. Document preference criteria and inspect whether improvements on the selected comparisons introduce unwanted changes such as excessive agreement, refusals or unsupported confidence.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-31",
+          "lessonPath": "subjects/large-language-models/batch-664/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 4,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-202",
+      "order": 11,
+      "title": "Autoregressive Inference and Decoding Strategies",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-898",
+          "sourceOrder": 32,
+          "title": "Autoregressive Inference and Decoding Strategies",
+          "description": "Autoregressive inference generates a response by repeatedly predicting a next token and adding it to the existing sequence. The model calculates scores for possible tokens, and a decoding strategy determines which one becomes the next part of the output. Different strategies influence consistency, variety and the probability of repetitive or unsuitable responses. Generation also requires stopping conditions and controls over the available context and output length. Learn to distinguish the initial processing of a prompt from the repeated generation steps, then examine how decoding settings and implementation choices affect both response quality and the resources required to produce it.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-32",
+          "lessonPath": "subjects/large-language-models/batch-665/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-899",
+          "sourceOrder": 33,
+          "title": "Prefill, Token Generation and Stopping Conditions",
+          "description": "The prefill stage processes the supplied prompt and prepares information needed for generating a response. During autoregressive decoding, the model predicts a next token, incorporates it into the sequence and repeats the process until a stopping condition is reached. Such conditions can include a designated end token, a maximum output length or application-defined limits. Processing a long prompt and generating many output tokens can have different computational costs. Trace a short response token by token, inspect when generation stops and compare time to the first token with the rate of later token generation. Ensure that interrupted or truncated outputs are handled clearly by the application.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-33",
+          "lessonPath": "subjects/large-language-models/batch-666/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-900",
+          "sourceOrder": 34,
+          "title": "Greedy Decoding, Beam Search and Sampling",
+          "description": "Greedy decoding selects the highest-scoring token at each step, while beam search maintains several candidate sequences to explore alternative continuations. Sampling draws tokens according to model probabilities modified by settings such as temperature, top-k or top-p filtering. These strategies can change the variety, repetition and consistency of responses, but a higher-probability sequence is not necessarily more useful or factual. Compare several decoding approaches using the same prompts and a fixed model, inspecting both common and difficult examples. Select settings suited to the intended task, and evaluate whether additional search or randomness provides meaningful improvements relative to its cost and failure patterns.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-34",
+          "lessonPath": "subjects/large-language-models/batch-667/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-203",
+      "order": 12,
+      "title": "KV Caching, Efficient Attention and Long Context",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-901",
+          "sourceOrder": 35,
+          "title": "KV Caching, Efficient Attention and Long Context",
+          "description": "Long-context language models must manage the increasing work and memory required to process many token positions. A key-value cache stores intermediate attention information so previously processed tokens do not need to be fully recomputed at every generation step. Efficient attention implementations and alternative attention structures can reduce different kinds of resource use. Longer context also creates challenges beyond computation, because relevant information may be difficult for the model to locate or apply consistently. Learn how cached representations grow, measure memory and speed under different input lengths and evaluate long-context capabilities using tasks that require information from multiple parts of a document.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-35",
+          "lessonPath": "subjects/large-language-models/batch-668/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-902",
+          "sourceOrder": 36,
+          "title": "KV Cache and Attention Memory",
+          "description": "A key-value cache stores attention key and value representations from previously processed tokens during autoregressive generation. When predicting a new token, the model can reuse these stored representations instead of recalculating them for all earlier positions. This improves efficiency but requires memory that generally grows with the number of cached tokens, model layers and relevant attention dimensions. Multiple concurrent requests can further increase total cache requirements. Estimate cache size for a small transformer and compare generation with and without caching where supported. Measure actual memory usage and verify that cache handling preserves predictions rather than treating a faster implementation as automatically correct.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-36",
+          "lessonPath": "subjects/large-language-models/batch-669/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-903",
+          "sourceOrder": 37,
+          "title": "Efficient Attention, Grouped Queries and Long-Context Evaluation",
+          "description": "Efficient attention implementations reduce unnecessary data movement or intermediate storage during attention calculations. Some methods retain exact dense attention, while local or sparse attention changes which token positions can interact. Grouped-query and multi-query attention share key and value representations across selected query heads, reducing some memory requirements. Long-context performance should also be evaluated for retrieving and combining relevant evidence, not merely accepting more tokens. Compare supported attention approaches under realistic sequence lengths, inspect memory and generation time and test questions requiring information near different positions. Distinguish improvements in computational efficiency from improvements in the model's ability to use long context accurately.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-37",
+          "lessonPath": "subjects/large-language-models/batch-670/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-204",
+      "order": 13,
+      "title": "Quantization, Compression and Model Optimization",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-904",
+          "sourceOrder": 38,
+          "title": "Quantization, Compression and Model Optimization",
+          "description": "Model optimization reduces the resources needed to store or run a language model while attempting to preserve the capabilities required by its applications. Quantization uses lower-precision numerical representations, pruning removes selected model components and distillation transfers behavior to another model. These methods affect memory, speed and output quality in different ways, and their practical benefits depend on supported hardware and software. A smaller model is not automatically faster under every workload, nor does an unchanged aggregate benchmark guarantee unchanged behavior in important cases. Learn to compare optimized and original models using consistent evaluation, realistic performance measurements and documented quality requirements.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-38",
+          "lessonPath": "subjects/large-language-models/batch-671/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-905",
+          "sourceOrder": 39,
+          "title": "Quantization, Calibration and Low-Precision Inference",
+          "description": "Quantization represents model weights or intermediate values using fewer bits than their original numerical format. This can reduce storage and memory traffic and may improve prediction speed when suitable computing kernels are available. Some methods use calibration data to choose numerical ranges or scales, while others apply different treatment to sensitive components. Reducing precision introduces approximation error, which can affect model behavior. Compare an original model and supported quantized versions using identical prompts, measuring memory, latency and output quality. Examine difficult tasks such as numerical reasoning and unusual text, and select a precision level based on actual application requirements rather than the smallest available file size.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-39",
+          "lessonPath": "subjects/large-language-models/batch-672/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-906",
+          "sourceOrder": 40,
+          "title": "Pruning, Distillation and Deployment Optimization",
+          "description": "Pruning removes selected weights or structures that are judged less important to a model's behavior. Actual speed improvements depend on whether the resulting sparsity or reduced structure is supported by the inference implementation. Distillation trains a student model using outputs or representations from a teacher, attempting to preserve useful capabilities in a more suitable architecture. Compilation and optimized computing kernels can provide additional performance improvements without necessarily changing the model's stored parameters. Compare several approaches using a common workload and independent quality tests. Report storage, memory, response time and relevant capability differences, and document which optimizations can be combined without producing unacceptable errors.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-40",
+          "lessonPath": "subjects/large-language-models/batch-673/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-205",
+      "order": 14,
+      "title": "Prompting, In-Context Learning and Structured Generation",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-907",
+          "sourceOrder": 41,
+          "title": "Prompting, In-Context Learning and Structured Generation",
+          "description": "Prompting communicates a task, context and desired output to a language model through its input. In-context learning describes the ability of a model to adapt its responses based on examples or instructions provided in the current context without ordinary parameter updates. Structured generation adds requirements for the form of the output, such as a fixed schema. These techniques can improve usefulness, but a clear prompt cannot guarantee correct reasoning or reliable facts. Learn to write precise instructions, supply relevant examples and validate outputs against application requirements. Compare prompting strategies on independent inputs rather than relying on a few successful demonstrations.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-41",
+          "lessonPath": "subjects/large-language-models/batch-674/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-908",
+          "sourceOrder": 42,
+          "title": "Prompt Design, Zero-Shot and Few-Shot Learning",
+          "description": "A prompt specifies what a language model should do and may include relevant background, constraints and examples. Zero-shot prompting asks the model to perform a task without providing demonstrations in that request, while few-shot prompting includes a small number of examples showing the desired behavior. Examples can clarify terminology, formatting and decision criteria, but poorly chosen demonstrations may encourage accidental patterns or incorrect conclusions. Compare several prompts for the same classification or extraction task using a separate test set. Keep task instructions distinct from source material, measure consistency and determine whether additional examples justify their token cost and potential effect on generalization.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-42",
+          "lessonPath": "subjects/large-language-models/batch-675/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-909",
+          "sourceOrder": 43,
+          "title": "Structured Outputs, Schemas and Output Validation",
+          "description": "Structured generation asks a language model to produce information in a format that other software can process, such as a JSON object with defined fields. Grammar-based or schema-constrained decoding can reduce invalid formatting, while application-side validation checks required types, values and relationships. A correctly formatted object may still contain inaccurate information, so structural validity must be distinguished from semantic correctness. Build a small extraction application that compares generated fields with supplied evidence and handles missing information explicitly. Test malformed inputs, unexpected values and unsupported requests, and ensure that the system does not invent required details merely to satisfy the output schema.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-43",
+          "lessonPath": "subjects/large-language-models/batch-676/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-206",
+      "order": 15,
+      "title": "Reasoning, Test-Time Compute and Verification",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-910",
+          "sourceOrder": 44,
+          "title": "Reasoning, Test-Time Compute and Verification",
+          "description": "Reasoning-oriented language-model methods attempt to improve results on tasks involving several related decisions or calculations. A system may spend additional computation generating alternative solutions, checking intermediate work or using an external verification procedure. Test-time compute refers to resources used while solving a request rather than while training the model. Additional computation can help certain tasks but can also produce longer incorrect answers or unnecessary cost. Learn to separate answer generation from independent verification, compare approaches using problems with known outcomes and select resource limits according to the actual value of improved accuracy rather than treating response length as evidence of reasoning quality.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-44",
+          "lessonPath": "subjects/large-language-models/batch-677/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-911",
+          "sourceOrder": 45,
+          "title": "Reasoning Strategies and Test-Time Compute",
+          "description": "Language models can tackle complicated questions using methods that allocate more computation to producing or comparing candidate answers. A system might divide a problem into smaller parts, sample several solutions or search through alternative approaches before selecting a result. These techniques can improve some tasks, but repeated attempts may share the same mistaken assumptions. Test-time computation also increases waiting time and cost, so its usefulness depends on whether it produces measurable improvements. Compare a direct-answer baseline with a multi-attempt approach on independently checked problems, recording accuracy and resource use. Distinguish the correctness of a final result from the apparent sophistication or length of its explanation.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-45",
+          "lessonPath": "subjects/large-language-models/batch-678/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-912",
+          "sourceOrder": 46,
+          "title": "Verification, Executable Checks and Self-Correction",
+          "description": "Verification checks whether a proposed answer satisfies independent evidence or clearly defined requirements. Mathematical calculations can sometimes be checked with a calculator or symbolic system, while generated code can be tested against specified behavior. A model may also review its own output, but self-review is not independent evidence and can repeat the original mistake. Design a workflow that generates an answer, applies appropriate checks and revises the answer when a reliable check reveals a problem. Measure how often verification detects errors and whether corrections introduce new ones. When a result cannot be established from available information, communicate that uncertainty rather than presenting a confident unsupported answer.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-46",
+          "lessonPath": "subjects/large-language-models/batch-679/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-207",
+      "order": 16,
+      "title": "Tool Use, Retrieval and External Knowledge Integration",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-913",
+          "sourceOrder": 47,
+          "title": "Tool Use, Retrieval and External Knowledge Integration",
+          "description": "Language models can use external information and software tools to perform tasks that extend beyond their trained parameters and current text context. Retrieval supplies relevant documents or records, while tool use allows a model-driven application to request calculations, queries or other supported operations. These mechanisms require explicit interfaces, authorization and verification of returned information. A model can select an inappropriate tool or misinterpret its results, so integrating external capabilities does not automatically ensure correctness. Learn to design clear tool contracts, connect responses to supporting evidence and test how the system behaves when information is missing or external operations fail.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-47",
+          "lessonPath": "subjects/large-language-models/batch-680/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-914",
+          "sourceOrder": 48,
+          "title": "Retrieval-Augmented Generation and Evidence Grounding",
+          "description": "Retrieval-augmented generation, commonly called RAG, searches an external collection for information relevant to a request and supplies selected results to a language model. A typical workflow prepares searchable documents, retrieves candidates using lexical or embedding-based search and may rerank them before constructing context. The model can then use that evidence to formulate an answer without requiring new training for every document update. Retrieval may miss important passages, and a generated answer can still contradict the supplied material. Evaluate retrieval coverage, answer accuracy and source support separately, and include questions that cannot be answered from the available collection so the system learns to communicate missing evidence.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-48",
+          "lessonPath": "subjects/large-language-models/batch-681/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-915",
+          "sourceOrder": 49,
+          "title": "Function Calling, Tool Contracts and Authorization",
+          "description": "Function calling allows a model-driven application to propose an operation using a defined tool interface, such as a calculator function or a read-only database query. The application validates the requested operation and arguments, checks authorization and invokes the tool only when appropriate. Returned data becomes additional information the model can use, but it may be incomplete or contain untrusted instructions. Design narrow interfaces with explicit argument types, documented side effects and clear error responses. Test valid and invalid requests, missing permissions and failed operations. Require suitable confirmation or safeguards for consequential actions, and never treat a model's proposed tool call as proof that an action has already succeeded.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-49",
+          "lessonPath": "subjects/large-language-models/batch-682/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-208",
+      "order": 17,
+      "title": "LLM Evaluation, Benchmarks and Failure Analysis",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-916",
+          "sourceOrder": 50,
+          "title": "LLM Evaluation, Benchmarks and Failure Analysis",
+          "description": "LLM evaluation measures whether models perform intended tasks reliably across representative inputs. Benchmarks can assess knowledge, language understanding, reasoning or other capabilities, but each benchmark has its own assumptions and limitations. Failure analysis examines incorrect outputs to identify patterns that aggregate scores may conceal. Practical evaluation should consider factual accuracy, instruction following, response usefulness, latency and relevant safety requirements. Learn to construct independent test cases, compare models under consistent prompting and decoding conditions and measure changes after adaptation or optimization. Treat reported scores as evidence about defined evaluations rather than universal guarantees about a model's behavior.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-50",
+          "lessonPath": "subjects/large-language-models/batch-683/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-917",
+          "sourceOrder": 51,
+          "title": "Capability Benchmarks, Human Review and Evaluation Design",
+          "description": "A capability benchmark defines tasks, test examples and methods for scoring language-model responses. Some tasks have clear correct answers, while others require judgment about relevance, clarity or usefulness. Automated evaluators can speed up testing, but their scores may be influenced by wording, presentation or preferences unrelated to correctness. Human review can provide additional evidence when supported by clear criteria and representative samples. Compare candidate models using the same prompts, resources and evaluation procedures. Document possible training-data overlap, evaluator disagreement and important unsupported tasks, and avoid selecting only favorable benchmark results when communicating the strengths and weaknesses of a model.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-51",
+          "lessonPath": "subjects/large-language-models/batch-684/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-918",
+          "sourceOrder": 52,
+          "title": "Hallucinations, Robustness and Regression Testing",
+          "description": "A hallucination is an output containing information that is unsupported or incorrect in the relevant context, even when the response sounds convincing. Robustness testing investigates how behavior changes with unfamiliar wording, irrelevant context, ambiguous instructions or difficult examples. Regression tests repeat important previously evaluated cases after model, prompt or system changes. Create an error taxonomy covering unsupported facts, missed evidence, incorrect calculations, invalid output formats and other task-specific failures. Measure error rates on meaningful groups of examples and inspect representative mistakes. Use these findings to prioritize improvements and define fallback behavior for cases where the model cannot provide a sufficiently reliable response.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-52",
+          "lessonPath": "subjects/large-language-models/batch-685/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-209",
+      "order": 18,
+      "title": "Safety, Security, Privacy and Responsible LLM Development",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-919",
+          "sourceOrder": 53,
+          "title": "Safety, Security, Privacy and Responsible LLM Development",
+          "description": "Responsible LLM development addresses risks that arise when language models receive sensitive data, generate misleading information or interact with external systems. Safety concerns include harmful outputs and inappropriate reliance on model responses, while security focuses on threats such as manipulated instructions and unauthorized actions. Privacy requires careful control of collected, processed and retained information. These concerns cannot be solved solely by improving language fluency or adding one filter. Learn to identify relevant threats, define permitted behavior and test the complete application with representative difficult inputs. Establish clear access controls, escalation procedures and verification requirements for consequential uses.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-53",
+          "lessonPath": "subjects/large-language-models/batch-686/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-920",
+          "sourceOrder": 54,
+          "title": "Prompt Injection and Secure LLM Application Design",
+          "description": "Prompt injection occurs when untrusted content attempts to influence a language-model application in ways that conflict with its intended instructions or permissions. External documents, web results and user-supplied text can contain such content, so applications should distinguish data from trusted operational instructions. A model's ability to recognize inappropriate requests is not a substitute for enforcing access controls outside the model. Limit tool permissions, validate arguments and outputs and require appropriate approval for sensitive operations. Test the application using controlled adversarial examples, monitor unexpected actions and define failure behavior. Keep private information and credentials outside unnecessary model context wherever the architecture permits.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-54",
+          "lessonPath": "subjects/large-language-models/batch-687/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-921",
+          "sourceOrder": 55,
+          "title": "Privacy, Safety Evaluation and Responsible Release",
+          "description": "Language-model systems may process personal messages, documents or other information that requires careful handling. Privacy-conscious design limits collection, controls access and defines suitable retention practices, while safety evaluation examines foreseeable harmful or misleading behavior. Test important use cases and difficult boundary conditions before release, including cases where the system should decline an action or request additional information. Record model and data permissions, intended uses and known limitations so users and maintainers understand the application. Establish reporting, monitoring and review procedures after deployment, and avoid treating the model's generated assurances or safety scores as substitutes for independent operational safeguards.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-55",
+          "lessonPath": "subjects/large-language-models/batch-688/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-210",
+      "order": 19,
+      "title": "LLM Serving, Monitoring and Cost Optimization",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-922",
+          "sourceOrder": 56,
+          "title": "LLM Serving, Monitoring and Cost Optimization",
+          "description": "Serving a large language model makes its predictions available to users or other applications through a reliable interface. The serving system must manage requests, model memory, token generation, concurrent workloads and failures. Performance depends on prompt sizes, output lengths, hardware and scheduling choices, so one speed measurement cannot describe every usage pattern. Monitoring helps detect changes in quality, availability and resource consumption, while cost optimization balances those requirements against available infrastructure. Learn to measure the complete request lifecycle, compare realistic serving configurations and establish operational limits, fallback procedures and reproducible evaluation before relying on a deployed model.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-56",
+          "lessonPath": "subjects/large-language-models/batch-689/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-923",
+          "sourceOrder": 57,
+          "title": "Serving Architecture, Batching and Performance Metrics",
+          "description": "A language-model serving system receives requests, prepares token inputs, runs the model and returns generated results. Batching allows compatible requests or parts of requests to share computing work, while scheduling decides how available resources are allocated. Continuous batching can admit or finish individual sequences as generation progresses in supported engines. Useful performance measures include time to the first token, generation rate, total response latency and throughput under concurrent use. Benchmark representative prompt and output lengths, report latency percentiles and check resource limits. Compare results with model-quality requirements, because higher throughput is not valuable if it causes unacceptable delays or incorrect application behavior.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-57",
+          "lessonPath": "subjects/large-language-models/batch-690/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-924",
+          "sourceOrder": 58,
+          "title": "Monitoring, Cost Optimization and Operational Reliability",
+          "description": "Operational monitoring tracks model availability, failures, response latency, token usage and relevant quality measurements. Costs may depend on the number of processed tokens, reserved computing resources or other deployment-specific factors. Routing, batching, caching and model selection can improve efficiency when their assumptions match the application. Version models, tokenizers, prompts and serving settings so changes can be investigated and rolled back if necessary. Establish representative tests and capacity limits, monitor errors without retaining unnecessary private information and define behavior when resources are unavailable. Compare optimization choices using realistic workloads and quality criteria rather than reducing cost at the expense of essential reliability.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-58",
+          "lessonPath": "subjects/large-language-models/batch-691/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    },
+    {
+      "id": "SEC-211",
+      "order": 20,
+      "title": "End-to-End Large Language Model Projects",
+      "allocationStatus": "roadmap-chapters-allocated",
+      "plannedIdeaCards": 0,
+      "chapters": [
+        {
+          "id": "CH-925",
+          "sourceOrder": 59,
+          "title": "End-to-End Large Language Model Projects",
+          "description": "Large language model projects connect the concepts of tokenization, transformer architecture, training, adaptation and serving through manageable experiments. A small next-token model can demonstrate the mechanics of language modeling, while an instruction-adaptation project can compare model behavior before and after training. An evidence-grounded application brings retrieval, validation and operational considerations together. Each project should define its data, expected results, available resources and evaluation method before implementation. Include failure cases and limitations, preserve reproducible configurations and compare meaningful baselines rather than treating a working demonstration or a few impressive responses as sufficient evidence of a reliable system.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-59",
+          "lessonPath": "subjects/large-language-models/batch-692/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 1,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-926",
+          "sourceOrder": 60,
+          "title": "Project: Build a Small Transformer Language Model",
+          "description": "Create a compact decoder-only transformer that learns next-token prediction from a small permitted text corpus. Prepare a tokenizer and independent data splits, implement embeddings, causal attention and repeated transformer blocks, then train with an appropriate prediction objective. Inspect tensor shapes, verify attention masks and compare training and validation loss. Generate short sequences using several decoding settings and examine repetition, coherence and unfamiliar examples. Record model size, training computation and configuration so the experiment can be reproduced. Explain which architectural and training ideas the project demonstrates and why a small educational model should not be expected to match the capabilities of a large production system.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-60",
+          "lessonPath": "subjects/large-language-models/batch-693/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 2,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-927",
+          "sourceOrder": 61,
+          "title": "Project: Instruction Fine-Tuning and LoRA Evaluation",
+          "description": "Select a compatible pretrained language model and create a small high-quality instruction dataset for a clearly defined task. Establish the original model's performance on independent test requests, then use supervised fine-tuning with a suitable low-rank adaptation approach. Record the training examples, tokenizer, conversation formatting and adapter settings. Compare the adapted model against the original using task accuracy, instruction adherence and representative regression cases. Measure memory and training resources, and inspect examples where adaptation improves or damages behavior. Deliver reproducible configuration and an evaluation report that explains observed tradeoffs rather than claiming that a successful fine-tuning run establishes broad improvements.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-61",
+          "lessonPath": "subjects/large-language-models/batch-694/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 3,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        },
+        {
+          "id": "CH-928",
+          "sourceOrder": 62,
+          "title": "Project: Evidence-Grounded LLM Application Capstone",
+          "description": "Build an LLM application that answers questions or extracts information from a defined collection of permitted documents. Implement retrieval, context preparation and a response interface with explicit source support and validation requirements. Establish a direct-model baseline, measure retrieval coverage and evaluate generated responses using independent questions, including cases with missing or conflicting evidence. Test untrusted document instructions, malformed outputs and external-service failures. Measure latency, token usage and other relevant costs under realistic workloads. Deliver reproducible configuration, regression tests, documented access controls and a report explaining when answers are supported, when the system should abstain and what limitations remain before real-world use.",
+          "sourceTopicId": "LARGE-LANGUAGE-MODELS-62",
+          "lessonPath": "subjects/large-language-models/batch-695/index.html",
+          "lessonFilePresentAtAllocation": false,
+          "order": 4,
+          "plannedIdeaCards": 0,
+          "contentStatus": "roadmap-prompt-prepared"
+        }
+      ]
+    }
+  ],
+  "roadmapSource": {
+    "repository": "sabareeshrao/Roadmap",
+    "file": "revised-parts/part-06.md",
+    "subject": "Large Language Models",
+    "revision": "190cc1d3e55d8d3443b7033d52f03ba100d92c9b"
+  }
+}
