@@ -217,6 +217,14 @@
       "description": "Machine learning develops models that learn patterns from data to make predictions or decisions. It brings together statistics, algorithms and evaluation to solve problems without explicitly programming every rule.",
       "canonical": "artificial-intelligence/machine-learning/syllabus.json"
     },
+    "natural-language-processing": {
+      "title": "Natural Language Processing",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/natural-language-processing/thumbnails/domain-cover.svg",
+      "description": "Natural language processing enables computers to analyze, understand and generate human language. It connects linguistic structure with statistical and neural methods.",
+      "canonical": "artificial-intelligence/natural-language-processing/syllabus.json"
+    },
     "nodejs": {
       "title": "Node.js",
       "domain": "non-artificial-intelligence",
@@ -249,6 +257,22 @@
       "description": "Probabilistic AI models uncertainty explicitly using probability distributions and inference. It supports reasoning and prediction when observations are incomplete or noisy.",
       "canonical": "artificial-intelligence/probabilistic-ai/syllabus.json"
     },
+    "python": {
+      "title": "Python",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/python/thumbnails/domain-cover.svg",
+      "description": "Python is a general-purpose programming language known for readable syntax and a rich library ecosystem. It is widely used in automation, backend development, data science and AI.",
+      "canonical": "non-artificial-intelligence/python/syllabus.json"
+    },
+    "pytorch": {
+      "title": "PyTorch",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/pytorch/thumbnails/domain-cover.svg",
+      "description": "PyTorch is a machine learning framework for tensor computation, automatic differentiation and neural network development. It supports research, training and deployment.",
+      "canonical": "artificial-intelligence/pytorch/syllabus.json"
+    },
     "r": {
       "title": "R",
       "domain": "non-artificial-intelligence",
@@ -264,6 +288,22 @@
       "cover": "subjects/non-artificial-intelligence/rust/thumbnails/domain-cover.svg",
       "description": "Rust is a systems programming language designed for performance and memory safety. Its ownership model helps prevent many memory errors without a garbage collector.",
       "canonical": "non-artificial-intelligence/rust/syllabus.json"
+    },
+    "spring-boot": {
+      "title": "Spring Boot",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/spring-boot/thumbnails/domain-cover.svg",
+      "description": "Spring Boot simplifies building Spring-based Java applications through auto-configuration and integrated application tooling. It is widely used for backend services and APIs.",
+      "canonical": "non-artificial-intelligence/spring-boot/syllabus.json"
+    },
+    "sql": {
+      "title": "SQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/sql/thumbnails/domain-cover.svg",
+      "description": "SQL (Structured Query Language) is a language for working with relational databases. It lets you retrieve, filter, combine and modify structured data, define database schemas and manage transactions.",
+      "canonical": "non-artificial-intelligence/sql/syllabus.json"
     },
     "typescript": {
       "title": "TypeScript",
