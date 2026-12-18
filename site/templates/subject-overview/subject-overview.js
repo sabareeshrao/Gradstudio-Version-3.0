@@ -39,9 +39,15 @@ function filter(){
  status.textContent=term?visible+' matching '+(visible===1?'section':'sections')+' · '+chapterMatches+' '+(chapterMatches===1?'chapter':'chapters'):'';
  syncExpand();
 }
+function showCurriculum(){
+ if(matchMedia('(min-width: 701px)').matches){
+  container.scrollTop=0;
+  container.focus({preventScroll:true});
+ }else $('curriculum').scrollIntoView({block:'start'});
+}
 function setAll(open){for(const r of records.filter(r=>!r.details.hidden)){r.details.open=open;if(!searching){if(open)manualOpen.add(r.section.id);else manualOpen.delete(r.section.id);}}syncExpand();}
-search.addEventListener('input',filter);expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
-$('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true);$('curriculum').scrollIntoView({block:'start'});});$('retry').addEventListener('click',()=>location.reload());
+search.addEventListener('input',()=>{filter();container.scrollTop=0;});expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
+$('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true);showCurriculum();});$('retry').addEventListener('click',()=>location.reload());
 async function boot(){
  if(!slug||!/^[a-z0-9-]+$/.test(slug))throw Error('Choose a subject from the GradStudio catalog.');
  const catalog=await getJSON(new URL('catalog.json',location.href));subject=catalog.subjects[slug];if(!subject)throw Error('This subject is not registered in the catalog.');

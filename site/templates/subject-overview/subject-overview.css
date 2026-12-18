@@ -62,3 +62,63 @@
 /* Platform branding stays constant across the subject artwork palettes. */
 .top{height:72px;background:#fff;border-bottom:1px solid #e7e7e3}.top .shell{gap:16px}.brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;color:#202320;font-family:var(--font);font-size:25px;font-weight:780;letter-spacing:-.058em;line-height:1;white-space:nowrap;text-decoration:none}.brand-mark{display:block;flex:0 0 40px;width:40px;height:40px}.brand-wordmark{display:block;line-height:1.15}.brand:hover{color:#202320}.top-nav a{font-weight:550;color:#60645e}.top-nav a:hover{color:#202320}
 @media(max-width:700px){.top{height:64px}.brand{font-size:22px;gap:7px}.brand-mark{width:34px;height:34px;flex-basis:34px}.top-nav{gap:9px}.top-nav a{font-size:12px;line-height:1.3;text-align:right}}
+
+/* Keep desktop subject navigation and the overview in place while browsing sections. */
+@media (min-width: 701px) {
+  body {
+    block-size: 100vh;
+    block-size: 100dvh;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+  }
+
+  body > main.shell {
+    min-block-size: 0;
+    overflow: hidden;
+  }
+
+  #subject-page {
+    block-size: 100%;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .layout {
+    min-block-size: 0;
+    align-items: stretch;
+    padding-bottom: 18px;
+  }
+
+  .overview {
+    position: static;
+    min-block-size: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-width: thin;
+  }
+
+  .curriculum {
+    min-block-size: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .curriculum-top,
+  .toolbar,
+  .result-status {
+    flex: none;
+  }
+
+  .section-list {
+    min-block-size: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
+  }
+
+  .section-list:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
