@@ -22,7 +22,7 @@ for (const path of [output, temporary]) {
 
 const astSectionPattern = /^[│ ├└─]*(\d{2})\. (.+)$/gm;
 const astLessonPattern = /^[│ ├└─]*Lesson (\d+\.\d+) — (.+)$/gm;
-const numberedFilename = /^(\d+) - ([A-Z][A-Z0-9]*-U-\d+|\d+\.\d+) - (.+)$/;
+const numberedFilename = /^(\d+) - ([A-Z][A-Z0-9]*(?:-U)?-\d+|\d+\.\d+) - (.+)$/;
 const astFilename = /^Lesson (\d+\.\d+) — (.+)$/;
 const legacyFilename = /^([A-Z]+-\d+) - (.+)$/;
 const marker = / !{3,}$/;
@@ -109,8 +109,8 @@ for (const [slug, subject] of Object.entries(subjects)) {
       if (!lesson || !title || (lesson.order !== undefined && lesson.order !== order)) {
         throw new Error(slug+": missing or out-of-order lesson "+id);
       }
-      // Legacy source titles may carry Windows-safe punctuation or an earlier display title.
-      if ((definition.ast || id.includes("-U-")) && !sameTitle(lesson.title, title)) {
+      // Older unnumbered sources may retain their original display titles.
+      if ((definition.ast || lesson.order !== undefined || id.includes("-U-")) && !sameTitle(lesson.title, title)) {
         throw new Error(slug+": syllabus title does not match "+lesson.name);
       }
       const data = await readFile(join(input, lesson.name));

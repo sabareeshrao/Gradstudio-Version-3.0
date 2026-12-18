@@ -8,6 +8,39 @@
       "description": "Agentic AI focuses on systems that pursue goals through planning, tool use, feedback and successive actions, rather than producing only a single response.",
       "canonical": "artificial-intelligence/agentic-ai/syllabus.json"
     },
+    "ai-engineering": {
+      "title": "AI Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg",
+      "description": "AI engineering turns AI models into useful, dependable software systems. It integrates data, model development, evaluation, deployment and product requirements.",
+      "canonical": "artificial-intelligence/ai-engineering/syllabus.json"
+    },
+    "aws": {
+      "title": "AWS",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/aws/thumbnails/domain-cover.svg",
+      "description": "Amazon Web Services is a cloud computing platform offering on-demand compute, storage, databases, networking and managed services.",
+      "canonical": "non-artificial-intelligence/aws/syllabus.json"
+    },
+    "azure": {
+      "title": "Microsoft Azure",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/azure/thumbnails/domain-cover.svg",
+      "description": "Microsoft Azure is a cloud computing platform for hosting applications, managing data and operating infrastructure and managed services.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Azure.md",
+      "canonical": "non-artificial-intelligence/azure/syllabus.json"
+    },
+    "backend-development": {
+      "title": "Backend Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/backend-development/thumbnails/domain-cover.svg",
+      "description": "Backend development builds the server-side systems behind applications, including APIs, databases, authentication, business logic and reliable infrastructure.",
+      "canonical": "non-artificial-intelligence/backend-development/syllabus.json"
+    },
     "c": {
       "title": "C",
       "domain": "non-artificial-intelligence",
@@ -71,6 +104,14 @@
       "cover": "subjects/non-artificial-intelligence/data-structures-and-algorithms/thumbnails/domain-cover.svg",
       "description": "Data structures organize information, while algorithms specify steps for solving problems. Together they help developers reason about correctness, efficiency and resource use.",
       "canonical": "non-artificial-intelligence/data-structures-and-algorithms/syllabus.json"
+    },
+    "deep-learning": {
+      "title": "Deep Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/deep-learning/thumbnails/domain-cover.svg",
+      "description": "Deep learning uses neural networks with multiple layers to learn useful representations from data. It powers many modern advances in language, vision and speech.",
+      "canonical": "artificial-intelligence/deep-learning/syllabus.json"
     },
     "devops": {
       "title": "DevOps",
