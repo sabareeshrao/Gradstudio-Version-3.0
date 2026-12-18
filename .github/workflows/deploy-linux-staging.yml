@@ -1,0 +1,105 @@
+name: Build and deploy Linux staging
+
+on:
+  workflow_call:
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'sabareeshrao/Gradstudio-Content' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      content_commit: ${{ steps.source.outputs.commit }}
+    steps:
+      - name: Check out the V3 website
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: sabareeshrao/Gradstudio-Version-3.0
+          ref: main
+          path: website
+          persist-credentials: false
+
+      - name: Check out the current Linux content on main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          path: content-source
+          sparse-checkout: |
+            content/ai/linux
+            reference/ast-syllabus/AI/AST Syllabus
+          persist-credentials: false
+
+      - name: Record the exact content commit
+        id: source
+        run: git -C content-source log -1 --format='commit=%H' >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Validate and build
+        working-directory: website
+        env:
+          SOURCE_COMMIT: ${{ steps.source.outputs.commit }}
+        run: npm run build -- ../content-source "$SOURCE_COMMIT"
+
+      - name: Package the static assets and Worker configuration
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: gradstudio-linux-staging
+          path: |
+            website/dist/
+            website/wrangler.jsonc
+          if-no-files-found: error
+
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: build
+    steps:
+      - name: Check staging deployment credentials
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [[ -z "$CLOUDFLARE_API_TOKEN" ]]; then
+            echo "::error::Add CLOUDFLARE_API_TOKEN to the Actions secrets in Gradstudio-Content."
+            exit 1
+          fi
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: gradstudio-linux-staging
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+
+      - name: Deploy to the existing Cloudflare staging Worker
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: '0bba158f67d9dc73838ec1c34866ce1a'
+          wranglerVersion: '4.176.0'
+          command: deploy --config wrangler.jsonc
+
+      - name: Verify the content commit on staging
+        env:
+          SOURCE_COMMIT: ${{ needs.build.outputs.content_commit }}
+        run: |
+          url="https://gradstudio-v3-staging.gradstudio-non-production.workers.dev/content-release.json?commit=$SOURCE_COMMIT"
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error --max-time 10 "$url" |
+              jq -e --arg commit "$SOURCE_COMMIT" '.commit == $commit and .sections > 0 and .lessons > 0' > /dev/null; then
+              echo "Staging is serving Linux content from $SOURCE_COMMIT"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Staging did not serve the expected Linux content commit $SOURCE_COMMIT."
+          exit 1

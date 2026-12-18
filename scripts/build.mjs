@@ -5,7 +5,10 @@ import { fileURLToPath } from "node:url";
 
 const project = fileURLToPath(new URL("../", import.meta.url));
 const content = await realpath(process.argv[2] ?? join(project, "content-source"));
-const release = JSON.parse(await readFile(join(project, "content-release.json"), "utf8"));
+const pinnedRelease = JSON.parse(await readFile(join(project, "content-release.json"), "utf8"));
+const commit = process.argv[3] ?? pinnedRelease.commit;
+if (!/^[a-f0-9]{40}$/.test(commit)) throw new Error("Invalid Gradstudio-Content commit SHA.");
+const release = { ...pinnedRelease, commit };
 const syllabusRelative = "reference/ast-syllabus/AI/AST Syllabus/Linux.md";
 const syllabusText = await readFile(join(content, syllabusRelative), "utf8");
 const sectionPattern = /^[│ ├└─]*(\d{2})\. (.+)$/gm;
@@ -18,15 +21,19 @@ const artwork = [
   1131, 1140, 1133, 1136, 1135, 1137, 1138, 1141,
 ];
 
-const sections = [...syllabusText.matchAll(sectionPattern)].map(([, number, title], index) => ({
+const sections = [...syllabusText.matchAll(sectionPattern)].map(([, number, title]) => ({
   id: `linux-ast-${number}`,
   number: Number(number),
   title,
-  cover: `SEC-${artwork[index]}`,
+  cover: artwork[Number(number) - 1] ? `SEC-${artwork[Number(number) - 1]}` : null,
   chapters: [],
 }));
 const topics = [...syllabusText.matchAll(lessonPattern)].map(([, id, title]) => ({ id, title }));
-if (sections.length !== artwork.length || topics.length !== 120) throw new Error("Unexpected Linux AST syllabus.");
+const sectionsByNumber = new Map(sections.map(section => [section.number, section]));
+if (!sections.length || !topics.length || sectionsByNumber.size !== sections.length ||
+    sectionsByNumber.has(0) || new Set(topics.map(topic => topic.id)).size !== topics.length) {
+  throw new Error("Linux AST must contain unique sections and lessons.");
+}
 
 const contentDirectory = join(content, "content", "ai", "linux");
 const htmlFiles = (await readdir(contentDirectory, { withFileTypes: true })).filter(file => file.isFile() && file.name.endsWith(".html"));
@@ -58,7 +65,7 @@ for (const [index, topic] of topics.entries()) {
     throw new Error(`Linux AST title or order mismatch for ${topic.id}`);
   }
   const number = Number(topic.id.split(".")[0]);
-  const section = sections.find(item => item.number === number);
+  const section = sectionsByNumber.get(number);
   if (!section) throw new Error(`Missing section for ${topic.id}`);
   const relativePath = `content/linux/${name}`;
   const data = await readFile(join(contentDirectory, name));
@@ -70,6 +77,10 @@ for (const [index, topic] of topics.entries()) {
   section.chapters.push({ ...topic, file: relativePath, status: placeholder ? "under-construction" : "published" });
   metadata[topic.id] = { ...topic, subject: "Linux", sectionTitle: section.title };
   files.push({ id: topic.id, path: relativePath, sha256: createHash("sha256").update(data).digest("hex") });
+}
+
+for (const section of sections) {
+  if (!section.chapters.length) throw new Error(`Linux AST section ${section.number} has no lessons.`);
 }
 
 async function json(path, value) {
