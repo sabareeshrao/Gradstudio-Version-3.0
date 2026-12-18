@@ -137,6 +137,14 @@
       "description": "FastAPI is a Python web framework for building APIs using type annotations, validation and automatic API documentation. It supports synchronous and asynchronous code.",
       "canonical": "non-artificial-intelligence/fastapi/syllabus.json"
     },
+    "full-stack-development": {
+      "title": "Full Stack Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/full-stack-development/thumbnails/domain-cover.svg",
+      "description": "Full stack development connects user interfaces, server-side logic, databases and deployment. It focuses on delivering complete applications across the layers of a software system.",
+      "canonical": "non-artificial-intelligence/full-stack-development/syllabus.json"
+    },
     "fuzzy-logic": {
       "title": "Fuzzy Logic",
       "domain": "artificial-intelligence",
@@ -145,6 +153,14 @@
       "description": "Fuzzy logic represents degrees of truth rather than only true or false values. It is useful when categories and decision boundaries are gradual or imprecise.",
       "canonical": "artificial-intelligence/fuzzy-logic/syllabus.json"
     },
+    "generative-ai": {
+      "title": "Generative AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg",
+      "description": "Generative AI learns patterns in existing data and uses them to create new text, images, audio, code and other content.",
+      "canonical": "artificial-intelligence/generative-ai/syllabus.json"
+    },
     "go": {
       "title": "Go",
       "domain": "non-artificial-intelligence",
@@ -152,6 +168,14 @@
       "cover": "subjects/non-artificial-intelligence/go/thumbnails/domain-cover.svg",
       "description": "Go is a compiled programming language designed for simplicity, concurrency and practical software engineering. It is popular for cloud services, networking and command-line tools.",
       "canonical": "non-artificial-intelligence/go/syllabus.json"
+    },
+    "java": {
+      "title": "Java",
+      "domain": "non-artificial-intelligence",
+      "category": "Programming Languages",
+      "cover": "subjects/non-artificial-intelligence/java/thumbnails/domain-cover.svg",
+      "description": "Java is a general-purpose, statically typed programming language that runs on the Java Virtual Machine. It is widely used for backend services, enterprise applications and large software systems.",
+      "canonical": "non-artificial-intelligence/java/syllabus.json"
     },
     "javascript": {
       "title": "JavaScript",
@@ -169,6 +193,14 @@
       "description": "JSON is a lightweight text format for exchanging structured data using objects, arrays and primitive values. It is widely used in APIs and configuration.",
       "canonical": "non-artificial-intelligence/json/syllabus.json"
     },
+    "large-language-models": {
+      "title": "Large Language Models",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg",
+      "description": "Large language models learn statistical patterns in text and other token sequences. They can generate language, answer questions and support a wide range of language-based tasks.",
+      "canonical": "artificial-intelligence/large-language-models/syllabus.json"
+    },
     "linux": {
       "title": "Linux",
       "domain": "non-artificial-intelligence",
@@ -176,6 +208,14 @@
       "cover": "subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg",
       "description": "Linux is an open-source operating system kernel used in many distributions. Its ecosystem supports servers, desktops, embedded devices and cloud infrastructure.",
       "canonical": "non-artificial-intelligence/linux/syllabus.json"
+    },
+    "machine-learning": {
+      "title": "Machine Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/machine-learning/thumbnails/domain-cover.svg",
+      "description": "Machine learning develops models that learn patterns from data to make predictions or decisions. It brings together statistics, algorithms and evaluation to solve problems without explicitly programming every rule.",
+      "canonical": "artificial-intelligence/machine-learning/syllabus.json"
     },
     "nodejs": {
       "title": "Node.js",
