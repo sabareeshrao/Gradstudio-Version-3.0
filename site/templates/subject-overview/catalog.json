@@ -169,6 +169,15 @@
       "description": "Go is a compiled programming language designed for simplicity, concurrency and practical software engineering. It is popular for cloud services, networking and command-line tools.",
       "canonical": "non-artificial-intelligence/go/syllabus.json"
     },
+    "google-cloud-platform": {
+      "title": "Google Cloud Platform",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/google-cloud-platform/thumbnails/domain-cover.svg",
+      "description": "Google Cloud Platform provides cloud infrastructure, data processing, application hosting and machine learning services for building and operating software.",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/Google%20Cloud.md",
+      "canonical": "non-artificial-intelligence/google-cloud-platform/syllabus.json"
+    },
     "java": {
       "title": "Java",
       "domain": "non-artificial-intelligence",
