@@ -344,6 +344,20 @@ if(!initial){location.replace(overviewURL);return;}
    applyFrameTheme();
   }});
  }
+ // Packed lesson wrappers may contain a display-only style applied by their standalone loader.
+ // The workspace decodes gzip itself; restore only that known style, never execute the loader.
+ function readPackedMobileOverflowStyle(compressed){
+  const loader=compressed.nextElementSibling;
+  if(loader?.localName!=="script")return "";
+  const literal=loader.textContent.match(/^[ \t]*const gradstudioMobileStyle\s*=\s*("(?:[^"\\]|\\.)*");[ \t]*\r?$/m)?.[1];
+  if(!literal)return "";
+  try{
+   const markup=JSON.parse(literal),start='<style id="gradstudio-mobile-overflow-fix">\n',end='</style>\n';
+   if(typeof markup!=="string"||!markup.startsWith(start)||!markup.endsWith(end))return "";
+   const css=markup.slice(start.length,-end.length);
+   return /<\/style\b/i.test(css)?"":css;
+  }catch{return ""}
+ }
  async function load(section,chapter){
   const ticket=++request;window.gsLessonTransition.cancel(frame);status.textContent="Loading lesson…";locationLabel.textContent=section.title+" / "+chapter.id;document.title=chapter.title+" · GradStudio";frame.title=chapter.title+" — chapter content";
 
@@ -352,7 +366,15 @@ if(!initial){location.replace(overviewURL);return;}
     const response=await fetch(url);if(!response.ok)throw Error("Source lesson unavailable");
     let html=await response.text(),doc=new DOMParser().parseFromString(html,"text/html");
     const compressed=doc.getElementById("cge-document-gzip");
-    if(compressed){const bytes=Uint8Array.from(atob(compressed.textContent.trim()),x=>x.charCodeAt(0));html=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();doc=new DOMParser().parseFromString(html,"text/html");}
+    if(compressed){
+     const mobileOverflowStyle=readPackedMobileOverflowStyle(compressed);
+     const bytes=Uint8Array.from(atob(compressed.textContent.trim()),x=>x.charCodeAt(0));
+     html=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+     doc=new DOMParser().parseFromString(html,"text/html");
+     if(mobileOverflowStyle&&!doc.getElementById("gradstudio-mobile-overflow-fix")){
+      const style=doc.createElement("style");style.id="gradstudio-mobile-overflow-fix";style.textContent=mobileOverflowStyle;doc.head.append(style);
+     }
+    }
     if(ticket!==request)return;
     if(chapter.status==="published")await window.gsLessonHeader?.apply(doc,{id:chapter.id,title:chapter.title,subject:subjectTitle,sectionTitle:section.title}).catch(()=>{});
     if(ticket!==request)return;
