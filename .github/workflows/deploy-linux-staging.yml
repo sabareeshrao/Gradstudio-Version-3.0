@@ -88,7 +88,7 @@ jobs:
           wranglerVersion: '4.176.0'
           command: deploy --config wrangler.jsonc
 
-      - name: Verify the content commit on staging
+      - name: Verify exact lesson release and staging legal controls
         env:
           SOURCE_COMMIT: ${{ needs.build.outputs.content_commit }}
         run: |
@@ -96,11 +96,16 @@ jobs:
           for attempt in {1..12}; do
             if curl --fail --silent --show-error --max-time 10 "$url" |
               jq -e --arg commit "$SOURCE_COMMIT" --slurpfile expected dist/content-release.json \
-                '.commit == $commit and .subjects == $expected[0].subjects' > /dev/null; then
-              echo "Staging is serving content from $SOURCE_COMMIT"
-              exit 0
+                '.commit == $commit and .websiteCommit == $expected[0].websiteCommit and .subjects == $expected[0].subjects and .files == $expected[0].files' > /dev/null; then
+              if curl --fail --silent --show-error --max-time 10 -D "$RUNNER_TEMP/legal-headers" -o "$RUNNER_TEMP/legal-page" "https://gradstudio-v3-staging.gradstudio-non-production.workers.dev/legal/?commit=$SOURCE_COMMIT" &&
+                 grep -qi '^x-robots-tag:.*noindex' "$RUNNER_TEMP/legal-headers" &&
+                 grep -qi '^referrer-policy:.*no-referrer' "$RUNNER_TEMP/legal-headers" &&
+                 grep -q 'Privacy, terms and credits' "$RUNNER_TEMP/legal-page"; then
+                echo "Staging is serving exact content and website release from $SOURCE_COMMIT, with noindex/Privacy notice"
+                exit 0
+              fi
             fi
             sleep 5
           done
-          echo "::error::Staging did not serve the expected content commit $SOURCE_COMMIT."
+          echo "::error::Staging did not serve the expected release hashes and legal privacy headers for $SOURCE_COMMIT."
           exit 1

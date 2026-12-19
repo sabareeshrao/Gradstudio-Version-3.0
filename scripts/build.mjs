@@ -1,4 +1,6 @@
 import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { gunzipSync } from "node:zlib";
 import { cp, mkdir, readFile, readdir, realpath, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -8,6 +10,8 @@ const content = await realpath(process.argv[2] ?? join(project, "content-source"
 const readJSON = async path => JSON.parse(await readFile(path, "utf8"));
 const pinnedRelease = await readJSON(join(project, "content-release.json"));
 const commit = process.argv[3] ?? pinnedRelease.commit;
+let websiteCommit = null;
+try { websiteCommit = execFileSync("git", ["-C", project, "rev-parse", "HEAD"], {encoding:"utf8", stdio:["ignore","pipe","ignore"]}).trim(); } catch {}
 if (!/^[a-f0-9]{40}$/.test(commit)) throw new Error("Invalid Gradstudio-Content commit SHA.");
 
 const { subjects } = await readJSON(join(project, "site/templates/subject-overview/catalog.json"));
@@ -119,6 +123,16 @@ for (const [slug, subject] of Object.entries(subjects)) {
       if (!/<html[\s>]/i.test(html) || placeholder !== /id=["']construction-title["']/.test(html)) {
         throw new Error(slug+": unexpected HTML or placeholder structure for "+id);
       }
+      // Prevent reintroducing raw exporter packaging and passive external favicon tracking.
+      // Content remains byte-for-byte equal to the pinned source; never silently alter lessons here.
+      if (/<script\s+id=["']cge-document-gzip["']/i.test(html)) {
+        throw new Error(slug+": legacy lesson packaging for "+id+"; run the source normalization script.");
+      }
+      const packed = html.match(/<script id="gs-lesson-document-gzip"[^>]*>([\s\S]*?)<\/script>/);
+      const lessonDocument = packed ? gunzipSync(Buffer.from(packed[1],"base64")).toString("utf8") : html;
+      if (/https:\/\/www\.google\.com\/s2\/favicons\?|aria-label="Exported ChatGPT answer"/i.test(lessonDocument)) {
+        throw new Error(slug+": passive remote favicon or legacy exporter shell for "+id);
+      }
       const file = relativeDirectory+"/"+lesson.name;
       await writeFile(join(temporary, file), data);
       chapters.push({ id, title, file, status: placeholder ? "under-construction" : "published" });
@@ -139,7 +153,7 @@ for (const [slug, subject] of Object.entries(subjects)) {
   subjectsPublished[slug] = { sections: sections.length, lessons: order, placeholders };
   lessonIndex[slug] = { domain: subject.domain, sections: publishedSections.map(section => ({
     id: section.id, number: section.number, title: section.title,
-    topics: section.chapters.map(({id,title,status}) => ({id,title,status})),
+    topics: section.chapters.map(({id,title,status,file}) => ({id,title,status,file})),
   })) };
 }
 
@@ -153,7 +167,7 @@ await writeFile(join(temporary, "templates/homepage-coverflow/published-learning
   JSON.stringify({ sourceCommit: commit, subjects: lessonIndex })+"\n");
 
 const sections = Object.values(subjectsPublished).reduce((total, subject) => total + subject.sections, 0);
-const release = { repository: pinnedRelease.repository, commit, subjects: subjectsPublished,
+const release = { repository: pinnedRelease.repository, commit, websiteCommit, subjects: subjectsPublished,
   sections, lessons: files.length, files };
 await writeFile(join(temporary, "content-release.json"), JSON.stringify(release, null, 2)+"\n");
 await rm(output, { recursive: true, force: true });

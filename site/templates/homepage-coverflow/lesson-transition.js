@@ -28,7 +28,7 @@ function stage(active,options){
    if(done||processing)return;
    if(!options.current())return finish(false);
    // Ignore an initial about:blank load; never paint a saved-answer wrapper.
-   try{const d=next.contentDocument;if(d&&d.URL==="about:blank")return;if(d?.getElementById("cge-loading"))return;}catch{}
+   try{const d=next.contentDocument;if(d&&d.URL==="about:blank")return;if((d?.getElementById("gs-lesson-loading")||d?.getElementById("cge-loading")))return;}catch{}
    processing=true;
    try{
     await options.prepare?.(next);

@@ -105,10 +105,29 @@ function getMeta(h,record,lesson){
 function match(all,lesson){if(Object.prototype.hasOwnProperty.call(all,lesson.id))return all[lesson.id];const ms=Object.values(all).filter(x=>norm(x.title)===norm(lesson.title)&&subjectKey(x.subject)===subjectKey(lesson.subject));return ms.length===1?ms[0]:null;}
 function ensureResponsiveGrid(doc){
  if(!doc?.head||doc.getElementById("gs-responsive-grid-fix"))return;
- const sheet=doc.createElement("style");sheet.id="gs-responsive-grid-fix";sheet.textContent="@media (max-width: 1024px), (hover: none) and (pointer: coarse) {\n.cge-answer [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) { width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; grid-template-columns:minmax(0,1fr)!important; grid-auto-columns:minmax(0,1fr)!important; grid-template-rows:none!important; grid-template-areas:none!important; grid-auto-rows:auto!important; grid-auto-flow:row!important; height:auto!important; min-height:0!important; max-height:none!important; }\n.cge-answer [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) > :not(svg) { grid-area:auto!important; width:auto!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; height:auto!important; }\n}";doc.head.append(sheet);
+ const sheet=doc.createElement("style");sheet.id="gs-responsive-grid-fix";sheet.textContent="@media (max-width: 1024px), (hover: none) and (pointer: coarse) {\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) { width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; grid-template-columns:minmax(0,1fr)!important; grid-auto-columns:minmax(0,1fr)!important; grid-template-rows:none!important; grid-template-areas:none!important; grid-auto-rows:auto!important; grid-auto-flow:row!important; height:auto!important; min-height:0!important; max-height:none!important; }\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) > :not(svg) { grid-area:auto!important; width:auto!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; height:auto!important; }\n}";doc.head.append(sheet);
+}
+// Read existing SVG labels for nonvisual access. No generated claims or visible changes.
+function improveDiagramAccessibility(doc){
+ if(!doc?.body)return;
+ const parser=new DOMParser(), normal=s=>(s||"").replace(/\s+/g," ").trim();
+ for(const image of doc.querySelectorAll('img[src^="data:image/svg+xml"][alt=""],img[src^="data:image/svg+xml"]:not([alt])')){
+  try{
+   const src=image.getAttribute("src"),at=src.indexOf(",");if(at<0)continue;
+   const body=src.slice(at+1),raw=/;base64/i.test(src.slice(0,at))?new TextDecoder().decode(Uint8Array.from(atob(body),c=>c.charCodeAt(0))):decodeURIComponent(body);
+   const svg=parser.parseFromString(raw,"image/svg+xml").documentElement;if(svg.localName!=="svg")continue;
+   const title=normal(svg.getAttribute("aria-label")||svg.querySelector("title")?.textContent);
+   const desc=normal(svg.querySelector("desc")?.textContent);
+   const labels=[...new Set([...svg.querySelectorAll("text")].map(n=>normal(n.textContent)).filter(Boolean))];
+   // Leave ornamental icons and images without meaningful labels alone.
+   const alt=[title,desc].filter(Boolean).join(". ")||(labels.length>=2?"Diagram labels: "+labels.join("; "):"");
+   if(alt)image.setAttribute("alt",alt.slice(0,1400));
+  }catch{}
+ }
 }
 async function apply(doc,lesson){
  ensureResponsiveGrid(doc);
+ improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
  if(h.getAttribute("data-gs-header-clean")==="v10")return true;
