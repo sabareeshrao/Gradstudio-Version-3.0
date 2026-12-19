@@ -49,6 +49,10 @@ jobs:
           SOURCE_COMMIT: ${{ steps.source.outputs.commit }}
         run: npm run build -- ../content-source "$SOURCE_COMMIT"
 
+      - name: Regression test responsive lesson reader
+        working-directory: website
+        run: node scripts/test-reader-responsive.mjs
+
       - name: Package the static assets and Worker configuration
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:

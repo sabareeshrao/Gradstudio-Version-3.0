@@ -1,0 +1,76 @@
+// Regression test of the actual imported lesson HTML at phone/landscape widths.
+// No package dependencies: use Chrome already installed on the CI runner.
+import { readFileSync, writeFileSync, mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { gunzipSync } from 'node:zlib';
+import { spawnSync } from 'node:child_process';
+
+const dist = resolve(process.argv[2] || 'dist');
+const cases = [
+ { subject:'google-cloud-platform', chapter:'16.1', text:'Namespaces:', kind:'list' },
+ { subject:'linux', chapter:'8.1', kind:'code' },
+];
+for (const c of cases) {
+ const syllabus=JSON.parse(readFileSync(join(dist,'subjects','non-artificial-intelligence',c.subject,'syllabus.json'),'utf8'));
+ const section=syllabus.sections.find(s=>s.chapters.some(x=>x.id===c.chapter));
+ const chapter=section.chapters.find(x=>x.id===c.chapter);
+ const source=readFileSync(join(dist,chapter.file),'utf8');
+ const packed=source.match(/<script id="(?:gs-lesson-document-gzip|cge-document-gzip)"[^>]*>([\s\S]*?)<\/script>/);
+ if (!packed) throw Error('Expected packed lesson: '+c.subject);
+ c.html=gunzipSync(Buffer.from(packed[1].trim(),'base64')).toString('base64');
+ const literal=source.match(/^[ \t]*const gradstudioMobileStyle\s*=\s*("(?:[^"\\]|\\.)*");[ \t]*\r?$/m)?.[1];
+ c.legacy=literal?JSON.parse(literal):'';
+ c.metadata={id:chapter.id,title:chapter.title,subject:syllabus.title,sectionTitle:section.title};
+}
+const dir=mkdtempSync(join(tmpdir(),'gs-reader-test-'));
+try {
+ const script=pathToFileURL(join(dist,'templates/homepage-coverflow/lesson-header.js')).href;
+ const test=join(dir,'index.html');
+ writeFileSync(test,`<!doctype html><meta charset="utf-8"><style>body{margin:0}iframe{display:block;border:0}</style><script src="${script}"></script><pre id="result">PENDING</pre><script>
+ const cases=${JSON.stringify(cases).replace(/</g,'\\u003c')};
+ const assert=(ok,message)=>{if(!ok)throw Error(message)};
+ const tick=()=>new Promise(r=>setTimeout(r,40));
+ (async()=>{
+  const results=[];
+  for(const c of cases){
+   const doc=new DOMParser().parseFromString(new TextDecoder().decode(Uint8Array.from(atob(c.html),x=>x.charCodeAt(0))),'text/html');
+   if(c.legacy&&!doc.getElementById('gradstudio-mobile-overflow-fix'))doc.head.insertAdjacentHTML('beforeend',c.legacy);
+   await gsLessonHeader.apply(doc,c.metadata);
+   assert(doc.getElementById('gs-responsive-reading-v2'),c.subject+': responsive reader sheet missing');
+   const frame=document.createElement('iframe');frame.style.width='360px';frame.style.height='700px';
+   const loaded=new Promise(r=>frame.onload=r);frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);await loaded;
+   const d=frame.contentDocument,w=frame.contentWindow;
+   for(const [width,height] of [[360,780],[390,844],[844,390],[960,430],[390,844]]){
+    frame.style.width=width+'px';frame.style.height=height+'px';await tick();
+    const article=d.querySelector('.gs-lesson-article,.cge-answer'),a=article.getBoundingClientRect();
+    assert(d.documentElement.scrollWidth<=width+2,c.subject+': document overflow at '+width);
+    if(c.kind==='list'){
+     const strong=[...d.querySelectorAll('strong')].find(n=>n.textContent.trim()===c.text);
+     assert(strong,'Original list label missing');
+     const card=strong.closest('[data-d-component="card"]'),cr=card.getBoundingClientRect();
+     assert(Math.abs(cr.left-(d.documentElement.clientWidth-cr.right))<=3,'Uneven side spacing at '+width);
+     assert(cr.width>=a.width-3,'Fixed card width at '+width);
+     for(const li of strong.closest('ul').querySelectorAll('li')){
+      const r=d.createRange();r.selectNodeContents(li);
+      for(const rect of r.getClientRects())if(rect.width>0)assert(rect.right<=cr.right+1,'Clipped bullet at '+width);
+     }
+    }else{
+     const ports=[...d.querySelectorAll('.gs-code-scrollport,[data-code-block-source="true"],[data-cge-reading-code] pre')];
+     const long=ports.find(n=>n.scrollWidth>n.clientWidth+10&&n.clientWidth>0&&['auto','scroll'].includes(w.getComputedStyle(n).overflowX));
+     if(width<=390){assert(long,'Linux: missing scrollable long code at '+width);long.scrollLeft=40;assert(long.scrollLeft>0,'Linux: long code cannot scroll');}
+    }
+    results.push(c.subject+': '+width+'x'+height+' passed');
+   }
+   frame.remove();
+  }
+  document.getElementById('result').textContent='GS_RESPONSIVE_PASS '+results.join('; ');
+ })().catch(e=>{document.getElementById('result').textContent='GS_RESPONSIVE_FAIL '+e.message});
+ </script>`);
+ const browser=process.env.CHROME_BIN||'google-chrome';
+ const result=spawnSync(browser,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--virtual-time-budget=25000','--dump-dom',pathToFileURL(test).href],{encoding:'utf8',timeout:90000,maxBuffer:32*1024*1024});
+ const status=result.stdout?.match(/<pre id="result">([^<]*)<\/pre>/)?.[1];
+ if(result.error||result.status!==0||!status?.startsWith('GS_RESPONSIVE_PASS'))throw Error('Responsive regression: '+(status||result.error?.message||result.stderr?.slice(-1000)||'no result'));
+ console.log(status);
+}finally{rmSync(dir,{recursive:true,force:true});}

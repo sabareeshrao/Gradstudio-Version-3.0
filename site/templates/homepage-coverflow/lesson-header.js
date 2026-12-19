@@ -107,6 +107,83 @@ function ensureResponsiveGrid(doc){
  if(!doc?.head||doc.getElementById("gs-responsive-grid-fix"))return;
  const sheet=doc.createElement("style");sheet.id="gs-responsive-grid-fix";sheet.textContent="@media (max-width: 1024px), (hover: none) and (pointer: coarse) {\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) { width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; grid-template-columns:minmax(0,1fr)!important; grid-auto-columns:minmax(0,1fr)!important; grid-template-rows:none!important; grid-template-areas:none!important; grid-auto-rows:auto!important; grid-auto-flow:row!important; height:auto!important; min-height:0!important; max-height:none!important; }\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) > :not(svg) { grid-area:auto!important; width:auto!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; height:auto!important; }\n}";doc.head.append(sheet);
 }
+// Runtime-only responsive rules for saved lesson documents, including new imports
+// that do not carry the old per-file mobile patch. Keep the source HTML untouched.
+function ensureResponsiveReading(doc){
+ if(!doc?.head||!doc.querySelector(".gs-lesson-article,.cge-answer")||doc.getElementById("gs-responsive-reading-v2"))return;
+ const sheet=doc.createElement("style");sheet.id="gs-responsive-reading-v2";
+ sheet.textContent=`
+html,body { max-inline-size:100%!important; overscroll-behavior-x:none; }
+html { overflow-x:hidden!important; }
+body { overflow-x:clip!important; }
+:is(.gs-lesson-article,.cge-answer) { min-width:0!important; max-width:100%!important; box-sizing:border-box!important; }
+/* Code and tables own their horizontal scroll rather than moving the whole page. */
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] {
+ width:100%!important; min-width:0!important; max-width:100%!important; box-sizing:border-box!important;
+ height:auto!important; min-height:0!important; max-height:none!important; overflow:hidden!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is([data-cge-code-flow],[data-markdown-copy="exclude"],[data-markdown-copy="exclude"] [data-cge-node]) {
+ min-width:0!important; max-width:100%!important; box-sizing:border-box!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] [data-cge-code-flow] { width:100%!important; }
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] [data-cge-node]::before { width:100%!important; max-width:100%!important; }
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is(.gs-code-scrollport,[data-code-block-source="true"],[data-cge-reading-code] pre) {
+ display:block!important; width:100%!important; min-width:0!important; max-width:100%!important; box-sizing:border-box!important;
+ overflow-x:auto!important; overscroll-behavior-x:contain; touch-action:pan-x pan-y;
+ -webkit-overflow-scrolling:touch; scrollbar-width:thin;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is(.gs-code-scrollport > pre,[data-code-block-source="true"] > code) {
+ display:block!important; width:max-content!important; min-width:100%!important; max-width:none!important;
+ height:auto!important; min-height:0!important; max-height:none!important; flex:none!important; box-sizing:border-box!important;
+ overflow:visible!important; white-space:pre!important; overflow-wrap:normal!important; word-break:normal!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is(.gs-code-scrollport > pre,[data-code-block-source="true"] > code,[data-cge-reading-code] pre),
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is(.gs-code-scrollport > pre,[data-code-block-source="true"] > code,[data-cge-reading-code] pre) * {
+ white-space:pre!important; overflow-wrap:normal!important; word-break:normal!important; user-select:text;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is(.gs-code-scrollport > pre,[data-code-block-source="true"] > code) * { max-width:none!important; }
+:is(.gs-lesson-article,.cge-answer) [data-cge-table-scroll] { min-width:0!important; max-width:100%!important; overflow-x:auto!important; overscroll-behavior-x:contain; touch-action:pan-x pan-y; -webkit-overflow-scrolling:touch; }
+@media (max-width:1024px), (hover:none) and (pointer:coarse) {
+ /* The exported response ancestors can retain desktop pixel widths even when
+    the outer article is full width. Release ONLY the reading column's ancestors. */
+ :is(.gs-lesson-document,.cge-document) {
+  width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important;
+  margin-inline:auto!important; padding-inline:12px!important;
+ }
+ :is(.gs-lesson-article,.cge-answer) :is(div[data-cge-flow-box="true"]:has([data-dil-response]),[data-dil-response]),
+ :is(.gs-lesson-article,.cge-answer) > div[data-cge-mobile-flow="true"] {
+  width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important;
+  margin-inline:0!important;
+ }
+ :is(.gs-lesson-article,.cge-answer) [data-d-component="card"],
+ :is(.gs-lesson-article,.cge-answer) [data-dil-response] > :is([data-d-component="box"],[data-d-component="divider"]) {
+  width:100%!important; max-width:100%!important; min-width:0!important; height:auto!important; box-sizing:border-box!important;
+ }
+ /* A native list needs a flexible content column, not captured grid tracks. */
+ :is(.gs-lesson-article,.cge-answer) :is(li > div[data-cge-mobile-flow="true"],[data-d-list-item-content]) {
+  display:block!important; width:100%!important; min-width:0!important; max-width:100%!important;
+  height:auto!important; min-height:0!important; max-height:none!important;
+  grid-template-columns:minmax(0,1fr)!important; grid-template-rows:none!important;
+  white-space:normal!important; overflow-wrap:anywhere!important; box-sizing:border-box!important;
+ }
+ :is(.gs-lesson-article,.cge-answer) :is(p,li,ul,ol,h1,h2,h3,h4,h5,h6,blockquote,figcaption):not(:is(pre,code,svg) *) {
+  width:auto!important; min-width:0!important; max-width:100%!important; height:auto!important;
+  min-height:0!important; max-height:none!important; box-sizing:border-box!important;
+  white-space:normal!important; overflow-wrap:anywhere!important; word-break:normal!important;
+ }
+ :is(.gs-lesson-article,.cge-answer) [data-d-text-flow]:not(:is(pre,code,svg) *) {
+  white-space:normal!important; overflow-wrap:anywhere!important; word-break:normal!important;
+ }
+ :is(.gs-lesson-article,.cge-answer) [data-d-component="table"] > [aria-hidden="true"] { display:none!important; }
+ /* Scale standalone full-card SVG diagrams with the card, not their internal
+    labels or icons. Intrinsic aspect ratio keeps diagram artwork intact. */
+ :is(.gs-lesson-article,.cge-answer) [data-d-component="card"][data-d-direction="col"] > img[data-d-component="svg"] {
+  width:100%!important; max-width:100%!important; min-width:0!important; height:auto!important;
+ }
+}
+`;
+ doc.head.append(sheet);
+}
 // Read existing SVG labels for nonvisual access. No generated claims or visible changes.
 function improveDiagramAccessibility(doc){
  if(!doc?.body)return;
@@ -127,6 +204,7 @@ function improveDiagramAccessibility(doc){
 }
 async function apply(doc,lesson){
  ensureResponsiveGrid(doc);
+ ensureResponsiveReading(doc);
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
