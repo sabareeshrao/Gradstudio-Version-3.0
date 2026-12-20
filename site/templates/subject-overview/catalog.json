@@ -585,6 +585,14 @@
       "cover": "subjects/non-artificial-intelligence/computer-hardware/thumbnails/domain-cover.svg",
       "description": "Computer hardware covers the physical components of computing systems, including processors, memory, storage, interfaces and peripherals.",
       "canonical": "non-artificial-intelligence/computer-hardware/syllabus.json"
+    },
+    "kubernetes": {
+      "title": "Kubernetes",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/kubernetes/thumbnails/domain-cover.svg",
+      "description": "Kubernetes orchestrates containerized applications across clusters of machines. It manages deployment, scaling, networking and recovery from failures.",
+      "canonical": "non-artificial-intelligence/kubernetes/syllabus.json"
     }
   }
 }
