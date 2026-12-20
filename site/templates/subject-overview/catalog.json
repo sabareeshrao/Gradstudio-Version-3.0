@@ -321,6 +321,270 @@
       "cover": "subjects/non-artificial-intelligence/typescript/thumbnails/domain-cover.svg",
       "description": "TypeScript extends JavaScript with static type checking. It helps developers model data, detect mistakes earlier and maintain larger applications while compiling to JavaScript.",
       "canonical": "non-artificial-intelligence/typescript/syllabus.json"
+    },
+    "reinforcement-learning": {
+      "title": "Reinforcement Learning",
+      "domain": "artificial-intelligence",
+      "category": "Foundations of Intelligence",
+      "cover": "subjects/artificial-intelligence/reinforcement-learning/thumbnails/domain-cover.svg",
+      "description": "Reinforcement learning studies how an agent learns to make decisions through interaction with an environment. Rewards provide feedback about which actions lead to better long-term outcomes.",
+      "canonical": "artificial-intelligence/reinforcement-learning/syllabus.json"
+    },
+    "computer-vision": {
+      "title": "Computer Vision",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/computer-vision/thumbnails/domain-cover.svg",
+      "description": "Computer vision develops methods for interpreting images and video. Its applications include recognition, detection, segmentation and visual measurement.",
+      "canonical": "artificial-intelligence/computer-vision/syllabus.json"
+    },
+    "multimodal-ai": {
+      "title": "Multimodal AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/multimodal-ai/thumbnails/domain-cover.svg",
+      "description": "Multimodal AI combines information from different kinds of inputs, such as text, images, audio and video, to build richer representations and responses.",
+      "canonical": "artificial-intelligence/multimodal-ai/syllabus.json"
+    },
+    "docker": {
+      "title": "Docker",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/docker/thumbnails/domain-cover.svg",
+      "description": "Docker packages applications and their dependencies into containers. It helps reproduce environments and distribute software consistently across development and deployment.",
+      "canonical": "non-artificial-intelligence/docker/syllabus.json"
+    },
+    "postgresql": {
+      "title": "PostgreSQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/postgresql/thumbnails/domain-cover.svg",
+      "description": "PostgreSQL is an open-source relational database system with strong SQL support, transactions, extensibility and advanced data types.",
+      "canonical": "non-artificial-intelligence/postgresql/syllabus.json"
+    },
+    "ai-infrastructure-and-accelerated-computing": {
+      "title": "AI Infrastructure and Accelerated Computing",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-infrastructure-and-accelerated-computing/thumbnails/domain-cover.svg",
+      "description": "AI infrastructure provides the compute, storage and networking needed to train and serve models. Accelerated computing uses specialized hardware and parallel execution to improve performance.",
+      "canonical": "artificial-intelligence/ai-infrastructure-and-accelerated-computing/syllabus.json"
+    },
+    "ai-safety-security-and-alignment": {
+      "title": "AI Safety, Security and Alignment",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/ai-safety-security-and-alignment/thumbnails/domain-cover.svg",
+      "description": "AI safety, security and alignment study how to build AI systems that behave as intended, resist misuse and reduce harmful or unintended outcomes.",
+      "canonical": "artificial-intelligence/ai-safety-security-and-alignment/syllabus.json"
+    },
+    "artificial-general-intelligence": {
+      "title": "Artificial General Intelligence (AGI)",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/artificial-general-intelligence/thumbnails/domain-cover.svg",
+      "description": "Artificial general intelligence refers to hypothetical AI with broad capabilities across many intellectual tasks. Research explores generalization, reasoning and adaptation beyond narrow applications.",
+      "canonical": "artificial-intelligence/artificial-general-intelligence/syllabus.json"
+    },
+    "claude-code": {
+      "title": "Claude Code",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/non-artificial-intelligence/claude-code/thumbnails/domain-cover.svg",
+      "description": "Claude Code is an AI coding tool designed to help developers understand codebases, make edits, run commands and work through software development tasks.",
+      "canonical": "artificial-intelligence/claude-code/syllabus.json"
+    },
+    "codex": {
+      "title": "Codex",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/non-artificial-intelligence/codex/thumbnails/domain-cover.svg",
+      "description": "Codex is an AI coding system from OpenAI that assists with understanding, writing and modifying software, including working through tasks in repositories.",
+      "canonical": "artificial-intelligence/codex/syllabus.json"
+    },
+    "hugging-face": {
+      "title": "Hugging Face",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/hugging-face/thumbnails/domain-cover.svg",
+      "description": "Hugging Face provides tools and a community platform for sharing models, datasets and machine learning applications, including transformer-based models.",
+      "canonical": "artificial-intelligence/hugging-face/syllabus.json"
+    },
+    "inference-engineering": {
+      "title": "Inference Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/inference-engineering/thumbnails/domain-cover.svg",
+      "description": "Inference engineering focuses on running trained models efficiently in production, balancing latency, throughput, memory consumption, cost and output quality.",
+      "canonical": "artificial-intelligence/inference-engineering/syllabus.json"
+    },
+    "knowledge-representation-and-reasoning": {
+      "title": "Knowledge Representation and Reasoning",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/knowledge-representation-and-reasoning/thumbnails/domain-cover.svg",
+      "description": "Knowledge representation and reasoning studies how facts, relationships and rules can be expressed so computers can draw conclusions and answer questions.",
+      "canonical": "artificial-intelligence/knowledge-representation-and-reasoning/syllabus.json"
+    },
+    "llmops": {
+      "title": "LLMOps",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg",
+      "description": "LLMOps focuses on operating language-model applications reliably, including prompt and model versioning, evaluation, observability, cost and deployment.",
+      "canonical": "artificial-intelligence/llmops/syllabus.json"
+    },
+    "langchain": {
+      "title": "LangChain",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/langchain/thumbnails/domain-cover.svg",
+      "description": "LangChain provides components for building language-model applications that connect models to data, tools and multi-step workflows.",
+      "canonical": "artificial-intelligence/langchain/syllabus.json"
+    },
+    "mlops": {
+      "title": "MLOps",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/mlops/thumbnails/domain-cover.svg",
+      "description": "MLOps applies engineering practices to the machine learning lifecycle, including experimentation, deployment, monitoring, reproducibility and model maintenance.",
+      "canonical": "artificial-intelligence/mlops/syllabus.json"
+    },
+    "multi-agent-systems": {
+      "title": "Multi-Agent Systems",
+      "domain": "artificial-intelligence",
+      "category": "Autonomous Intelligence & Reasoning",
+      "cover": "subjects/artificial-intelligence/multi-agent-systems/thumbnails/domain-cover.svg",
+      "description": "Multi-agent systems study how multiple autonomous agents cooperate, compete and coordinate. Their collective behavior can solve problems that are difficult for a single agent.",
+      "canonical": "artificial-intelligence/multi-agent-systems/syllabus.json"
+    },
+    "prompt-engineering": {
+      "title": "Prompt Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/prompt-engineering/thumbnails/domain-cover.svg",
+      "description": "Prompt engineering designs instructions and context for generative AI models to guide outputs. It involves testing, refining and evaluating prompts for particular tasks.",
+      "canonical": "artificial-intelligence/prompt-engineering/syllabus.json"
+    },
+    "python-data-analysis": {
+      "title": "Python Data Analysis",
+      "domain": "non-artificial-intelligence",
+      "category": "Specialized Data Analysis",
+      "cover": "subjects/non-artificial-intelligence/python-data-analysis/thumbnails/domain-cover.svg",
+      "description": "Python data analysis uses libraries such as pandas, NumPy and Matplotlib to clean, transform, explore and visualize datasets.",
+      "canonical": "non-artificial-intelligence/python-data-analysis/syllabus.json"
+    },
+    "retrieval-augmented-generation": {
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/retrieval-augmented-generation/thumbnails/domain-cover.svg",
+      "description": "Retrieval-augmented generation combines information retrieval with generative models. Relevant external material is supplied to the model to help ground its responses.",
+      "canonical": "artificial-intelligence/retrieval-augmented-generation/syllabus.json"
+    },
+    "speech-and-audio-ai": {
+      "title": "Speech and Audio AI",
+      "domain": "artificial-intelligence",
+      "category": "Language, Vision & Generative AI",
+      "cover": "subjects/artificial-intelligence/speech-and-audio-ai/thumbnails/domain-cover.svg",
+      "description": "Speech and audio AI applies computational models to sound. It covers speech recognition, synthesis, audio classification and the analysis of acoustic signals.",
+      "canonical": "artificial-intelligence/speech-and-audio-ai/syllabus.json"
+    },
+    "tensorflow": {
+      "title": "TensorFlow",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "subjects/artificial-intelligence/tensorflow/thumbnails/domain-cover.svg",
+      "description": "TensorFlow is a machine learning framework for building, training and deploying models using numerical computation and automatic differentiation.",
+      "canonical": "artificial-intelligence/tensorflow/syllabus.json"
+    },
+    "vibe-coding": {
+      "title": "Vibe Coding",
+      "domain": "artificial-intelligence",
+      "category": "AI Development & Coding Environments",
+      "cover": "subjects/artificial-intelligence/vibe-coding/thumbnails/domain-cover.svg",
+      "description": "Vibe coding is an AI-assisted approach in which developers describe intended software behavior in natural language and iteratively refine generated code.",
+      "canonical": "artificial-intelligence/vibe-coding/syllabus.json"
+    },
+    "dotnet": {
+      "title": ".NET",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/dotnet/thumbnails/domain-cover.svg",
+      "description": ".NET is a software development platform providing runtimes, libraries and tools for web, desktop, cloud and other applications across multiple languages.",
+      "canonical": "non-artificial-intelligence/dotnet/syllabus.json"
+    },
+    "api-engineering": {
+      "title": "API Engineering",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/api-engineering/thumbnails/domain-cover.svg",
+      "description": "API engineering designs and maintains interfaces through which software components communicate. It includes contracts, authentication, versioning, error handling and reliability.",
+      "canonical": "non-artificial-intelligence/api-engineering/syllabus.json"
+    },
+    "aspnet-core": {
+      "title": "ASP.NET Core",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/aspnet-core/thumbnails/domain-cover.svg",
+      "description": "ASP.NET Core is a cross-platform .NET framework for building web applications and APIs. It includes middleware, routing, dependency injection and hosting infrastructure.",
+      "canonical": "non-artificial-intelligence/aspnet-core/syllabus.json"
+    },
+    "angular": {
+      "title": "Angular",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/angular/thumbnails/domain-cover.svg",
+      "description": "Angular is a TypeScript-based web application framework offering components, routing, dependency injection and tools for building structured applications.",
+      "canonical": "non-artificial-intelligence/angular/syllabus.json"
+    },
+    "apache-kafka": {
+      "title": "Apache Kafka",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/apache-kafka/thumbnails/domain-cover.svg",
+      "description": "Apache Kafka is a distributed event-streaming platform. It stores streams of records and lets producers and consumers exchange events at scale.",
+      "canonical": "non-artificial-intelligence/apache-kafka/syllabus.json"
+    },
+    "apache-spark": {
+      "title": "Apache Spark",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/apache-spark/thumbnails/domain-cover.svg",
+      "description": "Apache Spark is a distributed computing engine for processing large datasets. It supports batch processing, SQL, streaming and machine learning workloads.",
+      "canonical": "non-artificial-intelligence/apache-spark/syllabus.json"
+    },
+    "bash": {
+      "title": "Bash",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/bash/thumbnails/domain-cover.svg",
+      "description": "Bash is a command-line shell and scripting language used to run programs, manipulate files and automate repetitive tasks on Unix-like systems.",
+      "canonical": "non-artificial-intelligence/bash/syllabus.json"
+    },
+    "bootstrap": {
+      "title": "Bootstrap",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/bootstrap/thumbnails/domain-cover.svg",
+      "description": "Bootstrap is a frontend toolkit offering responsive layout utilities and reusable interface components for developing websites.",
+      "canonical": "non-artificial-intelligence/bootstrap/syllabus.json"
+    },
+    "css": {
+      "title": "CSS",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/css/thumbnails/domain-cover.svg",
+      "description": "CSS controls the appearance and layout of web documents. It enables responsive designs, typography, spacing, colors and visual presentation across screen sizes.",
+      "canonical": "non-artificial-intelligence/css/syllabus.json"
+    },
+    "computer-hardware": {
+      "title": "Computer Hardware",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/computer-hardware/thumbnails/domain-cover.svg",
+      "description": "Computer hardware covers the physical components of computing systems, including processors, memory, storage, interfaces and peripherals.",
+      "canonical": "non-artificial-intelligence/computer-hardware/syllabus.json"
     }
   }
 }
