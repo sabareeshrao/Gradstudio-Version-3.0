@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="title desc">
+<title id="title">Express.js</title>
+<desc id="desc">An HTTP request passes through middleware and a route handler.</desc>
+<rect width="720" height="405" fill="#111a17"/>
+<rect x="24" y="24" width="672" height="357" rx="15" fill="#15231e" stroke="#3d6755"/>
+<path d="M45 72h630" fill="none" stroke="#3d6755"/>
+<g fill="#a8ebc6" font-family="monospace" font-size="13" letter-spacing="2"><text x="48" y="54">GRADSTUDIO / BACKEND ENGINEERING</text></g>
+<text x="47" y="157" font-family="system-ui, sans-serif" font-size="70" font-weight="700" fill="#f0f8f3">Express.js</text>
+<g fill="#233c31" stroke="#5d8b75"><rect x="48" y="224" width="170" height="69" rx="8"/><rect x="275" y="224" width="170" height="69" rx="8"/><rect x="502" y="224" width="170" height="69" rx="8"/></g>
+<g fill="#e7f6ee" font-family="monospace" font-size="16" text-anchor="middle"><text x="133" y="266">HTTP request</text><text x="360" y="266">Middleware</text><text x="587" y="266">Route handler</text></g>
+<path d="M228 259h38m-8-7 8 7-8 7m197-7h38m-8-7 8 7-8 7" fill="none" stroke="#a8ebc6" stroke-width="2"/>
+</svg>
