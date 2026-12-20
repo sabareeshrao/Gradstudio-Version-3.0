@@ -11,9 +11,10 @@ const dist = resolve(process.argv[2] || 'dist');
 const cases = [
  { subject:'google-cloud-platform', chapter:'16.1', text:'Namespaces:', kind:'list' },
  { subject:'linux', chapter:'8.1', kind:'code' },
+ { subject:'reinforcement-learning', domain:'artificial-intelligence', chapter:'22.3', kind:'math' },
 ];
 for (const c of cases) {
- const syllabus=JSON.parse(readFileSync(join(dist,'subjects','non-artificial-intelligence',c.subject,'syllabus.json'),'utf8'));
+ const syllabus=JSON.parse(readFileSync(join(dist,'subjects',c.domain || 'non-artificial-intelligence',c.subject,'syllabus.json'),'utf8'));
  const section=syllabus.sections.find(s=>s.chapters.some(x=>x.id===c.chapter));
  const chapter=section.chapters.find(x=>x.id===c.chapter);
  const source=readFileSync(join(dist,chapter.file),'utf8');
@@ -39,10 +40,22 @@ try {
    if(c.legacy&&!doc.getElementById('gradstudio-mobile-overflow-fix'))doc.head.insertAdjacentHTML('beforeend',c.legacy);
    await gsLessonHeader.apply(doc,c.metadata);
    assert(doc.getElementById('gs-responsive-reading-v2'),c.subject+': responsive reader sheet missing');
+   assert(doc.getElementById('gs-scrollbar-styles'),c.subject+': shared scrollbar sheet missing');
    const frame=document.createElement('iframe');frame.style.width='360px';frame.style.height='700px';
    const loaded=new Promise(r=>frame.onload=r);frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;document.body.append(frame);await loaded;
    const d=frame.contentDocument,w=frame.contentWindow;
-   for(const [width,height] of [[360,780],[390,844],[844,390],[960,430],[390,844]]){
+   let equation, wideEquation;
+   if(c.kind==='math'){
+    const label=[...d.querySelectorAll('strong')].find(n=>n.textContent.trim()==='Value Decomposition Network (VDN)');
+    equation=label?.closest('[data-d-component="card"]')?.querySelector('[data-d-component="math"][data-d-block]');
+    assert(equation,'Original VDN equation missing');
+    wideEquation=equation.cloneNode(false);
+    wideEquation.innerHTML='<span class="katex-display"><span class="katex"><span class="katex-html"><span style="display:inline-block;width:1400px">Wide equation</span></span></span></span>';
+    equation.after(wideEquation);
+   }
+   const sizes=[[360,780],[390,844],[844,390],[960,430],[390,844]];
+   if(c.kind==="math")sizes.push([1280,800]);
+   for(const [width,height] of sizes){
     frame.style.width=width+'px';frame.style.height=height+'px';await tick();
     const article=d.querySelector('.gs-lesson-article,.cge-answer'),a=article.getBoundingClientRect();
     assert(d.documentElement.scrollWidth<=width+2,c.subject+': document overflow at '+width);
@@ -56,6 +69,15 @@ try {
       const r=d.createRange();r.selectNodeContents(li);
       for(const rect of r.getClientRects())if(rect.width>0)assert(rect.right<=cr.right+1,'Clipped bullet at '+width);
      }
+    }else if(c.kind==='math'){
+     assert(w.getComputedStyle(equation).scrollbarWidth==='thin','Expected a thin scrollbar style at '+width);
+     assert(equation.scrollWidth<=equation.clientWidth+2,'Short formula has horizontal overflow at '+width);
+     assert(equation.scrollHeight<=equation.clientHeight+2,'Short formula has vertical overflow at '+width);
+     assert(wideEquation.scrollWidth>wideEquation.clientWidth+10,'Wide formula lost horizontal overflow at '+width);
+     assert(wideEquation.scrollHeight<=wideEquation.clientHeight+2,'Wide formula needs vertical scrolling at '+width);
+     wideEquation.scrollLeft=40;
+     assert(wideEquation.scrollLeft>0,'Wide formula cannot scroll at '+width);
+     wideEquation.scrollLeft=0;
     }else{
      const ports=[...d.querySelectorAll('.gs-code-scrollport,[data-code-block-source="true"],[data-cge-reading-code] pre')];
      const long=ports.find(n=>n.scrollWidth>n.clientWidth+10&&n.clientWidth>0&&['auto','scroll'].includes(w.getComputedStyle(n).overflowX));

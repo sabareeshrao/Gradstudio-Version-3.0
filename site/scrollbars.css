@@ -1,0 +1,68 @@
+/* Keep native scrolling and give browser and nested scrollbars the same treatment. */
+:where(*) {
+  scrollbar-width: thin;
+  scrollbar-color: #767676 transparent;
+  scrollbar-color: color-mix(in srgb, CanvasText 44%, Canvas) transparent;
+}
+
+@supports not (scrollbar-width: thin) {
+  :where(*)::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  :where(*)::-webkit-scrollbar-thumb {
+    background-color: #767676;
+    border-radius: 8px;
+  }
+
+  :where(*)::-webkit-scrollbar-track,
+  :where(*)::-webkit-scrollbar-corner {
+    background-color: transparent;
+  }
+
+  :where(*)::-webkit-scrollbar-button {
+    display: none;
+  }
+}
+
+@media (forced-colors: active) {
+  :where(*) {
+    scrollbar-width: auto;
+    scrollbar-color: auto;
+  }
+}
+
+/* Saved KaTeX blocks carry pixel sizes from the export viewport. Use a single
+   horizontal scroll container and let its height grow with the equation. */
+:is(.gs-lesson-article, .cge-answer) [data-d-component="card"]:has([data-d-component="math"][data-d-block]) {
+  block-size: auto !important;
+  max-block-size: none !important;
+}
+
+[data-d-component="math"][data-d-block],
+.katex-display:not([data-d-component="math"][data-d-block] .katex-display) {
+  box-sizing: border-box;
+  flex-shrink: 0 !important;
+  inline-size: 100% !important;
+  min-inline-size: 0 !important;
+  max-inline-size: 100% !important;
+  block-size: auto !important;
+  min-block-size: 0 !important;
+  max-block-size: none !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  overscroll-behavior-x: contain;
+}
+
+[data-d-component="math"][data-d-block] > .katex-display,
+.katex-display > .katex,
+.katex-display > .katex > .katex-html {
+  inline-size: max-content !important;
+  min-inline-size: 100% !important;
+  max-inline-size: none !important;
+  block-size: auto !important;
+  min-block-size: 0 !important;
+  max-block-size: none !important;
+  overflow: visible !important;
+}

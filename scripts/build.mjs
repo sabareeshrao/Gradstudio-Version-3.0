@@ -72,6 +72,15 @@ function identify(name) {
 
 await rm(temporary, { recursive: true, force: true });
 await cp(join(project, "site"), temporary, { recursive: true });
+// Apply the shared UI styles to website pages before copying original lesson assets.
+const siteFiles = await readdir(temporary, { recursive: true, withFileTypes: true });
+const scrollbarLink = '<link id="gs-scrollbar-styles" rel="stylesheet" href="/scrollbars.css?v=1">';
+await Promise.all(siteFiles.filter(entry => entry.isFile() && entry.name.endsWith(".html")).map(async entry => {
+  const filename = join(entry.parentPath, entry.name);
+  const html = await readFile(filename, "utf8");
+  const styled = html.replace(/<\/head\s*>/i, closing => scrollbarLink + closing);
+  if (styled !== html) await writeFile(filename, styled);
+}));
 const files = [];
 const subjectsPublished = {};
 const lessonIndex = {};

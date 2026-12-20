@@ -2,6 +2,15 @@
 (()=>{
 "use strict";
 const url=new URL("lesson-header-metadata.json?v=10",document.currentScript.src);
+const scrollbarURL=new URL("../../scrollbars.css?v=1",document.currentScript.src);
+function applyScrollbars(doc){
+ if(!doc?.head||doc.getElementById("gs-scrollbar-styles"))return;
+ const link=doc.createElement("link");
+ link.id="gs-scrollbar-styles";
+ link.rel="stylesheet";
+ link.href=scrollbarURL.href;
+ doc.head.append(link);
+}
 let pending;
 const registry=()=>pending||(pending=fetch(url,{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Metadata unavailable");return r.json()}).then(d=>d.byId||{}).catch(()=>({})));
 const clean=s=>String(s||"").replace(/\s+/g," ").trim();
@@ -205,6 +214,7 @@ function improveDiagramAccessibility(doc){
 async function apply(doc,lesson){
  ensureResponsiveGrid(doc);
  ensureResponsiveReading(doc);
+ applyScrollbars(doc);
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
@@ -238,5 +248,5 @@ async function apply(doc,lesson){
  }
  return true;
 }
-window.gsLessonHeader={apply};
+window.gsLessonHeader={apply,applyScrollbars};
 })();
