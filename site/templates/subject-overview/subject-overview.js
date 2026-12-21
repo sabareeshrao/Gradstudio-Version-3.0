@@ -44,7 +44,7 @@ function filter(){
  syncExpand();
 }
 function showCurriculum(){
- if(matchMedia('(min-width: 701px)').matches){
+ if(getComputedStyle(container).overflowY==='auto'){
   container.scrollTop=0;
   container.focus({preventScroll:true});
  }else $('curriculum').scrollIntoView({block:'start'});
