@@ -19,10 +19,10 @@
 .gs-studio h2 {
   margin: 0 0 clamp(20px, 2.8vw, 42px);
   color: #0d141a;
-  font-size: clamp(56px, 8.1vw, 118px);
-  font-weight: 830;
-  line-height: .9;
-  letter-spacing: -.078em;
+  font-size: clamp(53px, 7.3vw, 104px);
+  font-weight: 640;
+  line-height: 1.02;
+  letter-spacing: -.05em;
 }
 
 .gs-studio-panel {
@@ -54,8 +54,8 @@
 
 .gs-studio-wordmark {
   font-size: clamp(15px, 1.52cqw, 21px);
-  font-weight: 780;
-  letter-spacing: -.045em;
+  font-weight: 620;
+  letter-spacing: -.03em;
 }
 
 .gs-studio-panel-actions {
@@ -91,12 +91,12 @@
   align-items: center;
   min-height: 30px;
   padding: 4px clamp(8px, 1.15cqw, 15px);
-  border: 1px solid #ffffff30;
+  border: 1px solid #ffffff22;
   border-radius: 999px;
   color: #e1e6f0;
-  background: #22252c;
+  background: #1b2027;
   font-size: clamp(11px, 1cqw, 14px);
-  font-weight: 630;
+  font-weight: 520;
   line-height: 1.2;
   text-decoration: none;
 }
@@ -108,9 +108,9 @@
 }
 
 .gs-studio-domains a[aria-current] {
-  border-color: #f5f7fa;
-  background: #f5f7fa;
-  color: #11161e;
+  border-color: #e5eefb;
+  background: #e5eefb;
+  color: #164b80;
 }
 
 .gs-studio-row--ai {
@@ -148,7 +148,7 @@
   margin: 0;
   color: inherit;
   font-size: clamp(14px, 1.45cqw, 20px);
-  font-weight: 660;
+  font-weight: 610;
   line-height: 1.3;
 }
 
@@ -274,14 +274,14 @@
   font-size: clamp(18px, 2.4cqw, 34px);
   font-weight: 490;
   line-height: 1.15;
-  letter-spacing: -.035em;
+  letter-spacing: -.026em;
   text-wrap: balance;
 }
 
 .gs-studio-description strong {
   display: block;
   margin-top: 3px;
-  font-weight: 790;
+  font-weight: 660;
 }
 
 .gs-studio-links {
@@ -302,7 +302,7 @@
   background: #ffffff70;
   color: #252d36;
   font-size: 12px;
-  font-weight: 640;
+  font-weight: 540;
   line-height: 1.3;
   text-decoration: none;
 }
