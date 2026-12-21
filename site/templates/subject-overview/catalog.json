@@ -1097,6 +1097,51 @@
       "cover": "subjects/artificial-intelligence/cuda-programming/thumbnails/domain-cover.svg",
       "description": "CUDA is a parallel computing platform and programming model for NVIDIA GPUs. It enables developers to execute many computational operations concurrently on graphics processors.",
       "canonical": "artificial-intelligence/cuda-programming/syllabus.json"
+    },
+    "ansible": {
+      "title": "Ansible",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/ansible/thumbnails/domain-cover.svg",
+      "description": "Ansible automates configuration, application deployment and infrastructure tasks. Its playbooks describe repeatable operations across managed systems.",
+      "canonical": "non-artificial-intelligence/ansible/syllabus.json",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/Ansible.md"
+    },
+    "big-data-and-hadoop": {
+      "title": "Big Data & Hadoop",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/big-data-and-hadoop/thumbnails/domain-cover.svg",
+      "description": "Big Data & Hadoop covers distributed data storage and processing with HDFS and the Hadoop ecosystem.",
+      "canonical": "non-artificial-intelligence/big-data-and-hadoop/syllabus.json",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/Big%20Data%20%26%20Hadoop.md"
+    },
+    "high-performance-computing": {
+      "title": "High-Performance Computing (HPC)",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/high-performance-computing/thumbnails/domain-cover.svg",
+      "description": "High-performance computing uses powerful processors, accelerators and clusters to solve computationally demanding problems through parallelism and efficient resource use.",
+      "canonical": "non-artificial-intelligence/high-performance-computing/syllabus.json",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/High-Performance%20Computing.md"
+    },
+    "selenium": {
+      "title": "Selenium",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/selenium/thumbnails/domain-cover.svg",
+      "description": "Selenium covers browser automation and web application testing with Selenium WebDriver and Selenium IDE.",
+      "canonical": "non-artificial-intelligence/selenium/syllabus.json",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/Selenium.md"
+    },
+    "software-design-architecture": {
+      "title": "Software Design & Architecture",
+      "domain": "non-artificial-intelligence",
+      "category": "Design & Software Practices",
+      "cover": "subjects/non-artificial-intelligence/software-design-architecture/thumbnails/domain-cover.svg",
+      "description": "Software design and architecture study how to structure software, assign responsibilities and select abstractions that support changing requirements and long-term maintainability.",
+      "canonical": "non-artificial-intelligence/software-design-architecture/syllabus.json",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/Software%20Design%20and%20Architecture.md"
     }
   }
 }
