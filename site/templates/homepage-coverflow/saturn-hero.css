@@ -1,26 +1,26 @@
 .gs-saturn-hero {
-  position: relative;
+  --saturn-bleed: var(--gs-guide-inset, 0px);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
-  min-height: clamp(450px, 40vw, 605px);
 }
 
 .gs-saturn-art {
-  position: absolute;
-  inset: 0 calc(-1 * var(--gs-guide-inset, 0px)) calc(-1 * clamp(125px, 11vw, 178px));
-  overflow: hidden;
+  grid-area: 1 / 1;
+  justify-self: end;
+  width: min(82vw, calc(100% + var(--saturn-bleed) - clamp(175px, 15.3vw, 250px)));
+  margin-inline-end: calc(-1 * var(--saturn-bleed));
   pointer-events: none;
 }
 
 .gs-saturn-art img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: right 46%;
+  height: auto;
 }
 
 .gs-saturn-copy {
+  grid-area: 1 / 1;
   position: relative;
   z-index: 1;
   width: min(45%, 630px);
@@ -80,6 +80,7 @@ main#top > .gs-saturn-hero + #subjects.intro {
   z-index: 2;
   max-width: 840px;
   padding: 5px 12px 0;
+  margin-top: -8px;
   text-align: center;
 }
 
@@ -100,8 +101,8 @@ main#top > .gs-saturn-hero + #subjects.intro p {
 }
 
 @media (min-width: 1501px) {
-  .gs-saturn-art {
-    inset-inline-end: calc(-1 * var(--gs-guide-inset, 0px) - clamp(0px, (100vw - 1518px) / 2, 145px));
+  .gs-saturn-hero {
+    --saturn-bleed: calc(var(--gs-guide-inset, 0px) + clamp(0px, (100vw - 1518px) / 2, 140px));
   }
 }
 
@@ -120,7 +121,6 @@ main#top > .gs-saturn-hero + #subjects.intro p {
     display: flex;
     flex-direction: column;
     align-items: center;
-    min-height: 0;
   }
 
   .gs-saturn-copy {
@@ -149,15 +149,8 @@ main#top > .gs-saturn-hero + #subjects.intro p {
   }
 
   .gs-saturn-art {
-    position: relative;
-    inset: auto;
     width: calc(100% + 2 * var(--gs-guide-inset, 0px));
-    height: min(56.28vw, 430px);
-    margin-top: 0;
-  }
-
-  .gs-saturn-art img {
-    object-position: right 63%;
+    margin-inline-end: 0;
   }
 
   main#top > .gs-saturn-hero + #subjects.intro {
