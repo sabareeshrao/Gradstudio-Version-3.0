@@ -26,17 +26,9 @@ const subjects={
     "Speech_recognition",
     "Speech and audio AI applies computational models to sound. It covers speech recognition, synthesis, audio classification and the analysis of acoustic signals."
   ],
-  "expert-systems": [
-    "Expert_system",
-    "Expert systems encode specialized knowledge and inference rules to assist decision-making. They aim to reproduce aspects of human expertise in a defined domain."
-  ],
   "knowledge-representation-and-reasoning": [
     "Knowledge_representation_and_reasoning",
     "Knowledge representation and reasoning studies how facts, relationships and rules can be expressed so computers can draw conclusions and answer questions."
-  ],
-  "evolutionary-computing": [
-    "Evolutionary_computation",
-    "Evolutionary computing uses populations of candidate solutions, variation and selection to search for effective answers to optimization problems."
   ],
   "fuzzy-logic": [
     "Fuzzy_logic",
@@ -45,10 +37,6 @@ const subjects={
   "probabilistic-ai": [
     "Probabilistic_programming",
     "Probabilistic AI models uncertainty explicitly using probability distributions and inference. It supports reasoning and prediction when observations are incomplete or noisy."
-  ],
-  "automated-planning-and-scheduling": [
-    "Automated_planning_and_scheduling",
-    "Automated planning and scheduling determines which actions should occur, in what order and under which constraints, to achieve a goal efficiently."
   ],
   "computational-intelligence": [
     "Computational_intelligence",
@@ -78,17 +66,9 @@ const subjects={
     "Retrieval-augmented_generation",
     "Retrieval-augmented generation combines information retrieval with generative models. Relevant external material is supplied to the model to help ground its responses."
   ],
-  "explainable-ai": [
-    "Explainable_artificial_intelligence",
-    "Explainable AI develops ways to understand and communicate how AI models produce their outputs, helping people examine behavior, limitations and potential failures."
-  ],
   "neuro-symbolic-ai": [
     "Neuro-symbolic_AI",
     "Neuro-symbolic AI combines neural learning with explicit symbols, rules and reasoning to connect pattern recognition with structured knowledge."
-  ],
-  "embodied-ai": [
-    "Embodied_intelligence",
-    "Embodied AI studies intelligent behavior through interaction between an agent, its body and its environment. Perception and action form a continuous feedback loop."
   ],
   "artificial-general-intelligence": [
     "Artificial_general_intelligence",
@@ -105,10 +85,6 @@ const subjects={
   "llmops": [
     "?LLMOps",
     "LLMOps focuses on operating language-model applications reliably, including prompt and model versioning, evaluation, observability, cost and deployment."
-  ],
-  "edge-ai": [
-    "Edge_computing",
-    "Edge AI runs AI workloads close to where data is produced, such as phones, sensors or embedded devices, reducing network dependence and often improving latency."
   ],
   "ai-infrastructure-and-accelerated-computing": [
     "Hardware_acceleration",
@@ -590,14 +566,6 @@ const subjects={
     "Cloudflare",
     "Cloudflare provides network services for delivering, protecting and accelerating websites and applications, including DNS, content delivery and edge computing."
   ],
-  "design-system": [
-    "Design_system",
-    "Design systems define reusable interface components, design tokens, patterns and guidelines to make products consistent, accessible and easier to maintain."
-  ],
-  "seo": [
-    "Search_engine_optimization",
-    "Search engine optimization improves how web content can be discovered and understood by search engines through technical quality, structure and relevant content."
-  ],
   "devsecops": [
     "DevSecOps",
     "DevSecOps integrates security practices into development and operations, including automated checks, dependency review, secure deployment and continuous monitoring."
@@ -609,10 +577,6 @@ const subjects={
   "python-data-analysis": [
     "?Data analysis with Python",
     "Python data analysis uses libraries such as pandas, NumPy and Matplotlib to clean, transform, explore and visualize datasets."
-  ],
-  "r-programming": [
-    "R_(programming_language)",
-    "R programming focuses on writing statistical and analytical workflows using R, including data manipulation, visualization, modeling and reproducible reports."
   ],
   "scikit-learn": [
     "Scikit-learn",
@@ -747,7 +711,7 @@ const subjects={
     "Joblib provides Python utilities for parallel execution, caching and persistence of computational results."
   ]
 };
-const aliases={"backend":"backend-development","full-stack":"full-stack-development","frontend-development":"frontend","swiftui":"swift-ui","asp-net-core":"aspnet-core","design-systems":"design-system","product-management":"product-manager","software-design-and-architecture":"software-design-architecture","vue-js":"vuejs","c-plus-plus":"cpp","c-sharp":"csharp"};
+const aliases={"backend":"backend-development","full-stack":"full-stack-development","frontend-development":"frontend","swiftui":"swift-ui","asp-net-core":"aspnet-core","product-management":"product-manager","software-design-and-architecture":"software-design-architecture","vue-js":"vuejs","c-plus-plus":"cpp","c-sharp":"csharp"};
 function lookup(slug){return subjects[aliases[slug]||slug];}
 function linkFor(article){return article.startsWith("?")?"https://en.wikipedia.org/wiki/Special:Search?search="+encodeURIComponent(article.slice(1)):"https://en.wikipedia.org/wiki/"+article;}
 function mount(title,slug){

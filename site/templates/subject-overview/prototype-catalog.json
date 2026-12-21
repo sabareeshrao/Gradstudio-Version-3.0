@@ -51,15 +51,6 @@
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Speech%20and%20Audio%20AI.md",
       "availability": "syllabus"
     },
-    "expert-systems": {
-      "title": "Expert Systems",
-      "domain": "artificial-intelligence",
-      "category": "Autonomous Intelligence & Reasoning",
-      "cover": "subjects/artificial-intelligence/expert-systems/thumbnails/domain-cover.svg",
-      "description": "Expert systems encode specialized knowledge and inference rules to assist decision-making. They aim to reproduce aspects of human expertise in a defined domain.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Expert%20Systems.md",
-      "availability": "syllabus"
-    },
     "knowledge-representation-and-reasoning": {
       "title": "Knowledge Representation and Reasoning",
       "domain": "artificial-intelligence",
@@ -68,23 +59,6 @@
       "description": "Knowledge representation and reasoning studies how facts, relationships and rules can be expressed so computers can draw conclusions and answer questions.",
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Knowledge%20Representation%20and%20Reasoning.md",
       "availability": "syllabus"
-    },
-    "evolutionary-computing": {
-      "title": "Evolutionary Computing",
-      "domain": "artificial-intelligence",
-      "category": "Foundations of Intelligence",
-      "cover": "subjects/artificial-intelligence/evolutionary-computing/thumbnails/domain-cover.svg",
-      "description": "Evolutionary computing uses populations of candidate solutions, variation and selection to search for effective answers to optimization problems.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Evolutionary%20Computing.md",
-      "availability": "syllabus"
-    },
-    "automated-planning-and-scheduling": {
-      "title": "Automated Planning and Scheduling",
-      "domain": "artificial-intelligence",
-      "category": "Autonomous Intelligence & Reasoning",
-      "cover": "subjects/artificial-intelligence/automated-planning-and-scheduling/thumbnails/domain-cover.svg",
-      "description": "Automated planning and scheduling determines which actions should occur, in what order and under which constraints, to achieve a goal efficiently.",
-      "availability": "pending"
     },
     "generative-ai": {
       "title": "Generative AI",
@@ -129,24 +103,6 @@
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Retrieval-Augmented%20Generation%20(RAG).md",
       "availability": "syllabus"
     },
-    "explainable-ai": {
-      "title": "Explainable AI (XAI)",
-      "domain": "artificial-intelligence",
-      "category": "AI Engineering & Infrastructure",
-      "cover": "subjects/artificial-intelligence/explainable-ai/thumbnails/domain-cover.svg",
-      "description": "Explainable AI develops ways to understand and communicate how AI models produce their outputs, helping people examine behavior, limitations and potential failures.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Explainable%20AI%20(XAI).md",
-      "availability": "syllabus"
-    },
-    "embodied-ai": {
-      "title": "Embodied AI",
-      "domain": "artificial-intelligence",
-      "category": "Autonomous Intelligence & Reasoning",
-      "cover": "subjects/artificial-intelligence/embodied-ai/thumbnails/domain-cover.svg",
-      "description": "Embodied AI studies intelligent behavior through interaction between an agent, its body and its environment. Perception and action form a continuous feedback loop.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Embodied%20AI.md",
-      "availability": "syllabus"
-    },
     "artificial-general-intelligence": {
       "title": "Artificial General Intelligence (AGI)",
       "domain": "artificial-intelligence",
@@ -180,15 +136,6 @@
       "cover": "subjects/artificial-intelligence/llmops/thumbnails/domain-cover.svg",
       "description": "LLMOps focuses on operating language-model applications reliably, including prompt and model versioning, evaluation, observability, cost and deployment.",
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/LLMOps.md",
-      "availability": "syllabus"
-    },
-    "edge-ai": {
-      "title": "Edge AI",
-      "domain": "artificial-intelligence",
-      "category": "AI Engineering & Infrastructure",
-      "cover": "subjects/artificial-intelligence/edge-ai/thumbnails/domain-cover.svg",
-      "description": "Edge AI runs AI workloads close to where data is produced, such as phones, sensors or embedded devices, reducing network dependence and often improving latency.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Edge%20AI.md",
       "availability": "syllabus"
     },
     "ai-infrastructure-and-accelerated-computing": {
@@ -1022,22 +969,6 @@
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/GraphQL.md",
       "availability": "syllabus"
     },
-    "design-system": {
-      "title": "Design Systems",
-      "domain": "non-artificial-intelligence",
-      "category": "Design & Software Practices",
-      "cover": "subjects/non-artificial-intelligence/design-system/thumbnails/domain-cover.svg",
-      "description": "Design systems define reusable interface components, design tokens, patterns and guidelines to make products consistent, accessible and easier to maintain.",
-      "availability": "pending"
-    },
-    "seo": {
-      "title": "SEO",
-      "domain": "non-artificial-intelligence",
-      "category": "Design & Software Practices",
-      "cover": "subjects/non-artificial-intelligence/seo/thumbnails/domain-cover.svg",
-      "description": "Search engine optimization improves how web content can be discovered and understood by search engines through technical quality, structure and relevant content.",
-      "availability": "pending"
-    },
     "software-design-architecture": {
       "title": "Software Design & Architecture",
       "domain": "non-artificial-intelligence",
@@ -1053,15 +984,6 @@
       "cover": "subjects/non-artificial-intelligence/python-data-analysis/thumbnails/domain-cover.svg",
       "description": "Python data analysis uses libraries such as pandas, NumPy and Matplotlib to clean, transform, explore and visualize datasets.",
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Python%20for%20Data%20Analysis.md",
-      "availability": "syllabus"
-    },
-    "r-programming": {
-      "title": "R Programming",
-      "domain": "non-artificial-intelligence",
-      "category": "Specialized Data Analysis",
-      "cover": "subjects/non-artificial-intelligence/r-programming/thumbnails/domain-cover.svg",
-      "description": "R programming focuses on writing statistical and analytical workflows using R, including data manipulation, visualization, modeling and reproducible reports.",
-      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/Non-AI/AST%20Syllabus/R.md",
       "availability": "syllabus"
     }
   }

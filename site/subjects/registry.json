@@ -82,27 +82,11 @@
       }
     },
     {
-      "id": "SUB-8",
-      "domainId": "DOM-AI",
-      "slug": "expert-systems",
-      "title": "Expert Systems",
-      "syllabus": "artificial-intelligence/expert-systems/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-9",
       "domainId": "DOM-AI",
       "slug": "knowledge-representation-and-reasoning",
       "title": "Knowledge Representation and Reasoning",
       "syllabus": "artificial-intelligence/knowledge-representation-and-reasoning/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-10",
-      "domainId": "DOM-AI",
-      "slug": "evolutionary-computing",
-      "title": "Evolutionary Computing",
-      "syllabus": "artificial-intelligence/evolutionary-computing/syllabus.json",
       "allocationStatus": "section-titles-planned"
     },
     {
@@ -119,14 +103,6 @@
       "slug": "probabilistic-ai",
       "title": "Probabilistic AI",
       "syllabus": "artificial-intelligence/probabilistic-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-13",
-      "domainId": "DOM-AI",
-      "slug": "automated-planning-and-scheduling",
-      "title": "Automated Planning and Scheduling",
-      "syllabus": "artificial-intelligence/automated-planning-and-scheduling/syllabus.json",
       "allocationStatus": "section-titles-planned"
     },
     {
@@ -210,22 +186,6 @@
       "allocatedRoadmapChapters": 57
     },
     {
-      "id": "SUB-21",
-      "domainId": "DOM-AI",
-      "slug": "explainable-ai",
-      "title": "Explainable AI (XAI)",
-      "syllabus": "artificial-intelligence/explainable-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-23",
-      "domainId": "DOM-AI",
-      "slug": "embodied-ai",
-      "title": "Embodied AI",
-      "syllabus": "artificial-intelligence/embodied-ai/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-24",
       "domainId": "DOM-AI",
       "slug": "artificial-general-intelligence",
@@ -261,14 +221,6 @@
       "slug": "llmops",
       "title": "LLMOps",
       "syllabus": "artificial-intelligence/llmops/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
-      "id": "SUB-28",
-      "domainId": "DOM-AI",
-      "slug": "edge-ai",
-      "title": "Edge AI",
-      "syllabus": "artificial-intelligence/edge-ai/syllabus.json",
       "allocationStatus": "section-titles-planned"
     },
     {
