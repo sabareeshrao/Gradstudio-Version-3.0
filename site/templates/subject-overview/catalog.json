@@ -905,6 +905,190 @@
       "cover": "subjects/non-artificial-intelligence/sqlite/thumbnails/domain-cover.svg",
       "description": "SQLite is an embedded relational database engine that stores a database in a file. It provides SQL and transactions without a separate database server.",
       "canonical": "non-artificial-intelligence/sqlite/syllabus.json"
+    },
+    "android": {
+      "title": "Android",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/android/thumbnails/domain-cover.svg",
+      "description": "Android is a mobile operating system and application platform. Android development covers interfaces, lifecycle, device services, data storage and application delivery.",
+      "canonical": "non-artificial-intelligence/android/syllabus.json"
+    },
+    "bi-analyst": {
+      "title": "BI Analyst",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/bi-analyst/thumbnails/domain-cover.svg",
+      "description": "Business intelligence analysts transform organizational data into reports, dashboards and insights that support business decisions and performance measurement.",
+      "canonical": "non-artificial-intelligence/bi-analyst/syllabus.json"
+    },
+    "blockchain": {
+      "title": "Blockchain",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/blockchain/thumbnails/domain-cover.svg",
+      "description": "Blockchain records transactions or other data in linked blocks maintained through network protocols. It explores distributed trust, consensus and tamper-evident records.",
+      "canonical": "non-artificial-intelligence/blockchain/syllabus.json"
+    },
+    "computer-science": {
+      "title": "Computer Science",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/computer-science/thumbnails/domain-cover.svg",
+      "description": "Computer science studies computation, algorithms, information and computing systems. It provides theoretical and practical foundations for solving problems with computers.",
+      "canonical": "non-artificial-intelligence/computer-science/syllabus.json"
+    },
+    "cryptography": {
+      "title": "Cryptography",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/cryptography/thumbnails/domain-cover.svg",
+      "description": "Cryptography develops mathematical techniques for protecting information. It supports confidentiality, integrity, authentication and secure communication.",
+      "canonical": "non-artificial-intelligence/cryptography/syllabus.json"
+    },
+    "cybersecurity": {
+      "title": "Cybersecurity",
+      "domain": "non-artificial-intelligence",
+      "category": "Security & Decentralized Systems",
+      "cover": "subjects/non-artificial-intelligence/cybersecurity/thumbnails/domain-cover.svg",
+      "description": "Cybersecurity protects systems, networks and data against unauthorized access, disruption and misuse. It combines technical controls, monitoring and risk management.",
+      "canonical": "non-artificial-intelligence/cybersecurity/syllabus.json"
+    },
+    "forward-deployed-engineer": {
+      "title": "Forward Deployed Engineer",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/forward-deployed-engineer/thumbnails/domain-cover.svg",
+      "description": "Forward deployed engineers work closely with customers to adapt, integrate and deliver technical solutions in real operational environments.",
+      "canonical": "non-artificial-intelligence/forward-deployed-engineer/syllabus.json"
+    },
+    "frontend": {
+      "title": "Frontend Development",
+      "domain": "non-artificial-intelligence",
+      "category": "Engineering Paths",
+      "cover": "subjects/non-artificial-intelligence/frontend-development/thumbnails/domain-cover.svg",
+      "description": "Frontend development builds the part of an application users interact with. It combines web standards, interface components, accessibility, state management and performance.",
+      "canonical": "non-artificial-intelligence/frontend/syllabus.json"
+    },
+    "ios": {
+      "title": "iOS",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ios/thumbnails/domain-cover.svg",
+      "description": "iOS is Apple's mobile operating system for iPhone. iOS development covers native interfaces, app lifecycle, device capabilities and distribution.",
+      "canonical": "non-artificial-intelligence/ios/syllabus.json"
+    },
+    "jquery": {
+      "title": "jQuery",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/jquery/thumbnails/domain-cover.svg",
+      "description": "jQuery is a JavaScript library that simplifies DOM manipulation, events and asynchronous web requests. It remains common in many established web applications.",
+      "canonical": "non-artificial-intelligence/jquery/syllabus.json"
+    },
+    "parallel-computing": {
+      "title": "Parallel Computing",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/parallel-computing/thumbnails/domain-cover.svg",
+      "description": "Parallel computing divides work into operations that execute concurrently. It seeks to improve performance while managing coordination and shared resources.",
+      "canonical": "non-artificial-intelligence/parallel-computing/syllabus.json"
+    },
+    "product-manager": {
+      "title": "Product Management",
+      "domain": "non-artificial-intelligence",
+      "category": "Career & Professional Roles",
+      "cover": "subjects/non-artificial-intelligence/product-management/thumbnails/domain-cover.svg",
+      "description": "Product management guides a product from problem discovery through prioritization, development and evaluation. It balances user needs, business goals and technical feasibility.",
+      "canonical": "non-artificial-intelligence/product-manager/syllabus.json"
+    },
+    "react-native": {
+      "title": "React Native",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/react-native/thumbnails/domain-cover.svg",
+      "description": "React Native is a framework for building mobile applications using React and JavaScript or TypeScript, with interfaces backed by native platform components.",
+      "canonical": "non-artificial-intelligence/react-native/syllabus.json"
+    },
+    "ruby": {
+      "title": "Ruby",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ruby/thumbnails/domain-cover.svg",
+      "description": "Ruby is a dynamic, object-oriented programming language designed for expressive and readable code. It is used in scripting, automation and web applications.",
+      "canonical": "non-artificial-intelligence/ruby/syllabus.json"
+    },
+    "statistics": {
+      "title": "Statistics",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/statistics/thumbnails/domain-cover.svg",
+      "description": "Statistics studies how to collect, summarize and interpret data under uncertainty. It provides methods for estimation, hypothesis testing and drawing evidence-based conclusions.",
+      "canonical": "non-artificial-intelligence/statistics/syllabus.json"
+    },
+    "swift": {
+      "title": "Swift",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/swift/thumbnails/domain-cover.svg",
+      "description": "Swift is a compiled programming language used especially in Apple-platform development. It emphasizes expressive syntax, type safety and performance.",
+      "canonical": "non-artificial-intelligence/swift/syllabus.json"
+    },
+    "swift-ui": {
+      "title": "SwiftUI",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/swift-ui/thumbnails/domain-cover.svg",
+      "description": "SwiftUI is Apple's declarative framework for building user interfaces across its platforms. Views describe how the interface should respond to changes in state.",
+      "canonical": "non-artificial-intelligence/swift-ui/syllabus.json"
+    },
+    "system-design": {
+      "title": "System Design",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/system-design/thumbnails/domain-cover.svg",
+      "description": "System design translates requirements into an architecture of components, interfaces and data flows. It balances scalability, reliability, performance and maintainability.",
+      "canonical": "non-artificial-intelligence/system-design/syllabus.json"
+    },
+    "terraform": {
+      "title": "Terraform",
+      "domain": "non-artificial-intelligence",
+      "category": "Cloud & Infrastructure",
+      "cover": "subjects/non-artificial-intelligence/terraform/thumbnails/domain-cover.svg",
+      "description": "Terraform is an infrastructure-as-code tool that defines and manages infrastructure using declarative configuration. It plans changes before applying them to providers.",
+      "canonical": "non-artificial-intelligence/terraform/syllabus.json"
+    },
+    "ui-ux-design": {
+      "title": "UI/UX Design",
+      "domain": "non-artificial-intelligence",
+      "category": "Mobile, Games & Interface Design",
+      "cover": "subjects/non-artificial-intelligence/ui-ux-design/thumbnails/domain-cover.svg",
+      "description": "UI and UX design focus on how interfaces look, behave and support user goals. They combine interaction design, accessibility, usability and research.",
+      "canonical": "non-artificial-intelligence/ui-ux-design/syllabus.json"
+    },
+    "vector-databases": {
+      "title": "Vector Databases",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/vector-databases/thumbnails/domain-cover.svg",
+      "description": "Vector databases store numerical embeddings and support similarity searches. They help retrieve semantically related content in applications such as recommendations and RAG.",
+      "canonical": "non-artificial-intelligence/vector-databases/syllabus.json"
+    },
+    "vuejs": {
+      "title": "Vue.js",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/vuejs/thumbnails/domain-cover.svg",
+      "description": "Vue.js is a progressive JavaScript framework for building reactive user interfaces. It combines declarative templates, components and state-driven updates.",
+      "canonical": "non-artificial-intelligence/vuejs/syllabus.json"
+    },
+    "xml": {
+      "title": "XML",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg",
+      "description": "XML is a markup language for representing structured information using nested elements and attributes. It is used for documents, configuration and data exchange.",
+      "canonical": "non-artificial-intelligence/xml/syllabus.json"
     }
   }
 }
