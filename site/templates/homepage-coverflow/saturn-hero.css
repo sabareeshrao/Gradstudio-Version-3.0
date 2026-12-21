@@ -100,6 +100,22 @@ main#top > .gs-saturn-hero + #subjects.intro p {
   line-height: 1.55;
 }
 
+@media (min-width: 1101px) {
+  body[data-gs-ui06="home"] {
+    overflow-x: clip;
+  }
+
+  .gs-saturn-art {
+    --saturn-zoom: 1.2;
+    aspect-ratio: 1944 / calc(809 * var(--saturn-zoom));
+  }
+
+  .gs-saturn-art img {
+    transform: translateX(9%) scale(var(--saturn-zoom));
+    transform-origin: center top;
+  }
+}
+
 @media (min-width: 1501px) {
   .gs-saturn-hero {
     --saturn-bleed: calc(var(--gs-guide-inset, 0px) + clamp(0px, (100vw - 1518px) / 2, 140px));
