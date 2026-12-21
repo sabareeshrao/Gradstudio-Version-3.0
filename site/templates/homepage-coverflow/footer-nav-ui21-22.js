@@ -23,6 +23,9 @@ function requestedAccount(){if(current!=="home"||new URL(location.href).searchPa
 const css=`
 #gs-site-footer,#gs-site-footer *,#gs-mobile-nav,#gs-mobile-nav *{box-sizing:border-box}
 #gs-site-footer{display:block!important;position:relative;max-width:none;width:100%;margin:48px 0 0;padding:0;background:#f5f5f7;color:#1d1d1f;border:0;border-top:1px solid #e6e6ea;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;text-align:left}
+#gs-site-footer.gs-footer-with-art{margin-top:0;border-top:0}
+#gs-site-footer .gs-footer-art{background:#fff}
+#gs-site-footer .gs-footer-art img{display:block;width:min(100%,1600px);height:auto;margin-inline:auto}
 #gs-site-footer .gs-footer-inner{max-width:1500px;margin:0 auto;padding:35px clamp(20px,3.5vw,52px) 20px}
 #gs-site-footer .gs-footer-brandrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:22px;border-bottom:1px solid #dedee3}
 #gs-site-footer .gs-footer-brand{font-size:23px;font-weight:700;letter-spacing:-.055em;color:#1d1d1f;line-height:1.1}
@@ -54,6 +57,11 @@ const style=el("style");style.id="gs-footer-nav-ui21-22-css";style.textContent=c
 function mount(){
 const footer=el("footer");footer.id="gs-site-footer";const inner=el("div","gs-footer-inner"),brandrow=el("div","gs-footer-brandrow"),brandbox=el("div"),brand=link("GradStudio",home);brand.className="gs-footer-brand";brand.append(el("span","", "."));brandbox.append(brand,el("div","gs-footer-sub","The engineering library"));const top=el("button","gs-footer-top","Back to top ↑");top.type="button";top.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"}));brandrow.append(brandbox,top);const columns=el("div","gs-footer-columns");for(const [heading,items] of groups){const group=el("div","gs-footer-group");group.append(el("h2","",heading));for(const [label,p] of items)group.append(link(label,p));columns.append(group)}
 const end=el("div","gs-footer-bottom");end.append(el("span","","© 2026 GradStudio"),el("span","","Developer Playground"));const source=el("a","","Source repository ↗");source.href="https://github.com/sabareeshrao/Gradstudio-Version-3.0";source.target="_blank";source.rel="noopener noreferrer";end.append(source);inner.append(brandrow,columns,end);footer.append(inner);
+const art=document.getElementById("gs-home-footer-art-template");
+if(art instanceof HTMLTemplateElement){
+  footer.prepend(art.content.cloneNode(true));
+  footer.classList.add("gs-footer-with-art");
+}
 const main=document.querySelector("main");const existing=main?.querySelector("footer.footer")|| (current==="library"?main?.querySelector("footer"):null);if(existing)existing.remove();if(main)main.after(footer);else document.body.append(footer);
 const touch=(navigator.maxTouchPoints||0)>0,coarse=matchMedia("(any-pointer: coarse)").matches,small=Math.min(screen.width||Infinity,screen.height||Infinity)<=1100;
 const isMobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||((touch||coarse)&&small);
