@@ -621,8 +621,8 @@ header#gs-sticky-nav nav{max-width:100%;flex-wrap:wrap;row-gap:4px}
 <script defer src="/subject-overview-routes.js?v=staging-1"></script>
 <script defer src="/subject-overview-links.js?v=staging-1"></script>
 <script defer src="personal-library-ui11-13.js?v=legal-1"></script>
-<link rel="stylesheet" href="studio-carousel.css?v=4">
-<script src="studio-carousel.js?v=2" defer></script>
+<link rel="stylesheet" href="studio-carousel.css?v=5">
+<script src="studio-carousel.js?v=3" defer></script>
 </head><body class="gs-ui04" data-gs-ui06="home">
 <header class="gs-main-header" id="gs-sticky-nav" data-scrolled="false"><a class="brand" href="#top" aria-label="GradStudio home" aria-current="page">GradStudio<span class="gs-brand-dot" aria-hidden="true"></span></a><nav aria-label="Main navigation"><a class="gs-nav-section" href="../../subjects/explore-intelligence/">Intelligence</a><a class="gs-nav-section" href="../../subjects/explore-engineering/">Engineering</a><a class="gs-nav-search" href="#gs-global-search" aria-label="Search the library" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg><span>Search</span><kbd class="gs-nav-shortcut" aria-hidden="true">Ctrl K</kbd></a></nav></header>
 <main id="top"><section class="hero alpha-ready gs-hero-ui03" aria-label="GradStudio, the engineering library"><img src="Colorful%20Technology%20Tile%20Mosaic.png?v=5b8cde40" width="1752" height="897" fetchpriority="high" decoding="async" alt="Bauhaus technology tile mosaic featuring Python, Java, PostgreSQL, PyTorch, TensorFlow, scikit-learn, AI, Backend, DevOps and Cloud."><div class="hero-live-copy"><h1>GradStudio</h1><p class="hero-live-tagline">The Engineering Library</p><span class="hero-live-rule" aria-hidden="true"></span><p class="hero-live-intro"><strong>Start with a question, not a definition.</strong><span>How does a model learn? What happens when a program runs? Work through the diagrams, mathematics and code.</span></p></div></section>
@@ -651,17 +651,66 @@ header#gs-sticky-nav nav{max-width:100%;flex-wrap:wrap;row-gap:4px}
 </a></div></div></section>
 
 <section class="gs-studio" id="studio" aria-labelledby="gs-studio-title">
-  <h2 id="gs-studio-title">Studio</h2>
   <div class="gs-studio-panel">
-    <div class="gs-studio-toolbar">
-      <span class="gs-studio-wordmark">GradStudio</span>
-      <div class="gs-studio-panel-actions">
-        <button class="gs-studio-toggle" type="button" hidden>Pause motion</button>
-        <a class="gs-studio-browse" href="../../subjects/library/">All subjects <span aria-hidden="true">↗</span></a>
+    <div class="gs-studio-wall gs-studio-wall--ai" aria-hidden="true">
+      <div class="gs-studio-wall-column">
+        <div class="gs-studio-wall-track">
+          <div class="gs-studio-wall-set">
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/machine-learning/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/computer-vision/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+          </div>
+        </div>
+      </div>
+      <div class="gs-studio-wall-column">
+        <div class="gs-studio-wall-track">
+          <div class="gs-studio-wall-set">
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/deep-learning/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/agentic-ai/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/natural-language-processing/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/multimodal-ai/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/artificial-intelligence/pytorch/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+          </div>
+        </div>
       </div>
     </div>
-    <nav class="gs-studio-domains" aria-label="Subject domains">
-      <a href="#studio-featured" aria-current="true">Featured</a>
+    <div class="gs-studio-intro">
+      <p class="gs-studio-wordmark">GradStudio</p>
+      <h2 id="gs-studio-title">Studio</h2>
+      <p class="gs-studio-description">Explore computer science. Build your future.</p>
+      <a class="gs-studio-browse" href="/subjects/library/">Explore all subjects <span aria-hidden="true">→</span></a>
+      <a class="gs-studio-specializations" href="/subjects/library/?area=Specializations">Browse specializations <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="gs-studio-wall gs-studio-wall--engineering" aria-hidden="true">
+      <div class="gs-studio-wall-column">
+        <div class="gs-studio-wall-track">
+          <div class="gs-studio-wall-set">
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/html/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/aws/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/google-cloud-platform/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/python/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/operating-systems/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+          </div>
+        </div>
+      </div>
+      <div class="gs-studio-wall-column">
+        <div class="gs-studio-wall-track">
+          <div class="gs-studio-wall-set">
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/azure/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/java/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/system-design/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+            <span class="gs-studio-tile"><img src="/subjects/non-artificial-intelligence/computer-networking/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="gs-studio-toggle" type="button" hidden>Pause motion</button>
+  </div>
+  <nav class="gs-studio-domains" aria-label="Subject domains">
+      <a href="#studio" aria-current="true">Featured</a>
       <a href="../../subjects/explore-intelligence/">Artificial Intelligence</a>
       <a href="../../subjects/explore-engineering/">Software</a>
       <a href="../../subjects/explore-engineering/#row-8">Data</a>
@@ -670,82 +719,180 @@ header#gs-sticky-nav nav{max-width:100%;flex-wrap:wrap;row-gap:4px}
       <a href="../../subjects/explore-engineering/#row-11">Hardware</a>
       <a href="../../subjects/explore-intelligence/#row-5">Tools</a>
     </nav>
-  <section class="gs-studio-row gs-studio-row--ai" id="studio-featured" aria-labelledby="gs-studio-ai">
-    <div class="gs-studio-row-heading">
-      <h3 id="gs-studio-ai">Artificial Intelligence</h3>
-    </div>
-    <div class="gs-studio-viewport">
-      <div class="gs-studio-track">
-        <div class="gs-studio-gallery">
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=ai-engineering">
-            <img src="/subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>AI Engineering</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=deep-learning">
-            <img src="/subjects/artificial-intelligence/deep-learning/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Deep Learning</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=generative-ai">
-            <img src="/subjects/artificial-intelligence/generative-ai/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Generative AI</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=agentic-ai">
-            <img src="/subjects/artificial-intelligence/agentic-ai/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Agentic AI</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=large-language-models">
-            <img src="/subjects/artificial-intelligence/large-language-models/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Large Language Models</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="gs-studio-row gs-studio-row--engineering" aria-labelledby="gs-studio-engineering">
-    <div class="gs-studio-row-heading">
-      <h3 id="gs-studio-engineering">Engineering</h3>
-    </div>
-    <div class="gs-studio-viewport">
-      <div class="gs-studio-track">
-        <div class="gs-studio-gallery">
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=html">
-            <img src="/subjects/non-artificial-intelligence/html/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>HTML</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=linux">
-            <img src="/subjects/non-artificial-intelligence/linux/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Linux</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=aws">
-            <img src="/subjects/non-artificial-intelligence/aws/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>AWS</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=azure">
-            <img src="/subjects/non-artificial-intelligence/azure/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Microsoft Azure</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=google-cloud-platform">
-            <img src="/subjects/non-artificial-intelligence/google-cloud-platform/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>Google Cloud Platform</span>
-          </a>
-          <a class="gs-studio-tile" href="/templates/subject-overview/?subject=javascript">
-            <img src="/subjects/non-artificial-intelligence/javascript/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span>JavaScript</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-  </div>
-  <p class="gs-studio-description">A focused library designed to help you <strong>understand and build intelligent systems.</strong></p>
-  <nav class="gs-studio-links" aria-label="Studio links">
-    <a href="../../subjects/library/index.html?area=Specializations">Specializations <span aria-hidden="true">↗</span></a>
-    <a href="../../subjects/archive-subjects/">Archive Subjects <span aria-hidden="true">↗</span></a>
-    <a href="../../subjects/batch-cards/index.html">Batch Cards <span aria-hidden="true">↗</span></a>
-  </nav>
 </section>
 
-
+<section class="gs-career-paths" id="career-paths" aria-labelledby="gs-career-title">
+  <div class="gs-path-heading">
+    <h2 id="gs-career-title">Career paths</h2>
+    <p>Choose a role to see the subjects to study, in order.</p>
+  </div>
+  <div class="gs-path-cards">
+    <button class="gs-path-card" type="button" data-path="ai-engineer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/artificial-intelligence/ai-engineering/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">AI Engineer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="software-engineer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/software-architecture/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Software Engineer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="data-engineer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/data-engineering/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Data Engineer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="cloud-devops-engineer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/devops/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Cloud &amp; DevOps Engineer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="machine-learning-engineer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/artificial-intelligence/machine-learning/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Machine Learning Engineer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="frontend-developer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/frontend-development/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Frontend Developer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="backend-developer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/backend-development/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Backend Developer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="full-stack-developer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/full-stack-development/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Full Stack Developer <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="data-scientist" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/data-science/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Data Scientist <span aria-hidden="true">→</span></span>
+    </button>
+    <button class="gs-path-card" type="button" data-path="systems-programmer" aria-haspopup="dialog">
+      <span class="gs-path-cover"><img src="/subjects/non-artificial-intelligence/operating-systems/thumbnails/domain-cover.svg" alt="" width="640" height="360" loading="lazy" decoding="async"></span>
+      <span class="gs-path-label">Systems Programmer <span aria-hidden="true">→</span></span>
+    </button>
+  </div>
+  <dialog class="gs-path-dialog" aria-labelledby="gs-path-title">
+    <div class="gs-path-dialog-head">
+      <h3 id="gs-path-title"></h3>
+      <form method="dialog"><button type="submit" aria-label="Close career path" autofocus>×</button></form>
+    </div>
+    <div class="gs-path-dialog-subjects"></div>
+  </dialog>
+  <template id="gs-path-ai-engineer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=python">Python <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=machine-learning">Machine Learning <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=deep-learning">Deep Learning <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=generative-ai">Generative AI <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=large-language-models">Large Language Models <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=ai-engineering">AI Engineering <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-software-engineer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=computer-science">Computer Science <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=java">Java <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=data-structures-and-algorithms">Data Structures and Algorithms <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=git-and-github">Git &amp; GitHub <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=software-testing">Software Testing <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=software-architecture">Software Architecture <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=system-design">System Design <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-data-engineer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=python">Python <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=sql">SQL <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=postgresql">PostgreSQL <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=data-engineering">Data Engineering <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=apache-kafka">Apache Kafka <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=apache-spark">Apache Spark <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=snowflake">Snowflake <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-cloud-devops-engineer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=linux">Linux <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=computer-networking">Computer Networking <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=aws">AWS <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=azure">Microsoft Azure <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=google-cloud-platform">Google Cloud Platform <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=docker">Docker <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=kubernetes">Kubernetes <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=terraform">Terraform <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=devops">DevOps <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-machine-learning-engineer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=python">Python <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=mathematics">Mathematics <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=statistics">Statistics <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=machine-learning">Machine Learning <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=deep-learning">Deep Learning <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=pytorch">PyTorch <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=mlops">MLOps <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-frontend-developer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=html">HTML <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=css">CSS <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=javascript">JavaScript <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=typescript">TypeScript <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=react">React <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=nextjs">Next.js <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=frontend">Frontend Development <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-backend-developer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=python">Python <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=sql">SQL <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=postgresql">PostgreSQL <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=api-engineering">API Engineering <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=fastapi">FastAPI <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=redis">Redis <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=backend-development">Backend Development <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-full-stack-developer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=html">HTML <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=css">CSS <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=javascript">JavaScript <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=typescript">TypeScript <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=react">React <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=nodejs">Node.js <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=postgresql">PostgreSQL <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=full-stack-development">Full Stack Development <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-data-scientist">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=mathematics">Mathematics <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=statistics">Statistics <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=python">Python <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=numpy">NumPy <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=pandas">Pandas <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=matplotlib">Matplotlib <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=machine-learning">Machine Learning <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=data-science">Data Science <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <template id="gs-path-systems-programmer">
+    <ol class="gs-path-subjects">
+      <li><a href="/templates/subject-overview/?subject=c">C <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=cpp">C++ <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=rust">Rust <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=computer-architecture">Computer Architecture <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=operating-systems">Operating Systems <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=linux">Linux <span aria-hidden="true">↗</span></a></li>
+      <li><a href="/templates/subject-overview/?subject=computer-networking">Computer Networking <span aria-hidden="true">↗</span></a></li>
+    </ol>
+  </template>
+  <nav class="gs-studio-links" aria-label="More GradStudio resources">
+    <a href="/subjects/archive-subjects/">Archive Subjects <span aria-hidden="true">↗</span></a>
+    <a href="/subjects/batch-cards/">Batch Cards <span aria-hidden="true">↗</span></a>
+  </nav>
+</section>
 
 <section id="gs-shorts-fan" data-layout="32" data-featured-count="10" aria-labelledby="gs-shorts-title">
 <div class="gs-shorts-intro"><h2 id="gs-shorts-title">GradStudio Shorts.</h2><p>One concept per card, with the essential mechanism and a diagram.</p></div>
