@@ -1,12 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="title desc">
-<title id="title">Express.js</title>
-<desc id="desc">An HTTP request passes through middleware and a route handler.</desc>
-<rect width="720" height="405" fill="#111a17"/>
-<rect x="24" y="24" width="672" height="357" rx="15" fill="#15231e" stroke="#3d6755"/>
-<path d="M45 72h630" fill="none" stroke="#3d6755"/>
-<g fill="#a8ebc6" font-family="monospace" font-size="13" letter-spacing="2"><text x="48" y="54">GRADSTUDIO / BACKEND ENGINEERING</text></g>
-<text x="47" y="157" font-family="system-ui, sans-serif" font-size="70" font-weight="700" fill="#f0f8f3">Express.js</text>
-<g fill="#233c31" stroke="#5d8b75"><rect x="48" y="224" width="170" height="69" rx="8"/><rect x="275" y="224" width="170" height="69" rx="8"/><rect x="502" y="224" width="170" height="69" rx="8"/></g>
-<g fill="#e7f6ee" font-family="monospace" font-size="16" text-anchor="middle"><text x="133" y="266">HTTP request</text><text x="360" y="266">Middleware</text><text x="587" y="266">Route handler</text></g>
-<path d="M228 259h38m-8-7 8 7-8 7m197-7h38m-8-7 8 7-8 7" fill="none" stroke="#a8ebc6" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Express.js — GradStudio</title>
+  <desc id="desc">Express.js backend cover with HTTP request, middleware, router, handler and JSON response flow.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#cad0be" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0L9 4.5L0 9Z" fill="#64754b"/>
+    </marker>
+    <clipPath id="cover"><rect width="1280" height="720" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#cover)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="1280" height="720" fill="#f4f4ec"/>
+    <rect width="1280" height="76" fill="#e4e8da"/>
+    <rect x="50" y="30" width="16" height="16" fill="#657d37"/>
+    <text x="81" y="44" font-size="19" font-weight="700" letter-spacing="3.2" fill="#253226">GRADSTUDIO</text>
+    <text x="1228" y="44" font-size="17" text-anchor="end" letter-spacing="2.2" fill="#3b4936">BACKEND &amp; API ENGINEERING</text>
+    <path d="M50 76H1230" stroke="#c0c9b5"/>
+    <text x="48" y="197" font-size="105" font-weight="800" letter-spacing="-5" fill="#1e2b22">Express.js</text>
+    <text x="53" y="251" font-size="37" font-weight="700" letter-spacing="-0.9" fill="#354637">Web APIs &amp; Servers</text>
+    <path d="M53 286H594" stroke="#78954a" stroke-width="6"/>
+    <text x="53" y="321" font-size="19" font-weight="700" letter-spacing="2" fill="#42533b">BUILD HTTP APIS WITH NODE.JS</text>
+    <g>
+      <rect x="53" y="351" width="541" height="76" rx="4" fill="#e4e8db"/>
+      <path d="M53 351V427" stroke="#8a9e57" stroke-width="5"/>
+      <g transform="translate(73 371)" stroke="#495c3f" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M0 18H12M12 18V3H31M12 18V33H31"/><circle cx="34" cy="3" r="4" fill="#f4f4ec"/><circle cx="34" cy="33" r="4" fill="#f4f4ec"/>
+      </g>
+      <text x="125" y="381" font-size="21" font-weight="700" letter-spacing="1" fill="#253226">ROUTING</text>
+      <text x="125" y="408" font-size="18" fill="#4a5847">Match methods and URL paths</text>
+      <rect x="53" y="437" width="541" height="76" rx="4" fill="#e9ebdf"/>
+      <path d="M53 437V513" stroke="#a0af71" stroke-width="5"/>
+      <g transform="translate(72 457)" stroke="#495c3f" stroke-width="3" fill="none">
+        <rect x="0" y="0" width="38" height="9" rx="2"/><rect x="0" y="14" width="38" height="9" rx="2"/><rect x="0" y="28" width="38" height="9" rx="2"/>
+      </g>
+      <text x="125" y="467" font-size="21" font-weight="700" letter-spacing="1" fill="#253226">MIDDLEWARE</text>
+      <text x="125" y="494" font-size="18" fill="#4a5847">Process requests before handlers</text>
+      <rect x="53" y="523" width="541" height="76" rx="4" fill="#e4e8db"/>
+      <path d="M53 523V599" stroke="#78954a" stroke-width="5"/>
+      <g transform="translate(72 543)" stroke="#495c3f" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M8 0Q1 0 1 7V12Q1 18-4 18Q1 18 1 24V31Q1 37 8 37M29 0Q36 0 36 7V12Q36 18 41 18Q36 18 36 24V31Q36 37 29 37"/>
+        <path d="M12 13H25M12 23H25"/>
+      </g>
+      <text x="125" y="553" font-size="21" font-weight="700" letter-spacing="1" fill="#253226">RESPONSES</text>
+      <text x="125" y="580" font-size="18" fill="#4a5847">Return status codes, JSON and errors</text>
+    </g>
+    <!-- Express HTTP request/response path -->
+    <rect x="635" y="103" width="595" height="525" rx="3" fill="#e5e9db"/>
+    <rect x="635" y="103" width="595" height="525" rx="3" fill="url(#grid)"/>
+    <rect x="635" y="103" width="595" height="525" rx="3" fill="none" stroke="#c1c8b6"/>
+    <text x="657" y="133" font-size="17" letter-spacing="1.7" font-weight="700" fill="#40503b">HTTP REQUEST–RESPONSE FLOW</text>
+    <!-- Client request -->
+    <rect x="704" y="158" width="463" height="77" rx="5" fill="#cbd4bc"/>
+    <rect x="696" y="150" width="463" height="77" rx="5" fill="#f7f7f0" stroke="#77886c" stroke-width="1.5"/>
+    <rect x="696" y="150" width="463" height="29" rx="5" fill="#26382b"/>
+    <path d="M696 174H1159" stroke="#26382b" stroke-width="10"/>
+    <circle cx="711" cy="165" r="3.5" fill="#b8ca97"/><circle cx="725" cy="165" r="3.5" fill="#b8ca97"/><circle cx="739" cy="165" r="3.5" fill="#b8ca97"/>
+    <text x="1145" y="169" font-size="13" text-anchor="end" font-weight="700" letter-spacing="1.25" fill="#e3ead5">CLIENT</text>
+    <rect x="710" y="189" width="63" height="27" rx="3" fill="#d7e6b1"/>
+    <text x="741.5" y="208" text-anchor="middle" font-size="17" font-weight="700" fill="#40562c">GET</text>
+    <text x="787" y="208" font-size="19" font-family="monospace" fill="#253226">/api/products</text>
+    <path d="M928 231V251" stroke="#64754b" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <!-- Server processing -->
+    <rect x="667" y="261" width="525" height="255" rx="5" fill="#d0d9c5" stroke="#7c8d6a" stroke-width="1.2"/>
+    <rect x="667" y="261" width="525" height="36" rx="5" fill="#354a33"/>
+    <path d="M667 292H1192" stroke="#354a33" stroke-width="10"/>
+    <text x="686" y="285" font-size="16" font-weight="700" letter-spacing="1.55" fill="#f2f4ec">EXPRESS APPLICATION</text>
+    <text x="1174" y="285" font-size="15" text-anchor="end" fill="#d5e5b7">Node.js</text>
+    <rect x="690" y="311" width="479" height="49" rx="3" fill="#f7f8f0" stroke="#a1ae93"/>
+    <rect x="701" y="321" width="171" height="29" rx="2" fill="#dce6c6"/>
+    <text x="711" y="341" font-size="16" font-weight="700" fill="#344a2d">MIDDLEWARE</text>
+    <text x="903" y="341" font-size="17" font-family="monospace" fill="#3e5038">app.use(...)</text>
+    <path d="M929 360V371" stroke="#64754b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="690" y="380" width="479" height="49" rx="3" fill="#f7f8f0" stroke="#a1ae93"/>
+    <rect x="701" y="390" width="171" height="29" rx="2" fill="#dce6c6"/>
+    <text x="711" y="410" font-size="16" font-weight="700" fill="#344a2d">ROUTER</text>
+    <text x="903" y="410" font-size="17" font-family="monospace" fill="#3e5038">app.get(...)</text>
+    <path d="M929 429V440" stroke="#64754b" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="690" y="449" width="479" height="49" rx="3" fill="#354a33"/>
+    <rect x="701" y="459" width="171" height="29" rx="2" fill="#b9d281"/>
+    <text x="711" y="479" font-size="16" font-weight="700" fill="#263b22">ROUTE HANDLER</text>
+    <text x="903" y="479" font-size="16" font-family="monospace" fill="#f2f4ec">res.json(data)</text>
+    <path d="M929 518V534" stroke="#64754b" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <!-- Response -->
+    <rect x="704" y="551" width="463" height="58" rx="4" fill="#cbd4bc"/>
+    <rect x="696" y="543" width="463" height="58" rx="4" fill="#f7f7f0" stroke="#77886c" stroke-width="1.5"/>
+    <rect x="709" y="557" width="114" height="30" rx="3" fill="#d7e6b1"/>
+    <text x="766" y="578" text-anchor="middle" font-size="18" font-weight="700" fill="#40562c">200 OK</text>
+    <text x="839" y="577" font-size="17" font-family="monospace" fill="#253226">application/json</text>
+    <!-- Footer -->
+    <path d="M50 651H1230" stroke="#aeb99f" stroke-width="1.5"/>
+    <text x="53" y="686" font-size="16" font-weight="700" letter-spacing="2.2" fill="#435039">NODE.JS / HTTP / REST APIs</text>
+    <text x="1228" y="686" font-size="16" text-anchor="end" letter-spacing="2" fill="#435039">SERVER-SIDE DEVELOPMENT</text>
+  </g>
 </svg>
