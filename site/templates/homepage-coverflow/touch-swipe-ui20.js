@@ -24,7 +24,6 @@ deck.addEventListener("pointerup",e=>finish(e,false));deck.addEventListener("poi
 function arrows(deck,cards,root,prev,next){if(!deck||!root)return;const l=root.querySelector(prev),r=root.querySelector(next);if(!l||!r)return;bind(deck,cards,dir=>{const button=dir<0?l:r;if(!button.disabled&&button.getAttribute("aria-disabled")!=="true")button.click()})}
 function mount(){
 document.querySelectorAll(".rail,.mini-rail,.framework-carousel,.fw-track,.eng-rail,.hw22-rail,.jump-track,.category .cover-grid").forEach(el=>{const overflow=getComputedStyle(el).overflowX;if(overflow==="auto"||overflow==="scroll")el.setAttribute("data-gs-native-rail","")});
-arrows(document.querySelector("#id-30 .gs-depth-deck"),".gs-depth-card",document.querySelector("#id-30"),".gs-depth-prev",".gs-depth-next");
 arrows(document.querySelector("#gs-shorts-fan .gs-shorts-deck"),".gs-shorts-card",document.querySelector("#gs-shorts-fan"),".gs-shorts-prev",".gs-shorts-next");
 document.querySelectorAll(".collection .deck").forEach(d=>arrows(d,".fan-card",d.closest(".collection"),".prev",".next"));
 document.querySelectorAll(".collection .cinema").forEach(d=>arrows(d,".cinema-motion-card",d.closest(".collection"),".prev",".next"));

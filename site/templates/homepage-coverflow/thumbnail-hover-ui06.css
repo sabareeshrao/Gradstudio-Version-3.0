@@ -36,7 +36,6 @@ body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card)>im
   body[data-gs-ui06="home"] #explore-now .explore-panel:has(.explore-panel-link:hover){
     box-shadow:0 5px 18px rgba(20,25,35,.16);
   }
-  body[data-gs-ui06="home"] #id-30 .gs-depth-card:hover,
   body[data-gs-ui06="legacy"] :is(.poster-card,.mosaic-card,.four-card,.discovery-card,.collection-tile,.glass-card):hover{
     outline:1px solid rgba(120,120,128,.4);outline-offset:-1px;
   }
@@ -44,7 +43,7 @@ body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card)>im
 /* Visible keyboard focus, kept inside clipped horizontal rails. */
 body[data-gs-ui06="explore"] :is(.fan-card,.eng-fan-card,.cinema-motion-card,.subject,.eng-card,.eng-full-card,.eng-cloud-card,.fw-detail-card,.fw-poster,.hw22-card):focus-visible,
 body[data-gs-ui06="workspace"] .section-card:focus-visible,
-body[data-gs-ui06="home"] :is(.explore-panel-link,.gs-depth-card):focus-visible,
+body[data-gs-ui06="home"] .explore-panel-link:focus-visible,
 body[data-gs-ui06="legacy"] :is(.poster-card,.mosaic-card,.four-card,.discovery-card,.collection-tile,.glass-card,.depth-card,.fan32-card):focus-visible{
   outline:2px solid var(--gs-hover-ring);outline-offset:-3px;
 }
