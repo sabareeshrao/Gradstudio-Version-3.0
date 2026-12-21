@@ -21,12 +21,17 @@
   panel.setAttribute('data-ready', '');
   toggle.hidden = false;
 
+  const updateVisibility = () => {
+    const bounds = panel.getBoundingClientRect();
+    panel.toggleAttribute('data-visible', bounds.bottom > 0 && bounds.top < window.innerHeight);
+  };
+
+  window.addEventListener('scroll', updateVisibility, { passive: true });
+  window.addEventListener('resize', updateVisibility);
+  window.addEventListener('load', updateVisibility, { once: true });
   if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(([entry]) => {
-      panel.toggleAttribute('data-visible', entry.isIntersecting);
-    });
+    const observer = new IntersectionObserver(updateVisibility);
     observer.observe(panel);
-  } else {
-    panel.setAttribute('data-visible', '');
   }
+  updateVisibility();
 })();
