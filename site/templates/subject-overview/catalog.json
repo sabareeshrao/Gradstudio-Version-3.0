@@ -689,6 +689,222 @@
       "cover": "subjects/non-artificial-intelligence/kotlin/thumbnails/domain-cover.svg",
       "description": "Kotlin is a statically typed language with concise syntax and null-safety features. It is widely used for Android development and JVM-based applications.",
       "canonical": "non-artificial-intelligence/kotlin/syllabus.json"
+    },
+    "graph-databases": {
+      "title": "Graph Databases",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/graph-databases/thumbnails/domain-cover.svg",
+      "description": "Graph databases represent entities as nodes and relationships as edges. They support queries that explore connections, paths and patterns between related data.",
+      "canonical": "non-artificial-intelligence/graph-databases/syllabus.json"
+    },
+    "graphql": {
+      "title": "GraphQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/graphql/thumbnails/domain-cover.svg",
+      "description": "GraphQL is a query language and execution model for APIs. Clients request the fields they need through a typed schema rather than fixed response shapes.",
+      "canonical": "non-artificial-intelligence/graphql/syllabus.json"
+    },
+    "internet-of-things": {
+      "title": "Internet of Things (IoT)",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/internet-of-things/thumbnails/domain-cover.svg",
+      "description": "The Internet of Things connects physical devices, sensors and actuators to software and networks. It enables monitoring, data collection and automated actions.",
+      "canonical": "non-artificial-intelligence/internet-of-things/syllabus.json"
+    },
+    "jenkins": {
+      "title": "Jenkins",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/jenkins/thumbnails/domain-cover.svg",
+      "description": "Jenkins is an automation server commonly used to build, test and deliver software through configurable continuous integration and delivery pipelines.",
+      "canonical": "non-artificial-intelligence/jenkins/syllabus.json"
+    },
+    "laravel": {
+      "title": "Laravel",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/laravel/thumbnails/domain-cover.svg",
+      "description": "Laravel is a PHP web framework offering routing, database access, templating, authentication and application tooling for structured web development.",
+      "canonical": "non-artificial-intelligence/laravel/syllabus.json"
+    },
+    "mathematics": {
+      "title": "Mathematics",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/mathematics/thumbnails/domain-cover.svg",
+      "description": "Mathematics studies patterns, quantities, structures and logical relationships. It provides foundations for computation, modeling, optimization and scientific reasoning.",
+      "canonical": "non-artificial-intelligence/mathematics/syllabus.json"
+    },
+    "matplotlib": {
+      "title": "Matplotlib",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/matplotlib/thumbnails/domain-cover.svg",
+      "description": "Matplotlib is a Python plotting library for creating statistical charts, scientific figures and customized visualizations.",
+      "canonical": "non-artificial-intelligence/matplotlib/syllabus.json"
+    },
+    "microservices": {
+      "title": "Microservices",
+      "domain": "non-artificial-intelligence",
+      "category": "Backend & API Engineering",
+      "cover": "subjects/non-artificial-intelligence/microservices/thumbnails/domain-cover.svg",
+      "description": "Microservices organize software as independently deployable services that communicate through interfaces. They introduce trade-offs in coordination, data consistency and operations.",
+      "canonical": "non-artificial-intelligence/microservices/syllabus.json"
+    },
+    "microsoft-excel": {
+      "title": "Microsoft Excel",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/microsoft-excel/thumbnails/domain-cover.svg",
+      "description": "Microsoft Excel is a spreadsheet application for organizing data, performing calculations and creating reports and charts using formulas, tables and analytical tools.",
+      "canonical": "non-artificial-intelligence/microsoft-excel/syllabus.json"
+    },
+    "mongodb": {
+      "title": "MongoDB",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/mongodb/thumbnails/domain-cover.svg",
+      "description": "MongoDB is a document-oriented database that stores flexible, structured documents. It supports indexing, aggregation and distributed deployments.",
+      "canonical": "non-artificial-intelligence/mongodb/syllabus.json"
+    },
+    "mysql": {
+      "title": "MySQL",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/mysql/thumbnails/domain-cover.svg",
+      "description": "MySQL is a relational database management system widely used for web applications and business software. It organizes data into tables and supports SQL queries and transactions.",
+      "canonical": "non-artificial-intelligence/mysql/syllabus.json"
+    },
+    "nextjs": {
+      "title": "Next.js",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/nextjs/thumbnails/domain-cover.svg",
+      "description": "Next.js is a React framework for building web applications with routing, server rendering, static generation and full-stack capabilities.",
+      "canonical": "non-artificial-intelligence/nextjs/syllabus.json"
+    },
+    "numpy": {
+      "title": "NumPy",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/numpy/thumbnails/domain-cover.svg",
+      "description": "NumPy is a Python library for numerical computing based on multidimensional arrays. It provides efficient array operations, broadcasting and mathematical routines.",
+      "canonical": "non-artificial-intelligence/numpy/syllabus.json"
+    },
+    "pandas": {
+      "title": "Pandas",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/pandas/thumbnails/domain-cover.svg",
+      "description": "Pandas is a Python library for manipulating and analyzing structured data. Its Series and DataFrame objects support filtering, grouping, joining and data cleaning.",
+      "canonical": "non-artificial-intelligence/pandas/syllabus.json"
+    },
+    "playwright": {
+      "title": "Playwright",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/playwright/thumbnails/domain-cover.svg",
+      "description": "Playwright is a browser automation framework for testing web applications across browser engines. It supports interacting with pages, assertions and automated workflows.",
+      "canonical": "non-artificial-intelligence/playwright/syllabus.json"
+    },
+    "power-bi": {
+      "title": "Power BI",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Engineering & Analytics",
+      "cover": "subjects/non-artificial-intelligence/power-bi/thumbnails/domain-cover.svg",
+      "description": "Power BI is a business intelligence platform for connecting data sources, building data models and creating interactive reports and dashboards.",
+      "canonical": "non-artificial-intelligence/power-bi/syllabus.json"
+    },
+    "raspberry-pi": {
+      "title": "Raspberry Pi",
+      "domain": "non-artificial-intelligence",
+      "category": "Hardware & Advanced Computing",
+      "cover": "subjects/non-artificial-intelligence/raspberry-pi/thumbnails/domain-cover.svg",
+      "description": "Raspberry Pi is a family of compact computers used for learning, prototyping and embedded projects. It supports general-purpose computing and hardware interfacing.",
+      "canonical": "non-artificial-intelligence/raspberry-pi/syllabus.json"
+    },
+    "react": {
+      "title": "React",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/react/thumbnails/domain-cover.svg",
+      "description": "React is a JavaScript library for building user interfaces from reusable components. It uses state and declarative rendering to keep the interface synchronized with data.",
+      "canonical": "non-artificial-intelligence/react/syllabus.json"
+    },
+    "redis": {
+      "title": "Redis",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/redis/thumbnails/domain-cover.svg",
+      "description": "Redis is an in-memory data store offering structures such as strings, hashes, lists and sorted sets. It is often used for caching, coordination and fast data access.",
+      "canonical": "non-artificial-intelligence/redis/syllabus.json"
+    },
+    "ruby-on-rails": {
+      "title": "Ruby on Rails",
+      "domain": "non-artificial-intelligence",
+      "category": "Application Development",
+      "cover": "subjects/non-artificial-intelligence/ruby-on-rails/thumbnails/domain-cover.svg",
+      "description": "Ruby on Rails is a web application framework that emphasizes convention over configuration. It provides integrated tools for routing, database models, views and testing.",
+      "canonical": "non-artificial-intelligence/ruby-on-rails/syllabus.json"
+    },
+    "sass": {
+      "title": "Sass",
+      "domain": "non-artificial-intelligence",
+      "category": "Web & Frontend Development",
+      "cover": "subjects/non-artificial-intelligence/sass/thumbnails/domain-cover.svg",
+      "description": "Sass extends CSS with features such as variables, nesting and mixins, then compiles to standard CSS for the browser.",
+      "canonical": "non-artificial-intelligence/sass/syllabus.json"
+    },
+    "scipy": {
+      "title": "SciPy",
+      "domain": "non-artificial-intelligence",
+      "category": "Data Science & Mathematics",
+      "cover": "subjects/non-artificial-intelligence/scipy/thumbnails/domain-cover.svg",
+      "description": "SciPy provides scientific computing routines for Python, including optimization, integration, interpolation, signal processing and statistical methods.",
+      "canonical": "non-artificial-intelligence/scipy/syllabus.json"
+    },
+    "site-reliability-engineering": {
+      "title": "Site Reliability Engineering (SRE)",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/site-reliability-engineering/thumbnails/domain-cover.svg",
+      "description": "Site reliability engineering applies software engineering to operating dependable services. It uses monitoring, service objectives, automation and incident response to manage reliability.",
+      "canonical": "non-artificial-intelligence/site-reliability-engineering/syllabus.json"
+    },
+    "snowflake": {
+      "title": "Snowflake",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/snowflake/thumbnails/domain-cover.svg",
+      "description": "Snowflake provides a cloud data platform for storing, querying and sharing data. Its architecture separates storage from compute for analytical workloads.",
+      "canonical": "non-artificial-intelligence/snowflake/syllabus.json"
+    },
+    "software-architecture": {
+      "title": "Software Architecture",
+      "domain": "non-artificial-intelligence",
+      "category": "Computer Science & System Architecture",
+      "cover": "subjects/non-artificial-intelligence/software-architecture/thumbnails/domain-cover.svg",
+      "description": "Software architecture defines the major structures and design decisions of a software system, including components, dependencies, interfaces and quality trade-offs.",
+      "canonical": "non-artificial-intelligence/software-architecture/syllabus.json"
+    },
+    "software-testing": {
+      "title": "Software Testing",
+      "domain": "non-artificial-intelligence",
+      "category": "DevOps, Reliability & Testing",
+      "cover": "subjects/non-artificial-intelligence/software-testing/thumbnails/domain-cover.svg",
+      "description": "Software testing evaluates whether software behaves as expected and reveals defects. It includes unit, integration, end-to-end and other verification techniques.",
+      "canonical": "non-artificial-intelligence/software-testing/syllabus.json"
+    },
+    "sqlite": {
+      "title": "SQLite",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/sqlite/thumbnails/domain-cover.svg",
+      "description": "SQLite is an embedded relational database engine that stores a database in a file. It provides SQL and transactions without a separate database server.",
+      "canonical": "non-artificial-intelligence/sqlite/syllabus.json"
     }
   }
 }
