@@ -1089,6 +1089,14 @@
       "cover": "subjects/non-artificial-intelligence/xml/thumbnails/domain-cover.svg",
       "description": "XML is a markup language for representing structured information using nested elements and attributes. It is used for documents, configuration and data exchange.",
       "canonical": "non-artificial-intelligence/xml/syllabus.json"
+    },
+    "cuda-programming": {
+      "title": "CUDA Programming",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/cuda-programming/thumbnails/domain-cover.svg",
+      "description": "CUDA is a parallel computing platform and programming model for NVIDIA GPUs. It enables developers to execute many computational operations concurrently on graphics processors.",
+      "canonical": "artificial-intelligence/cuda-programming/syllabus.json"
     }
   }
 }
