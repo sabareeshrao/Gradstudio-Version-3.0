@@ -23,9 +23,6 @@ function requestedAccount(){if(current!=="home"||new URL(location.href).searchPa
 const css=`
 #gs-site-footer,#gs-site-footer *,#gs-mobile-nav,#gs-mobile-nav *{box-sizing:border-box}
 #gs-site-footer{display:block!important;position:relative;max-width:none;width:100%;margin:48px 0 0;padding:0;background:#f5f5f7;color:#1d1d1f;border:0;border-top:1px solid #e6e6ea;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;text-align:left}
-#gs-site-footer.gs-footer-with-art{margin-top:0;border-top:0}
-#gs-site-footer .gs-footer-art{background:#fff}
-#gs-site-footer .gs-footer-art img{display:block;width:min(100%,1600px);height:auto;margin-inline:auto}
 #gs-site-footer .gs-footer-inner{max-width:1500px;margin:0 auto;padding:35px clamp(20px,3.5vw,52px) 20px}
 #gs-site-footer .gs-footer-brandrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:22px;border-bottom:1px solid #dedee3}
 #gs-site-footer .gs-footer-brand{font-size:23px;font-weight:700;letter-spacing:-.055em;color:#1d1d1f;line-height:1.1}
@@ -52,6 +49,96 @@ const css=`
 
 #gs-mobile-nav :is(a,button):focus-visible,#gs-site-footer :is(a,button):focus-visible{outline:2px solid #e66b24;outline-offset:2px}
 @media(max-width:680px){#gs-site-footer .gs-footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}#gs-site-footer .gs-footer-inner{padding-top:25px}}
+
+#gs-site-footer.gs-footer-with-art{
+  isolation:isolate;
+  margin-top:0;
+  border-top:0;
+  background:#f8faff;
+}
+#gs-site-footer .gs-footer-art{
+  position:absolute;
+  z-index:0;
+  inset:0;
+  width:min(100%,1850px);
+  margin-inline:auto;
+  pointer-events:none;
+}
+#gs-site-footer .gs-footer-art img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:48% 54%;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-inner{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  min-height:clamp(535px,42vw,710px);
+  gap:clamp(16px,2vw,27px);
+  padding-block:clamp(22px,3vw,40px) 20px;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-brandrow{
+  align-items:flex-start;
+  padding-bottom:0;
+  border-bottom:0;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-brandrow > :first-child{
+  padding:9px 13px;
+  border-radius:12px;
+  background:rgb(255 255 255 / 91%);
+  box-shadow:0 2px 12px #091f3920;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-top{
+  background:rgb(255 255 255 / 96%);
+  color:#14243b;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-columns{
+  grid-template-columns:repeat(2,minmax(0,1fr)) minmax(130px,18vw) repeat(2,minmax(0,1fr));
+  align-items:start;
+  gap:clamp(10px,1.5vw,22px);
+  margin-top:auto;
+  padding:0;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-group:nth-child(3){grid-column:4}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom){
+  background:rgb(7 24 46 / 84%);
+  border:1px solid #ffffff52;
+  border-radius:13px;
+  box-shadow:0 5px 16px #081b3331;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-group{
+  padding:clamp(11px,1.4vw,19px);
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-group h2{
+  color:#fff;
+  font-size:13px;
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-group a,.gs-footer-bottom,.gs-footer-bottom a){
+  color:#f0f6ff;
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom) a:hover{
+  color:#fff;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-bottom{
+  padding:10px clamp(12px,1.5vw,20px);
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom) a:focus-visible{
+  outline-color:#ffca9c;
+}
+@media(max-width:850px){
+  #gs-site-footer.gs-footer-with-art .gs-footer-inner{
+    min-height:0;
+  }
+  #gs-site-footer.gs-footer-with-art .gs-footer-columns{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    row-gap:clamp(70px,17vw,135px);
+    margin-top:0;
+  }
+  #gs-site-footer.gs-footer-with-art .gs-footer-group:nth-child(3){grid-column:auto}
+}
 `;
 const style=el("style");style.id="gs-footer-nav-ui21-22-css";style.textContent=css;document.head.append(style);
 function mount(){
