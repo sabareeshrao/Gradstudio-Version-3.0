@@ -318,7 +318,33 @@
 
 .gs-studio-toggle:hover { background: #fff; }
 
-.gs-studio-domains,
+.gs-studio-domains {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, .7vw, 9px);
+  margin-top: 14px;
+  padding: 5px;
+  border: 1px solid #e7ebf0;
+  border-radius: 99px;
+  background: #f7f9fc;
+}
+
+.gs-studio-domain-track {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  gap: clamp(5px, .65vw, 9px);
+  padding: 5px 3px;
+  overflow-x: auto;
+  scroll-padding-inline: 3px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.gs-studio-domain-track::-webkit-scrollbar {
+  display: none;
+}
+
 .gs-studio-links {
   display: flex;
   justify-content: center;
@@ -327,27 +353,45 @@
   margin-top: 15px;
 }
 
-.gs-studio-domains > a,
+.gs-studio-domain-track > a,
 .gs-studio-links > a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   padding: 7px 13px;
-  border: 1px solid #e3e7ed;
+  border: 1px solid #e3e8ef;
   border-radius: 999px;
-  background: #f5f6f8;
-  color: #394454;
+  background: #fff;
+  color: #344258;
   font-size: 12px;
-  font-weight: 530;
+  font-weight: 550;
   text-decoration: none;
 }
 
-.gs-studio-domains a[aria-current],
-.gs-studio-domains a:hover,
+.gs-studio-domain-track > a {
+  flex: none;
+  min-height: 34px;
+  scroll-snap-align: start;
+  white-space: nowrap;
+}
+
+.gs-studio-domain-track a[aria-current] {
+  border-color: #234063;
+  background: #234063;
+  color: #fff;
+}
+
+.gs-studio-domain-track a:not([aria-current]):hover,
 .gs-studio-links a:hover {
   border-color: #cfdded;
   background: #eaf2fb;
   color: #164b80;
+}
+
+.gs-studio-domain-track:focus-visible {
+  outline: 2px solid #1464b1;
+  outline-offset: -2px;
+  border-radius: 20px;
 }
 
 .gs-studio :is(a, button):focus-visible,
@@ -390,7 +434,8 @@
 
 .gs-path-controls[hidden] { display: none; }
 
-.gs-path-controls button {
+.gs-path-controls button,
+.gs-domain-arrow {
   display: grid;
   place-items: center;
   width: 39px;
@@ -405,8 +450,20 @@
   cursor: pointer;
 }
 
-.gs-path-controls button:hover:not(:disabled) { background: #eaf2fb; }
-.gs-path-controls button:disabled { opacity: .42; cursor: default; }
+.gs-domain-arrow {
+  flex: none;
+  width: clamp(32px, 3.2vw, 39px);
+  height: clamp(32px, 3.2vw, 39px);
+  background: #fff;
+}
+
+.gs-domain-arrow[hidden] { display: none; }
+
+.gs-path-controls button:hover:not(:disabled),
+.gs-domain-arrow:hover:not(:disabled) { background: #eaf2fb; }
+
+.gs-path-controls button:disabled,
+.gs-domain-arrow:disabled { opacity: .42; cursor: default; }
 
 .gs-path-cards {
   --path-gap: clamp(10px, 1.6vw, 20px);
@@ -569,7 +626,7 @@
 }
 
 @media (max-width: 600px) {
-  .gs-studio-domains > a:first-child,
+  .gs-studio-domain-track > a:first-child,
   .gs-studio-links > a:first-child { display: inline-flex; }
 }
 

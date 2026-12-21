@@ -88,29 +88,44 @@
   measureArc();
   updateVisibility();
 
+  const connectScrollButtons = (rail, previous, next, travel) => {
+    const update = () => {
+      previous.disabled = rail.scrollLeft <= 2;
+      next.disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 2;
+    };
+
+    const move = direction => {
+      rail.scrollBy({
+        left: travel() * direction,
+        behavior: reducedMotion.matches ? 'instant' : 'smooth',
+      });
+    };
+
+    previous.addEventListener('click', () => move(-1));
+    next.addEventListener('click', () => move(1));
+    rail.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(rail);
+    update();
+  };
+
+  const domains = document.querySelector('.gs-studio-domains');
+  const domainTrack = domains.querySelector('.gs-studio-domain-track');
+  const previousDomain = domains.querySelector('[data-step="-1"]');
+  const nextDomain = domains.querySelector('[data-step="1"]');
+  previousDomain.hidden = false;
+  nextDomain.hidden = false;
+  connectScrollButtons(domainTrack, previousDomain, nextDomain, () => domainTrack.clientWidth * .8);
+
   const careers = document.querySelector('.gs-career-paths');
   const carousel = careers.querySelector('.gs-path-cards');
   const controls = careers.querySelector('.gs-path-controls');
   const previous = controls.querySelector('[data-step="-1"]');
   const next = controls.querySelector('[data-step="1"]');
-
-  const updateControls = () => {
-    previous.disabled = carousel.scrollLeft <= 2;
-    next.disabled = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 2;
-  };
-
-  controls.addEventListener('click', event => {
-    const button = event.target.closest('button[data-step]');
-    if (!button) return;
-
-    const [first, second] = carousel.children;
-    const step = second.offsetLeft - first.offsetLeft;
-    carousel.scrollBy({ left: step * Number(button.dataset.step), behavior: reducedMotion.matches ? 'instant' : 'smooth' });
-  });
   controls.hidden = false;
-  carousel.addEventListener('scroll', updateControls, { passive: true });
-  new ResizeObserver(updateControls).observe(carousel);
-  updateControls();
+  connectScrollButtons(carousel, previous, next, () => {
+    const [first, second] = carousel.children;
+    return second.offsetLeft - first.offsetLeft;
+  });
 
   const dialog = careers.querySelector('.gs-path-dialog');
   const title = dialog.querySelector('#gs-path-title');
