@@ -972,15 +972,6 @@
       "allocationStatus": "section-titles-planned"
     },
     {
-      "id": "SUB-111",
-      "domainId": "DOM-NON-AI",
-      "category": "Business Intelligence and Productivity",
-      "slug": "google-sheets",
-      "title": "Google Sheets",
-      "syllabus": "non-artificial-intelligence/google-sheets/syllabus.json",
-      "allocationStatus": "section-titles-planned"
-    },
-    {
       "id": "SUB-112",
       "domainId": "DOM-NON-AI",
       "category": "Computer Science and Engineering",

@@ -169,9 +169,34 @@ for (const [slug, subject] of Object.entries(subjects)) {
 const prototypeCatalog = await readJSON(join(project, "site/templates/subject-overview/prototype-catalog.json"));
 const stagedCatalog = Object.fromEntries(Object.entries(subjects).map(([slug, subject]) =>
   [slug, { ...subject, availability: "published" }]));
+const subjectCatalog = { ...prototypeCatalog.subjects, ...stagedCatalog };
 await writeFile(join(temporary, "templates/subject-overview/catalog.json"),
-  JSON.stringify({ subjects: { ...prototypeCatalog.subjects, ...stagedCatalog } })+"\n");
+  JSON.stringify({ subjects: subjectCatalog })+"\n");
 await rm(join(temporary, "templates/subject-overview/prototype-catalog.json"));
+
+// Keep the search UI's curated labels, links and AI tools, but take subject
+// membership from the catalog that serves the curriculum pages.
+const searchHomepage = join(temporary, "templates/homepage-coverflow/index.html");
+const searchHtml = await readFile(searchHomepage, "utf8");
+const searchList = /(<script id="gs-dev-ui02-global-search">\(\(\)=>\{const entries=)(\[[^\r\n]*\])(?=,aliases=\{)/;
+const searchSlot = searchHtml.match(searchList);
+if (!searchSlot) throw new Error("Homepage search entries are missing.");
+const searchEntries = JSON.parse(searchSlot[2]).filter(entry =>
+  entry.area === "AI tools" || Object.hasOwn(subjectCatalog, entry.slug));
+const indexedSubjects = new Set(searchEntries.filter(entry => entry.area !== "AI tools").map(entry => entry.slug));
+for (const [slug, subject] of Object.entries(subjectCatalog)) {
+  if (indexedSubjects.has(slug)) continue;
+  searchEntries.push({
+    slug,
+    name: subject.title,
+    category: subject.category,
+    area: subject.domain === "artificial-intelligence" ? "Intelligence" : "Engineering",
+    href: "/templates/subject-overview/?subject=" + encodeURIComponent(slug),
+    img: subject.cover ? "/" + subject.cover : undefined,
+  });
+}
+const embeddedSearch = JSON.stringify(searchEntries).replace(/</g, "\\u003c");
+await writeFile(searchHomepage, searchHtml.replace(searchList, (_, prefix) => prefix + embeddedSearch));
 await writeFile(join(temporary, "templates/homepage-coverflow/published-learning-lessons.json"),
   JSON.stringify({ sourceCommit: commit, subjects: lessonIndex })+"\n");
 

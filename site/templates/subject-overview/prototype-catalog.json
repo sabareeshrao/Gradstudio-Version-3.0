@@ -687,14 +687,6 @@
       "description": "Power BI is a business intelligence platform for connecting data sources, building data models and creating interactive reports and dashboards.",
       "availability": "pending"
     },
-    "google-sheets": {
-      "title": "Google Sheets",
-      "domain": "non-artificial-intelligence",
-      "category": "Business Intelligence and Productivity",
-      "cover": "subjects/non-artificial-intelligence/google-sheets/thumbnails/domain-cover.svg",
-      "description": "",
-      "availability": "pending"
-    },
     "raspberry-pi": {
       "title": "Raspberry Pi",
       "domain": "non-artificial-intelligence",
