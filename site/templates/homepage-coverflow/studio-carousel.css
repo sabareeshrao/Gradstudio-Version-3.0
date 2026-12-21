@@ -1,0 +1,214 @@
+.gs-studio {
+  container-type: inline-size;
+  color: #202020;
+  margin: clamp(48px, 6vw, 88px) auto;
+  max-width: 1480px;
+  scroll-margin-top: 90px;
+  text-align: center;
+}
+
+.gs-studio h2 {
+  margin: 0 0 clamp(16px, 2vw, 28px);
+  font-size: clamp(43px, 6.5vw, 92px);
+  font-weight: 780;
+  line-height: .98;
+  letter-spacing: -.068em;
+}
+
+.gs-studio-panel {
+  --studio-inset: clamp(13px, 2.5cqw, 34px);
+  --studio-gap: clamp(10px, 1.25cqw, 16px);
+  background: #0d0e10;
+  color: #f4f5f6;
+  border: 1px solid #242629;
+  border-radius: clamp(16px, 2cqw, 27px);
+  box-shadow: 0 10px 36px -20px #171a2347;
+  padding: clamp(15px, 2.3cqw, 30px) 0 12px;
+  text-align: left;
+}
+
+.gs-studio-row {
+  --studio-tile-width: clamp(188px, 23.5cqw, 304px);
+  --studio-duration: 56s;
+  min-width: 0;
+}
+
+.gs-studio-row--engineering {
+  --studio-tile-width: clamp(153px, 18.9cqw, 248px);
+  --studio-duration: 48s;
+  margin-top: clamp(12px, 1.6cqw, 22px);
+}
+
+.gs-studio-row-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 32px;
+  margin: 0 var(--studio-inset) 10px;
+}
+
+.gs-studio-row--engineering .gs-studio-row-heading {
+  border-top: 1px solid #ffffff21;
+  padding-top: clamp(10px, 1.2cqw, 17px);
+}
+
+.gs-studio-row-heading h3 {
+  margin: 0;
+  color: inherit;
+  font-size: clamp(14px, 1.45cqw, 20px);
+  font-weight: 660;
+  line-height: 1.3;
+}
+
+.gs-studio-toggle {
+  flex: none;
+  padding: 7px 10px;
+  border: 1px solid #55585e;
+  border-radius: 7px;
+  background: #1d1f22;
+  color: #f4f5f6;
+  font-weight: 550;
+  line-height: 1.2;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.gs-studio-toggle:hover {
+  background: #2c2f34;
+}
+
+.gs-studio-viewport {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #606269 transparent;
+}
+
+.gs-studio-track {
+  box-sizing: content-box;
+  width: max-content;
+  min-width: 100%;
+  display: flex;
+  padding: 3px 0 5px var(--studio-inset);
+}
+
+.gs-studio-gallery {
+  display: flex;
+  flex: none;
+  gap: var(--studio-gap);
+  padding-inline-end: var(--studio-gap);
+}
+
+.gs-studio-tile {
+  display: flex;
+  flex: 0 0 var(--studio-tile-width);
+  flex-direction: column;
+  gap: 7px;
+  width: var(--studio-tile-width);
+  color: #e4e5ea;
+  font-size: clamp(12px, 1.1cqw, 15px);
+  font-weight: 580;
+  line-height: 1.3;
+  text-decoration: none;
+  border-radius: 8px;
+  padding-bottom: 3px;
+}
+
+.gs-studio-tile:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.gs-studio-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #1b1d21;
+  border-radius: clamp(7px, 1cqw, 12px);
+}
+
+.gs-studio-panel :is(a, button):focus-visible {
+  outline: 2px solid #e6c394;
+  outline-offset: 2px;
+}
+
+.gs-studio-gallery[aria-hidden="true"] {
+  display: none;
+}
+
+@keyframes gs-studio-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gs-studio-panel[data-ready] .gs-studio-row:not(:has(.gs-studio-tile:focus-visible)) .gs-studio-viewport {
+    overflow-x: clip;
+  }
+
+  .gs-studio-panel[data-ready] .gs-studio-row:not(:has(.gs-studio-tile:focus-visible)) .gs-studio-track {
+    min-width: 0;
+    margin-inline-start: var(--studio-inset);
+    padding-inline-start: 0;
+    animation: gs-studio-scroll var(--studio-duration) linear infinite paused;
+  }
+
+  .gs-studio-panel[data-ready] .gs-studio-row:not(:has(.gs-studio-tile:focus-visible)) .gs-studio-gallery[aria-hidden="true"] {
+    display: flex;
+  }
+
+  .gs-studio-panel[data-visible]:not([data-paused]) .gs-studio-row:not(:has(.gs-studio-tile:focus-visible)) .gs-studio-track {
+    animation-play-state: running;
+  }
+}
+
+@media (hover: hover) {
+  .gs-studio-panel[data-visible]:not([data-paused]) .gs-studio-row:has(.gs-studio-tile:hover) .gs-studio-track {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gs-studio-panel .gs-studio-toggle {
+    display: none;
+  }
+}
+
+.gs-studio-description {
+  margin: clamp(16px, 2.1vw, 27px) auto 0;
+  max-width: 39ch;
+  color: #373a40;
+  font-size: clamp(16px, 1.7vw, 23px);
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
+.gs-studio-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.gs-studio-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #d9dade;
+  color: #232426;
+  font-size: 12px;
+  font-weight: 640;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.gs-studio-links a:hover {
+  border-color: #232426;
+  background: #232426;
+  color: #fff;
+}
