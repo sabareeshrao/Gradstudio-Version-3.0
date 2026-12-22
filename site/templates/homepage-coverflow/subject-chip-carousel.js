@@ -99,6 +99,7 @@
     }
   }
   mobile.addEventListener('change', sync);
+  window.addEventListener('resize', sync, { passive: true });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync, { once: true });
   else sync();
 })();

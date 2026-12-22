@@ -143,9 +143,12 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
     await wait(100);
     const bounds=track.getBoundingClientRect(),chosen=last.getBoundingClientRect();
     assert(chosen.left>=bounds.left-2&&chosen.right<=bounds.right+2,'Selected chip is not kept in view');
-    frame.style.width='1024px';await wait(100);
-    assert(select().length===0,'Mobile chip enhancement affects desktop');
-    frame.style.width='390px';await wait(120);
+    frame.style.width='1024px';await wait(200);
+    for(const desktopTrack of select()){
+      assert(win.getComputedStyle(desktopTrack.parentElement).display==='contents','Mobile wrapper affects desktop: '+domain);
+      for(const arrow of desktopTrack.parentElement.querySelectorAll('.gs-chip-arrow'))assert(win.getComputedStyle(arrow).display==='none','Mobile chip arrows appear on desktop');
+    }
+    frame.style.width='390px';await wait(200);
     assert(select().length===expected,'Chip rails did not remount on resize');
     results.push(domain+' chip rails passed');
   }

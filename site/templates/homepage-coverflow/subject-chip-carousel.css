@@ -1,5 +1,8 @@
 /* Compact subject selectors on Explore Intelligence and Explore Engineering.
    A native, single-row swipe rail on phone/tablet; desktop remains untouched. */
+/* Even during a viewport transition the mobile wrapper must not change desktop layout. */
+body[data-gs-ui06="explore"] .gs-chip-slider { display: contents; }
+body[data-gs-ui06="explore"] .gs-chip-arrow { display: none; }
 @media (max-width: 800px) {
   body[data-gs-ui06="explore"] .gs-chip-slider {
     display: flex;
