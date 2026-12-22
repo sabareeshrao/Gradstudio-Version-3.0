@@ -155,6 +155,11 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
       }
     }
     frame.style.width='390px';await wait(200);
+    // Headless virtual-time can delay the iframe's native resize event.
+    // Flush its new geometry and exercise the actual registered resize handler.
+    doc.documentElement.getBoundingClientRect();
+    win.dispatchEvent(new win.Event('resize'));
+    await wait(100);
     const track=select()[0],wrapper=track.parentElement;
     track.getBoundingClientRect();await wait(200);
     const chips=[...track.querySelectorAll(':scope > button')],last=chips[chips.length-1];
