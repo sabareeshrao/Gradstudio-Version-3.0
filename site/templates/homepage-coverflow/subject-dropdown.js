@@ -9,35 +9,8 @@
   </button>
 </div>
 <p class="gs-subject-dropdown-status" role="status" hidden></p>
-<ul class="gs-subject-dropdown-list" role="list"></ul>`;
-  // Small category icons share the same size and never make image requests.
-  const ICONS = {
-    brain: '<path d="M8 4.6a2.6 2.6 0 0 0-4.8-1.2c-.2.4-.3.9-.2 1.4a2.6 2.6 0 0 0-1.1 4.5 2.5 2.5 0 0 0 3 3.2A1.8 1.8 0 0 0 8 13m0-8.4a2.6 2.6 0 0 1 4.8-1.2c.2.4.3.9.2 1.4a2.6 2.6 0 0 1 1.1 4.5 2.5 2.5 0 0 1-3 3.2A1.8 1.8 0 0 1 8 13m0-8.4V13M4 7c0 .9.5 1.5 1.3 1.7M12 7c0 .9-.5 1.5-1.3 1.7"/>',
-    code: '<path d="M5.3 4.5 2 8l3.3 3.5m5.4-7L14 8l-3.3 3.5M9.5 3l-3 10"/>',
-    database: '<ellipse cx="8" cy="4" rx="4.8" ry="2"/><path d="M3.2 4v8c0 2.8 9.6 2.8 9.6 0V4M3.2 8c0 2.8 9.6 2.8 9.6 0"/>',
-    cloud: '<path d="M5.2 12h6.5a2.8 2.8 0 0 0 .4-5.6A4 4 0 0 0 4.3 7 2.5 2.5 0 0 0 5.2 12Z"/>',
-    chart: '<path d="M2.5 2.8v10.5h11M5.5 10l2.8-3.4 2.3 1.8 2.9-3.5"/>',
-    chip: '<rect x="4" y="4" width="8" height="8" rx="1.1"/><path d="M6 2v2m4-2v2m-4 8v2m4-2v2m2-8h2m-2 4h2M2 6h2m-2 4h2"/><rect x="6.5" y="6.5" width="3" height="3" rx=".4"/>',
-    shield: '<path d="M8 2 3 4.3v3.2c0 3.2 2 5.4 5 6.5 3-1.1 5-3.3 5-6.5V4.3L8 2Z"/><path d="m6.2 8 1.2 1.3 2.5-2.5"/>',
-    window: '<rect x="2" y="3" width="12" height="10" rx="1.2"/><path d="M2 6h12m-8 2.5L4.6 10 6 11.4m4-2.9 1.4 1.5-1.4 1.4"/>',
-    terminal: '<rect x="2" y="3" width="12" height="10" rx="1.2"/><path d="m5 6 2 2-2 2m4 0h2"/>',
-    book: '<path d="M8 4.5c-2-1.8-4.1-1.8-6-1v8.4c1.9-.8 4-.8 6 1 2-1.8 4.1-1.8 6-1V3.5c-1.9-.8-4-.8-6 1Zm0 0v8.4"/>'
-  };
-
-  function iconKind(subject) {
-    const category = subject.category || "";
-    if (subject.domain === "artificial-intelligence") return /Infrastructure|Frameworks|Coding/.test(category) ? "chip" : "brain";
-    if (/Security/.test(category)) return "shield";
-    if (/Storage|Databases/.test(category)) return "database";
-    if (/Cloud/.test(category)) return "cloud";
-    if (/Data|Mathematics/.test(category)) return "chart";
-    if (/Architecture|Hardware/.test(category)) return "chip";
-    if (/Languages|API/.test(category)) return "code";
-    if (/Web|Application|Mobile/.test(category)) return "window";
-    if (/DevOps/.test(category)) return "terminal";
-    return "book";
-  }
-
+<div class="gs-subject-dropdown-letters" role="group" aria-label="Jump to a letter"></div>
+<div class="gs-subject-dropdown-list" tabindex="0" aria-label="Subjects by letter" role="region"></div>`;
   const script = document.currentScript;
   const header = document.querySelector("[data-subject-navigation]");
   if (!header || window.top !== window.self) return;
@@ -54,9 +27,10 @@
   const explore = panel.querySelector(".gs-subject-dropdown-explore");
   const closeButton = panel.querySelector("button");
   const status = panel.querySelector("[role=status]");
-  const list = panel.querySelector("ul");
+  const letters = panel.querySelector(".gs-subject-dropdown-letters");
+  const list = panel.querySelector(".gs-subject-dropdown-list");
   const catalogURL = new URL("../subject-overview/catalog.json", script.src);
-  const alphabet = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+  const alphabet = new Intl.Collator("en", { sensitivity: "base", numeric: true, ignorePunctuation: true });
   let catalog;
   let lists;
   let activeTrigger = null;
@@ -72,10 +46,11 @@
           const entries = Object.entries(data.subjects).sort(
             ([, a], [, b]) => alphabet.compare(a.title, b.title)
           );
-          lists = new Map(triggers.map(trigger => [trigger.dataset.subjectDomain, []]));
-          for (const [slug, subject] of entries) {
-            lists.get(subject.domain)?.push(subjectItem(slug, subject));
-          }
+          lists = new Map(triggers.map(trigger => {
+            const domain = trigger.dataset.subjectDomain;
+            const subjects = entries.filter(([, subject]) => subject.domain === domain);
+            return [domain, buildDirectory(subjects)];
+          }));
           return lists;
         })
         .catch(error => {
@@ -93,19 +68,55 @@
     url.searchParams.set("subject", slug);
     link.href = url.href;
 
-    const icon = document.createElement("span");
-    const kind = iconKind(subject);
-    icon.className = "gs-subject-dropdown-icon";
-    icon.dataset.iconKind = kind;
-    icon.setAttribute("aria-hidden", "true");
-    icon.innerHTML = '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">' + ICONS[kind] + "</svg>";
-    link.append(icon);
-
     const label = document.createElement("span");
     label.textContent = subject.title;
     link.append(label);
     item.append(link);
     return item;
+  }
+
+  function headingFor(title) {
+    const normalized = title.normalize("NFD").replace(/\p{M}/gu, "");
+    const first = normalized.match(/[\p{L}\p{N}]/u)?.[0] || "#";
+    return /\p{N}/u.test(first) ? "0–9" : first.toLocaleUpperCase("en");
+  }
+
+  function buildDirectory(subjects) {
+    const byLetter = new Map();
+    for (const [slug, subject] of subjects) {
+      const letter = headingFor(subject.title);
+      if (!byLetter.has(letter)) byLetter.set(letter, []);
+      byLetter.get(letter).push(subjectItem(slug, subject));
+    }
+
+    const groups = [];
+    const shortcuts = [];
+    const initials = [...byLetter.keys()].sort(alphabet.compare);
+    for (const letter of initials) {
+      const group = document.createElement("section");
+      const heading = document.createElement("h3");
+      const items = document.createElement("ul");
+      group.className = "gs-subject-letter-group";
+      heading.textContent = letter;
+      items.setAttribute("role", "list");
+      items.append(...byLetter.get(letter));
+      group.append(heading, items);
+      groups.push(group);
+
+      const shortcut = document.createElement("button");
+      shortcut.type = "button";
+      shortcut.textContent = letter;
+      shortcut.setAttribute("aria-label", "Jump to " + letter);
+      shortcut.addEventListener("click", () => {
+        if (shortcut.matches(":focus-visible")) {
+          group.querySelector("a").focus({ preventScroll: true });
+        }
+        const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+        list.scrollTo({ top: group.offsetTop - 8, behavior: reducedMotion ? "instant" : "smooth" });
+      });
+      shortcuts.push(shortcut);
+    }
+    return { groups, shortcuts };
   }
 
   function close(restoreFocus = false) {
@@ -118,11 +129,12 @@
     if (restoreFocus) trigger.focus({ preventScroll: true });
   }
 
-  function showList(items) {
-    list.replaceChildren(...items);
+  function showList({ groups, shortcuts }) {
+    letters.replaceChildren(...shortcuts);
+    list.replaceChildren(...groups);
     list.scrollTop = 0;
-    status.hidden = items.length > 0;
-    if (!items.length) status.textContent = "No subjects are listed yet.";
+    status.hidden = groups.length > 0;
+    if (!groups.length) status.textContent = "No subjects are listed yet.";
   }
 
   function open(trigger) {
@@ -137,6 +149,7 @@
     if (lists) {
       showList(lists.get(domain));
     } else {
+      letters.replaceChildren();
       list.replaceChildren();
       status.textContent = "Loading subjects…";
       status.hidden = false;

@@ -43,8 +43,36 @@ function filter(){
  status.textContent=term?visible+' matching '+(visible===1?'section':'sections')+' · '+chapterMatches+' '+(chapterMatches===1?'chapter':'chapters'):'';
  syncExpand();
 }
+function setupCurriculumScroll(){
+ const root=document.documentElement;
+ const desktop=matchMedia('(min-width: 701px) and (min-height: 520px)');
+ const page=$('subject-page');
+ const top=document.querySelector('.top');
+ const crumb=page.querySelector('.crumb');
+ const layout=page.querySelector('.layout');
+ const overview=page.querySelector('.overview');
+
+ function sync(){
+  const padding=parseFloat(getComputedStyle(layout).paddingBlockEnd);
+  const available=window.innerHeight-top.offsetHeight-crumb.offsetHeight-padding;
+  // At short heights or high zoom, keep the full overview accessible in page flow.
+  const fits=desktop.matches&&overview.offsetHeight<=available;
+  if(fits)root.dataset.curriculumScroll='list';
+  else if(root.dataset.curriculumScroll){
+   delete root.dataset.curriculumScroll;
+   container.scrollTop=0;
+  }
+ }
+
+ sync();
+ window.addEventListener('resize',sync,{passive:true});
+ if('ResizeObserver' in window){
+  const observer=new ResizeObserver(sync);
+  for(const element of [top,crumb,overview])observer.observe(element);
+ }
+}
 function showCurriculum(){
- if(getComputedStyle(container).overflowY==='auto'){
+ if(document.documentElement.dataset.curriculumScroll==='list'){
   container.scrollTop=0;
   container.focus({preventScroll:true});
  }else $('curriculum').scrollIntoView({block:'start'});
@@ -86,6 +114,7 @@ async function boot(){
   $('start').removeAttribute('href');$('start').setAttribute('aria-disabled','true');$('syllabus').hidden=true;search.disabled=true;
  }else{$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;}
  search.value=query.get('q')||'';mount(model);$('loading').hidden=true;$('subject-page').hidden=false;
+ setupCurriculumScroll();
  window.gsPersonalLibrary?.recordSubject({id:'subject:'+subject.domain+'/'+slug,title:subject.title,href:location.href.split('#')[0],image:cover.src});
 }
 boot().catch(error=>{$('loading').hidden=true;$('load-error').hidden=false;$('error-message').textContent=error.message||'Reload to try again.';});
