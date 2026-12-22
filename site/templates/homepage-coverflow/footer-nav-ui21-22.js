@@ -125,8 +125,9 @@ const end=el("div","gs-footer-bottom");end.append(el("span","","© 2026 GradStud
 function mount(){
 const footer=makeFooter();
 const main=document.querySelector("main");const existing=main?.querySelector("footer.footer")|| (current==="library"?main?.querySelector("footer"):null);if(existing)existing.remove();if(main)main.after(footer);else document.body.append(footer);
-const touch=(navigator.maxTouchPoints||0)>0,coarse=matchMedia("(any-pointer: coarse)").matches,small=Math.min(screen.width||Infinity,screen.height||Infinity)<=1100;
-const isMobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||((touch||coarse)&&small);
+// iPadOS can identify as a Mac when requesting the desktop site.
+const isIPadOS=navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;
+const isMobile=navigator.userAgentData?.mobile===true||/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||isIPadOS;
 if(isMobile){const nav=el("div");nav.id="gs-mobile-nav";nav.setAttribute("role","navigation");nav.setAttribute("aria-label","Mobile navigation");const row=el("div","gs-tab-row");for(const [key,label,p] of [["home","Home",home],["ai","Intelligence",routes.ai],["eng","Engineering",routes.eng],["library","Library",routes.library],["account","Account",account]]){const a=link(label,p);a.className="gs-tab";a.textContent="";a.innerHTML=svg(key);a.append(el("span","",label));if(key===current)a.setAttribute("aria-current","page");row.append(a)}nav.append(row);document.body.append(nav);const spacer=el("div");spacer.setAttribute("aria-hidden","true");document.body.append(spacer);
 
 function sync(){const v=window.visualViewport,scale=Math.max(.1,v?.scale||1),width=v?.width||innerWidth,height=v?.height||innerHeight;const focused=!!document.activeElement?.matches("input:not([type=button]):not([type=checkbox]):not([type=radio]),textarea,[contenteditable=true]");const searchActive=document.body.classList.contains("gs-search-active");nav.hidden=!!document.fullscreenElement||focused||searchActive;nav.style.setProperty("--gs-tab-width",width*scale+"px");nav.style.setProperty("--gs-tab-scale",String(1/scale));nav.style.setProperty("--gs-tab-left",(v?.offsetLeft||0)+"px");nav.style.setProperty("--gs-tab-top",((v?.offsetTop||0)+height)+"px");spacer.style.height=nav.hidden?"0px":nav.offsetHeight/scale+"px"}

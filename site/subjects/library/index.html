@@ -46,4 +46,4 @@ new MutationObserver(records=>{if(records.some(r=>r.target!==controls)){desired=
 controllers.push(()=>{desired=null;rail.scrollLeft=0;sync()});sync();
 }
 document.querySelectorAll(".category").forEach(mount);document.getElementById("library-query").addEventListener("input",()=>controllers.forEach(reset=>reset()));document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>controllers.forEach(reset=>reset())));
-})();</script><script src="../../templates/homepage-coverflow/touch-swipe-ui20.js?v=20"></script><script src="../../templates/homepage-coverflow/footer-nav-ui21-22.js?v=legal-1"></script></body></html>
+})();</script><script src="../../templates/homepage-coverflow/touch-swipe-ui20.js?v=20"></script><script src="../../templates/homepage-coverflow/footer-nav-ui21-22.js?v=mobile-only"></script></body></html>
