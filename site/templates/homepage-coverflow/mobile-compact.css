@@ -332,7 +332,7 @@ body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;pad
 }
 @media(max-width:800px){
   body[data-gs-ui06="home"] #gs-research-papers .gs-research-rail{
-    --paper-height:clamp(172px,36cqw,248px);
+    --paper-height:clamp(180px,37cqw,248px);
     --cover-width:calc(var(--paper-height) * 9 / 14);
     --detail-width:clamp(156px,43cqw,240px);
     --paper-gap:8px;
