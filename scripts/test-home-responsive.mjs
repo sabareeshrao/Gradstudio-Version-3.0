@@ -108,12 +108,12 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
         const wrapper=track.parentElement,box=track.getBoundingClientRect(),chips=[...track.querySelectorAll(':scope > button')];
         assert(chips.length>=2,'Empty chip slider');
         const first=chips[0].getBoundingClientRect();
-        assert(win.getComputedStyle(track).flexWrap==='nowrap'&&win.getComputedStyle(track).overflowX==='auto','Chips are not independently swipeable');
+        assert(win.getComputedStyle(track).display==='flex'&&win.getComputedStyle(track).flexWrap==='nowrap'&&win.getComputedStyle(track).overflowX==='auto','Chips are not independently swipeable: '+domain+' / '+track.closest('.collection')?.id);
         assert(box.width>0&&box.width<=wrapper.clientWidth+1,'Chip slider overflows its container');
-        assert(box.height<=40,'Chip slider is bulky at '+width);
+        assert(box.height<=40,'Chip slider is bulky at '+width+' / '+domain+' / '+track.closest('.collection')?.id+' / '+box.height);
         for(const chip of chips){
           const r=chip.getBoundingClientRect();
-          assert(Math.abs(r.top-first.top)<1&&r.height<=31,'Chip wraps or is oversized at '+width);
+          assert(Math.abs(r.top-first.top)<1&&r.height<=31,'Chip wraps or is oversized at '+width+' / '+domain+' / '+track.closest('.collection')?.id+' / '+r.height);
           assert(win.getComputedStyle(chip).whiteSpace==='nowrap','Chip label wraps');
         }
       }
