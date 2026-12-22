@@ -287,10 +287,10 @@
   place-items: center;
   min-height: 44px;
   padding: 7px clamp(5px, 1cqw, 14px);
-  border: 1px solid #ccd4df;
+  border: 1px solid transparent;
   border-radius: 999px;
-  background: #fff;
-  color: #18263b;
+  background: var(--studio-chip-background);
+  color: #fff;
   box-shadow: 0 3px 9px rgb(24 35 55 / 9%);
   font-size: clamp(12px, 1.15cqw, 15px);
   font-weight: 600;
@@ -299,10 +299,19 @@
   text-decoration: none;
 }
 
+.gs-studio-action--intelligence {
+  --studio-chip-background: #9f2c37;
+  --studio-chip-hover: #84222d;
+}
+
+.gs-studio-action--engineering {
+  --studio-chip-background: #2455a4;
+  --studio-chip-hover: #1b4488;
+}
+
 .gs-studio-actions a:hover {
-  background: #edf3fc;
-  border-color: #a3b7d1;
-  color: #153c71;
+  background: var(--studio-chip-hover);
+  color: #fff;
 }
 
 .gs-studio-actions a:focus-visible {
