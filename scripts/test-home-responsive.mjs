@@ -120,12 +120,22 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
     const next=wrapper.querySelector('.gs-chip-arrow--next');
     const feature=doc.querySelector(domain==='intelligence'?'#row-1 .open-selected':'.eng-fan-label a');
     const startingHref=feature.href;
+    const featureCards=[...doc.querySelectorAll(domain==='intelligence'?'#row-1 .fan-card':'.eng-fan .eng-fan-card')];
+    assert(featureCards.length===chips.length,'Selector and featured card counts differ for '+domain);
     assert(!next.hidden&&!next.disabled&&track.scrollWidth>track.clientWidth,'Missing scroll affordance for '+domain);
     next.click();await wait(100);
     assert(track.scrollLeft>2,'Chip carousel next control does not scroll');
     assert(chips[0].getAttribute('aria-pressed')==='true','Scrolling unexpectedly changes the featured subject');
     last.click();await wait(150);
-    assert(last.getAttribute('aria-pressed')==='true'&&feature.href!==startingHref,'Chip selection does not open the selected featured subject');
+    assert(last.getAttribute('aria-pressed')==='true'&&feature.href!==startingHref,'Chip selection does not open the selected featured subject: '+domain+' / '+last.textContent+' / '+last.getAttribute('aria-pressed')+' / '+feature.href);
+    for(let i=0;i<chips.length;i++){
+      chips[i].click();await wait(25);
+      assert(chips[i].getAttribute('aria-pressed')==='true','Wrong active chip: '+domain+' / '+chips[i].textContent);
+      const actual=new URL(feature.href),expectedHref=new URL(featureCards[i].href);
+      const subject=url=>url.searchParams.get('subject')||url.pathname.split('/').filter(Boolean).slice(-2,-1)[0];
+      assert(subject(actual)===subject(expectedHref),'Featured link does not match chip: '+domain+' / '+chips[i].textContent);
+    }
+    await wait(100);
     const bounds=track.getBoundingClientRect(),chosen=last.getBoundingClientRect();
     assert(chosen.left>=bounds.left-2&&chosen.right<=bounds.right+2,'Selected chip is not kept in view');
     frame.style.width='1024px';await wait(100);
