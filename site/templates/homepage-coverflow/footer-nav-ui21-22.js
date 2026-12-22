@@ -76,11 +76,6 @@ const css=`
   z-index:1;
   padding-top:var(--footer-art-space);
 }
-#gs-site-footer.gs-footer-with-art :is(.gs-footer-brand,.gs-footer-sub,.gs-footer-group h2,.gs-footer-group a,.gs-footer-top,.gs-footer-bottom,.gs-footer-bottom a){
-  paint-order:stroke fill;
-  -webkit-text-stroke:1.6px #071627;
-  text-shadow:0 1px 2px #071627;
-}
 #gs-site-footer.gs-footer-with-art :is(.gs-footer-brandrow,.gs-footer-bottom){
   border-color:rgb(255 255 255 / 32%);
 }
