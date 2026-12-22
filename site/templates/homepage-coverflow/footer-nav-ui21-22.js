@@ -51,31 +51,82 @@ const css=`
 @media(max-width:680px){#gs-site-footer .gs-footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}#gs-site-footer .gs-footer-inner{padding-top:25px}}
 
 #gs-site-footer.gs-footer-with-art{
+  --footer-art-space:clamp(185px,20vw,340px);
+  --footer-art-shade:#102236;
+  isolation:isolate;
   margin-top:0;
   border-top:0;
-  background:#fff;
+  background:var(--footer-art-shade);
 }
 #gs-site-footer .gs-footer-art{
-  width:min(100%,1850px);
-  margin-inline:auto;
+  position:absolute;
+  z-index:0;
+  inset:0;
   pointer-events:none;
 }
 #gs-site-footer .gs-footer-art img{
   display:block;
   width:100%;
-  height:auto;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
 }
-#gs-site-footer .gs-footer-copyright{
+#gs-site-footer .gs-footer-art::after{
+  content:"";
   position:absolute;
-  inset-inline:0;
-  inset-block-end:clamp(5px,1.35vw,22px);
-  margin:0;
-  color:#f8fbff;
-  text-align:center;
-  font-size:clamp(11px,1.1vw,15px);
-  font-weight:570;
-  line-height:1.2;
-  text-shadow:0 1px 2px #07172b,0 1px 5px #07172b;
+  inset:0;
+  background:linear-gradient(
+    to bottom,
+    transparent calc(var(--footer-art-space) - 110px),
+    rgb(16 34 54 / 68%) var(--footer-art-space),
+    rgb(16 34 54 / 76%) 100%
+  );
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-inner{
+  position:relative;
+  z-index:1;
+  padding-top:var(--footer-art-space);
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-brandrow,.gs-footer-bottom){
+  border-color:rgb(255 255 255 / 32%);
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-brand,.gs-footer-group h2){
+  color:#fff;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-brand span{
+  color:#ffab75;
+}
+#gs-site-footer.gs-footer-with-art :is(.gs-footer-sub,.gs-footer-bottom,.gs-footer-top,.gs-footer-group a,.gs-footer-bottom a){
+  color:#eaf2fc;
+}
+#gs-site-footer.gs-footer-with-art .gs-footer-top{
+  background:none;
+  border:0;
+  border-radius:0;
+  padding-inline:0;
+}
+#gs-site-footer.gs-footer-with-art :is(a,.gs-footer-top):hover{
+  color:#fff;
+  text-decoration:underline;
+}
+#gs-site-footer.gs-footer-with-art :is(a,button):focus-visible{
+  outline-color:#ffbf95;
+}
+@media(max-width:680px){
+  #gs-site-footer.gs-footer-with-art{
+    --footer-art-space:clamp(188px,44vw,265px);
+  }
+  #gs-site-footer .gs-footer-art{
+    height:min(100%,440px);
+  }
+  #gs-site-footer .gs-footer-art::after{
+    background:linear-gradient(
+      to bottom,
+      transparent calc(var(--footer-art-space) - 105px),
+      rgb(16 34 54 / 68%) var(--footer-art-space),
+      var(--footer-art-shade) 100%
+    );
+  }
 }
 
 `;
@@ -87,7 +138,6 @@ function makeFooter(){
   if(art instanceof HTMLTemplateElement){
     footer.classList.add("gs-footer-with-art");
     footer.append(art.content.cloneNode(true));
-    return footer;
   }
 const inner=el("div","gs-footer-inner"),brandrow=el("div","gs-footer-brandrow"),brandbox=el("div"),brand=link("GradStudio",home);brand.className="gs-footer-brand";brand.append(el("span","", "."));brandbox.append(brand,el("div","gs-footer-sub","The engineering library"));const top=el("button","gs-footer-top","Back to top ↑");top.type="button";top.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"}));brandrow.append(brandbox,top);const columns=el("div","gs-footer-columns");for(const [heading,items] of groups){const group=el("div","gs-footer-group");group.append(el("h2","",heading));for(const [label,p] of items)group.append(link(label,p));columns.append(group)}
 const end=el("div","gs-footer-bottom");end.append(el("span","","© 2026 GradStudio"),el("span","","Developer Playground"));const source=el("a","","Source repository ↗");source.href="https://github.com/sabareeshrao/Gradstudio-Version-3.0";source.target="_blank";source.rel="noopener noreferrer";end.append(source);inner.append(brandrow,columns,end);footer.append(inner);
