@@ -121,3 +121,11 @@
 }
 @media(max-width:800px){#gs-research-papers{padding:42px 18px 32px}}
 @media(prefers-reduced-motion:reduce){#gs-research-papers .gs-research-card,#gs-research-papers .gs-research-detail{transition:none!important}}
+
+/* Covers and the expanded details are direct links to the paper's lessons. */
+#gs-research-papers .gs-research-cover{text-decoration:none}
+#gs-research-papers .gs-research-detail{position:relative}
+#gs-research-papers .gs-research-read{position:static}
+#gs-research-papers .gs-research-read::after{content:"";position:absolute;inset:0;cursor:pointer}
+#gs-research-papers .gs-research-read:focus-visible::after{outline:2px solid #e66b24;outline-offset:-3px}
+#gs-research-papers .gs-research-cover:hover img{filter:brightness(1.05)}

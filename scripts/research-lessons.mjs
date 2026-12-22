@@ -103,7 +103,10 @@ export async function publishResearchLessons(content, output, sourceCommit) {
     const id = "ID-" + number;
     const href = overviewLinks[id];
     if (!href) return card;
-    return card.replace(/<a class="gs-research-read"[^>]*>[\s\S]*?<\/a>/,
+    return card.replace(/<a class="gs-research-cover"[^>]*>/, tag =>
+      tag.replace(/href="[^"]*"/, 'href="' + href + '"')
+        .replace(/ target="_blank" rel="noopener noreferrer"/, ""))
+      .replace(/<a class="gs-research-read"[^>]*>[\s\S]*?<\/a>/,
       '<a class="gs-research-read" href="' + href + '">View lessons <span aria-hidden="true">&rarr;</span></a>');
   });
   await writeFile(homepagePath, lessonLinks);

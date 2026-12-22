@@ -53,6 +53,10 @@ jobs:
         working-directory: website
         run: node scripts/test-reader-responsive.mjs
 
+      - name: Regression test responsive homepage and research links
+        working-directory: website
+        run: node scripts/test-home-responsive.mjs
+
       - name: Package the static assets and Worker configuration
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:

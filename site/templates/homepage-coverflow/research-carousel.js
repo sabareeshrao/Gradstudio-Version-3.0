@@ -26,9 +26,8 @@
     index=Math.max(0,Math.min(cards.length-1,index));
     active=index;
     cards.forEach((card,i)=>{
-      const selected=i===index,cover=card.querySelector(".gs-research-cover"),detail=card.querySelector(".gs-research-detail");
+      const selected=i===index,detail=card.querySelector(".gs-research-detail");
       card.dataset.active=String(selected);
-      cover.setAttribute("aria-expanded",String(selected));
       detail.setAttribute("aria-hidden",String(!selected));detail.inert=!selected;
     });
     prev.disabled=index===0;next.disabled=index===cards.length-1;
@@ -36,7 +35,6 @@
     if(focus)cards[index].querySelector(".gs-research-cover").focus({preventScroll:true});
     reveal(index);
   }
-  cards.forEach((card,index)=>card.querySelector(".gs-research-cover").addEventListener("click",()=>activate(index)));
   prev.addEventListener("click",()=>activate(active-1));next.addEventListener("click",()=>activate(active+1));
   section.addEventListener("keydown",e=>{
     if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
