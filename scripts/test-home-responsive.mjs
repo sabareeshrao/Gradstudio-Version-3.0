@@ -87,6 +87,53 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
   const navigation=new Promise(resolve=>frame.onload=resolve);
   cover.click();await navigation;
   assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-1','Cover click did not open lessons');
+  // Exercise the actual explore pages, including every mobile chip selector.
+  for(const domain of ['intelligence','engineering']){
+    const loaded = new Promise(resolve=>frame.onload=resolve);
+    frame.style.width='390px';
+    frame.src='/subjects/explore-'+domain+'/';
+    await loaded;await wait(180);
+    const doc=frame.contentDocument,win=frame.contentWindow;
+    const select=()=>[...doc.querySelectorAll('.gs-chip-slider > .gs-chip-track')];
+    const expected=domain==='intelligence'?2:4;
+    for(const width of [320,390,620,800]){
+      frame.style.width=width+'px';await wait(100);
+      const rails=select();
+      assert(rails.length===expected,'Missing '+domain+' chip slider at '+width);
+      for(const track of rails){
+        const wrapper=track.parentElement,box=track.getBoundingClientRect(),chips=[...track.querySelectorAll(':scope > button')];
+        assert(chips.length>=2,'Empty chip slider');
+        const first=chips[0].getBoundingClientRect();
+        assert(win.getComputedStyle(track).flexWrap==='nowrap'&&win.getComputedStyle(track).overflowX==='auto','Chips are not independently swipeable');
+        assert(box.width>0&&box.width<=wrapper.clientWidth+1,'Chip slider overflows its container');
+        assert(box.height<=40,'Chip slider is bulky at '+width);
+        for(const chip of chips){
+          const r=chip.getBoundingClientRect();
+          assert(Math.abs(r.top-first.top)<1&&r.height<=31,'Chip wraps or is oversized at '+width);
+          assert(win.getComputedStyle(chip).whiteSpace==='nowrap','Chip label wraps');
+        }
+      }
+    }
+    frame.style.width='390px';await wait(100);
+    const track=select()[0],wrapper=track.parentElement;
+    const chips=[...track.querySelectorAll(':scope > button')],last=chips[chips.length-1];
+    const next=wrapper.querySelector('.gs-chip-arrow--next');
+    const feature=doc.querySelector(domain==='intelligence'?'#row-1 .open-selected':'.eng-fan-label a');
+    const startingHref=feature.href;
+    assert(!next.hidden&&!next.disabled&&track.scrollWidth>track.clientWidth,'Missing scroll affordance for '+domain);
+    next.click();await wait(100);
+    assert(track.scrollLeft>2,'Chip carousel next control does not scroll');
+    assert(chips[0].getAttribute('aria-pressed')==='true','Scrolling unexpectedly changes the featured subject');
+    last.click();await wait(150);
+    assert(last.getAttribute('aria-pressed')==='true'&&feature.href!==startingHref,'Chip selection does not open the selected featured subject');
+    const bounds=track.getBoundingClientRect(),chosen=last.getBoundingClientRect();
+    assert(chosen.left>=bounds.left-2&&chosen.right<=bounds.right+2,'Selected chip is not kept in view');
+    frame.style.width='1024px';await wait(100);
+    assert(select().length===0,'Mobile chip enhancement affects desktop');
+    frame.style.width='390px';await wait(120);
+    assert(select().length===expected,'Chip rails did not remount on resize');
+    results.push(domain+' chip rails passed');
+  }
   document.getElementById('result').textContent='GS_HOME_PASS '+results.join('; ');
 })().catch(e=>document.getElementById('result').textContent='GS_HOME_FAIL '+e.message);
 </script>`;

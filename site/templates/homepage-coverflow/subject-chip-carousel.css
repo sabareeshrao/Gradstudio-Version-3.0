@@ -1,0 +1,96 @@
+/* Compact subject selectors on Explore Intelligence and Explore Engineering.
+   A native, single-row swipe rail on phone/tablet; desktop remains untouched. */
+@media (max-width: 800px) {
+  body[data-gs-ui06="explore"] .gs-chip-slider {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+  body[data-gs-ui06="explore"] .row1 .gs-chip-slider { margin-top: 12px; }
+  body[data-gs-ui06="explore"] .eng-fan .gs-chip-slider { margin-top: 8px; }
+
+  body[data-gs-ui06="explore"] :is(.row1 .chips, .eng-picks, .coding-picks, .eng-id5-tabs) {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    flex: 1 1 0%;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+    margin-inline: 0 !important;
+    padding: 4px 3px !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: transparent !important;
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 3px;
+    scrollbar-width: none;
+    overscroll-behavior-inline: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y pinch-zoom;
+  }
+  body[data-gs-ui06="explore"] .gs-chip-slider > .gs-chip-track { margin-block: 0 !important; }
+  body[data-gs-ui06="explore"] :is(.row1 .chips, .eng-picks, .coding-picks, .eng-id5-tabs)::-webkit-scrollbar {
+    display: none;
+  }
+  body[data-gs-ui06="explore"] :is(.row1 .chips, .eng-picks, .coding-picks, .eng-id5-tabs) > button {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    min-height: 30px !important;
+    height: 30px !important;
+    padding: 5px 10px !important;
+    border: 1px solid #e5e5e8 !important;
+    border-radius: 999px !important;
+    background: #f2f2f4 !important;
+    color: #444448 !important;
+    box-shadow: none !important;
+    font-size: clamp(11px, 2.8vw, 13px) !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+    overflow-wrap: normal !important;
+    scroll-snap-align: start;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body[data-gs-ui06="explore"] :is(.row1 .chips, .eng-picks, .coding-picks, .eng-id5-tabs) > button::after { display: none !important; }
+  body[data-gs-ui06="explore"] :is(.row1 .chips, .eng-picks, .coding-picks, .eng-id5-tabs) > button:is([aria-pressed="true"], [aria-selected="true"]) {
+    background: #202024 !important;
+    color: #fff !important;
+    border-color: #202024 !important;
+    font-weight: 650 !important;
+  }
+  body[data-gs-ui06="explore"] .gs-chip-track > button:focus-visible {
+    outline: 2px solid #777780 !important;
+    outline-offset: 1px !important;
+  }
+  body[data-gs-ui06="explore"] .gs-chip-arrow {
+    display: grid;
+    flex: 0 0 23px;
+    width: 23px;
+    height: 32px;
+    min-width: 23px;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #505055;
+  }
+  body[data-gs-ui06="explore"] .gs-chip-arrow svg { width: 14px; height: 14px; }
+  body[data-gs-ui06="explore"] .gs-chip-arrow:disabled { opacity: .28; cursor: default; }
+  body[data-gs-ui06="explore"] .gs-chip-arrow[hidden] { display: none !important; }
+  body[data-gs-ui06="explore"] .gs-chip-arrow:focus-visible { outline: 2px solid #777780; outline-offset: 1px; }
+}
