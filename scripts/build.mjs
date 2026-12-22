@@ -4,6 +4,7 @@ import { gunzipSync } from "node:zlib";
 import { cp, mkdir, readFile, readdir, realpath, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { publishResearchLessons } from "./research-lessons.mjs";
 
 const project = fileURLToPath(new URL("../", import.meta.url));
 const content = await realpath(process.argv[2] ?? join(project, "content-source"));
@@ -202,6 +203,8 @@ const embeddedSearch = JSON.stringify(searchEntries).replace(/</g, "\\u003c");
 await writeFile(searchHomepage, searchHtml.replace(searchList, (_, prefix) => prefix + embeddedSearch));
 await writeFile(join(temporary, "templates/homepage-coverflow/published-learning-lessons.json"),
   JSON.stringify({ sourceCommit: commit, subjects: lessonIndex })+"\n");
+
+await publishResearchLessons(content, temporary, commit);
 
 const sections = Object.values(subjectsPublished).reduce((total, subject) => total + subject.sections, 0);
 const release = { repository: pinnedRelease.repository, commit, websiteCommit, subjects: subjectsPublished,
