@@ -43,42 +43,13 @@ function filter(){
  status.textContent=term?visible+' matching '+(visible===1?'section':'sections')+' · '+chapterMatches+' '+(chapterMatches===1?'chapter':'chapters'):'';
  syncExpand();
 }
-function setupCurriculumScroll(){
- const root=document.documentElement;
- const desktop=matchMedia('(min-width: 701px) and (min-height: 520px)');
- const page=$('subject-page');
- const top=document.querySelector('.top');
- const crumb=page.querySelector('.crumb');
- const layout=page.querySelector('.layout');
- const overview=page.querySelector('.overview');
-
- function sync(){
-  const padding=parseFloat(getComputedStyle(layout).paddingBlockEnd);
-  const available=window.innerHeight-top.offsetHeight-crumb.offsetHeight-padding;
-  // At short heights or high zoom, keep the full overview accessible in page flow.
-  const fits=desktop.matches&&overview.offsetHeight<=available;
-  if(fits)root.dataset.curriculumScroll='list';
-  else if(root.dataset.curriculumScroll){
-   delete root.dataset.curriculumScroll;
-   container.scrollTop=0;
-  }
- }
-
- sync();
- window.addEventListener('resize',sync,{passive:true});
- if('ResizeObserver' in window){
-  const observer=new ResizeObserver(sync);
-  for(const element of [top,crumb,overview])observer.observe(element);
- }
-}
 function showCurriculum(){
- if(document.documentElement.dataset.curriculumScroll==='list'){
-  container.scrollTop=0;
-  container.focus({preventScroll:true});
- }else $('curriculum').scrollIntoView({block:'start'});
+ const curriculum=$('curriculum');
+ curriculum.focus({preventScroll:true});
+ curriculum.scrollIntoView({block:'start'});
 }
 function setAll(open){for(const r of records.filter(r=>!r.details.hidden)){r.details.open=open;if(!searching){if(open)manualOpen.add(r.section.id);else manualOpen.delete(r.section.id);}}syncExpand();}
-search.addEventListener('input',()=>{filter();container.scrollTop=0;});expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
+search.addEventListener('input',filter);expand.addEventListener('click',()=>setAll(expand.textContent!=='Collapse all'));
 $('syllabus').addEventListener('click',()=>{search.value='';filter();setAll(true);showCurriculum();});$('retry').addEventListener('click',()=>location.reload());
 async function boot(){
  if(!slug||!/^[a-z0-9-]+$/.test(slug))throw Error('Choose a subject from the GradStudio catalog.');
@@ -114,7 +85,6 @@ async function boot(){
   $('start').removeAttribute('href');$('start').setAttribute('aria-disabled','true');$('syllabus').hidden=true;search.disabled=true;
  }else{$('start-label').textContent='Browse syllabus';$('start').querySelector('.play').hidden=true;}
  search.value=query.get('q')||'';mount(model);$('loading').hidden=true;$('subject-page').hidden=false;
- setupCurriculumScroll();
  window.gsPersonalLibrary?.recordSubject({id:'subject:'+subject.domain+'/'+slug,title:subject.title,href:location.href.split('#')[0],image:cover.src});
 }
 boot().catch(error=>{$('loading').hidden=true;$('load-error').hidden=false;$('error-message').textContent=error.message||'Reload to try again.';});

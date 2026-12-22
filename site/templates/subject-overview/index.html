@@ -4,13 +4,13 @@
 
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f5f1"><title>Subject · GradStudio</title>
-<link rel="stylesheet" href="subject-overview.css?v=curriculum-scroll-2">
+<link rel="stylesheet" href="subject-overview.css?v=curriculum-scroll-3">
 <script defer src="subject-data.js?v=staging-1"></script>
 <script defer src="subject-theme.js?v=1"></script>
-<script defer src="subject-overview.js?v=curriculum-scroll-2"></script>
+<script defer src="subject-overview.js?v=curriculum-scroll-3"></script>
 <link rel="stylesheet" href="/templates/homepage-coverflow/personal-library-ui11-13.css?v=account-3"><script defer src="/templates/homepage-coverflow/personal-library-ui11-13.js?v=legal-1"></script></head>
 <body>
-<header class="top"><div class="shell"><a class="brand" href="/templates/homepage-coverflow/" aria-label="GradStudio home"><svg class="brand-mark" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#db6529" d="M4 5 18 13 24 11 30 13 44 5 40 28 24 43 8 28Z"/><path fill="#b7471b" d="M4 5 18 13 24 26 8 28ZM44 5 30 13 24 26 40 28Z"/><path fill="#ffb064" d="M9 11 17 16 12 21ZM39 11 31 16 36 21Z"/><path fill="#fff0d9" d="m8 28 7-5 9 10 9-10 7 5-16 15Z"/><path fill="#27221f" d="m15 22 5 3-6 1ZM33 22l-5 3 6 1ZM21 33h6l-3 4Z"/></svg><span class="brand-wordmark">GradStudio</span></a><nav aria-label="Main navigation" class="top-nav"><a id="explore-top" href="../../subjects/explore-intelligence/">Explore Intelligence</a></nav></div></header>
+<header class="top"><div class="shell"><a class="brand" href="/templates/homepage-coverflow/" aria-label="GradStudio home"><span class="brand-wordmark">GradStudio</span></a><nav aria-label="Main navigation" class="top-nav"><a id="explore-top" href="../../subjects/explore-intelligence/">Explore Intelligence</a></nav></div></header>
 <main class="shell">
 <div id="loading" class="loading" role="status">Loading subject curriculum…</div>
 <div class="empty" id="load-error" hidden><strong>Unable to load this subject</strong><p id="error-message">Reload to try again.</p><button class="quiet-button" id="retry" type="button">Try again</button></div>
@@ -27,11 +27,11 @@
   <button class="syllabus-link" type="button" id="syllabus">View full syllabus</button>
   <p class="availability" id="availability" hidden></p><a class="source-link" id="source-link" hidden target="_blank" rel="noopener noreferrer">View original AST syllabus</a>
 </aside>
-<section class="curriculum" id="curriculum" aria-labelledby="curriculum-title">
+<section class="curriculum" id="curriculum" tabindex="-1" aria-labelledby="curriculum-title">
   <div class="curriculum-top"><div><h2 id="curriculum-title">Curriculum</h2><p id="curriculum-caption"></p></div></div>
   <div class="toolbar"><label class="search" for="search"><input type="search" id="search" autocomplete="off" placeholder="Search sections or chapters" aria-label="Search sections or chapters"></label><button class="quiet-button" id="expand" type="button">Expand all</button></div>
   <div class="result-status" aria-live="polite" id="status"></div>
-  <div class="section-list" id="sections" role="region" tabindex="0" aria-label="Curriculum sections"></div>
+  <div class="section-list" id="sections" role="region" aria-label="Curriculum sections"></div>
   <div class="empty" hidden id="empty"><strong id="empty-title"></strong><span id="empty-description"></span></div>
 </section>
 </div>
