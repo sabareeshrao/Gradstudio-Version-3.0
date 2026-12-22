@@ -51,15 +51,11 @@ const css=`
 @media(max-width:680px){#gs-site-footer .gs-footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}#gs-site-footer .gs-footer-inner{padding-top:25px}}
 
 #gs-site-footer.gs-footer-with-art{
-  isolation:isolate;
   margin-top:0;
   border-top:0;
-  background:#f8faff;
+  background:#fff;
 }
 #gs-site-footer .gs-footer-art{
-  position:absolute;
-  z-index:0;
-  inset:0;
   width:min(100%,1850px);
   margin-inline:auto;
   pointer-events:none;
@@ -67,88 +63,38 @@ const css=`
 #gs-site-footer .gs-footer-art img{
   display:block;
   width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:48% 54%;
+  height:auto;
 }
-#gs-site-footer.gs-footer-with-art .gs-footer-inner{
-  position:relative;
-  z-index:1;
-  display:flex;
-  flex-direction:column;
-  min-height:clamp(535px,42vw,710px);
-  gap:clamp(16px,2vw,27px);
-  padding-block:clamp(22px,3vw,40px) 20px;
+#gs-site-footer .gs-footer-copyright{
+  position:absolute;
+  inset-inline:0;
+  inset-block-end:clamp(5px,1.35vw,22px);
+  margin:0;
+  color:#f8fbff;
+  text-align:center;
+  font-size:clamp(11px,1.1vw,15px);
+  font-weight:570;
+  line-height:1.2;
+  text-shadow:0 1px 2px #07172b,0 1px 5px #07172b;
 }
-#gs-site-footer.gs-footer-with-art .gs-footer-brandrow{
-  align-items:flex-start;
-  padding-bottom:0;
-  border-bottom:0;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-brandrow > :first-child{
-  padding:9px 13px;
-  border-radius:12px;
-  background:rgb(255 255 255 / 91%);
-  box-shadow:0 2px 12px #091f3920;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-top{
-  background:rgb(255 255 255 / 96%);
-  color:#14243b;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-columns{
-  grid-template-columns:repeat(2,minmax(0,1fr)) minmax(130px,18vw) repeat(2,minmax(0,1fr));
-  align-items:start;
-  gap:clamp(10px,1.5vw,22px);
-  margin-top:auto;
-  padding:0;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-group:nth-child(3){grid-column:4}
-#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom){
-  background:rgb(7 24 46 / 84%);
-  border:1px solid #ffffff52;
-  border-radius:13px;
-  box-shadow:0 5px 16px #081b3331;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-group{
-  padding:clamp(11px,1.4vw,19px);
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-group h2{
-  color:#fff;
-  font-size:13px;
-}
-#gs-site-footer.gs-footer-with-art :is(.gs-footer-group a,.gs-footer-bottom,.gs-footer-bottom a){
-  color:#f0f6ff;
-}
-#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom) a:hover{
-  color:#fff;
-}
-#gs-site-footer.gs-footer-with-art .gs-footer-bottom{
-  padding:10px clamp(12px,1.5vw,20px);
-}
-#gs-site-footer.gs-footer-with-art :is(.gs-footer-group,.gs-footer-bottom) a:focus-visible{
-  outline-color:#ffca9c;
-}
-@media(max-width:850px){
-  #gs-site-footer.gs-footer-with-art .gs-footer-inner{
-    min-height:0;
-  }
-  #gs-site-footer.gs-footer-with-art .gs-footer-columns{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    row-gap:clamp(70px,17vw,135px);
-    margin-top:0;
-  }
-  #gs-site-footer.gs-footer-with-art .gs-footer-group:nth-child(3){grid-column:auto}
-}
+
 `;
 const style=el("style");style.id="gs-footer-nav-ui21-22-css";style.textContent=css;document.head.append(style);
-function mount(){
-const footer=el("footer");footer.id="gs-site-footer";const inner=el("div","gs-footer-inner"),brandrow=el("div","gs-footer-brandrow"),brandbox=el("div"),brand=link("GradStudio",home);brand.className="gs-footer-brand";brand.append(el("span","", "."));brandbox.append(brand,el("div","gs-footer-sub","The engineering library"));const top=el("button","gs-footer-top","Back to top ↑");top.type="button";top.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"}));brandrow.append(brandbox,top);const columns=el("div","gs-footer-columns");for(const [heading,items] of groups){const group=el("div","gs-footer-group");group.append(el("h2","",heading));for(const [label,p] of items)group.append(link(label,p));columns.append(group)}
+function makeFooter(){
+  const footer=el("footer");
+  footer.id="gs-site-footer";
+  const art=document.getElementById("gs-home-footer-art-template");
+  if(art instanceof HTMLTemplateElement){
+    footer.classList.add("gs-footer-with-art");
+    footer.append(art.content.cloneNode(true));
+    return footer;
+  }
+const inner=el("div","gs-footer-inner"),brandrow=el("div","gs-footer-brandrow"),brandbox=el("div"),brand=link("GradStudio",home);brand.className="gs-footer-brand";brand.append(el("span","", "."));brandbox.append(brand,el("div","gs-footer-sub","The engineering library"));const top=el("button","gs-footer-top","Back to top ↑");top.type="button";top.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"}));brandrow.append(brandbox,top);const columns=el("div","gs-footer-columns");for(const [heading,items] of groups){const group=el("div","gs-footer-group");group.append(el("h2","",heading));for(const [label,p] of items)group.append(link(label,p));columns.append(group)}
 const end=el("div","gs-footer-bottom");end.append(el("span","","© 2026 GradStudio"),el("span","","Developer Playground"));const source=el("a","","Source repository ↗");source.href="https://github.com/sabareeshrao/Gradstudio-Version-3.0";source.target="_blank";source.rel="noopener noreferrer";end.append(source);inner.append(brandrow,columns,end);footer.append(inner);
-const art=document.getElementById("gs-home-footer-art-template");
-if(art instanceof HTMLTemplateElement){
-  footer.prepend(art.content.cloneNode(true));
-  footer.classList.add("gs-footer-with-art");
+  return footer;
 }
+function mount(){
+const footer=makeFooter();
 const main=document.querySelector("main");const existing=main?.querySelector("footer.footer")|| (current==="library"?main?.querySelector("footer"):null);if(existing)existing.remove();if(main)main.after(footer);else document.body.append(footer);
 const touch=(navigator.maxTouchPoints||0)>0,coarse=matchMedia("(any-pointer: coarse)").matches,small=Math.min(screen.width||Infinity,screen.height||Infinity)<=1100;
 const isMobile=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||((touch||coarse)&&small);
