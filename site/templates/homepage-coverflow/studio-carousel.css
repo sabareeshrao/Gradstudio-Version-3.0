@@ -498,7 +498,7 @@
   display: grid;
   width: 100%;
   min-width: 0;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto;
   scroll-snap-align: start;
   padding: 0;
   border: 1px solid #ebe8e5;
@@ -533,19 +533,6 @@
   box-shadow: 0 4px 10px #4d3c4a42;
   transform: perspective(650px) rotateX(7deg) rotateY(-7deg) rotateZ(-2deg);
 }
-
-.gs-path-label {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  padding: 12px clamp(9px, 1.2vw, 16px);
-  font-size: clamp(14px, 1.35vw, 18px);
-  font-weight: 630;
-  line-height: 1.25;
-}
-
-.gs-path-label span { color: #aa471a; font-size: 1.13em; }
 
 .gs-path-dialog {
   width: min(540px, calc(100% - 30px));

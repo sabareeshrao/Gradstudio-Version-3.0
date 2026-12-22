@@ -137,7 +137,7 @@
     if (!card) return;
 
     const template = document.getElementById('gs-path-' + card.dataset.path);
-    title.textContent = card.querySelector('.gs-path-label').firstChild.textContent.trim();
+    title.textContent = card.getAttribute('aria-label');
     subjects.replaceChildren(template.content.cloneNode(true));
     activePath = card;
     dialog.showModal();
