@@ -28,7 +28,8 @@
     overflow-x: auto;
     overflow-y: hidden;
     background: transparent !important;
-    scroll-snap-type: x proximity;
+    scroll-behavior: auto !important;
+    scroll-snap-type: none;
     scroll-padding-inline: 3px;
     scrollbar-width: none;
     overscroll-behavior-inline: contain;
@@ -61,7 +62,6 @@
     text-align: center !important;
     white-space: nowrap !important;
     overflow-wrap: normal !important;
-    scroll-snap-align: start;
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
   }

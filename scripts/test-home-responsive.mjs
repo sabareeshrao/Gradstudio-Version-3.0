@@ -6,6 +6,7 @@ import { resolve, extname, sep } from 'node:path';
 import { spawn } from 'node:child_process';
 
 const dist = resolve(process.argv[2] || 'dist');
+const chipsOnly = process.argv.includes('--chips-only');
 const fixture = `<!doctype html><meta charset="utf-8"><style>body{margin:0}iframe{display:block;border:0}</style>
 <pre id="result">PENDING</pre><script>
 const assert = (condition,message) => { if (!condition) throw Error(message); };
@@ -13,6 +14,8 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
 (async () => {
   const frame = document.createElement('iframe');
   frame.style.width = '390px'; frame.style.height = '844px';
+  const results=[];
+  if (!${chipsOnly}) {
   const loaded = new Promise(resolve => frame.onload = resolve);
   frame.src = '/templates/homepage-coverflow/';
   document.body.append(frame);
@@ -32,7 +35,6 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
     assert(dest.searchParams.get('subject')==='research-paper-'+card.dataset.paper || (dest.origin!==w.location.origin && dest.protocol==='https:'),'Research cover has no valid lesson/original source destination');
     assert(!cover.hasAttribute('aria-expanded'),'Link incorrectly exposed as an expander');
   }
-  const results=[];
   for(const width of [320,360,390,430,620,768,1024,1280]){
     frame.style.width=width+'px';await wait(65);
     assert(w.innerWidth===width,'Viewport does not match '+width);
@@ -87,11 +89,13 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
   const navigation=new Promise(resolve=>frame.onload=resolve);
   cover.click();await navigation;
   assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-1','Cover click did not open lessons');
+  }
   // Exercise the actual explore pages, including every mobile chip selector.
   for(const domain of ['intelligence','engineering']){
     const loaded = new Promise(resolve=>frame.onload=resolve);
     frame.style.width='390px';
     frame.src='/subjects/explore-'+domain+'/';
+    if(!frame.isConnected)document.body.append(frame);
     await loaded;await wait(180);
     const doc=frame.contentDocument,win=frame.contentWindow;
     const select=()=>[...doc.querySelectorAll('.gs-chip-slider > .gs-chip-track')];
@@ -123,8 +127,9 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
     const featureCards=[...doc.querySelectorAll(domain==='intelligence'?'#row-1 .fan-card':'.eng-fan .eng-fan-card')];
     assert(featureCards.length===chips.length,'Selector and featured card counts differ for '+domain);
     assert(!next.hidden&&!next.disabled&&track.scrollWidth>track.clientWidth,'Missing scroll affordance for '+domain);
-    next.click();await wait(100);
-    assert(track.scrollLeft>2,'Chip carousel next control does not scroll');
+    const scrollBefore=track.scrollLeft;
+    next.click();await wait(180);
+    assert(track.scrollLeft>scrollBefore+2,'Chip carousel next control does not scroll: '+domain+' / '+scrollBefore+' -> '+track.scrollLeft+' / '+track.clientWidth+' of '+track.scrollWidth);
     assert(chips[0].getAttribute('aria-pressed')==='true','Scrolling unexpectedly changes the featured subject');
     last.click();await wait(150);
     assert(last.getAttribute('aria-pressed')==='true'&&feature.href!==startingHref,'Chip selection does not open the selected featured subject: '+domain+' / '+last.textContent+' / '+last.getAttribute('aria-pressed')+' / '+feature.href);

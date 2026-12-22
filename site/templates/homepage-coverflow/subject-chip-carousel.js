@@ -28,7 +28,7 @@
     track.before(wrapper);
     wrapper.append(prev, track, next);
     track.classList.add('gs-chip-track');
-    const behavior = () => reduced.matches ? 'auto' : 'smooth';
+    const behavior = () => reduced.matches ? 'instant' : 'smooth';
     function update() {
       const overflow = track.scrollWidth > wrapper.clientWidth + 1;
       prev.hidden = next.hidden = !overflow;
@@ -41,11 +41,13 @@
       if (!active) return;
       const box = track.getBoundingClientRect(), item = active.getBoundingClientRect();
       if (item.left < box.left + 1 || item.right > box.right - 1) {
-        track.scrollTo({ left: track.scrollLeft + item.left - box.left - 3, behavior: instant ? 'auto' : behavior() });
+        track.scrollTo({ left: track.scrollLeft + item.left - box.left - 3, behavior: instant ? 'instant' : behavior() });
       }
     }
     function scroll(dir) {
-      track.scrollBy({ left: dir * Math.max(90, track.clientWidth * .78), behavior: behavior() });
+      const max = Math.max(0, track.scrollWidth - track.clientWidth);
+      const left = Math.max(0, Math.min(max, track.scrollLeft + dir * Math.max(90, track.clientWidth * .78)));
+      track.scrollTo({ left, behavior: behavior() });
     }
     prev.onclick = () => scroll(-1);
     next.onclick = () => scroll(1);
@@ -74,7 +76,7 @@
     track.addEventListener('scroll', update, { passive: true });
     const mutations = new MutationObserver(() => { update(); reveal(); });
     mutations.observe(track, { subtree: true, attributes: true, attributeFilter: ['aria-pressed', 'aria-selected'] });
-    const resize = new ResizeObserver(() => { update(); reveal(true); });
+    const resize = new ResizeObserver(update);
     resize.observe(wrapper);
     update();
     reveal(true);

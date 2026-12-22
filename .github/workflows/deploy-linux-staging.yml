@@ -25,6 +25,10 @@ jobs:
           path: website
           persist-credentials: false
 
+      - name: Validate mobile chip selectors against the website source
+        working-directory: website
+        run: node scripts/test-home-responsive.mjs site --chips-only
+
       - name: Check out the current content on main
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
