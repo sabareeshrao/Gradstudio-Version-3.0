@@ -520,18 +520,21 @@
 .gs-path-cover {
   display: block;
   min-width: 0;
-  padding: clamp(10px, 1.5vw, 20px) 9%;
-  background: radial-gradient(ellipse at 25% 0%, #fbf9f7, #f1edf2 90%);
+  padding: 0;
+  background: transparent;
   overflow: hidden;
 }
 
 .gs-path-cover img {
+  display: block;
+  width: 100%;
   aspect-ratio: 16 / 9;
   height: auto;
-  border: 1px solid #ffffffc9;
-  border-radius: 8px;
-  box-shadow: 0 4px 10px #4d3c4a42;
-  transform: perspective(650px) rotateX(7deg) rotateY(-7deg) rotateZ(-2deg);
+  object-fit: contain;
+  border: 0;
+  border-radius: inherit;
+  box-shadow: none;
+  transform: none;
 }
 
 .gs-path-dialog {
