@@ -300,13 +300,13 @@
 }
 
 .gs-studio-action--intelligence {
-  --studio-chip-background: #9f2c37;
-  --studio-chip-hover: #84222d;
+  --studio-chip-background: #d52d32;
+  --studio-chip-hover: #b72027;
 }
 
 .gs-studio-action--engineering {
-  --studio-chip-background: #2455a4;
-  --studio-chip-hover: #1b4488;
+  --studio-chip-background: #006be6;
+  --studio-chip-hover: #005bc4;
 }
 
 .gs-studio-actions a:hover {
