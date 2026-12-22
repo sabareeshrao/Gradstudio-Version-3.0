@@ -252,7 +252,8 @@ body.learning .gs-mobile-rail .studio-zoom button:disabled,.rail .studio-zoom bu
 
 (async function initWorkspace(){
  const requestParams=new URLSearchParams(location.search),slug=requestParams.get("subject")||"linux";
- const catalogResponse=await fetch("../../../templates/subject-overview/catalog.json");
+ const research=/^research-paper-[1-9]\d*$/.test(slug);
+ const catalogResponse=await fetch("../../../templates/subject-overview/"+(research?"research-catalog.json":"catalog.json"));
  if(!catalogResponse.ok)throw Error("Unable to load the subject catalog.");
  const {subjects}=await catalogResponse.json();
  const config=Object.hasOwn(subjects,slug)?subjects[slug]:null;

@@ -179,3 +179,14 @@
     margin-top: 11px;
   }
 }
+
+html[data-research-curriculum] .overview .course-cover {
+  max-inline-size: min(100%, 220px);
+}
+html[data-research-curriculum] .course-cover img {
+  aspect-ratio: 360 / 560;
+}
+html[data-research-curriculum] .chapter-list {
+  padding: 2px clamp(12px, 2vw, 24px);
+  background: var(--surface, #fff);
+}
