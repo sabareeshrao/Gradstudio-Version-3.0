@@ -63,11 +63,22 @@ export async function publishResearchLessons(content, output, sourceCommit) {
     ).join("\n");
     const summary = lessons.length + (lessons.length === 1 ? " lesson" : " lessons");
     return open + body + '\n    <details class="paper-lessons">\n' +
-      '      <summary>' + summary + '</summary>\n      <ol>\n' + items +
+      '      <summary>' + summary + '</summary>\n      <ol id="lessons-' + id + '">\n' + items +
       '\n      </ol>\n    </details>\n' + close;
   });
   const count = Object.values(papers).reduce((total, lessons) => total + lessons.length, 0);
   await writeFile(catalogPath, rendered);
+  const homepagePath = join(output, "templates/homepage-coverflow/index.html");
+  const homepage = await readFile(homepagePath, "utf8");
+  const featuredCards = /<article class="gs-research-card" data-paper="(\d+)"[^>]*>[\s\S]*?<\/article>/g;
+  const lessonLinks = homepage.replace(featuredCards, (card, number) => {
+    const id = "ID-" + number;
+    if (!papers[id]) return card;
+    const href = "/templates/ai-research-paper-catalog/#lessons-" + id;
+    return card.replace(/<a class="gs-research-read"[^>]*>[\s\S]*?<\/a>/,
+      '<a class="gs-research-read" href="' + href + '">View lessons <span aria-hidden="true">&rarr;</span></a>');
+  });
+  await writeFile(homepagePath, lessonLinks);
   await writeFile(join(output, catalogDirectory, "lesson-index.json"),
     JSON.stringify({ sourceCommit, lessonCount: count, papers }, null, 2) + "\n");
   console.log("Published " + count + " research lessons for " + Object.keys(papers).length + " papers.");
