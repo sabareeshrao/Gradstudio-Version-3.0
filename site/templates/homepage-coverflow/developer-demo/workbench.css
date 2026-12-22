@@ -1,0 +1,240 @@
+/* Separate orange workbench presentation. Source colors and map semantics remain intact. */
+:root {
+  --bg:#000000; --surface:#000000; --border:#353535; --fg:#dedede; --muted:#a4a4a4;
+  --accent:#ff963d; --accent-soft:#000000; --accent-border:#ff963d;
+  --map-width:46%; --explorer-width:236px; --details-width:252px;
+}
+* { scrollbar-width:thin; scrollbar-color:#484848 transparent; }
+body { background:var(--bg); color:var(--fg); font:12px system-ui,-apple-system,"Segoe UI",sans-serif; }
+[hidden] { display:none!important; }
+button { background:#000000; border:1px solid #434343; color:#ddd; border-radius:4px; padding:5px 8px; }
+button:hover:not(:disabled) { background:#000000; }
+button:focus-visible,input:focus-visible,a:focus-visible,[role=separator]:focus-visible { outline:1px solid var(--accent); outline-offset:1px; }
+a { color:#e1b78d; }
+.topbar { height:45px; min-height:45px; flex:none; background:#000000; border-color:var(--border); padding:0 13px; gap:14px; }
+.topbar .projectHeading { display:flex; align-items:center; gap:9px; min-width:0; }
+.projectMark { display:grid; place-items:center; color:var(--accent); width:28px;height:28px;flex:none; }
+.eyebrow { font:600 10px/1.4 ui-monospace,Consolas,monospace; letter-spacing:.04em; color:#a3a3a3; }
+.projectHeading .eyebrow { display:block;font:10px/1.1 system-ui;letter-spacing:0;color:#909090; }
+.projectHeading h1 { font-size:13px; line-height:1.5; font-weight:650; max-width:100%; overflow:hidden; text-overflow:ellipsis; }
+.top-stats { margin-left:auto;display:flex;align-items:center;gap:12px;font:11px ui-monospace,Consolas,monospace;white-space:nowrap; }
+.top-stats strong { color:var(--accent);font-weight:550; }
+.top-stats #status { border-left:1px solid #3b3b3b;padding-left:12px;color:#c2c2c2; }
+header>.toolbar { gap:7px;flex:none; }
+#coverageLink { color:#b8b8b8;margin:0; }
+#coverageLink:hover { color:var(--accent); }
+#toggleFiles[aria-pressed=true] { color:var(--accent);border-color:var(--accent);background:#000000; }
+.mobile-coordinates { display:none; }
+.workbench { display:grid; grid-template-columns:minmax(0,1fr) 0 var(--details-width); flex:1;min-height:0; min-width:0; position:relative; }
+.workbench.coordinates-open { grid-template-columns:minmax(0,1fr) 7px clamp(330px,var(--map-width),66%); }
+.ide { min-width:0; min-height:0; background:#000000; }
+.ideMain { background:#000000; }
+#explorer { background:#000000; max-width:calc(100% - 160px); border-right:0; }
+.explorerHeader { color:#d2d2d2; padding:10px 10px 8px; font-size:10px; }
+#fileSearch { background:#000000; border-color:#3c3c3c; font-size:11px;padding:6px; }
+#fileList summary { color:#c4c4c4;padding:5px 7px; }
+#fileList .file { font-size:12px;padding-block:6px;border-radius:3px; }
+#fileList .file:hover:not(.active) { background:#000000; }
+#fileList .file.active { background:var(--accent-soft); color:var(--file-layer-color,#ffe0c7); box-shadow:inset 2px 0 var(--accent);font-weight:500; }
+#fileList .file.futureFile.active { background:#000000;color:#aaa; box-shadow:inset 2px 0 #888; }
+#explorerSplitter,#splitter { background:linear-gradient(to right,transparent 2px,#343434 2px,#343434 3px,transparent 3px); touch-action:none; }
+#explorerSplitter { flex:0 0 5px; }
+#explorerSplitter:after,#splitter:after { display:none; }
+#explorerSplitter:hover,#splitter:hover,#splitter:focus-visible { background:var(--accent); }
+.editorArea { background:#000000; }
+.breadcrumb { min-height:34px; height:34px;display:flex; align-items:center; padding:0 12px;background:#000000;border-color:#303030; color:#c1c1c1;font-size:12px; }
+.breadcrumb::before { content:'›';color:var(--accent);margin-right:7px; }
+.replay-controls { min-height:37px;height:37px;flex:none;display:flex;flex-wrap:nowrap; align-items:center;gap:8px;background:#000000;border-top:0;border-bottom:1px solid #303030;padding:3px 8px;overflow-x:auto;overflow-y:hidden; }
+.transport { display:flex;align-items:center;gap:2px;flex:none; }
+.transport button { width:27px;height:28px;border:0; background:transparent;font:17px/1 system-ui; padding:0;color:#bbb; }
+.transport #playReplay { color:var(--accent); font-size:14px; }
+.transport button:hover:not(:disabled) { background:#000000; }
+.step-track { display:flex;align-items:center;gap:6px;min-width:85px;flex:1;max-width:250px; }
+#stepSlider { min-width:35px;width:100%;height:14px;accent-color:var(--accent);cursor:pointer; }
+#stepCount { font:10px ui-monospace,monospace;color:#b8b8b8;white-space:nowrap; }
+.step-jump { display:flex;align-items:center;gap:5px;flex:none;white-space:nowrap; color:#a9a9a9;font-size:11px; }
+.step-jump #stepNo { width:50px;height:27px;text-align:center; background:#000000;border-color:#414141;padding:3px;font:12px ui-monospace,monospace;color:#e7e7e7; }
+.step-jump #total { display:none; }
+#restart { margin-left:auto;white-space:nowrap; font-size:11px; }
+.editorTop { background:#000000;border-color:#303030;min-height:35px; }
+.tab { border-color:#303030; color:#a5a5a5; }
+.tab.active { color:#ffc18c;border-top:0;border-bottom:2px solid var(--accent);background:#000000; }
+.tab button { padding:7px 9px; }
+.tab .tabClose { color:#adadad; }
+.editorActions { gap:3px;}
+.editorActions button,#closeAllTabs { font-size:10px;border-color:#3b3b3b; }
+#closeAllTabs { color:#bdbdbd; }
+.editor { background:#000000; color:#dedede; font:13px/1.7 ui-monospace,"Cascadia Code",Consolas,monospace;padding-top:7px; }
+.line { min-height:22.1px; }
+.source { color:#dedede;font-weight:400; }
+.gutter { width:48px;flex-basis:48px;background:#000000;color:#858585;border-color:#303030; }
+.editor .keyword { color:#c792d8; }.editor .string { color:#d7a087; }.editor .annotation { color:#d6c4ee; }.editor .number { color:#b5cea8; }.editor .comment { color:#82a66a; }.editor .function { color:#e5d39c; }.editor .xmlTag { color:#83b8e8; }.editor .xmlAttr { color:#80cfc2; }
+.line.selected,.line.selected .source { background:#000000; }
+.line.selected .gutter { background:#000000;border-left-color:var(--accent);color:#ffc28c; }
+.line.selected .source { color:#f1ebe6; }
+.line.selected.futureLine,.line.selected.futureLine .source,.line.selected.futureLine .gutter { background:#000000; }
+.line.selected.futureLine .gutter { border-left-color:#8e8e8e;color:#b7b7b7; }
+.line:hover .source { background:#000000; }.line.selected:hover .source { background:#000000; }
+.source::selection,.source *::selection { background:#353535;color:white; }
+#inlineBlockCopy { background:#000000;border-color:var(--accent);color:var(--accent); }
+.connectionPane { background:#000000;border-color:#353535; }.connectionPane summary { color:#bcbcbc; }.connectionPane button { background:#000000;color:#e0bb9c; }.connectionPane button:hover { background:#000000; }
+.inspector { display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden;background:#000000;border-left:1px solid #353535; }
+.inspector-title { flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;height:34px;padding:0 12px;color:#ddd;background:#000000;border-bottom:1px solid #353535; }
+.inspector-title strong { font-size:12px;font-weight:650; }
+#detailStep { color:#a4a4a4;font:10px ui-monospace,monospace;white-space:nowrap; }
+.detail-build { flex:none;border-bottom:1px solid #353535;padding:12px; }
+.coordinates-button { width:100%;display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;color:#ffc28c;border-color:var(--accent-border);background:var(--accent-soft);padding:7px 9px;margin-top:7px;text-align:left; }
+.coordinates-button:hover:not(:disabled) { background:#000000;border-color:var(--accent);color:#ffdbba; }
+.coordinates-button[aria-expanded=true] { background:#000000;border-color:var(--accent);color:var(--accent); }
+.coordinates-button[aria-expanded=true]:hover { background:#000000;color:#ffc28c; }
+.coordChevron { margin-left:auto;font-size:17px;line-height:1; }
+.coordinates-button[aria-expanded=true] .coordChevron { transform:rotate(180deg); }
+.detail-summary { min-height:0;overflow:auto; }
+.detail-section { border-bottom:1px solid var(--border);padding:14px 12px; }
+.detail-section strong { display:block;margin-top:7px;font-size:13px;font-weight:600;line-height:1.5;overflow-wrap:anywhere; }
+#selection { color:#ccc;line-height:1.55;font-size:12px;margin-top:7px;overflow-wrap:anywhere; }
+.coordinates-open .detail-build { padding:7px 12px;display:flex;align-items:center;gap:10px; }
+.coordinates-open .detail-build .eyebrow { flex:none; }
+.coordinates-open .coordinates-button { max-width:220px;margin-top:0; }
+.coordinates-open .detail-summary { display:none; }
+#coordinateExtension { flex:1;display:flex;flex-direction:column;min-height:0;min-width:0;overflow:hidden; }
+.coordinateTools { display:flex;align-items:center;justify-content:space-between;gap:4px;padding:5px 9px;background:#000000;border-bottom:1px solid #353535;flex:none; }
+.coordinateTitle { color:#bfbfbf;font-size:11px; }
+#mapPane { flex:1; background:#000000; }
+.mapbar { min-height:37px;flex-wrap:wrap;background:#000000;border-color:#353535;padding:5px 7px; }
+.mapScope { flex:1 1 100%; }.mapScope #scopeLabel { max-width:100%; }
+.mapbar .mapControls { flex:1 1 100%; justify-content:flex-start;flex-wrap:wrap;gap:4px; }
+.mapbar:has(#domainChip:not([hidden])) .mapScope { display:none; }
+.mapbar .mapControls>button { flex:0 0 auto; }
+#domainChip { max-width:100%; }
+.mapbar button,#legendToggle { background:#000000;color:#cfcfcf;border-color:#434343; }
+#domainToggle { color:var(--accent);background:#000000;border-color:var(--accent); }
+#domainToggle[aria-pressed=true],#legendToggle[aria-expanded=true],#connectionToggle[aria-pressed=true],#autoExpandDomainToggle[aria-pressed=true],#fileDomainToggle[aria-pressed=true],#buildStepwiseToggle[aria-pressed=true] { background:var(--accent-soft);border-color:var(--accent-border);color:#ffc28c; }
+#connectionToggle[aria-pressed=true] .switchTrack,#autoExpandDomainToggle[aria-pressed=true] .switchTrack,#fileDomainToggle[aria-pressed=true] .switchTrack,#buildStepwiseToggle[aria-pressed=true] .switchTrack { background:var(--accent); }
+.mapLegendBar { background:#000000;border-color:#353535; }
+#colorLegendPanel { background:#000000;border-color:#444; }
+#colorLegendPanel td,#colorLegendPanel th { border-color:#383838; }
+.progressbar { height:2px;background:#343434; }.progressbar span { background:var(--accent); }
+@media(max-width:1200px) {
+  :root { --details-width:205px; --explorer-width:200px; }
+  #closeAllTabs span { display:none; }
+  .editorActions button { padding-inline:4px; }
+}
+@media(max-width:900px) {
+  .workbench,.workbench.coordinates-open { grid-template-columns:minmax(0,1fr); }
+  .inspector { display:none; }
+  .coordinates-open .inspector { display:flex;position:absolute;right:0;top:0;bottom:0;width:min(86vw,570px);z-index:20;box-shadow:-16px 0 40px #0009; }
+  #splitter { display:none!important; }
+  .mobile-coordinates { display:inline-flex;color:var(--accent);border-color:var(--accent);background:#000000; }
+  .mobile-coordinates[aria-expanded=true] { background:#000000;border-color:var(--accent);color:var(--accent); }
+  .top-stats #status { display:none; }
+  .toolbar #coverageLink { display:none; }
+  .topbar { gap:8px;padding-inline:8px; }
+  #explorer { max-width:42%; }
+}
+@media(max-width:560px) {
+  :root { --explorer-width:130px; }
+  .topbar { height:45px;min-height:45px; }
+  .projectHeading .eyebrow,.projectMark { display:none; }
+  .projectHeading h1 { font-size:12px;white-space:normal;line-height:1.2; }
+  .top-stats { font-size:10px; }
+  .toolbar button { font-size:10px;padding:5px; }
+  #fileDomainToggle { font-size:9px; }
+  .editorTop { overflow:auto; }
+  .editorActions { flex-direction:row; }
+  .editor { font-size:11px; }
+  .line { min-height:18.7px; }
+  .gutter { flex-basis:33px;width:33px; }
+  .step-track { flex:1 0 85px; }
+  .coordinates-open .inspector { width:min(96vw,570px); }
+  .mapbar button { font-size:10px; }
+}
+/* Explicit tracks keep the inspector in column 3 even when its grip is hidden. */
+.workbench>.ide { grid-column:1; grid-row:1; }
+.workbench>#splitter { grid-column:2; grid-row:1; }
+.workbench>.inspector { grid-column:3; grid-row:1; }
+@media(max-width:900px) { .workbench>.inspector { grid-column:1;grid-row:1; } }
+@media(max-width:560px) { header>.projectHeading { flex:1 1 0;min-width:0; } .topbar .top-stats { margin-left:0;gap:0; } }
+
+/* Keep both navigation arrows consistent with the orange replay toolbar. */
+.replay-controls .transport #next { background:transparent;border:0;color:var(--accent); }
+.replay-controls .transport #next:hover:not(:disabled) { background:var(--accent-soft);color:#ffc28c; }
+
+/* Pure black workbench: only actual UI elements carry orange, never a selected-range wash. */
+html, body, .workbench, .topbar, .ide, .ideMain, #explorer, #fileList, #tabs,
+.editorArea, .breadcrumb, .editorTop, .replay-controls, #editorViewport,
+.editor, .gutter, .connectionPane, .inspector, .inspector-title,
+.detail-build, .detail-summary, .detail-section, #coordinateExtension,
+.coordinateTools, #mapPane, .mapViewport, .mapbar, .mapLegendBar, #colorLegendPanel {
+  background:#000000;
+}
+button, input, #fileSearch, .mapbar button, #legendToggle, #domainChip { background:#000000; }
+#fileList .file.active, #fileList .file.active:hover, #fileList .file.futureFile.active,
+#fileList .file.futureFile.active:hover, #fileList .file:hover:not(.active), .tab.active {
+  background:#000000;
+}
+#fileList .file.active { color:var(--accent); box-shadow:inset 2px 0 var(--accent); }
+#fileList .file.futureFile.active { color:#a5a5a5;box-shadow:inset 2px 0 #858585; }
+#fileList.showDomainBoundaries .fileDomainRun { background:#000000; }
+/* Black editor, unselected text dimmed, and the selected block emphasized
+   with neutral charcoal, full-strength syntax, and orange gutter indicators. */
+#editorViewport, .editor { background:#000000; }
+.editor .line, .editor .line .source, .editor .line .gutter,
+.editor .line:hover, .editor .line:hover .source { background:#000000; }
+.editor .line:not(.selected) .source { opacity:.67; }
+.editor .line:not(.selected):hover .source { opacity:.85; }
+.editor .line.selected, .editor .line.selected .source, .editor .line.selected .gutter,
+.editor .line.selected:hover .source, .editor .line.selected.futureLine,
+.editor .line.selected.futureLine .source, .editor .line.selected.futureLine .gutter,
+.editor .line.selected.futureLine:hover .source { background:#202020;opacity:1; }
+.editor .line.selected .gutter { border-left:2px solid var(--accent);color:var(--accent); }
+.editor .line.selected.futureLine .gutter { border-left-color:#858585;color:#aaa; }
+#inlineBlockCopy, #inlineBlockCopy:hover, #inlineBlockCopy:focus-visible { background:#000000;border-color:var(--accent);color:var(--accent); }
+#inlineBlockCopy[data-result="copied"] { color:#79c89b;border-color:#5c9d76; }
+#inlineBlockCopy[data-result="failed"] { color:#f0a1a1; }
+#connections button, #connections button:hover, #connections .activeConnection { background:#000000; }
+#connections .activeConnection { color:var(--accent);outline:1px solid var(--accent); }
+#toggleFiles[aria-pressed=true], .coordinates-button, .coordinates-button:hover:not(:disabled),
+.coordinates-button[aria-expanded=true], .coordinates-button[aria-expanded=true]:hover,
+.mobile-coordinates, .mobile-coordinates[aria-expanded=true],
+#domainToggle, #domainToggle[aria-pressed=true], #legendToggle[aria-expanded=true],
+#connectionToggle[aria-pressed=true], #autoExpandDomainToggle[aria-pressed=true],
+#fileDomainToggle[aria-pressed=true], #buildStepwiseToggle[aria-pressed=true] {
+  background:#000000;color:var(--accent);border-color:var(--accent);
+}
+#connectionToggle[aria-pressed=true] .switchTrack:after, #autoExpandDomainToggle[aria-pressed=true] .switchTrack:after,
+#fileDomainToggle[aria-pressed=true] .switchTrack:after, #buildStepwiseToggle[aria-pressed=true] .switchTrack:after {
+  background:#000000;
+}
+#explorerSplitter, #splitter { background:#282828; }
+#explorerSplitter:hover, #splitter:hover, #splitter:focus-visible { background:var(--accent); }
+
+/* Hierarchical explorer: real project root and actual directories only. */
+#fileList .projectRoot,#fileList .treeFolder{margin:0;padding:0;min-width:100%;width:max-content}
+#fileList .treeFolderSummary{display:flex;align-items:center;gap:6px;min-height:27px;min-width:100%;width:max-content;list-style:none;color:#d0d0d0;cursor:pointer;padding-top:4px;padding-bottom:4px;padding-right:10px;background:#000;white-space:nowrap;user-select:none}
+#fileList .treeFolderSummary::-webkit-details-marker{display:none}
+#fileList .treeFolderSummary::marker{content:""}
+#fileList .treeFolderSummary:hover{color:#fff;background:#141414}
+#fileList .projectRootSummary{font-weight:650;color:#ddd;min-height:30px}
+#fileList .treeChevron{width:11px;height:11px;position:relative;flex:none;color:#a0a0a0;}
+#fileList .treeChevron::before{content:"";display:block;position:absolute;top:3px;left:2px;width:6px;height:6px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:rotate(45deg);}
+#fileList details[open]>.treeFolderSummary>.treeChevron::before{transform:rotate(135deg);top:1px;left:2px}
+#fileList .treeFolderIcon{display:inline-block;width:14px;height:10px;position:relative;flex:none;border:1px solid #b7a28c;border-radius:2px;color:#b7a28c}
+#fileList .treeFolderIcon::before{content:"";position:absolute;left:0;top:-4px;width:6px;height:3px;border:1px solid currentColor;border-bottom:0;border-radius:2px 2px 0 0}
+#fileList details[open]>.treeFolderSummary>.treeFolderIcon{border-color:#d4ba9f;color:#d4ba9f}
+#fileList .treeFolderLabel{white-space:nowrap;flex:none}
+#fileList .treeChildren{position:relative;min-width:100%;width:max-content}
+#fileList .treeChildren::before{content:"";position:absolute;top:0;bottom:0;left:var(--guide-x);width:1px;background:#373737;pointer-events:none;z-index:1}
+#fileList .file{display:flex;align-items:center;gap:7px;min-height:27px;padding-top:4px;padding-bottom:4px;padding-right:10px;white-space:nowrap;position:relative;text-align:left}
+#fileList .file[hidden]{display:none!important}
+#fileList .treeFileIcon{position:relative;width:10px;height:12px;flex:0 0 10px;border:1px solid currentColor;border-radius:1px;opacity:.9}
+#fileList .treeFileIcon::after{content:"";position:absolute;top:4px;left:2px;width:4px;height:3px;border-top:1px solid currentColor;border-bottom:1px solid currentColor}
+#fileList .fileLabel{white-space:nowrap;flex:none}
+#fileList .treeChildren .file.active{background:#111111;color:var(--accent)}
+#fileList .treeChildren .file.futureFile.active{color:#a5a5a5}
+#fileList .treeChildren .file:hover:not(.active){background:#111111}
+#fileList .treeChildren .fileDomainLabel{white-space:nowrap}
+/* Indentation guides use exact source leading whitespace; they are not part of the text. */
+.editor .source{position:relative;}
+.editor .source::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:var(--indent-width,0ch);background:repeating-linear-gradient(to right,transparent 0 calc(var(--indent-step,4ch) - 1px),#404040 calc(var(--indent-step,4ch) - 1px) var(--indent-step,4ch));pointer-events:none;user-select:none}
+.editor .line.selected .source::before{background:repeating-linear-gradient(to right,transparent 0 calc(var(--indent-step,4ch) - 1px),#555555 calc(var(--indent-step,4ch) - 1px) var(--indent-step,4ch))}

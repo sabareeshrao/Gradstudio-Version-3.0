@@ -1,0 +1,35 @@
+/* New mentor feature, scoped to its own controls and nonmodal window. */
+.mentor-launch{flex:none;padding:11px 12px;border-bottom:1px solid var(--border);background:#000}
+.mentor-launch-button{display:flex;width:100%;align-items:center;gap:8px;padding:9px 10px;color:var(--accent);border:1px solid var(--accent);background:#000;font-weight:600;text-align:left;min-height:36px}
+.mentor-launch-button>span:first-of-type{flex:1}
+.mentor-launch-button .mentor-arrow{font-size:15px;margin-left:auto}
+.mentor-launch-button:hover:not(:disabled),.mentor-launch-button[aria-expanded=true]{background:#151515;color:#ffb178}
+.mobile-mentor{display:none;color:var(--accent);border-color:var(--accent);background:#000}
+#mentorPanel{--mentor-font:15px;position:fixed;z-index:120;right:20px;bottom:20px;width:460px;height:440px;max-width:calc(100vw - 16px);max-height:calc(100dvh - 54px);background:#080808;border:1px solid #525252;border-radius:10px;box-shadow:0 16px 60px #000b;display:flex;flex-direction:column;overflow:hidden;color:#e8e8e8;font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+#mentorPanel[hidden]{display:none!important}
+#mentorPanel .mentor-header{display:flex;flex:none;align-items:center;gap:8px;min-height:45px;padding:7px 10px;background:#101010;border-bottom:1px solid #303030;cursor:move;touch-action:none;user-select:none}
+#mentorPanel .mentor-header:focus-visible,#mentorPanel .mentor-body:focus-visible{outline:1px solid var(--accent);outline-offset:-2px}
+#mentorPanel .mentor-grip{font-size:19px;color:#888;line-height:1}
+#mentorPanel h2{font-size:13px;font-weight:650;margin:0;line-height:1.2;flex:1;min-width:0;color:#f0f0f0}
+#mentorPanel .mentor-tools{display:flex;align-items:center;gap:4px;flex:none}
+#mentorPanel button{background:#0c0c0c;border:1px solid #3b3b3b;color:#dedede;border-radius:4px;font:600 12px system-ui;min-width:29px;min-height:28px;padding:4px 6px}
+#mentorPanel button:hover:not(:disabled){background:#242424;border-color:#777}
+#mentorPanel button:disabled{opacity:.4}
+#mentorPanel #mentorClose{font-size:20px;font-weight:400;line-height:1}
+#mentorPanel .mentor-meta{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 15px;color:#aeaeae;font-size:11px;border-bottom:1px solid #292929}
+#mentorStep{color:var(--accent);font:600 11px ui-monospace,Consolas,monospace}
+#mentorPanel .mentor-body{flex:1;min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;padding:17px 19px 20px;font-size:var(--mentor-font);line-height:1.65;scrollbar-width:thin;scrollbar-color:#555 transparent;overflow-wrap:anywhere}
+#mentorPanel .mentor-body h3{margin:0 0 10px;font-size:1.35em;line-height:1.28;font-weight:650;letter-spacing:-.012em;color:#fff}
+#mentorPanel .mentor-body h4{margin:18px 0 6px;font-size:.96em;line-height:1.4;font-weight:680;color:#ffab68}
+#mentorPanel .mentor-body p{margin:0 0 8px;color:#e2e2e2}
+#mentorPanel .mentor-body ul{margin:5px 0 10px;padding-left:1.15em}
+#mentorPanel .mentor-body li{margin:0 0 9px;padding-left:2px}
+#mentorPanel .mentor-body li::marker{color:#ff963d}
+#mentorPanel .mentor-body code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;color:#ffc28e;background:#202020;border-radius:3px;padding:2px 4px;box-decoration-break:clone}
+#mentorPanel .mentor-body .mentor-empty-action{padding:8px 12px;margin-top:7px;border-color:var(--accent);color:var(--accent);font-size:.88em}
+#mentorPanel .mentor-footer{flex:none;display:flex;align-items:center;justify-content:space-between;min-height:30px;padding:1px 3px 1px 14px;border-top:1px solid #303030;color:#a7a7a7;font:11px ui-monospace,Consolas,monospace;gap:8px}
+#mentorSource{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#mentorPanel #mentorResize{width:28px;height:27px;padding:2px;display:grid;place-items:center;border:0;background:transparent;cursor:nwse-resize;touch-action:none;color:#989898}
+#mentorPanel #mentorResize:hover{color:var(--accent)}
+@media(max-width:900px){.mobile-mentor{display:inline-flex}.mentor-launch{display:none}}
+@media(max-width:560px){#mentorPanel .mentor-header{gap:5px;padding-inline:7px}#mentorPanel h2{font-size:12px}#mentorPanel .mentor-tools{gap:3px}#mentorPanel .mentor-tools button{min-width:26px;padding:3px}#mentorPanel .mentor-body{padding:14px}#mentorPanel .mentor-meta{padding-inline:12px}}
