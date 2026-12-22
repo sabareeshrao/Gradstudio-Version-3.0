@@ -1177,6 +1177,6 @@ window.addEventListener('scroll',requestSync,{passive:true});window.addEventList
 function focusSearch(){if(!field||!searchSection)return;const locked=window.gsViewportMode?.lockSearchScale();const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;searchSection.scrollIntoView({block:'start',inline:'nearest',behavior:locked||reduced?'instant':'smooth'});field.focus({preventScroll:true})}
 search?.addEventListener('click',e=>{if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();if(location.hash!=='#gs-global-search')history.pushState(null,'','#gs-global-search');focusSearch()});
 document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.repeat||e.altKey||e.shiftKey||!(e.ctrlKey||e.metaKey)||e.key.toLowerCase()!=='k'||!field)return;e.preventDefault();focusSearch()});
-})();</script><script src="research-carousel.js?v=3" defer></script><script src="touch-swipe-ui20.js?v=20"></script><script src="footer-nav-ui21-22.js?v=mobile-only"></script>
+})();</script><script src="research-carousel.js?v=3" defer></script><script src="touch-swipe-ui20.js?v=20"></script><script src="footer-nav-ui21-22.js?v=desktop-compact"></script>
 
 </body></html>

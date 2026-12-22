@@ -48,7 +48,7 @@ const css=`
 
 
 #gs-mobile-nav :is(a,button):focus-visible,#gs-site-footer :is(a,button):focus-visible{outline:2px solid #e66b24;outline-offset:2px}
-@media(max-width:680px){#gs-site-footer .gs-footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}#gs-site-footer .gs-footer-inner{padding-top:25px}}
+
 
 #gs-site-footer.gs-footer-with-art{
   --footer-art-space:clamp(185px,20vw,340px);
@@ -102,10 +102,50 @@ const css=`
 #gs-site-footer.gs-footer-with-art :is(a,button):focus-visible{
   outline-color:#ffbf95;
 }
-@media(max-width:680px){
-  #gs-site-footer.gs-footer-with-art{
-    --footer-art-space:clamp(188px,44vw,265px);
+/* Retain the desktop composition at narrower widths. Scale spacing and
+   typography together; do not turn the footer into a tall two-column list. */
+@media(max-width:800px){
+  #gs-site-footer{
+    font-size:clamp(7px,1.85vw,13px);
+    line-height:1.45;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
   }
+  #gs-site-footer .gs-footer-inner{padding:2.35vw 3.5vw 1.35vw}
+  #gs-site-footer .gs-footer-brandrow{gap:1.4vw;padding-bottom:1.45vw}
+  #gs-site-footer .gs-footer-brand{font-size:clamp(10px,2.7vw,23px)}
+  #gs-site-footer .gs-footer-sub{font-size:clamp(7px,1.65vw,12px);margin-top:.65vw}
+  #gs-site-footer .gs-footer-top{
+    font-size:clamp(7px,1.65vw,12px);
+    padding:.55vw 1vw;
+  }
+  #gs-site-footer.gs-footer-with-art{--footer-art-space:20vw}
+  #gs-site-footer.gs-footer-with-art .gs-footer-inner{padding-top:var(--footer-art-space)}
+  #gs-site-footer.gs-footer-with-art .gs-footer-top{padding-inline:0}
+  #gs-site-footer .gs-footer-columns{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:1.55vw;
+    padding:2.1vw 0 2.25vw;
+  }
+  #gs-site-footer .gs-footer-group{gap:clamp(2px,.65vw,8px)}
+  #gs-site-footer .gs-footer-group h2{
+    font-size:clamp(7px,1.7vw,12px);
+    line-height:1.35;
+    margin:0 0 .35vw;
+  }
+  #gs-site-footer .gs-footer-group a{
+    font-size:clamp(7px,1.8vw,13px);
+    line-height:1.4;
+    max-width:100%;
+    overflow-wrap:normal;
+  }
+  #gs-site-footer .gs-footer-bottom{
+    padding-top:1.05vw;
+    gap:1vw;
+    flex-wrap:nowrap;
+    font-size:clamp(7px,1.65vw,12px);
+  }
+  #gs-site-footer .gs-footer-bottom a{font-size:inherit;overflow-wrap:normal}
 }
 
 `;

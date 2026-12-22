@@ -1,13 +1,14 @@
 // Regression checks on the built homepage at real CSS viewport widths.
 // Use the Chrome already installed on the staging CI runner.
 import { createServer } from 'node:http';
-import { createReadStream, existsSync, statSync } from 'node:fs';
+import { createReadStream, existsSync, statSync, readFileSync } from 'node:fs';
 import { resolve, extname, sep } from 'node:path';
 import { spawn } from 'node:child_process';
 
 const dist = resolve(process.argv[2] || 'dist');
 const chipsOnly = process.argv.includes('--chips-only');
 const homeOnly = process.argv.includes('--home-only');
+const footerOnly = process.argv.includes('--footer-only');
 const fixture = `<!doctype html><meta charset="utf-8"><style>body{margin:0}iframe{display:block;border:0}</style>
 <pre id="result">PENDING</pre><script>
 const assert = (condition,message) => { if (!condition) throw Error(message); };
@@ -26,6 +27,45 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
   const rect=s=>(typeof s==='string'?q(s):s).getBoundingClientRect();
   const style=d.createElement('style');style.textContent='*,*::before,*::after{transition:none!important;animation:none!important}';d.head.append(style);
   await wait(150);
+  // The real footer is deliberately suppressed in embedded frames (e.g. notebook
+  // previews). Only the local test server removes that guard for this fixture,
+  // so the actual generated footer can be measured at real viewport widths.
+  const footerScript=d.createElement('script');
+  footerScript.src='/templates/homepage-coverflow/footer-nav-ui21-22.js?__test_frame=1';
+  const footerLoaded=new Promise((yes,no)=>{footerScript.onload=yes;footerScript.onerror=no;});
+  d.body.append(footerScript);await footerLoaded;
+  const footer=q('#gs-site-footer'),columns=q('.gs-footer-columns'),bottom=q('.gs-footer-bottom'),art=q('.gs-footer-art img');
+  assert(footer&&art&&columns&&bottom,'Artwork footer not mounted');
+  assert(qa('.gs-footer-group').length===4,'Footer is missing a desktop link group');
+  for(const width of [320,390,430,620,768,1280]){
+    frame.style.width=width+'px';await wait(70);
+    const f=rect(footer),image=rect(art);
+    assert(w.innerWidth===width,'Footer viewport mismatch '+width);
+    assert(w.getComputedStyle(columns).gridTemplateColumns.split(' ').length===4,'Footer stacked at '+width);
+    assert(w.getComputedStyle(bottom).flexWrap==='nowrap'||width>800,'Footer bottom links wrap at '+width);
+    assert(f.left>=-1&&f.right<=width+1,'Footer horizontally overflows at '+width);
+    assert(Math.abs(image.width-f.width)<2&&Math.abs(image.height-f.height)<2&&w.getComputedStyle(art).objectFit==='cover','Footer artwork is distorted or cropped to the wrong box at '+width);
+    if(width<=800){
+      assert(f.height<=width*.8,'Footer too tall at '+width+': '+f.height);
+      assert(parseFloat(w.getComputedStyle(q('.gs-footer-inner')).paddingTop)<=width*.22,'Footer artwork spacing is bulky at '+width);
+      for(const group of qa('.gs-footer-group')){
+        const g=rect(group);
+        for(const link of group.querySelectorAll('a,h2')){
+          const r=rect(link);
+          assert(r.left>=g.left-1&&r.right<=g.right+1,'Footer item overflows its column at '+width+': '+link.textContent);
+          assert(r.bottom<=f.bottom+1,'Footer link clipped at '+width);
+        }
+      }
+      const children=[...bottom.children].map(rect);
+      for(const r of children)assert(r.left>=f.left-1&&r.right<=f.right+1,'Footer bottom link overflows at '+width);
+    }
+  }
+  results.push('desktop-style footer passed at 320–1280px');
+  if (${footerOnly}) {
+    document.getElementById('result').textContent='GS_HOME_PASS '+results.join('; ');
+    return;
+  }
+  frame.style.width='390px';await wait(100);
   const cards=qa('.gs-research-card'),next=q('.gs-research-next'),prev=q('.gs-research-prev');
   assert(cards.length===11,'Expected eleven featured research papers');
   for(const card of cards){
@@ -206,6 +246,11 @@ const server=createServer((req,res)=>{
   if(path!==dist&&!path.startsWith(dist+sep)){res.writeHead(403).end();return;}
   if(existsSync(path)&&statSync(path).isDirectory())path=resolve(path,'index.html');
   if(!existsSync(path)||!statSync(path).isFile()){res.writeHead(404).end();return;}
+  if(url.pathname==='/templates/homepage-coverflow/footer-nav-ui21-22.js'&&url.searchParams.get('__test_frame')==='1'){
+    const source=readFileSync(path,'utf8');
+    res.setHeader('Content-Type','text/javascript; charset=utf-8');
+    res.end(source.replace('window.top!==window.self||',''));return;
+  }
   res.setHeader('Content-Type',types[extname(path)]||'application/octet-stream');
   const stream=createReadStream(path);stream.on('error',()=>res.destroy());res.on('close',()=>stream.destroy());stream.pipe(res);
 });
