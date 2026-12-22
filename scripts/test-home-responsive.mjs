@@ -30,11 +30,15 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
   assert(cards.length===11,'Expected eleven featured research papers');
   for(const card of cards){
     const cover=card.querySelector('.gs-research-cover'),read=card.querySelector('.gs-research-read');
-    assert(cover.tagName==='A','Research cover must be a real link');
-    assert(cover.href===read.href,'Cover and lesson button destinations differ');
-    const dest=new URL(cover.href);
-    assert(dest.searchParams.get('subject')==='research-paper-'+card.dataset.paper || (dest.origin!==w.location.origin && dest.protocol==='https:'),'Research cover has no valid lesson/original source destination');
-    assert(!cover.hasAttribute('aria-expanded'),'Link incorrectly exposed as an expander');
+    const dest=new URL(read.href);
+    assert(dest.searchParams.get('subject')==='research-paper-'+card.dataset.paper || (dest.origin!==w.location.origin && dest.protocol==='https:'),'Research card has no valid lesson/original source destination');
+    if(card.dataset.active==='true'){
+      assert(cover.tagName==='A'&&cover.href===read.href,'Expanded cover and lesson button destinations differ');
+      assert(!cover.hasAttribute('aria-expanded'),'Expanded cover must open the lesson');
+    }else{
+      assert(!cover.hasAttribute('href')&&cover.getAttribute('role')==='button'&&cover.getAttribute('aria-expanded')==='false','Collapsed cover must expand, not navigate');
+      assert(cover.getAttribute('aria-controls')===card.querySelector('.gs-research-detail').id,'Collapsed cover has no accessible expansion target');
+    }
   }
   for(const width of [320,360,390,430,620,768,1024,1280]){
     frame.style.width=width+'px';await wait(65);
@@ -69,6 +73,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
       for(let i=0;i<cards.length;i++){
         const card=cards[i],box=rect(card),detail=card.querySelector('.gs-research-detail'),button=card.querySelector('.gs-research-read');
         assert(card.dataset.active==='true','Carousel next/previous failed for paper '+(i+1));
+        assert(card.querySelector('.gs-research-cover').href===button.href,'Expanded cover lost its destination at '+width);
         assert(detail.scrollHeight<=detail.clientHeight+2,'Paper '+(i+1)+' needs vertical scroll at '+width);
         const text=['.gs-research-year','h3','.gs-research-summary'].map(sel=>{
           const n=detail.querySelector(sel),range=d.createRange();range.selectNodeContents(n);
@@ -85,11 +90,41 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
     }
     results.push(width+'px passed');
   }
-  // A real cover click must navigate to the built paper overview, not only expand.
-  const cover=cards[0].querySelector('.gs-research-cover');
-  const navigation=new Promise(resolve=>frame.onload=resolve);
-  cover.click();await navigation;
-  assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-1','Cover click did not open lessons');
+  // A first click on every collapsed cover expands it without navigating.
+  // The second click opens the selected cover or its detail on phone/desktop.
+  frame.style.width='390px';await wait(100);
+  while(!prev.disabled)prev.click();
+  const homepage=w.location.href;
+  for(let i=1;i<cards.length;i++){
+    const card=cards[i],cover=card.querySelector('.gs-research-cover');
+    assert(!cover.hasAttribute('href'),'Inactive card is unexpectedly a link');
+    cover.click();await wait(25);
+    assert(w.location.href===homepage&&frame.contentDocument===d,'First tap navigated instead of expanding paper '+card.dataset.paper);
+    assert(card.dataset.active==='true'&&card.querySelector('.gs-research-detail').getAttribute('aria-hidden')==='false','First tap did not expand paper '+card.dataset.paper);
+    assert(cover.href===card.querySelector('.gs-research-read').href,'Expanded cover does not open its lesson');
+    assert(cards[i-1].dataset.active==='false'&&!cards[i-1].querySelector('.gs-research-cover').hasAttribute('href'),'Previously expanded cover did not collapse');
+  }
+  // Select a paper with a built lesson, then tap its expanded cover again.
+  const mobileCard=cards[1],mobileCover=mobileCard.querySelector('.gs-research-cover');
+  mobileCover.click();await wait(40);
+  assert(mobileCard.dataset.active==='true'&&w.location.href===homepage,'Mobile first tap did not expand BERT');
+  const mobileNav=new Promise(resolve=>frame.onload=resolve);
+  mobileCover.click();await mobileNav;
+  assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-'+mobileCard.dataset.paper,'Mobile second tap did not open lessons');
+  // Reload at desktop width and click the expanded description itself.
+  frame.style.width='1280px';
+  const desktopLoaded=new Promise(resolve=>frame.onload=resolve);
+  frame.src='/templates/homepage-coverflow/';await desktopLoaded;await wait(150);
+  const desktopDoc=frame.contentDocument,desktopWin=frame.contentWindow;
+  const desktopCard=desktopDoc.querySelector('.gs-research-card[data-paper="3"]');
+  const desktopCover=desktopCard.querySelector('.gs-research-cover');
+  const desktopHome=desktopWin.location.href;
+  desktopCover.click();await wait(50);
+  assert(desktopCard.dataset.active==='true'&&desktopWin.location.href===desktopHome,'Desktop first click did not expand AlexNet');
+  const desktopNav=new Promise(resolve=>frame.onload=resolve);
+  desktopCard.querySelector('.gs-research-summary').click();await desktopNav;
+  assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-3','Desktop detail click did not open lessons');
+  results.push('research expand-then-open passed on phone and desktop');
   }
   // Exercise the actual explore pages, including every mobile chip selector.
   if (!${homeOnly}) for(const domain of ['intelligence','engineering']){

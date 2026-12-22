@@ -5,6 +5,34 @@
   if(!cards.length)return;
   const reduced=matchMedia("(prefers-reduced-motion: reduce)");
   let active=0,raf=0;
+  const entries=cards.map(card=>{
+    const cover=card.querySelector(".gs-research-cover"),detail=card.querySelector(".gs-research-detail"),read=card.querySelector(".gs-research-read");
+    const openLabel=cover.getAttribute("aria-label")||"Open paper";
+    return {card,cover,detail,read,openLabel,expandLabel:openLabel.replace(/^Open\s+/i,"Expand ")};
+  });
+  function setCardState(entry,selected){
+    const {card,cover,detail,read,openLabel,expandLabel}=entry;
+    card.dataset.active=String(selected);
+    detail.setAttribute("aria-hidden",String(!selected));detail.inert=!selected;
+    if(selected){
+      // A visible, expanded card is a real lesson/source link.
+      cover.setAttribute("href",read.getAttribute("href"));
+      for(const attr of ["target","rel"]){
+        if(read.hasAttribute(attr))cover.setAttribute(attr,read.getAttribute(attr));
+        else cover.removeAttribute(attr);
+      }
+      for(const attr of ["role","tabindex","aria-expanded","aria-controls"])cover.removeAttribute(attr);
+      cover.setAttribute("aria-label",openLabel);
+    }else{
+      // Remove href while collapsed so document-level routing cannot open it
+      // before the carousel handles the first tap.
+      for(const attr of ["href","target","rel"])cover.removeAttribute(attr);
+      cover.setAttribute("role","button");cover.tabIndex=0;
+      cover.setAttribute("aria-expanded","false");
+      cover.setAttribute("aria-controls",detail.id);
+      cover.setAttribute("aria-label",expandLabel);
+    }
+  }
   function cancel(){if(raf)cancelAnimationFrame(raf);raf=0}
   function target(index){
     const card=cards[index],max=Math.max(0,rail.scrollWidth-rail.clientWidth);
@@ -22,19 +50,35 @@
     }
     raf=requestAnimationFrame(tick);
   }
-  function activate(index,{focus=false}={}){
+  function activate(index,{focus=false,scroll=true}={}){
     index=Math.max(0,Math.min(cards.length-1,index));
     active=index;
-    cards.forEach((card,i)=>{
-      const selected=i===index,detail=card.querySelector(".gs-research-detail");
-      card.dataset.active=String(selected);
-      detail.setAttribute("aria-hidden",String(!selected));detail.inert=!selected;
-    });
+    entries.forEach((entry,i)=>setCardState(entry,i===index));
     prev.disabled=index===0;next.disabled=index===cards.length-1;
     position.textContent=(index+1)+" / "+cards.length;
     if(focus)cards[index].querySelector(".gs-research-cover").focus({preventScroll:true});
-    reveal(index);
+    if(scroll)reveal(index);
   }
+  entries.forEach(({card,cover,read},index)=>{
+    card.addEventListener("click",e=>{
+      if(e.defaultPrevented||e.button!==0)return;
+      if(index!==active){
+        e.preventDefault();activate(index);
+        return;
+      }
+      // Native links handle the cover and CTA, including modifier clicks.
+      // Clicking any non-link part of the expanded card opens the same lesson.
+      if(!e.target.closest("a[href]")&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.shiftKey){
+        e.preventDefault();read.click();
+      }
+    });
+    cover.addEventListener("keydown",e=>{
+      if(index!==active&&(e.key==="Enter"||e.key===" ")){
+        e.preventDefault();activate(index);
+      }
+    });
+  });
+  activate(0,{scroll:false});
   prev.addEventListener("click",()=>activate(active-1));next.addEventListener("click",()=>activate(active+1));
   section.addEventListener("keydown",e=>{
     if(e.defaultPrevented||e.altKey||e.ctrlKey||e.metaKey||!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;

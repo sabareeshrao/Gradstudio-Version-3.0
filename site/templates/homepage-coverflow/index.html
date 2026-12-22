@@ -274,7 +274,7 @@ header#gs-sticky-nav nav a.gs-nav-search:hover{background:#ebebee;border-color:#
 #gs-global-search button:focus-visible,#gs-global-search a:focus-visible{outline:2px solid #e66b24;outline-offset:2px}
 @media(max-width:600px){#gs-global-search{margin:18px auto 27px}#gs-global-search .gs-global-field{min-height:54px;padding:6px 7px 6px 12px;gap:8px;border-radius:15px}#gs-global-query{font-size:16px}#gs-global-search .gs-search-shortcut{display:none}#gs-global-search .gs-global-submit{min-height:38px;padding:10px 12px}#gs-global-search .gs-global-dropdown{padding:8px;border-radius:15px}#gs-global-search .gs-search-filters button{padding:7px 9px;font-size:11px}#gs-global-results .gs-search-art{width:53px;height:34px}#gs-global-results .gs-global-option{gap:9px;padding:9px 7px;min-height:55px}#gs-global-search .gs-search-footer{display:none}}
 @media(prefers-reduced-motion:reduce){#gs-global-search *{transition:none!important}}
-</style><link rel="stylesheet" href="carousel-ui04.css?v=ui04"><link rel="stylesheet" href="thumbnail-hover-ui06.css?v=ui06"><link rel="stylesheet" href="research-carousel.css?v=3"><style id="gs-dev-home-viewport-fit">
+</style><link rel="stylesheet" href="carousel-ui04.css?v=ui04"><link rel="stylesheet" href="thumbnail-hover-ui06.css?v=ui06"><link rel="stylesheet" href="research-carousel.css?v=4"><style id="gs-dev-home-viewport-fit">
 /* Keep overflow from transformed, offstage carousel cards out of the document's scrollable width. */
 main#top{width:100%;min-width:0}
 main#top>*{min-width:0;max-width:100%}
@@ -1177,6 +1177,6 @@ window.addEventListener('scroll',requestSync,{passive:true});window.addEventList
 function focusSearch(){if(!field||!searchSection)return;const locked=window.gsViewportMode?.lockSearchScale();const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;searchSection.scrollIntoView({block:'start',inline:'nearest',behavior:locked||reduced?'instant':'smooth'});field.focus({preventScroll:true})}
 search?.addEventListener('click',e=>{if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();if(location.hash!=='#gs-global-search')history.pushState(null,'','#gs-global-search');focusSearch()});
 document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.repeat||e.altKey||e.shiftKey||!(e.ctrlKey||e.metaKey)||e.key.toLowerCase()!=='k'||!field)return;e.preventDefault();focusSearch()});
-})();</script><script src="research-carousel.js?v=2" defer></script><script src="touch-swipe-ui20.js?v=20"></script><script src="footer-nav-ui21-22.js?v=mobile-only"></script>
+})();</script><script src="research-carousel.js?v=3" defer></script><script src="touch-swipe-ui20.js?v=20"></script><script src="footer-nav-ui21-22.js?v=mobile-only"></script>
 
 </body></html>
