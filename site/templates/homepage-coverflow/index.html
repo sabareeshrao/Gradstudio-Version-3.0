@@ -536,16 +536,31 @@ header#gs-sticky-nav nav{max-width:100%;flex-wrap:wrap;row-gap:4px}
     transition: none;
   }
 }
-</style><link rel="stylesheet" href="personal-library-ui11-13.css?v=account-3">
+</style><link rel="stylesheet" href="personal-library-ui11-13.css?v=account-chevron">
 <link rel="stylesheet" href="mobile-compact.css?v=6">
+<link rel="stylesheet" href="subject-dropdown.css?v=1">
+<script defer src="subject-dropdown.js?v=1"></script>
 <script defer src="/subject-overview-routes.js?v=staging-1"></script>
 <script defer src="/subject-overview-links.js?v=staging-1"></script>
-<script defer src="personal-library-ui11-13.js?v=legal-1"></script>
+<script defer src="personal-library-ui11-13.js?v=account-chevron"></script>
 <link rel="stylesheet" href="studio-carousel.css?v=8">
 <link rel="stylesheet" href="saturn-hero.css?v=5">
 <script src="studio-carousel.js?v=5" defer></script>
-<link rel="stylesheet" href="notebook-developer-demo.css?v=2"></head><body class="gs-ui04" data-gs-ui06="home">
-<header class="gs-main-header" id="gs-sticky-nav" data-scrolled="false"><a class="brand" href="#top" aria-label="GradStudio home" aria-current="page">GradStudio<span class="gs-brand-dot" aria-hidden="true"></span></a><nav aria-label="Main navigation"><a class="gs-nav-section" href="../../subjects/explore-intelligence/">Intelligence</a><a class="gs-nav-section" href="../../subjects/explore-engineering/">Engineering</a><a class="gs-nav-search" href="#gs-global-search" aria-label="Search the library" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg><span>Search</span><kbd class="gs-nav-shortcut" aria-hidden="true">Ctrl K</kbd></a></nav></header>
+<link rel="stylesheet" href="notebook-developer-demo.css?v=2">
+</head><body class="gs-ui04" data-gs-ui06="home">
+<header class="gs-main-header" id="gs-sticky-nav" data-scrolled="false"><a class="brand" href="#top" aria-label="GradStudio home" aria-current="page">GradStudio<span class="gs-brand-dot" aria-hidden="true"></span></a><nav aria-label="Main navigation"><a class="gs-nav-section" data-subject-domain="artificial-intelligence" href="../../subjects/explore-intelligence/">Intelligence<svg class="gs-nav-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="gs-nav-section" data-subject-domain="non-artificial-intelligence" href="../../subjects/explore-engineering/">Engineering<svg class="gs-nav-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="gs-nav-search" href="#gs-global-search" aria-label="Search the library" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg><span>Search</span><kbd class="gs-nav-shortcut" aria-hidden="true">Ctrl K</kbd></a></nav>
+  <section id="gs-subject-dropdown" aria-labelledby="gs-subject-dropdown-title" hidden>
+    <div class="gs-subject-dropdown-header">
+      <h2 id="gs-subject-dropdown-title"></h2>
+      <a class="gs-subject-dropdown-explore" href="../../subjects/library/"></a>
+      <button class="gs-subject-dropdown-close" type="button" aria-label="Close subject list">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <p class="gs-subject-dropdown-status" role="status" hidden></p>
+    <ul class="gs-subject-dropdown-list" role="list"></ul>
+  </section>
+</header>
 <main id="top"><section class="gs-saturn-hero" aria-labelledby="gs-saturn-title">
   <div class="gs-saturn-art" aria-hidden="true">
     <img src="saturn-hero.png?v=4" width="1944" height="809" fetchpriority="high" decoding="async" alt="">
