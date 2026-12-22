@@ -41,6 +41,15 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
       assert(Math.abs(img.width/img.height-1944/809)<.03,'Hero artwork cropped at '+width);
       assert(art.left>copy.left&&art.top<copy.bottom&&art.bottom>copy.top,'Hero artwork stacked at '+width);
       assert(img.right<=hero.right+2,'Hero artwork clipped at '+width);
+      assert(Math.abs(art.top-hero.top)<2,'Hero artwork not aligned to top at '+width);
+      const lead=q('.gs-saturn-intro strong'),leadStyle=w.getComputedStyle(lead);
+      assert(rect(lead).height<=parseFloat(leadStyle.lineHeight)*1.1+1,'Hero lead wraps instead of desktop proportions at '+width);
+      const actions=rect('.gs-studio-actions'),intro=rect('.gs-studio-intro');
+      assert(Math.abs(cardPanel.width/cardPanel.height-2.42)<.06,'Studio desktop aspect ratio changed at '+width);
+      assert(actions.width/cardPanel.width<=.42,'Studio actions crowd the artwork at '+width);
+      assert(actions.left>=intro.left-1&&actions.right<=intro.right+1,'Studio actions overflow the center at '+width);
+      const studioZ=Number(w.getComputedStyle(q('.gs-studio-intro')).zIndex);
+      for(const wall of qa('.gs-studio-wall'))assert(Number(w.getComputedStyle(wall).zIndex)<studioZ,'Studio thumbnails overlap controls at '+width);
     }
     if(width<=760){
       const header=rect('#gs-sticky-nav');
