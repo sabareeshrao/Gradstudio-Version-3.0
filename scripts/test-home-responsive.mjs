@@ -7,6 +7,7 @@ import { spawn } from 'node:child_process';
 
 const dist = resolve(process.argv[2] || 'dist');
 const chipsOnly = process.argv.includes('--chips-only');
+const homeOnly = process.argv.includes('--home-only');
 const fixture = `<!doctype html><meta charset="utf-8"><style>body{margin:0}iframe{display:block;border:0}</style>
 <pre id="result">PENDING</pre><script>
 const assert = (condition,message) => { if (!condition) throw Error(message); };
@@ -91,7 +92,7 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
   assert(new URL(frame.contentWindow.location.href).searchParams.get('subject')==='research-paper-1','Cover click did not open lessons');
   }
   // Exercise the actual explore pages, including every mobile chip selector.
-  for(const domain of ['intelligence','engineering']){
+  if (!${homeOnly}) for(const domain of ['intelligence','engineering']){
     const loaded = new Promise(resolve=>frame.onload=resolve);
     frame.style.width='390px';
     frame.src='/subjects/explore-'+domain+'/';
@@ -118,15 +119,16 @@ const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
         }
       }
     }
-    frame.style.width='390px';await wait(100);
+    frame.style.width='390px';await wait(200);
     const track=select()[0],wrapper=track.parentElement;
+    track.getBoundingClientRect();await wait(200);
     const chips=[...track.querySelectorAll(':scope > button')],last=chips[chips.length-1];
     const next=wrapper.querySelector('.gs-chip-arrow--next');
     const feature=doc.querySelector(domain==='intelligence'?'#row-1 .open-selected':'.eng-fan-label a');
     const startingHref=feature.href;
     const featureCards=[...doc.querySelectorAll(domain==='intelligence'?'#row-1 .fan-card':'.eng-fan .eng-fan-card')];
     assert(featureCards.length===chips.length,'Selector and featured card counts differ for '+domain);
-    assert(!next.hidden&&!next.disabled&&track.scrollWidth>track.clientWidth,'Missing scroll affordance for '+domain);
+    assert(!next.hidden&&!next.disabled&&track.scrollWidth>track.clientWidth,'Missing scroll affordance for '+domain+' / hidden='+next.hidden+' disabled='+next.disabled+' / '+track.clientWidth+' of '+track.scrollWidth+' / left='+track.scrollLeft);
     const scrollBefore=track.scrollLeft;
     next.click();await wait(180);
     assert(track.scrollLeft>scrollBefore+2,'Chip carousel next control does not scroll: '+domain+' / '+scrollBefore+' -> '+track.scrollLeft+' / '+track.clientWidth+' of '+track.scrollWidth);

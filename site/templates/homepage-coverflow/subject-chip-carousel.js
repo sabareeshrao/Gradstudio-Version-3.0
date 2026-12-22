@@ -19,7 +19,8 @@
     return button;
   }
   function mount(track) {
-    if (mounted.has(track) || !track.querySelector('button')) return;
+    if (mounted.has(track)) { mounted.get(track).update(); return; }
+    if (!track.querySelector('button')) return;
     const originalId = track.id;
     if (!originalId) track.id = 'gs-chip-track-' + (++nextId);
     const wrapper = document.createElement('div');
@@ -80,7 +81,7 @@
     resize.observe(wrapper);
     update();
     reveal(true);
-    mounted.set(track, () => {
+    mounted.set(track, { update, cleanup: () => {
       mutations.disconnect();
       resize.disconnect();
       track.removeEventListener('keydown', keyboard);
@@ -89,12 +90,12 @@
       if (!originalId) track.removeAttribute('id');
       wrapper.before(track);
       wrapper.remove();
-    });
+    } });
   }
   function sync() {
     if (mobile.matches) document.querySelector('main')?.querySelectorAll(selector).forEach(mount);
     else {
-      mounted.forEach(cleanup => cleanup());
+      mounted.forEach(instance => instance.cleanup());
       mounted.clear();
     }
   }

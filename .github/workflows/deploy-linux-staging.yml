@@ -59,7 +59,11 @@ jobs:
 
       - name: Regression test responsive homepage and research links
         working-directory: website
-        run: node scripts/test-home-responsive.mjs
+        run: node scripts/test-home-responsive.mjs dist --home-only
+
+      - name: Regression test built Intelligence and Engineering chip rails
+        working-directory: website
+        run: node scripts/test-home-responsive.mjs dist --chips-only
 
       - name: Package the static assets and Worker configuration
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
