@@ -246,25 +246,30 @@ header#gs-sticky-nav nav a.gs-nav-search:hover{background:#ebebee;border-color:#
   body:not(.gs-search-active) #gs-global-search .gs-global-field {
     position: relative;
   }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::before,
   body:not(.gs-search-active) #gs-global-search .gs-global-field::after {
     content: "";
     position: absolute;
-    z-index: 1;
-    inset: 0 auto auto 0;
-    width: clamp(17px, 3vw, 36px);
-    height: 2px;
-    border-radius: 999px;
+    inset: -1px;
+    border-radius: inherit;
     pointer-events: none;
-    background: linear-gradient(90deg, transparent, #a275e9 45%, #548cff 82%, #deedff);
-    filter: drop-shadow(0 0 3px #6395fc) drop-shadow(0 0 5px #ad7ce1);
-    offset-path: border-box;
-    offset-anchor: 85% center;
-    offset-rotate: auto;
-    animation: gs-search-orbit 5s linear infinite;
+    opacity: 0;
+    animation: gs-search-pulse 5s ease-in-out 5s infinite;
   }
-  @keyframes gs-search-orbit {
-    from { offset-distance: 0%; }
-    to { offset-distance: 100%; }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::before {
+    box-shadow: -4px 0 15px #6c96fb55, 4px 0 15px #d082a840, 0 2px 14px #9b83ef38;
+  }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::after {
+    padding: 1.5px;
+    background: linear-gradient(110deg, #6d9cf6, #8b83e1 39%, #ca84bf 68%, #efa98a);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+  @keyframes gs-search-pulse {
+    0%, 30%, 100% { opacity: 0; }
+    13% { opacity: 1; }
   }
 }
 #gs-global-query{font-size:16px;line-height:1.45;font-weight:450;padding:10px 0}
