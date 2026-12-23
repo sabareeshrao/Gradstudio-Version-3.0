@@ -14,6 +14,17 @@
 }
 
 .gs-saturn-art img {
+  --saturn-edge-fade: clamp(18px, 5vw, 92px);
+  --saturn-bottom-mask: linear-gradient(
+    to top,
+    transparent,
+    rgb(0 0 0 / .16) calc(var(--saturn-edge-fade) * .25),
+    rgb(0 0 0 / .5) calc(var(--saturn-edge-fade) * .5),
+    rgb(0 0 0 / .84) calc(var(--saturn-edge-fade) * .75),
+    #000 var(--saturn-edge-fade)
+  );
+  -webkit-mask-image: var(--saturn-bottom-mask);
+  mask-image: var(--saturn-bottom-mask);
   display: block;
   width: 100%;
   height: auto;

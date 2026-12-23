@@ -186,8 +186,6 @@ body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;pad
     object-fit:cover;
     object-position:64% center;
     transform:none;
-    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 24%);
-    mask-image:linear-gradient(90deg,transparent 0%,#000 24%);
   }
   body[data-gs-ui06="home"] main#top > .gs-saturn-hero + #subjects.intro {
     margin-top:10px;
@@ -319,7 +317,6 @@ body.gs-subject-overview .gs-subject-art-card .meta{font-size:11px!important;pad
   body[data-gs-ui06="home"] .gs-saturn-art img{
     display:block;width:100%;height:auto;max-height:none;object-fit:contain;
     object-position:center;transform:none;
-    -webkit-mask-image:none;mask-image:none;
   }
   body[data-gs-ui06="home"] .gs-saturn-copy h1{font-size:6.65vw;line-height:1;letter-spacing:-.057em}
   body[data-gs-ui06="home"] .gs-saturn-tagline{font-size:1.22vw;letter-spacing:.17em;margin:1.05vw 0 0;line-height:1.4}
