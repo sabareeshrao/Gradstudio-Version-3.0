@@ -219,17 +219,12 @@
   outline-offset: 2px;
 }
 
-.gs-studio-wall-column:has(.gs-studio-card:focus-visible) { z-index: 2; }
-.gs-studio-tile:focus-within { z-index: 3; }
-
 @media (hover: hover) and (pointer: fine) {
   .gs-studio .gs-studio-card:hover {
     outline: 3px solid #1469cc;
     outline-offset: 2px;
   }
 
-  .gs-studio-wall-column:has(.gs-studio-card:hover) { z-index: 2; }
-  .gs-studio-tile:has(.gs-studio-card:hover) { z-index: 3; }
 }
 
 @keyframes gs-studio-rise {
