@@ -985,6 +985,102 @@
       "description": "Python data analysis uses libraries such as pandas, NumPy and Matplotlib to clean, transform, explore and visualize datasets.",
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/a89cc0989e1225ec3715b3db4ffc983ad4ae3687/AI/AST%20Syllabus/Python%20for%20Data%20Analysis.md",
       "availability": "syllabus"
+    },
+    "google-adk": {
+      "title": "Google ADK",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/10-google-adk.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Google%20ADK.md"
+    },
+    "keras": {
+      "title": "Keras",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/02-keras.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Keras.md"
+    },
+    "langgraph": {
+      "title": "LangGraph",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/05-langgraph.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/LangGraph.md"
+    },
+    "llamaindex": {
+      "title": "LlamaIndex",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/06-llamaindex.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/LlamaIndex.md"
+    },
+    "microsoft-agent-framework": {
+      "title": "Microsoft Agent Framework",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/08-microsoft-agent-framework.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Microsoft%20Agent%20Framework.md"
+    },
+    "ollama": {
+      "title": "Ollama",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/13-ollama.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Ollama.md"
+    },
+    "opencv": {
+      "title": "OpenCV",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/18-opencv.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/OpenCV.md"
+    },
+    "plotly": {
+      "title": "Plotly",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/26-plotly.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Plotly.md"
+    },
+    "scipy-mini": {
+      "title": "SciPy Mini",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/23-scipy.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/SciPy.md"
+    },
+    "scikit-learn": {
+      "title": "Scikit-learn",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/01-scikit-learn.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Scikit-learn.md"
+    },
+    "seaborn": {
+      "title": "Seaborn",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/25-seaborn.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Seaborn.md"
+    },
+    "xgboost": {
+      "title": "XGBoost",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/04-xgboost.svg",
+      "availability": "syllabus",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/XGBoost.md"
     }
   }
 }

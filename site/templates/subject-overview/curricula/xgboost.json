@@ -1,0 +1,139 @@
+{
+  "sections": [
+    {
+      "id": "xgboost-ast-01",
+      "number": 1,
+      "title": "Understanding XGBoost",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is XGBoost?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Use XGBoost?"
+        },
+        {
+          "id": "1.3",
+          "title": "XGBoost in the ML Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How XGBoost Learns"
+        },
+        {
+          "id": "1.5",
+          "title": "Designing a Boosting Experiment"
+        }
+      ]
+    },
+    {
+      "id": "xgboost-ast-02",
+      "number": 2,
+      "title": "First models",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Install and Prepare XGBoost"
+        },
+        {
+          "id": "2.2",
+          "title": "Data Representation"
+        },
+        {
+          "id": "2.3",
+          "title": "Train with Scikit-learn Interface"
+        },
+        {
+          "id": "2.4",
+          "title": "Train with Native API"
+        },
+        {
+          "id": "2.5",
+          "title": "Understand Objectives"
+        }
+      ]
+    },
+    {
+      "id": "xgboost-ast-03",
+      "number": 3,
+      "title": "Model architecture and controls",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Tree Growth"
+        },
+        {
+          "id": "3.2",
+          "title": "Learning Rate and Boosting Rounds"
+        },
+        {
+          "id": "3.3",
+          "title": "Sampling and Regularization"
+        },
+        {
+          "id": "3.4",
+          "title": "Missing and Categorical Features"
+        },
+        {
+          "id": "3.5",
+          "title": "Feature Constraints"
+        }
+      ]
+    },
+    {
+      "id": "xgboost-ast-04",
+      "number": 4,
+      "title": "Validation and model improvement",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Evaluation Curves"
+        },
+        {
+          "id": "4.2",
+          "title": "Early Stopping"
+        },
+        {
+          "id": "4.3",
+          "title": "Cross-Validation"
+        },
+        {
+          "id": "4.4",
+          "title": "Hyperparameter Search"
+        },
+        {
+          "id": "4.5",
+          "title": "Imbalanced Classification"
+        }
+      ]
+    },
+    {
+      "id": "xgboost-ast-05",
+      "number": 5,
+      "title": "Interpretation and deployment",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Understanding Feature Effects"
+        },
+        {
+          "id": "5.2",
+          "title": "Training Performance"
+        },
+        {
+          "id": "5.3",
+          "title": "Saving and Loading Models"
+        },
+        {
+          "id": "5.4",
+          "title": "Classification Capstone"
+        },
+        {
+          "id": "5.5",
+          "title": "Regression and Monitoring Capstone"
+        }
+      ]
+    }
+  ]
+}

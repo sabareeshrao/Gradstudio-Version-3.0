@@ -187,7 +187,7 @@ const searchSlot = searchHtml.match(searchList);
 if (!searchSlot) throw new Error("Homepage search entries are missing.");
 const searchEntries = JSON.parse(searchSlot[2]).filter(entry =>
   entry.area === "AI tools" || Object.hasOwn(subjectCatalog, entry.slug));
-const indexedSubjects = new Set(searchEntries.filter(entry => entry.area !== "AI tools").map(entry => entry.slug));
+const indexedSubjects = new Set(searchEntries.filter(entry => entry.area !== "AI tools" || entry.syllabus).map(entry => entry.slug));
 for (const [slug, subject] of Object.entries(subjectCatalog)) {
   if (indexedSubjects.has(slug)) continue;
   searchEntries.push({

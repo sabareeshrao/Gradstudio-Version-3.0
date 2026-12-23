@@ -1,0 +1,112 @@
+{
+  "sections": [
+    {
+      "id": "ollama-ast-01",
+      "number": 1,
+      "title": "Understanding Ollama",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is Ollama?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Run Models Locally?"
+        },
+        {
+          "id": "1.3",
+          "title": "Ollama in the LLM Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How Ollama Executes a Model"
+        },
+        {
+          "id": "1.5",
+          "title": "Choosing a Local Model"
+        }
+      ]
+    },
+    {
+      "id": "ollama-ast-02",
+      "number": 2,
+      "title": "Running the first model",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Install and Start Ollama"
+        },
+        {
+          "id": "2.2",
+          "title": "Manage Models"
+        },
+        {
+          "id": "2.3",
+          "title": "First Conversation"
+        },
+        {
+          "id": "2.4",
+          "title": "Customize a Model"
+        },
+        {
+          "id": "2.5",
+          "title": "Work with Local APIs"
+        }
+      ]
+    },
+    {
+      "id": "ollama-ast-03",
+      "number": 3,
+      "title": "Building local AI applications",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Python and Compatible Clients"
+        },
+        {
+          "id": "3.2",
+          "title": "Embeddings"
+        },
+        {
+          "id": "3.3",
+          "title": "Structured Output"
+        },
+        {
+          "id": "3.4",
+          "title": "Tool-Calling and Vision Models"
+        },
+        {
+          "id": "3.5",
+          "title": "Local Retrieval-Augmented Generation"
+        }
+      ]
+    },
+    {
+      "id": "ollama-ast-04",
+      "number": 4,
+      "title": "Performance and deployment",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Resource Management"
+        },
+        {
+          "id": "4.2",
+          "title": "Importing Supported Model Files"
+        },
+        {
+          "id": "4.3",
+          "title": "Secure Local Runtime"
+        },
+        {
+          "id": "4.4",
+          "title": "Local Agent Project"
+        },
+        {
+          "id": "4.5",
+          "title": "Offline Inference Service Project"
+        }
+      ]
+    }
+  ]
+}

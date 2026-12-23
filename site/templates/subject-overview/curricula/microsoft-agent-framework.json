@@ -1,0 +1,193 @@
+{
+  "sections": [
+    {
+      "id": "microsoft-agent-framework-ast-01",
+      "number": 1,
+      "title": "Understanding Microsoft Agent Framework",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is Microsoft Agent Framework?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Use an Agent Framework?"
+        },
+        {
+          "id": "1.3",
+          "title": "Microsoft Agent Framework in the Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How an Agent Works Internally"
+        },
+        {
+          "id": "1.5",
+          "title": "Agents Versus Workflows"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-02",
+      "number": 2,
+      "title": "Creating the first agent",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Development Setup"
+        },
+        {
+          "id": "2.2",
+          "title": "Model Client Fundamentals"
+        },
+        {
+          "id": "2.3",
+          "title": "Agent Definition"
+        },
+        {
+          "id": "2.4",
+          "title": "Understanding Agent Runs"
+        },
+        {
+          "id": "2.5",
+          "title": "Structured Agent Output"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-03",
+      "number": 3,
+      "title": "Tools and interaction",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Function Tools"
+        },
+        {
+          "id": "3.2",
+          "title": "Tool Calling Lifecycle"
+        },
+        {
+          "id": "3.3",
+          "title": "Tool Approval and Permissions"
+        },
+        {
+          "id": "3.4",
+          "title": "MCP Connections"
+        },
+        {
+          "id": "3.5",
+          "title": "Tool Error Handling"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-04",
+      "number": 4,
+      "title": "Sessions and context providers",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Managing Agent Sessions"
+        },
+        {
+          "id": "4.2",
+          "title": "Building Context Providers"
+        },
+        {
+          "id": "4.3",
+          "title": "Persistent State and Memory"
+        },
+        {
+          "id": "4.4",
+          "title": "Controlling Context Growth"
+        },
+        {
+          "id": "4.5",
+          "title": "Model Selection and Routing"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-05",
+      "number": 5,
+      "title": "Workflow construction",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Workflow Graph Fundamentals"
+        },
+        {
+          "id": "5.2",
+          "title": "Writing Custom Executors"
+        },
+        {
+          "id": "5.3",
+          "title": "Sequential and Conditional Workflows"
+        },
+        {
+          "id": "5.4",
+          "title": "Parallel Workflow Execution"
+        },
+        {
+          "id": "5.5",
+          "title": "Workflow Checkpoint and Resume"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-06",
+      "number": 6,
+      "title": "Multi-agent orchestration and assurance",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Specialist Agent Handoff"
+        },
+        {
+          "id": "6.2",
+          "title": "Coordinated Agent Teams"
+        },
+        {
+          "id": "6.3",
+          "title": "External Review in Workflows"
+        },
+        {
+          "id": "6.4",
+          "title": "Middleware Layers"
+        },
+        {
+          "id": "6.5",
+          "title": "Testing and Evaluating Agents"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-agent-framework-ast-07",
+      "number": 7,
+      "title": "Delivery and applied work",
+      "chapters": [
+        {
+          "id": "7.1",
+          "title": "Observability"
+        },
+        {
+          "id": "7.2",
+          "title": "Production Service Configuration"
+        },
+        {
+          "id": "7.3",
+          "title": "Resilience and Recovery"
+        },
+        {
+          "id": "7.4",
+          "title": "Enterprise Knowledge Assistant"
+        },
+        {
+          "id": "7.5",
+          "title": "Multi-Agent Document Workflow"
+        }
+      ]
+    }
+  ]
+}

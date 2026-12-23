@@ -1,0 +1,247 @@
+{
+  "sections": [
+    {
+      "id": "scikit-learn-ast-01",
+      "number": 1,
+      "title": "Understanding Scikit-learn",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is Scikit-learn?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Use Scikit-learn?"
+        },
+        {
+          "id": "1.3",
+          "title": "Where Scikit-learn Fits"
+        },
+        {
+          "id": "1.4",
+          "title": "How Scikit-learn Works"
+        },
+        {
+          "id": "1.5",
+          "title": "From Business Question to Model"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-02",
+      "number": 2,
+      "title": "First machine learning workflow",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Setup and First Dataset"
+        },
+        {
+          "id": "2.2",
+          "title": "Training and Testing Data"
+        },
+        {
+          "id": "2.3",
+          "title": "Your First Estimator"
+        },
+        {
+          "id": "2.4",
+          "title": "Understanding Model Scores"
+        },
+        {
+          "id": "2.5",
+          "title": "Transforming Input Data"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-03",
+      "number": 3,
+      "title": "Preparing reliable data",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Imputing Missing Values"
+        },
+        {
+          "id": "3.2",
+          "title": "Scaling Numerical Features"
+        },
+        {
+          "id": "3.3",
+          "title": "Representing Categories"
+        },
+        {
+          "id": "3.4",
+          "title": "Preparing Mixed Tables"
+        },
+        {
+          "id": "3.5",
+          "title": "Building a Pipeline"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-04",
+      "number": 4,
+      "title": "Supervised regression",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Predicting Continuous Values"
+        },
+        {
+          "id": "4.2",
+          "title": "Regularized Regression"
+        },
+        {
+          "id": "4.3",
+          "title": "Regression Trees"
+        },
+        {
+          "id": "4.4",
+          "title": "Combining Regression Trees"
+        },
+        {
+          "id": "4.5",
+          "title": "Boosted Regression"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-05",
+      "number": 5,
+      "title": "Supervised classification",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Classification with LogisticRegression"
+        },
+        {
+          "id": "5.2",
+          "title": "Nearest Neighbor Classification"
+        },
+        {
+          "id": "5.3",
+          "title": "Support Vector Classification"
+        },
+        {
+          "id": "5.4",
+          "title": "Tree Classifiers"
+        },
+        {
+          "id": "5.5",
+          "title": "Ensemble Classifiers"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-06",
+      "number": 6,
+      "title": "Measuring generalization",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Regression Evaluation"
+        },
+        {
+          "id": "6.2",
+          "title": "Classification Evaluation"
+        },
+        {
+          "id": "6.3",
+          "title": "Thresholds and Ranking"
+        },
+        {
+          "id": "6.4",
+          "title": "Cross-validation"
+        },
+        {
+          "id": "6.5",
+          "title": "Time and Group Splits"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-07",
+      "number": 7,
+      "title": "Model selection and feature engineering",
+      "chapters": [
+        {
+          "id": "7.1",
+          "title": "Searching Hyperparameters"
+        },
+        {
+          "id": "7.2",
+          "title": "Randomized and Budgeted Search"
+        },
+        {
+          "id": "7.3",
+          "title": "Diagnosing Learning Behavior"
+        },
+        {
+          "id": "7.4",
+          "title": "Selecting Features"
+        },
+        {
+          "id": "7.5",
+          "title": "Reliable Probability Estimates"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-08",
+      "number": 8,
+      "title": "Unsupervised and specialized workflows",
+      "chapters": [
+        {
+          "id": "8.1",
+          "title": "Discovering Clusters"
+        },
+        {
+          "id": "8.2",
+          "title": "Non-Spherical Clusters"
+        },
+        {
+          "id": "8.3",
+          "title": "Reducing Dimensions"
+        },
+        {
+          "id": "8.4",
+          "title": "Detecting Unusual Records"
+        },
+        {
+          "id": "8.5",
+          "title": "Learning from Text and Streams"
+        }
+      ]
+    },
+    {
+      "id": "scikit-learn-ast-09",
+      "number": 9,
+      "title": "From experiment to application",
+      "chapters": [
+        {
+          "id": "9.1",
+          "title": "Interpreting Predictions"
+        },
+        {
+          "id": "9.2",
+          "title": "Custom Components"
+        },
+        {
+          "id": "9.3",
+          "title": "Saving and Reusing Models"
+        },
+        {
+          "id": "9.4",
+          "title": "Operating a Prediction System"
+        },
+        {
+          "id": "9.5",
+          "title": "Capstone Prediction Project"
+        }
+      ]
+    }
+  ]
+}

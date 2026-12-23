@@ -1,0 +1,139 @@
+{
+  "sections": [
+    {
+      "id": "plotly-ast-01",
+      "number": 1,
+      "title": "Understanding Plotly",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is Plotly?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Use Plotly?"
+        },
+        {
+          "id": "1.3",
+          "title": "Plotly in the Visualization Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How a Plotly Figure Works"
+        },
+        {
+          "id": "1.5",
+          "title": "Designing an Interactive Chart"
+        }
+      ]
+    },
+    {
+      "id": "plotly-ast-02",
+      "number": 2,
+      "title": "First figures",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Setting Up Plotly"
+        },
+        {
+          "id": "2.2",
+          "title": "Plotly Express Basics"
+        },
+        {
+          "id": "2.3",
+          "title": "Graph Objects Basics"
+        },
+        {
+          "id": "2.4",
+          "title": "Scatter and Line Charts"
+        },
+        {
+          "id": "2.5",
+          "title": "Bar and Distribution Charts"
+        }
+      ]
+    },
+    {
+      "id": "plotly-ast-03",
+      "number": 3,
+      "title": "Analytical charts",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Heatmaps and Color Scales"
+        },
+        {
+          "id": "3.2",
+          "title": "Time Series Exploration"
+        },
+        {
+          "id": "3.3",
+          "title": "Facets and Subplots"
+        },
+        {
+          "id": "3.4",
+          "title": "Uncertainty and Benchmarks"
+        },
+        {
+          "id": "3.5",
+          "title": "Geographic and 3D Figures"
+        }
+      ]
+    },
+    {
+      "id": "plotly-ast-04",
+      "number": 4,
+      "title": "Interactive controls and presentation",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Styling Figure Layout"
+        },
+        {
+          "id": "4.2",
+          "title": "Hover and Selection"
+        },
+        {
+          "id": "4.3",
+          "title": "Annotations and Shapes"
+        },
+        {
+          "id": "4.4",
+          "title": "Update Menus and Animation"
+        },
+        {
+          "id": "4.5",
+          "title": "Hierarchies and Flows"
+        }
+      ]
+    },
+    {
+      "id": "plotly-ast-05",
+      "number": 5,
+      "title": "Delivery and real applications",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Efficient Large-Data Charts"
+        },
+        {
+          "id": "5.2",
+          "title": "Sharing Interactive Figures"
+        },
+        {
+          "id": "5.3",
+          "title": "Exporting Static Images"
+        },
+        {
+          "id": "5.4",
+          "title": "Building a Dash Analytics App"
+        },
+        {
+          "id": "5.5",
+          "title": "Interactive Dashboard Project"
+        }
+      ]
+    }
+  ]
+}

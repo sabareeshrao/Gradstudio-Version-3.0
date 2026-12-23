@@ -1,0 +1,220 @@
+{
+  "sections": [
+    {
+      "id": "keras-ast-01",
+      "number": 1,
+      "title": "Understanding Keras",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is Keras?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Was Keras Created?"
+        },
+        {
+          "id": "1.3",
+          "title": "Keras and the Deep Learning Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How Keras Works Internally"
+        },
+        {
+          "id": "1.5",
+          "title": "Anatomy of a Keras Project"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-02",
+      "number": 2,
+      "title": "First neural network",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Setting Up Keras"
+        },
+        {
+          "id": "2.2",
+          "title": "Understanding Tensor Shapes"
+        },
+        {
+          "id": "2.3",
+          "title": "Layers and Activations"
+        },
+        {
+          "id": "2.4",
+          "title": "The Sequential API"
+        },
+        {
+          "id": "2.5",
+          "title": "Training a First Model"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-03",
+      "number": 3,
+      "title": "Model architecture and training",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "The Functional API"
+        },
+        {
+          "id": "3.2",
+          "title": "Model Subclassing"
+        },
+        {
+          "id": "3.3",
+          "title": "Losses and Metrics"
+        },
+        {
+          "id": "3.4",
+          "title": "Optimizers and Learning Rates"
+        },
+        {
+          "id": "3.5",
+          "title": "Callbacks and Checkpoints"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-04",
+      "number": 4,
+      "title": "Building reliable dense models",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Binary Classification"
+        },
+        {
+          "id": "4.2",
+          "title": "Multiclass Classification"
+        },
+        {
+          "id": "4.3",
+          "title": "Regression with Neural Networks"
+        },
+        {
+          "id": "4.4",
+          "title": "Controlling Overfitting"
+        },
+        {
+          "id": "4.5",
+          "title": "Normalization in Networks"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-05",
+      "number": 5,
+      "title": "Computer vision in Keras",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Image Tensors and Datasets"
+        },
+        {
+          "id": "5.2",
+          "title": "Convolutional Layers"
+        },
+        {
+          "id": "5.3",
+          "title": "Pooling and Classification Heads"
+        },
+        {
+          "id": "5.4",
+          "title": "Image Augmentation"
+        },
+        {
+          "id": "5.5",
+          "title": "Transfer Learning"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-06",
+      "number": 6,
+      "title": "Sequence and language models",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Representing Text"
+        },
+        {
+          "id": "6.2",
+          "title": "Embeddings and Masks"
+        },
+        {
+          "id": "6.3",
+          "title": "Recurrent Layers"
+        },
+        {
+          "id": "6.4",
+          "title": "Attention Layers"
+        },
+        {
+          "id": "6.5",
+          "title": "Time Series Modeling"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-07",
+      "number": 7,
+      "title": "Custom components and performance",
+      "chapters": [
+        {
+          "id": "7.1",
+          "title": "Custom Layers"
+        },
+        {
+          "id": "7.2",
+          "title": "Custom Objectives"
+        },
+        {
+          "id": "7.3",
+          "title": "Custom Training Behavior"
+        },
+        {
+          "id": "7.4",
+          "title": "Multi-Input and Multi-Output Models"
+        },
+        {
+          "id": "7.5",
+          "title": "Performance Across Backends"
+        }
+      ]
+    },
+    {
+      "id": "keras-ast-08",
+      "number": 8,
+      "title": "Delivery and applied projects",
+      "chapters": [
+        {
+          "id": "8.1",
+          "title": "Model Experimentation"
+        },
+        {
+          "id": "8.2",
+          "title": "Saving and Loading Keras Models"
+        },
+        {
+          "id": "8.3",
+          "title": "Exporting for Inference"
+        },
+        {
+          "id": "8.4",
+          "title": "Image Recognition Project"
+        },
+        {
+          "id": "8.5",
+          "title": "End-to-End Deployment Project"
+        }
+      ]
+    }
+  ]
+}

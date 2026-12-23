@@ -1,0 +1,247 @@
+{
+  "sections": [
+    {
+      "id": "opencv-ast-01",
+      "number": 1,
+      "title": "Understanding OpenCV",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is OpenCV?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Use OpenCV?"
+        },
+        {
+          "id": "1.3",
+          "title": "OpenCV in the Vision Ecosystem"
+        },
+        {
+          "id": "1.4",
+          "title": "How OpenCV Processes an Image"
+        },
+        {
+          "id": "1.5",
+          "title": "Designing a Vision Application"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-02",
+      "number": 2,
+      "title": "First image operations",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Setting Up OpenCV"
+        },
+        {
+          "id": "2.2",
+          "title": "Loading and Saving Images"
+        },
+        {
+          "id": "2.3",
+          "title": "Reading Pixels and Regions"
+        },
+        {
+          "id": "2.4",
+          "title": "Color Representation"
+        },
+        {
+          "id": "2.5",
+          "title": "Displaying and Annotating"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-03",
+      "number": 3,
+      "title": "Image geometry and intensities",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Sizing and Cropping"
+        },
+        {
+          "id": "3.2",
+          "title": "Affine Transformations"
+        },
+        {
+          "id": "3.3",
+          "title": "Perspective Transformations"
+        },
+        {
+          "id": "3.4",
+          "title": "Pixel-Level Arithmetic"
+        },
+        {
+          "id": "3.5",
+          "title": "Contrast and Histograms"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-04",
+      "number": 4,
+      "title": "Filtering and binary masks",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Smoothing Images"
+        },
+        {
+          "id": "4.2",
+          "title": "Edge-Preserving Denoising"
+        },
+        {
+          "id": "4.3",
+          "title": "Thresholding"
+        },
+        {
+          "id": "4.4",
+          "title": "Morphological Transformations"
+        },
+        {
+          "id": "4.5",
+          "title": "Detecting Edges"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-05",
+      "number": 5,
+      "title": "Shapes and object measurements",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Contours"
+        },
+        {
+          "id": "5.2",
+          "title": "Measuring Contours"
+        },
+        {
+          "id": "5.3",
+          "title": "Describing Shapes"
+        },
+        {
+          "id": "5.4",
+          "title": "Connected Components"
+        },
+        {
+          "id": "5.5",
+          "title": "Segmenting by Color"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-06",
+      "number": 6,
+      "title": "Image features and matching",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Corners and Keypoints"
+        },
+        {
+          "id": "6.2",
+          "title": "Feature Descriptors"
+        },
+        {
+          "id": "6.3",
+          "title": "Comparing Local Features"
+        },
+        {
+          "id": "6.4",
+          "title": "Matching with Homography"
+        },
+        {
+          "id": "6.5",
+          "title": "Template Matching"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-07",
+      "number": 7,
+      "title": "Video and temporal motion",
+      "chapters": [
+        {
+          "id": "7.1",
+          "title": "Reading Video Frames"
+        },
+        {
+          "id": "7.2",
+          "title": "Writing Video Output"
+        },
+        {
+          "id": "7.3",
+          "title": "Detecting Motion"
+        },
+        {
+          "id": "7.4",
+          "title": "Optical Flow"
+        },
+        {
+          "id": "7.5",
+          "title": "Tracking Objects"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-08",
+      "number": 8,
+      "title": "Cameras and neural inference",
+      "chapters": [
+        {
+          "id": "8.1",
+          "title": "Camera Calibration"
+        },
+        {
+          "id": "8.2",
+          "title": "Correcting Camera Distortion"
+        },
+        {
+          "id": "8.3",
+          "title": "Estimating Pose and Depth"
+        },
+        {
+          "id": "8.4",
+          "title": "Neural Network Inference"
+        },
+        {
+          "id": "8.5",
+          "title": "Interpreting DNN Predictions"
+        }
+      ]
+    },
+    {
+      "id": "opencv-ast-09",
+      "number": 9,
+      "title": "Applied vision systems",
+      "chapters": [
+        {
+          "id": "9.1",
+          "title": "Document Rectification Project"
+        },
+        {
+          "id": "9.2",
+          "title": "Visual Inspection Project"
+        },
+        {
+          "id": "9.3",
+          "title": "Video Analytics Project"
+        },
+        {
+          "id": "9.4",
+          "title": "Real-Time Vision Pipeline"
+        },
+        {
+          "id": "9.5",
+          "title": "Deploying and Testing Vision Code"
+        }
+      ]
+    }
+  ]
+}

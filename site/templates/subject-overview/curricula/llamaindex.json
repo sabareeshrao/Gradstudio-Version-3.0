@@ -1,0 +1,193 @@
+{
+  "sections": [
+    {
+      "id": "llamaindex-ast-01",
+      "number": 1,
+      "title": "Understanding LlamaIndex",
+      "chapters": [
+        {
+          "id": "1.1",
+          "title": "What Is LlamaIndex?"
+        },
+        {
+          "id": "1.2",
+          "title": "Why Do We Need LlamaIndex?"
+        },
+        {
+          "id": "1.3",
+          "title": "Where LlamaIndex Fits"
+        },
+        {
+          "id": "1.4",
+          "title": "How LlamaIndex Works"
+        },
+        {
+          "id": "1.5",
+          "title": "Designing a Knowledge Application"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-02",
+      "number": 2,
+      "title": "First document index",
+      "chapters": [
+        {
+          "id": "2.1",
+          "title": "Install and Run LlamaIndex"
+        },
+        {
+          "id": "2.2",
+          "title": "Documents and Readers"
+        },
+        {
+          "id": "2.3",
+          "title": "Nodes and Chunking"
+        },
+        {
+          "id": "2.4",
+          "title": "Embeddings and Settings"
+        },
+        {
+          "id": "2.5",
+          "title": "Building a Vector Index"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-03",
+      "number": 3,
+      "title": "Managing ingestion and storage",
+      "chapters": [
+        {
+          "id": "3.1",
+          "title": "Ingestion Pipelines"
+        },
+        {
+          "id": "3.2",
+          "title": "Storage Architecture"
+        },
+        {
+          "id": "3.3",
+          "title": "External Vector Databases"
+        },
+        {
+          "id": "3.4",
+          "title": "Incremental Document Updates"
+        },
+        {
+          "id": "3.5",
+          "title": "Metadata and Access Boundaries"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-04",
+      "number": 4,
+      "title": "Retrieval and relevance",
+      "chapters": [
+        {
+          "id": "4.1",
+          "title": "Using Retrievers"
+        },
+        {
+          "id": "4.2",
+          "title": "Keyword and Vector Retrieval"
+        },
+        {
+          "id": "4.3",
+          "title": "Reranking Candidates"
+        },
+        {
+          "id": "4.4",
+          "title": "Hierarchical Retrieval"
+        },
+        {
+          "id": "4.5",
+          "title": "Evaluating Retrieval Quality"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-05",
+      "number": 5,
+      "title": "Answer generation and context",
+      "chapters": [
+        {
+          "id": "5.1",
+          "title": "Query Engine Architecture"
+        },
+        {
+          "id": "5.2",
+          "title": "Response Synthesis Strategies"
+        },
+        {
+          "id": "5.3",
+          "title": "Prompt Templates"
+        },
+        {
+          "id": "5.4",
+          "title": "Citations and Grounding"
+        },
+        {
+          "id": "5.5",
+          "title": "Structured Responses"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-06",
+      "number": 6,
+      "title": "Conversational and agent workflows",
+      "chapters": [
+        {
+          "id": "6.1",
+          "title": "Conversational Querying"
+        },
+        {
+          "id": "6.2",
+          "title": "Memory and User Isolation"
+        },
+        {
+          "id": "6.3",
+          "title": "Query Engines as Tools"
+        },
+        {
+          "id": "6.4",
+          "title": "Multi-Index Routing"
+        },
+        {
+          "id": "6.5",
+          "title": "Event-Driven Workflows"
+        }
+      ]
+    },
+    {
+      "id": "llamaindex-ast-07",
+      "number": 7,
+      "title": "Evaluation and production",
+      "chapters": [
+        {
+          "id": "7.1",
+          "title": "Answer Quality Evaluation"
+        },
+        {
+          "id": "7.2",
+          "title": "Tracing and Debugging"
+        },
+        {
+          "id": "7.3",
+          "title": "Serving a RAG Application"
+        },
+        {
+          "id": "7.4",
+          "title": "Document Assistant Capstone"
+        },
+        {
+          "id": "7.5",
+          "title": "Enterprise Search Capstone"
+        }
+      ]
+    }
+  ]
+}
