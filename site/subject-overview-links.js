@@ -16,5 +16,5 @@ function slugForURL(u){
 }
 function handleHash(){const slug=rootPage(new URL(location.href))&&routes.fromHash(location.hash);if(slug)location.replace(overview(slug).href);}
 handleHash();window.addEventListener('hashchange',handleHash);
-document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank')return;const u=new URL(a.href,location.href),slug=slugForURL(u);if(slug){e.preventDefault();e.stopImmediatePropagation();const target=overview(slug);if(u.searchParams.has('q'))target.searchParams.set('q',u.searchParams.get('q'));location.assign(target.href);}},true);
+document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a||a.hasAttribute('data-direct-lesson')||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank')return;const u=new URL(a.href,location.href),slug=slugForURL(u);if(slug){e.preventDefault();e.stopImmediatePropagation();const target=overview(slug);if(u.searchParams.has('q'))target.searchParams.set('q',u.searchParams.get('q'));location.assign(target.href);}},true);
 })();

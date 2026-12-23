@@ -208,7 +208,7 @@ const studioLessonLinks = searchHtml.replace(
     if (!section) return original;
     const chapter = section.topics.find(topic => topic.status === "published");
     const params = new URLSearchParams({ subject: slug, domain: subject.domain, section: section.id, chapter: chapter.id });
-    return prefix + "/subjects/learning/workspace/?" + params.toString().replace(/&/g, "&amp;") + '"';
+    return prefix + "/subjects/learning/workspace/?" + params.toString().replace(/&/g, "&amp;") + '" data-direct-lesson';
   },
 );
 await writeFile(searchHomepage, studioLessonLinks.replace(searchList, (_, prefix) => prefix + embeddedSearch));
