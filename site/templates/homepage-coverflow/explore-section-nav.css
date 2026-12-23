@@ -1,0 +1,89 @@
+.gs-explore-section-nav {
+  display: none;
+}
+
+@media (min-width: 1080px) and (min-height: 460px) {
+  .gs-explore-section-nav {
+    position: fixed;
+    z-index: 8;
+    inset-block-start: 50%;
+    inset-inline-end: max(4px, env(safe-area-inset-right));
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transform: translateY(-50%);
+  }
+
+  .gs-explore-section-nav a {
+    position: relative;
+    display: grid;
+    width: 30px;
+    min-height: clamp(19px, 3.5vh, 26px);
+    place-items: center end;
+    padding-inline-end: 5px;
+    border-radius: 5px;
+    color: #22242a;
+    text-decoration: none;
+  }
+
+  .gs-explore-section-nav a::before {
+    width: 9px;
+    height: 2px;
+    border-radius: 2px;
+    background: #9b9da6;
+    content: "";
+    transition: width .16s ease, background-color .16s ease;
+  }
+
+  .gs-explore-section-nav a[aria-current="location"]::before {
+    width: 20px;
+    background: #c45119;
+  }
+
+  .gs-explore-section-nav a:is(:hover, :focus-visible)::before {
+    width: 20px;
+    background: currentColor;
+  }
+
+  .gs-explore-section-nav a span {
+    position: absolute;
+    inset-inline-end: calc(100% + 5px);
+    z-index: 1;
+    width: max-content;
+    max-width: 240px;
+    padding: 9px 12px;
+    border: 1px solid #e6e6eb;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 4px 16px #16172614;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.35;
+    text-align: start;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(4px);
+    transition: opacity .16s ease, transform .16s ease, visibility .16s;
+  }
+
+  .gs-explore-section-nav a:is(:hover, :focus-visible) span {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .gs-explore-section-nav a:focus-visible {
+    outline: 2px solid #c45119;
+    outline-offset: -2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gs-explore-section-nav a::before,
+  .gs-explore-section-nav a span {
+    transition: none;
+  }
+}
