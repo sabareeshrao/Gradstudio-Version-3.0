@@ -214,18 +214,21 @@
 
 .gs-studio-card img { filter: brightness(var(--card-brightness)); }
 
-.gs-studio .gs-studio-card:focus-visible {
+.gs-studio .gs-studio-card:focus-visible,
+.gs-studio .gs-studio-foreground-card {
   outline: 3px solid #1469cc;
   outline-offset: 2px;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .gs-studio .gs-studio-card:hover {
-    outline: 3px solid #1469cc;
-    outline-offset: 2px;
-  }
-
+.gs-studio-foreground {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
 }
+
+.gs-studio-card[data-lifted] { opacity: 0; }
+.gs-studio-foreground-card:not([data-pointer]) { pointer-events: none; }
 
 @keyframes gs-studio-rise {
   to { transform: translateY(-33.333333%); }
@@ -248,15 +251,11 @@
   }
 }
 
-.gs-studio-panel[data-ready]:has(.gs-studio-card:focus-visible) .gs-studio-wall-track { animation-play-state: paused; }
-
-@media (hover: hover) and (pointer: fine) {
-  .gs-studio-panel[data-ready]:has(.gs-studio-card:hover) .gs-studio-wall-track { animation-play-state: paused; }
-}
+.gs-studio-panel[data-ready][data-lifted] .gs-studio-wall-track { animation-play-state: paused; }
 
 .gs-studio-intro {
   position: relative;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;

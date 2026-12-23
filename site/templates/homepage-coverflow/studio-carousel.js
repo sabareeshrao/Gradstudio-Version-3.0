@@ -11,6 +11,12 @@
 
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const toggle = panel.querySelector('.gs-studio-toggle');
+  const foreground = document.createElement('div');
+  foreground.className = 'gs-studio-foreground';
+  foreground.setAttribute('aria-hidden', 'true');
+  panel.append(foreground);
+  let liftedSource;
+  let liftedCard;
   let tracks = [];
   let panelHeight = 1;
   let arcWidth = 0;
@@ -33,7 +39,8 @@
       }
     }
 
-    if (panel.hasAttribute('data-visible') && !panel.hasAttribute('data-paused') && !reducedMotion.matches) {
+    if (liftedCard) placeCard();
+    if (panel.hasAttribute('data-visible') && !panel.hasAttribute('data-paused') && !panel.hasAttribute('data-lifted') && !reducedMotion.matches) {
       frame = requestAnimationFrame(animateArc);
     }
   };
@@ -41,6 +48,69 @@
   const sampleArc = () => {
     if (!frame) frame = requestAnimationFrame(animateArc);
   };
+
+  function placeCard() {
+    if (!liftedCard) return;
+    const bounds = liftedSource.getBoundingClientRect();
+    if (!bounds.width || !bounds.height) {
+      lowerCard();
+      return;
+    }
+    const style = getComputedStyle(liftedSource);
+    liftedCard.style.width = style.width;
+    liftedCard.style.height = style.height;
+    liftedCard.style.transform = style.transform;
+    liftedCard.style.transformOrigin = style.transformOrigin;
+    liftedCard.style.left = '0px';
+    liftedCard.style.top = '0px';
+    for (const property of ['--card-brightness', '--card-gloss', '--card-shadow', '--wall-shadow']) {
+      liftedCard.style.setProperty(property, style.getPropertyValue(property));
+    }
+    const face = liftedCard.getBoundingClientRect();
+    liftedCard.style.left = bounds.left - face.left + 'px';
+    liftedCard.style.top = bounds.top - face.top + 'px';
+  }
+
+  function lowerCard() {
+    if (!liftedCard) return;
+    liftedSource.removeAttribute('data-lifted');
+    liftedCard.remove();
+    liftedSource = liftedCard = null;
+    panel.removeAttribute('data-lifted');
+    sampleArc();
+  }
+
+  function liftCard(source, pointer) {
+    if (source === liftedSource) {
+      liftedCard.toggleAttribute('data-pointer', pointer);
+      return;
+    }
+    lowerCard();
+    panel.setAttribute('data-lifted', '');
+    liftedSource = source;
+    liftedCard = source.cloneNode(true);
+    liftedCard.tabIndex = -1;
+    liftedCard.classList.add('gs-studio-foreground-card');
+    liftedCard.toggleAttribute('data-pointer', pointer);
+    foreground.append(liftedCard);
+    source.setAttribute('data-lifted', '');
+    placeCard();
+    sampleArc();
+  }
+
+  function liftFromPointer(event) {
+    if (event.pointerType === 'touch') return;
+    const card = event.target.closest('.gs-studio-card');
+    if (card && card !== liftedCard) liftCard(card, true);
+    else if (!card && liftedCard?.hasAttribute('data-pointer')) lowerCard();
+  }
+
+  panel.addEventListener('pointerover', liftFromPointer);
+  panel.addEventListener('pointermove', liftFromPointer);
+
+  panel.addEventListener('pointerleave', () => {
+    if (liftedCard?.hasAttribute('data-pointer')) lowerCard();
+  });
 
   const measureArc = () => {
     panelHeight = Math.max(1, panel.clientHeight);
@@ -65,7 +135,7 @@
 
   panel.addEventListener('focusin', event => {
     const card = event.target.closest('.gs-studio-card');
-    if (!card?.matches(':focus-visible')) return;
+    if (!card?.matches(':focus-visible') || card === liftedCard) return;
 
     const wallTrack = card.closest('.gs-studio-wall-track');
     const track = tracks.find(entry => entry.element === wallTrack);
@@ -74,7 +144,10 @@
 
     const bounds = card.getBoundingClientRect();
     const clip = panel.getBoundingClientRect();
-    if (bounds.top >= clip.top + 6 && bounds.bottom <= clip.bottom - 6) return;
+    if (bounds.top >= clip.top + 6 && bounds.bottom <= clip.bottom - 6) {
+      liftCard(card, false);
+      return;
+    }
 
     const shift = track.top + model.center - panelHeight / 2;
     if (track.motion) {
@@ -85,10 +158,14 @@
       wallTrack.style.translate = '0 ' + (-shift) + 'px';
     }
     sampleArc();
+    requestAnimationFrame(() => {
+      if (document.activeElement === card) liftCard(card, false);
+    });
   });
 
   panel.addEventListener('focusout', event => {
     const track = event.target.closest('.gs-studio-wall-track');
+    if (event.target === liftedSource && !liftedCard.hasAttribute('data-pointer')) lowerCard();
     if (track && !track.contains(event.relatedTarget)) track.style.removeProperty('translate');
   });
 

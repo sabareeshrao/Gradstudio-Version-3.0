@@ -138,10 +138,6 @@
     padding-bottom: 18px;
   }
 
-  .overview .course-cover {
-    max-inline-size: min(100%, max(230px, calc(100dvh - 510px)));
-  }
-
   .overview .course-tag {
     margin-top: 16px;
   }
