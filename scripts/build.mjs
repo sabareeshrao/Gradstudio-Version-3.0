@@ -200,7 +200,18 @@ for (const [slug, subject] of Object.entries(subjectCatalog)) {
   });
 }
 const embeddedSearch = JSON.stringify(searchEntries).replace(/</g, "\\u003c");
-await writeFile(searchHomepage, searchHtml.replace(searchList, (_, prefix) => prefix + embeddedSearch));
+const studioLessonLinks = searchHtml.replace(
+  /(<a class="gs-studio-card" href=")\/templates\/subject-overview\/\?subject=([a-z0-9-]+)"/g,
+  (original, prefix, slug) => {
+    const subject = lessonIndex[slug];
+    const section = subject?.sections.find(entry => entry.topics.some(topic => topic.status === "published"));
+    if (!section) return original;
+    const chapter = section.topics.find(topic => topic.status === "published");
+    const params = new URLSearchParams({ subject: slug, domain: subject.domain, section: section.id, chapter: chapter.id });
+    return prefix + "/subjects/learning/workspace/?" + params.toString().replace(/&/g, "&amp;") + '"';
+  },
+);
+await writeFile(searchHomepage, studioLessonLinks.replace(searchList, (_, prefix) => prefix + embeddedSearch));
 await writeFile(join(temporary, "templates/homepage-coverflow/published-learning-lessons.json"),
   JSON.stringify({ sourceCommit: commit, subjects: lessonIndex })+"\n");
 

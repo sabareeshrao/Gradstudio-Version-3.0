@@ -5,6 +5,7 @@
   for (const tiles of panel.querySelectorAll('.gs-studio-wall-set')) {
     const copy = tiles.cloneNode(true);
     copy.setAttribute('aria-hidden', 'true');
+    for (const card of copy.querySelectorAll('a')) card.tabIndex = -1;
     tiles.after(copy, copy.cloneNode(true));
   }
 
@@ -50,6 +51,7 @@
         const column = track.parentElement;
         const wall = column.parentElement;
         return {
+          element: track,
           top: wall.offsetTop + column.offsetTop + track.offsetTop,
           distance: track.offsetHeight / 3,
           motion: track.getAnimations().find(animation => animation.animationName === 'gs-studio-rise'),
@@ -60,6 +62,35 @@
       });
     sampleArc();
   };
+
+  panel.addEventListener('focusin', event => {
+    const card = event.target.closest('.gs-studio-card');
+    if (!card?.matches(':focus-visible')) return;
+
+    const wallTrack = card.closest('.gs-studio-wall-track');
+    const track = tracks.find(entry => entry.element === wallTrack);
+    const model = track?.cards.find(({ tile }) => tile === card.parentElement);
+    if (!model) return;
+
+    const bounds = card.getBoundingClientRect();
+    const clip = panel.getBoundingClientRect();
+    if (bounds.top >= clip.top + 6 && bounds.bottom <= clip.bottom - 6) return;
+
+    const shift = track.top + model.center - panelHeight / 2;
+    if (track.motion) {
+      const { delay, duration } = track.motion.effect.getTiming();
+      const progress = Math.max(0, Math.min(.999, shift / track.distance));
+      track.motion.currentTime = delay + duration * progress;
+    } else {
+      wallTrack.style.translate = '0 ' + (-shift) + 'px';
+    }
+    sampleArc();
+  });
+
+  panel.addEventListener('focusout', event => {
+    const track = event.target.closest('.gs-studio-wall-track');
+    if (track && !track.contains(event.relatedTarget)) track.style.removeProperty('translate');
+  });
 
   const updateVisibility = () => {
     const bounds = panel.getBoundingClientRect();
