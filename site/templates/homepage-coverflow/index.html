@@ -242,6 +242,36 @@ header#gs-sticky-nav nav a.gs-nav-search:hover{background:#ebebee;border-color:#
 #gs-global-search{width:min(100%,790px);margin:24px auto 38px;z-index:45}
 #gs-global-search .gs-global-field{min-height:62px;padding:8px 9px 8px 20px;gap:12px;border:1px solid #dedee2;border-radius:18px;box-shadow:0 5px 22px #11111108;transition:box-shadow .2s,border-color .2s}
 #gs-global-search .gs-global-field:focus-within{border-color:#a4a4aa;box-shadow:0 0 0 3px #e66b2410,0 6px 24px #11111109}
+@media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  body:not(.gs-search-active) #gs-global-search .gs-global-field {
+    position: relative;
+  }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::before,
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    animation: gs-search-pulse 5s ease-in-out 5s infinite;
+  }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::before {
+    box-shadow: -4px 0 15px #6c96fb55, 4px 0 15px #d082a840, 0 2px 14px #9b83ef38;
+  }
+  body:not(.gs-search-active) #gs-global-search .gs-global-field::after {
+    padding: 1.5px;
+    background: linear-gradient(110deg, #6d9cf6, #8b83e1 39%, #ca84bf 68%, #efa98a);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+  @keyframes gs-search-pulse {
+    0%, 30%, 100% { opacity: 0; }
+    13% { opacity: 1; }
+  }
+}
 #gs-global-query{font-size:16px;line-height:1.45;font-weight:450;padding:10px 0}
 #gs-global-search .gs-global-field>svg{color:#77777c}
 #gs-global-search .gs-global-submit{border-radius:11px;padding:12px 20px;min-height:42px;background:#1d1d1f;font-size:13px;transition:background .15s}
