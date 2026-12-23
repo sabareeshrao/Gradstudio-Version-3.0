@@ -1142,6 +1142,22 @@
       "description": "Software design and architecture study how to structure software, assign responsibilities and select abstractions that support changing requirements and long-term maintainability.",
       "canonical": "non-artificial-intelligence/software-design-architecture/syllabus.json",
       "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/29c884b78394f778a2bcb8b84e4bc704e9013fd3/Non-AI/AST%20Syllabus/Software%20Design%20and%20Architecture.md"
+    },
+    "context-engineering": {
+      "title": "Context Engineering",
+      "domain": "artificial-intelligence",
+      "category": "AI Engineering & Infrastructure",
+      "cover": "subjects/artificial-intelligence/context-engineering/thumbnails/domain-cover.svg",
+      "description": "Context engineering designs what a language model sees before it responds, from instructions and conversation history to retrieved information. It covers context budgets, retrieval, evaluation, and deployment.",
+      "canonical": "artificial-intelligence/context-engineering/syllabus.json"
+    },
+    "stardog": {
+      "title": "Stardog",
+      "domain": "non-artificial-intelligence",
+      "category": "Databases & Storage Systems",
+      "cover": "subjects/non-artificial-intelligence/stardog/thumbnails/domain-cover.svg",
+      "description": "Stardog is an enterprise knowledge graph platform. Study RDF, SPARQL, and semantic modeling, and learn how Stardog connects data across sources.",
+      "canonical": "non-artificial-intelligence/stardog/syllabus.json"
     }
   }
 }
