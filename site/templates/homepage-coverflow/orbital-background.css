@@ -1,0 +1,52 @@
+/* Saturated one-pixel cores sit inside soft halos, with the ends fading into the page. */
+body[data-gs-ui06="home"] {
+  isolation: isolate;
+}
+
+body[data-gs-ui06="home"]::before,
+body[data-gs-ui06="home"]::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  inline-size: clamp(104px, 10vw, 172px);
+  block-size: min(390px, 60vh);
+  background-repeat: no-repeat;
+}
+
+body[data-gs-ui06="home"]::before {
+  inset: min(25vh, 210px) auto auto 0;
+  background-image:
+    radial-gradient(circle at 15% 20%, #fff 0 .55px, #438bfa99 .9px 1.2px, #2c73f72b 2px, transparent 4.5px),
+    radial-gradient(circle at 36% 34%, #fff 0 .45px, #ec476d8a .75px 1px, #ed527829 1.6px, transparent 3.6px),
+    radial-gradient(circle at 19% 69%, #fff 0 .5px, #347ee997 .85px 1.1px, #367df326 1.7px, transparent 3.8px),
+    radial-gradient(circle at 8% 82%, #5a93e688 0 .7px, transparent 1.5px),
+    radial-gradient(ellipse 91% 36% at -62% 41%, transparent 95.5%, #ff365013 96.9%, #ff365036 98%, #fa244baf 99.1%, #ff5573c9 99.45%, #fa244b44 99.84%, #ff365015 100.65%, transparent 102%),
+    radial-gradient(ellipse 94% 39% at -66% 49%, transparent 95.5%, #006aff16 97%, #006aff45 98.3%, #0069fcd1 99.22%, #438dffc7 99.52%, #1274fb49 99.9%, #006aff15 100.65%, transparent 102%);
+}
+
+body[data-gs-ui06="home"]::after {
+  inset: auto 0 min(12vh, 104px) auto;
+  background-image:
+    radial-gradient(circle at 86% 18%, #568eef91 0 .65px, transparent 1.6px),
+    radial-gradient(circle at 65% 35%, #fff 0 .5px, #438bfaab .85px 1.18px, #2c73f72b 1.85px, transparent 4.1px),
+    radial-gradient(circle at 90% 65%, #fff 0 .45px, #ec476d99 .8px 1.1px, #ed527826 1.6px, transparent 3.8px),
+    radial-gradient(circle at 77% 84%, #3c83e981 0 .65px, transparent 1.45px),
+    radial-gradient(ellipse 91% 36% at 162% 56%, transparent 95.5%, #006aff16 97%, #006aff45 98.3%, #0069fcd1 99.22%, #438dffc7 99.52%, #1274fb49 99.9%, #006aff15 100.65%, transparent 102%),
+    radial-gradient(ellipse 94% 39% at 166% 48%, transparent 95.5%, #ff365013 96.9%, #ff365036 98%, #fa244baf 99.1%, #ff5573c9 99.45%, #fa244b44 99.84%, #ff365015 100.65%, transparent 102%);
+}
+
+@media (max-width: 640px) {
+  body[data-gs-ui06="home"]::before {
+    inset-block-start: 30vh;
+    inline-size: min(13vw, 66px);
+    block-size: 210px;
+  }
+
+  body[data-gs-ui06="home"]::after { display: none; }
+}
+
+@media print, (forced-colors: active), (prefers-contrast: more) {
+  body[data-gs-ui06="home"]::before,
+  body[data-gs-ui06="home"]::after { display: none; }
+}
