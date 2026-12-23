@@ -1,32 +1,32 @@
 /* Native 1280px desktop canvas, scaled into the laptop aperture without magnifying type. */
-:root{--explorer-width:216px;--details-width:245px;--map-width:30%}
-html,body.laptop-embed{margin:0;padding:0;background:#000;overflow:hidden}
-body.laptop-embed{font-weight:400}
-body.laptop-embed .topbar{height:43px;min-height:43px;padding-inline:12px;gap:10px}
-body.laptop-embed .topbar h1{font-size:13px;font-weight:600}
-body.laptop-embed .topbar .top-stats{gap:10px;font-size:11px}
-body.laptop-embed #coverageLink{display:none}
-body.laptop-embed .workbench.coordinates-open{grid-template-columns:minmax(0,1fr) 5px clamp(330px,var(--map-width),66%)}
-body.laptop-embed .editor{font-size:13px;line-height:1.65;font-weight:400}
-body.laptop-embed .editor .line{min-height:21.45px}
-body.laptop-embed .editor .source{font-weight:400}
-body.laptop-embed .gutter{width:43px;flex-basis:43px;padding-right:7px}
-body.laptop-embed #fileList .file{font-size:12px}
-body.laptop-embed .explorerHeader{padding:9px 8px 7px}
-body.laptop-embed #fileSearch{margin-bottom:5px}
-body.laptop-embed .editorActions{gap:4px}
-body.laptop-embed .footer.replay-controls{gap:5px;padding-inline:7px;flex-wrap:nowrap}
-body.laptop-embed .step-track{min-width:80px;flex:1 1 0}
-body.laptop-embed .step-jump{gap:4px}
-body.laptop-embed .step-jump input{width:47px}
-body.laptop-embed #stepCount{font-size:10px}
-body.laptop-embed .detail-section{padding:12px 10px}
-body.laptop-embed .detail-build{padding:9px}
-body.laptop-embed .mentor-launch{padding:7px 9px}
-body.laptop-embed .mentor-launch-button{min-height:32px;padding:6px 7px}
-body.laptop-embed .mapbar{padding:6px 7px;gap:4px}
-body.laptop-embed .mapLegendBar{padding-inline:6px}
-body.laptop-embed .mapLegendBar .legend{font-size:10px;gap:5px}
-body.laptop-embed .mapControls{gap:5px}
-body.laptop-embed .coordinateTools{padding:6px 8px}
-body.laptop-embed .coordinateTitle{font-size:11px}
+html[data-project-preview]{--explorer-width:216px;--details-width:245px;--map-width:30%}
+html[data-project-preview],html[data-project-preview] body{margin:0;padding:0;background:#000;overflow:hidden}
+html[data-project-preview] body{font-weight:400}
+html[data-project-preview] body .topbar{height:43px;min-height:43px;padding-inline:12px;gap:10px}
+html[data-project-preview] body .topbar h1{font-size:13px;font-weight:600}
+html[data-project-preview] body .topbar .top-stats{gap:10px;font-size:11px}
+html[data-project-preview] body #coverageLink{display:none}
+html[data-project-preview] body .workbench.coordinates-open{grid-template-columns:minmax(0,1fr) 5px clamp(330px,var(--map-width),66%)}
+html[data-project-preview] body .editor{font-size:13px;line-height:1.65;font-weight:400}
+html[data-project-preview] body .editor .line{min-height:21.45px}
+html[data-project-preview] body .editor .source{font-weight:400}
+html[data-project-preview] body .gutter{width:43px;flex-basis:43px;padding-right:7px}
+html[data-project-preview] body #fileList .file{font-size:12px}
+html[data-project-preview] body .explorerHeader{padding:9px 8px 7px}
+html[data-project-preview] body #fileSearch{margin-bottom:5px}
+html[data-project-preview] body .editorActions{gap:4px}
+html[data-project-preview] body .footer.replay-controls{gap:5px;padding-inline:7px;flex-wrap:nowrap}
+html[data-project-preview] body .step-track{min-width:80px;flex:1 1 0}
+html[data-project-preview] body .step-jump{gap:4px}
+html[data-project-preview] body .step-jump input{width:47px}
+html[data-project-preview] body #stepCount{font-size:10px}
+html[data-project-preview] body .detail-section{padding:12px 10px}
+html[data-project-preview] body .detail-build{padding:9px}
+html[data-project-preview] body .mentor-launch{padding:7px 9px}
+html[data-project-preview] body .mentor-launch-button{min-height:32px;padding:6px 7px}
+html[data-project-preview] body .mapbar{padding:6px 7px;gap:4px}
+html[data-project-preview] body .mapLegendBar{padding-inline:6px}
+html[data-project-preview] body .mapLegendBar .legend{font-size:10px;gap:5px}
+html[data-project-preview] body .mapControls{gap:5px}
+html[data-project-preview] body .coordinateTools{padding:6px 8px}
+html[data-project-preview] body .coordinateTitle{font-size:11px}

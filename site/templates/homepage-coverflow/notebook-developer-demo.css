@@ -1,4 +1,6 @@
-/* Enlarge the existing laptop by 20% at the desktop layout, leaving adjacent sections untouched. */
+#id-21{margin-block-start:clamp(18px,4vw,54px)}
+#id-21 .gs-notebook-caption{margin:0 0 10px;color:#414852;font-size:clamp(14px,1.2vw,17px);font-weight:650;text-align:center}
+#id-21 .join-copy p{max-width:37ch}
 #id-21 .join-stage{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
 #id-21 .gs-notebook-device{max-width:888px}
 #id-21 .join-visual .gs-rebuilt-notebook{max-width:888px}
@@ -20,12 +22,8 @@
 #id-21 .join-actions .join-action{white-space:nowrap;border:0;cursor:pointer;line-height:normal;font-family:inherit}
 #id-21 .join-actions .join-projects{background:#f2f3f5;color:#202124}
 #id-21 .join-actions .join-projects:hover{background:#e7e9ed}
-#id-21 .join-actions .join-demo{display:inline-flex;align-items:center;gap:7px;background:#f2f3f5;color:#202124}
-#id-21 .join-actions .join-demo:hover{background:#e7e9ed}
+#id-21 .join-actions .join-demo{display:inline-flex;align-items:center;gap:7px;background:#25252a;color:#fff}
+#id-21 .join-actions .join-demo:hover{background:#41414a}
 #id-21 .join-demo svg{width:13px;height:13px;flex:none}
-#id-21 .join-demo[aria-pressed=true]{background:#e6eaf1}
-#id-21 .join-demo .demo-pause-icon{display:none}
-#id-21 .join-demo[aria-pressed=true] .demo-play-icon{display:none}
-#id-21 .join-demo[aria-pressed=true] .demo-pause-icon{display:block}
 @media(max-width:760px){#id-21 .join-stage{grid-template-columns:minmax(0,1fr)}#id-21 .join-visual{padding-bottom:42px}#id-21 .gs-notebook-navigation{top:calc(100% + 2px)}#id-21 .join-actions{gap:7px}#id-21 .join-actions .join-action{padding:12px 15px;font-size:14px}}
 @media(max-width:420px){#id-21 .gs-notebook-navigation{gap:8px}#id-21 .gs-notebook-navigation button{width:29px;height:29px}#id-21 .gs-notebook-mode{min-width:124px;font-size:11px}}
