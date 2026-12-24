@@ -12,6 +12,8 @@ const cases = [
  { subject:'google-cloud-platform', chapter:'16.1', text:'Namespaces:', kind:'list' },
  { subject:'linux', chapter:'8.1', kind:'code' },
  { subject:'reinforcement-learning', domain:'artificial-intelligence', chapter:'22.3', kind:'math' },
+ { subject:'cuda-programming', domain:'artificial-intelligence', chapter:'2.1', kind:'arrows' },
+ { subject:'ai-safety-security-and-alignment', domain:'artificial-intelligence', chapter:'2.5', kind:'badges' },
 ];
 for (const c of cases) {
  const syllabus=JSON.parse(readFileSync(join(dist,'subjects',c.domain || 'non-artificial-intelligence',c.subject,'syllabus.json'),'utf8'));
@@ -78,6 +80,17 @@ try {
      wideEquation.scrollLeft=40;
      assert(wideEquation.scrollLeft>0,'Wide formula cannot scroll at '+width);
      wideEquation.scrollLeft=0;
+    }else if(c.kind==='arrows'){
+     const arrows=[...d.querySelectorAll('svg[data-d-component="icon"]')].filter(n=>n.getBoundingClientRect().width>0);
+     assert(arrows.length>=2,'Original flow icons are missing');
+     for(const n of arrows){
+      const r=n.getBoundingClientRect();
+      assert(r.width<=24&&r.height<=24,'Flow icon is oversized at '+width);
+     }
+    }else if(c.kind==='badges'){
+     const labels=[...d.querySelectorAll('[data-d-component="badge"],p,small,span')].map(n=>n.textContent.trim());
+     assert(!labels.some(t=>/^(?:Level 1(?:\\s*·\\s*Beginner)?|9 Idea Cards)$/i.test(t)),'Redundant lesson badges at '+width);
+     assert(d.body.textContent.includes('Actions, Outcomes and Utility Functions'),'Original lesson content is missing');
     }else{
      const ports=[...d.querySelectorAll('.gs-code-scrollport,[data-code-block-source="true"],[data-cge-reading-code] pre')];
      const long=ports.find(n=>n.scrollWidth>n.clientWidth+10&&n.clientWidth>0&&['auto','scroll'].includes(w.getComputedStyle(n).overflowX));

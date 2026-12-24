@@ -116,6 +116,59 @@ function ensureResponsiveGrid(doc){
  if(!doc?.head||doc.getElementById("gs-responsive-grid-fix"))return;
  const sheet=doc.createElement("style");sheet.id="gs-responsive-grid-fix";sheet.textContent="@media (max-width: 1024px), (hover: none) and (pointer: coarse) {\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) { width:100%!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; grid-template-columns:minmax(0,1fr)!important; grid-auto-columns:minmax(0,1fr)!important; grid-template-rows:none!important; grid-template-areas:none!important; grid-auto-rows:auto!important; grid-auto-flow:row!important; height:auto!important; min-height:0!important; max-height:none!important; }\n:is(.gs-lesson-article,.cge-answer) [data-d-component=\"grid\"]:not([data-cge-responsive-grid=\"true\"]) > :not(svg) { grid-area:auto!important; width:auto!important; max-width:100%!important; min-width:0!important; box-sizing:border-box!important; height:auto!important; }\n}";doc.head.append(sheet);
 }
+// Give the captured code shell a fluid width, while keeping its original
+// code, copy controls, and scrollbar on the innermost pane.
+function markCodePanes(doc){
+ const selector=".gs-code-scrollport,.chatgpt-code-scrollport,[data-code-block-source='true'],[data-cge-reading-code] pre,.cm-scroller";
+ for(const block of doc.querySelectorAll("[data-code-block='true']")){
+  for(const pane of block.querySelectorAll(selector)){
+   for(let n=pane.parentElement;n&&n!==block;n=n.parentElement)n.setAttribute("data-gs-code-shell","");
+  }
+  for(let n=block.parentElement;n&&!n.matches("article,main,[data-d-component],section")&&n.children.length===1;n=n.parentElement){
+   n.setAttribute("data-gs-code-wrapper","");
+  }
+ }
+}
+// Older mobile snapshots impose full row widths even on exported icons.
+function normalizeLessonIcons(doc){
+ const icons='svg[data-d-component="icon"],img[data-d-component="icon"],svg.flow-arrow,svg.connector-arrow,.flow-arrow > svg,img[alt="arrow" i],img[alt="right arrow" i],img[alt="left arrow" i],img[alt="down arrow" i],img[alt="up arrow" i]';
+ for(const icon of doc.querySelectorAll(icons)){
+  style(icon,{width:"1em",height:"1em","inline-size":"1em","block-size":"1em",
+   "min-width":"0","min-height":"0","max-width":"24px","max-height":"24px",
+   "min-inline-size":"0","min-block-size":"0","max-inline-size":"24px","max-block-size":"24px",
+   flex:"0 0 auto","align-self":"center","object-fit":"contain"});
+ }
+}
+const lessonBadge=/^(?:level\s*[:.]?\s*\d{1,2}(?:\s*[·•|:–—-]?\s*(?:beginner(?:\s+friendly)?|introductory|foundational|intermediate|advanced|expert))?|\d{1,3}\s+(?:(?:static|interactive)\s+)?(?:idea|lesson|learning)\s+cards?)$/i;
+const headerChip="[data-d-component='badge'],.badge,.chip,.pill,[class*='level-badge' i],[class*='card-count' i]";
+function removeEmptyMetadata(node,title,doc){
+ let parent=node.parentElement;
+ node.remove();
+ while(parent&&parent!==doc.body&&!parent.contains(title)&&!clean(parent.textContent)&&!parent.querySelector("svg,img,canvas,video,iframe,input,button,script,style,template")&&!parent.matches("main,article,section,header,nav,aside")){
+  const outer=parent.parentElement;parent.remove();parent=outer;
+ }
+}
+function stripLessonBadges(doc,title){
+ const root=title.closest(".gs-lesson-article,.cge-answer,main,article")||doc.body;
+ const after=(a,b)=>Boolean(a.compareDocumentPosition(b)&4);
+ const firstTopic=[...root.querySelectorAll("h2,h3")].find(n=>after(title,n)&&!n.closest("svg,pre,nav"));
+ const inHeader=n=>after(title,n)&&firstTopic&&after(n,firstTopic);
+ // Only exact badge labels or explicit fields in the leading metadata row.
+ for(const node of root.querySelectorAll(headerChip+",small,p,span,div")){
+  if(!node.isConnected||node.closest("pre,code,svg,math,nav,table,button")||node.contains(title))continue;
+  if(!node.matches(headerChip)&&!inHeader(node))continue;
+  const text=clean(node.textContent);
+  if(!text||text.length>220||node.querySelector("p,pre,svg,math,ul,ol,table,h1,h2,h3,figure"))continue;
+  if(lessonBadge.test(text)){
+   const parent=node.parentElement;
+   removeEmptyMetadata(parent?.matches(headerChip)&&clean(parent.textContent)===text?parent:node,title,doc);
+  }else if(inHeader(node)&&node.childElementCount===0){
+   const fields=text.split(/\s*[·•|]\s*/);
+   const retained=fields.filter(field=>!lessonBadge.test(field));
+   if(fields.length>1&&retained.length!==fields.length)node.textContent=retained.join(" · ");
+  }
+ }
+}
 // Runtime-only responsive rules for saved lesson documents, including new imports
 // that do not carry the old per-file mobile patch. Keep the source HTML untouched.
 function ensureResponsiveReading(doc){
@@ -129,7 +182,8 @@ body { overflow-x:clip!important; }
 /* Code and tables own their horizontal scroll rather than moving the whole page. */
 :is(.gs-lesson-article,.cge-answer) [data-code-block="true"] {
  width:100%!important; min-width:0!important; max-width:100%!important; box-sizing:border-box!important;
- height:auto!important; min-height:0!important; max-height:none!important; overflow:hidden!important;
+ height:auto!important; min-height:0!important; max-height:none!important; overflow:auto!important;
+ scrollbar-width:thin;
 }
 :is(.gs-lesson-article,.cge-answer) [data-code-block="true"] :is([data-cge-code-flow],[data-markdown-copy="exclude"],[data-markdown-copy="exclude"] [data-cge-node]) {
  min-width:0!important; max-width:100%!important; box-sizing:border-box!important;
@@ -190,6 +244,85 @@ body { overflow-x:clip!important; }
   width:100%!important; max-width:100%!important; min-width:0!important; height:auto!important;
  }
 }
+
+/* Let static reading cards expand with their text, code and captions. */
+:is(.gs-lesson-article,.cge-answer) :is([data-d-component="card"],[data-d-component="box"][data-d-direction="col"],.idea-card,.lesson-card) {
+ min-inline-size:0!important; max-inline-size:100%!important; box-sizing:border-box!important;
+ height:auto!important; block-size:auto!important; min-height:0!important; min-block-size:0!important;
+ max-height:none!important; max-block-size:none!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-d-direction="col"] > :is([data-d-component="card"],[data-d-component="box"],[data-gs-code-wrapper],[data-d-block]) {
+ flex-shrink:0!important; min-inline-size:0!important; max-inline-size:100%!important;
+}
+:is(.gs-lesson-article,.cge-answer) :is([data-d-component="text"],[data-d-component="title"],[data-d-text-flow]):not(:is(pre,code,svg,math,.katex,[data-d-component="math"]) *) {
+ min-inline-size:0!important; max-inline-size:100%!important; overflow-wrap:anywhere!important;
+}
+:is(.gs-lesson-article,.cge-answer) :is([data-d-component="text"],[data-d-component="title"],[data-d-component="caption"]):not(:is(pre,code,svg,math,.katex,[data-d-component="math"]) *) {
+ height:auto!important; min-height:0!important; max-height:none!important;
+ block-size:auto!important; min-block-size:0!important; max-block-size:none!important; overflow:visible!important;
+}
+/* All ancestor widths stay inside the card. Long code can still scroll. */
+:is(.gs-lesson-article,.cge-answer) :is([data-gs-code-shell],[data-gs-code-wrapper]) {
+ width:100%!important; inline-size:100%!important; max-width:100%!important; max-inline-size:100%!important;
+ min-width:0!important; min-inline-size:0!important; height:auto!important; block-size:auto!important;
+ min-height:0!important; min-block-size:0!important; max-height:none!important; max-block-size:none!important;
+ box-sizing:border-box!important; overflow:visible!important;
+}
+/* Some exports layer the code and its controls in the same grid cell. */
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] .grid:has(> .col-start-1.row-start-1) {
+ grid-template-columns:minmax(0,1fr)!important; grid-template-rows:auto!important;
+ min-inline-size:0!important; max-inline-size:100%!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] .grid > .col-start-1.row-start-1 {
+ min-width:0!important; max-width:100%!important; height:auto!important; max-height:none!important;
+ min-inline-size:0!important; max-inline-size:100%!important; block-size:auto!important;
+}
+:is(.gs-lesson-article,.cge-answer) [data-code-block="true"] {
+ display:block!important; max-inline-size:100%!important; min-inline-size:0!important;
+ block-size:auto!important; min-block-size:0!important; max-block-size:none!important;
+}
+:is(.gs-lesson-article,.cge-answer) :is(.gs-code-scrollport,.chatgpt-code-scrollport,[data-code-block-source="true"],.cm-scroller,[data-cge-reading-code] pre) {
+ inline-size:100%!important; max-inline-size:100%!important; min-inline-size:0!important;
+ height:auto!important; block-size:auto!important; min-block-size:0!important; max-block-size:none!important;
+ overflow-x:auto!important; overflow-y:hidden!important; box-sizing:border-box!important; scrollbar-width:thin;
+}
+:is(.gs-lesson-article,.cge-answer) pre:not(:is(.gs-code-scrollport,.chatgpt-code-scrollport,[data-code-block-source="true"]) > pre) {
+ min-width:0!important; max-width:100%!important; max-inline-size:100%!important; height:auto!important;
+ max-height:none!important; overflow-x:auto!important; box-sizing:border-box!important;
+}
+/* Wrapped display equations need the same scroll containment as direct children. */
+:is(.gs-lesson-article,.cge-answer) [data-d-component="math"][data-d-block] .katex-display:not([data-d-component="math"][data-d-block] > .katex-display),
+:is(.gs-lesson-article,.cge-answer) .katex-display:not([data-d-component="math"][data-d-block] .katex-display) {
+ display:block!important; width:auto!important; inline-size:auto!important; min-inline-size:0!important;
+ max-inline-size:100%!important; height:auto!important; block-size:auto!important;
+ overflow-x:auto!important; overflow-y:hidden!important; scrollbar-width:thin;
+}
+/* Real labels and citations use compact chips while retaining their text. */
+:is(.gs-lesson-article,.cge-answer) span:is(.popover-trigger,[data-d-component="box"]):has(> [data-d-component="badge"]),
+:is(.gs-lesson-article,.cge-answer) :is(.popover-trigger,[data-d-component="popover-trigger"]):has(> span > [data-d-component="badge"]) {
+ display:inline-flex!important; width:auto!important; min-width:0!important; max-width:100%!important;
+ inline-size:auto!important; min-inline-size:0!important; max-inline-size:100%!important;
+ height:auto!important; min-height:0!important; max-height:none!important;
+ block-size:auto!important; min-block-size:0!important; max-block-size:none!important;
+}
+:is([data-d-component="badge"],.badge,.chip,.pill):not(:is(nav,pre,code,svg) *) {
+ display:inline-flex!important; align-items:center!important; flex:0 1 auto!important; vertical-align:middle;
+ width:fit-content!important; inline-size:fit-content!important; max-width:100%!important; max-inline-size:100%!important;
+ min-width:0!important; min-inline-size:0!important; height:auto!important; block-size:auto!important;
+ min-height:0!important; min-block-size:0!important; max-height:none!important; max-block-size:none!important;
+ padding:2px 7px!important; box-sizing:border-box!important; font-size:11px!important; line-height:1.3!important;
+ white-space:normal!important; overflow-wrap:anywhere!important; overflow:visible!important;
+}
+:is([data-d-component="badge"],.badge,.chip,.pill):not(:is(nav,pre,code,svg) *) :is(span,a,[data-d-text-flow]) {
+ width:auto!important; min-width:0!important; max-width:100%!important; height:auto!important; min-height:0!important;
+ max-height:none!important; inline-size:auto!important; min-inline-size:0!important; max-inline-size:100%!important;
+ block-size:auto!important; min-block-size:0!important; max-block-size:none!important;
+ font-size:inherit!important; line-height:inherit!important;
+ white-space:normal!important; overflow-wrap:anywhere!important; overflow:visible!important;
+}
+:is(.gs-lesson-article,.cge-answer) :is([data-d-component="row"],.badge-row):has(> :is([data-d-component="badge"],.badge,.chip,.pill)){
+ flex-wrap:wrap!important; height:auto!important; block-size:auto!important; max-height:none!important; max-block-size:none!important;
+}
 `;
  doc.head.append(sheet);
 }
@@ -212,32 +345,30 @@ function improveDiagramAccessibility(doc){
  }
 }
 async function apply(doc,lesson){
+ if(doc?.body){
+  markCodePanes(doc);
+  normalizeLessonIcons(doc);
+ }
  ensureResponsiveGrid(doc);
  ensureResponsiveReading(doc);
  applyScrollbars(doc);
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v10")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v11")return true;
  const verified=lesson.id&&lesson.title&&lesson.subject&&lesson.sectionTitle;
  const all=verified?{}:await registry();
- if(h.getAttribute("data-gs-header-clean")==="v10")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v11")return true;
  const r=verified?lesson:match(all,lesson);if(!r)return false;
  const original=clean(h.textContent);
  if(!verified&&!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
  // The registry, syllabus IDs, navigation, and original HTML remain intact.
  doc.getElementById("gs-standard-lesson-metadata")?.remove();
- const nodes=getMeta(h,r,lesson);
- for(const n of nodes){
-  let parent=n.parentElement;n.remove();
-  // Remove only emptied metadata wrappers, not general layout or lesson content.
-  while(parent&&parent!==doc.body&&!parent.contains(h)&&!clean(parent.textContent)&&!parent.querySelector("svg,img,canvas,video,iframe,input,button,script,style,template")&&!parent.matches("main,article,section,header,nav,aside")){
-   const outer=parent.parentElement;parent.remove();parent=outer;
-  }
- }
+ for(const n of getMeta(h,r,lesson))removeEmptyMetadata(n,h,doc);
+ stripLessonBadges(doc,h);
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v10");
+ h.setAttribute("data-gs-header-clean","v11");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.
