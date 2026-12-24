@@ -139,7 +139,7 @@ function normalizeLessonIcons(doc){
    flex:"0 0 auto","align-self":"center","object-fit":"contain"});
  }
 }
-const lessonBadge=/^(?:level\s*[:.]?\s*\d{1,2}(?:\s*[·•|:–—-]?\s*(?:beginner(?:\s+friendly)?|introductory|foundational|intermediate|advanced|expert))?|\d{1,3}\s+(?:(?:static|interactive)\s+)?(?:idea|lesson|learning)\s+cards?)$/i;
+const lessonBadge=/^(?:level\s*:\s*(?:beginner(?:\s+friendly)?|introductory|foundational|intermediate|advanced|expert)|level\s*[:.]?\s*\d{1,2}(?:\s*[·•|:–—-]?\s*(?:beginner(?:\s+friendly)?|introductory|foundational|intermediate|advanced|expert))?|\d{1,3}\s+(?:(?:static|interactive)\s+)?(?:idea|lesson|learning)\s+cards?)$/i;
 const headerChip="[data-d-component='badge'],.badge,.chip,.pill,[class*='level-badge' i],[class*='card-count' i]";
 function removeEmptyMetadata(node,title,doc){
  let parent=node.parentElement;
@@ -377,10 +377,10 @@ async function apply(doc,lesson){
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v12")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v13")return true;
  const verified=lesson.id&&lesson.title&&lesson.subject&&lesson.sectionTitle;
  const all=verified?{}:await registry();
- if(h.getAttribute("data-gs-header-clean")==="v12")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v13")return true;
  const r=verified?lesson:match(all,lesson);if(!r)return false;
  const original=clean(h.textContent);
  if(!verified&&!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
@@ -390,7 +390,7 @@ async function apply(doc,lesson){
  stripLessonBadges(doc,h);
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v12");
+ h.setAttribute("data-gs-header-clean","v13");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.

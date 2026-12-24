@@ -14,6 +14,7 @@ const cases = [
  { subject:'reinforcement-learning', domain:'artificial-intelligence', chapter:'22.3', kind:'math' },
  { subject:'cuda-programming', domain:'artificial-intelligence', chapter:'2.1', kind:'arrows' },
  { subject:'ai-safety-security-and-alignment', domain:'artificial-intelligence', chapter:'2.5', kind:'badges' },
+ { subject:'deep-learning', domain:'artificial-intelligence', chapter:'DL-76', kind:'legacy-badges' },
 ];
 for (const c of cases) {
  const syllabus=JSON.parse(readFileSync(join(dist,'subjects',c.domain || 'non-artificial-intelligence',c.subject,'syllabus.json'),'utf8'));
@@ -91,6 +92,9 @@ try {
      const labels=[...d.querySelectorAll('[data-d-component="badge"],p,small,span')].map(n=>n.textContent.trim());
      assert(!labels.some(t=>/^(?:Level 1(?:\\s*·\\s*Beginner)?|9 Idea Cards)$/i.test(t)),'Redundant lesson badges at '+width);
      assert(d.body.textContent.includes('Actions, Outcomes and Utility Functions'),'Original lesson content is missing');
+    }else if(c.kind==='legacy-badges'){
+     const labels=[...d.querySelectorAll('p,small,span')].map(n=>n.textContent.trim());
+     assert(!labels.some(t=>/^Level:\\s*Beginner$/i.test(t)),'Legacy level metadata at '+width);
     }else{
      const ports=[...d.querySelectorAll('.gs-code-scrollport,[data-code-block-source="true"],[data-cge-reading-code] pre')];
      const long=ports.find(n=>n.scrollWidth>n.clientWidth+10&&n.clientWidth>0&&['auto','scroll'].includes(w.getComputedStyle(n).overflowX));
@@ -104,8 +108,8 @@ try {
  })().catch(e=>{document.getElementById('result').textContent='GS_RESPONSIVE_FAIL '+e.message});
  </script>`);
  const browser=process.env.CHROME_BIN||'google-chrome';
- const result=spawnSync(browser,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--allow-file-access-from-files','--virtual-time-budget=25000','--dump-dom',pathToFileURL(test).href],{encoding:'utf8',timeout:90000,maxBuffer:32*1024*1024});
+ const result=spawnSync(browser,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--user-data-dir='+join(dir,'chrome-profile'),'--allow-file-access-from-files','--virtual-time-budget=25000','--dump-dom',pathToFileURL(test).href],{encoding:'utf8',timeout:90000,maxBuffer:32*1024*1024});
  const status=result.stdout?.match(/<pre id="result">([^<]*)<\/pre>/)?.[1];
  if(result.error||result.status!==0||!status?.startsWith('GS_RESPONSIVE_PASS'))throw Error('Responsive regression: '+(status||result.error?.message||result.stderr?.slice(-1000)||'no result'));
  console.log(status);
-}finally{rmSync(dir,{recursive:true,force:true});}
+}finally{rmSync(dir,{recursive:true,force:true,maxRetries:3,retryDelay:125});}
