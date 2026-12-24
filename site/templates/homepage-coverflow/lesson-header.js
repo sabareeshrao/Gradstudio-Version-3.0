@@ -290,14 +290,33 @@ body { overflow-x:clip!important; }
  min-width:0!important; max-width:100%!important; max-inline-size:100%!important; height:auto!important;
  max-height:none!important; overflow-x:auto!important; box-sizing:border-box!important;
 }
-/* Wrapped display equations need the same scroll containment as direct children. */
-:is(.gs-lesson-article,.cge-answer) [data-d-component="math"][data-d-block] .katex-display:not([data-d-component="math"][data-d-block] > .katex-display),
-:is(.gs-lesson-article,.cge-answer) .katex-display:not([data-d-component="math"][data-d-block] .katex-display) {
- display:block!important; width:auto!important; inline-size:auto!important; min-inline-size:0!important;
+/* Legacy display equations also appear in a span without data-d-block. */
+:is(.gs-lesson-article,.cge-answer) [data-d-component="math"]:has(> .katex-display) {
+ display:block!important; width:100%!important; inline-size:100%!important; min-inline-size:0!important;
  max-inline-size:100%!important; height:auto!important; block-size:auto!important;
  overflow-x:auto!important; overflow-y:hidden!important; scrollbar-width:thin;
 }
+:is(.gs-lesson-article,.cge-answer) [data-d-component="math"] > .katex-display {
+ width:max-content!important; inline-size:max-content!important; min-inline-size:100%!important;
+ max-inline-size:none!important; height:auto!important; block-size:auto!important; overflow:visible!important;
+}
+:is(.gs-lesson-article,.cge-answer) span[data-d-component="math"]:has(> .katex) {
+ display:inline-block!important; width:auto!important; inline-size:auto!important; max-inline-size:100%!important;
+ height:auto!important; block-size:auto!important; vertical-align:middle; padding-block:2px;
+ box-sizing:border-box!important; overflow-x:auto!important; overflow-y:hidden!important; scrollbar-width:thin;
+}
+:is(.gs-lesson-article,.cge-answer) [data-d-component="box"]:has(> :is(p[data-d-component="text"],[data-d-component="caption"],[data-d-component="box"] p[data-d-component="text"])) {
+ height:auto!important; block-size:auto!important; max-height:none!important; max-block-size:none!important;
+}
+/* Captured labels inside diagram rows must be able to expand when they wrap. */
+:is(.gs-lesson-article,.cge-answer) [data-d-component="box"][data-d-direction="row"] > [data-d-component="box"] > p[data-d-component="text"] {
+ flex:0 0 auto!important; min-block-size:min-content!important; white-space:normal!important;
+}
 /* Real labels and citations use compact chips while retaining their text. */
+:is(.gs-lesson-article,.cge-answer) td [data-d-component="badge"][data-gs-table-label] {
+ padding:0!important; border:0!important; background:transparent!important;
+ border-radius:0!important; box-shadow:none!important;
+}
 :is(.gs-lesson-article,.cge-answer) span:is(.popover-trigger,[data-d-component="box"]):has(> [data-d-component="badge"]),
 :is(.gs-lesson-article,.cge-answer) :is(.popover-trigger,[data-d-component="popover-trigger"]):has(> span > [data-d-component="badge"]) {
  display:inline-flex!important; width:auto!important; min-width:0!important; max-width:100%!important;
@@ -348,6 +367,9 @@ async function apply(doc,lesson){
  if(doc?.body){
   markCodePanes(doc);
   normalizeLessonIcons(doc);
+  for(const label of doc.querySelectorAll('td [data-d-component="badge"]')){
+   if(clean(label.textContent).length>27)label.setAttribute("data-gs-table-label","");
+  }
  }
  ensureResponsiveGrid(doc);
  ensureResponsiveReading(doc);
@@ -355,10 +377,10 @@ async function apply(doc,lesson){
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v11")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v12")return true;
  const verified=lesson.id&&lesson.title&&lesson.subject&&lesson.sectionTitle;
  const all=verified?{}:await registry();
- if(h.getAttribute("data-gs-header-clean")==="v11")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v12")return true;
  const r=verified?lesson:match(all,lesson);if(!r)return false;
  const original=clean(h.textContent);
  if(!verified&&!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
@@ -368,7 +390,7 @@ async function apply(doc,lesson){
  stripLessonBadges(doc,h);
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v11");
+ h.setAttribute("data-gs-header-clean","v12");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.
