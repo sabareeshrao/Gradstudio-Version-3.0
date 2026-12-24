@@ -1158,6 +1158,102 @@
       "cover": "subjects/non-artificial-intelligence/stardog/thumbnails/domain-cover.svg",
       "description": "Stardog is an enterprise knowledge graph platform. Study RDF, SPARQL, and semantic modeling, and learn how Stardog connects data across sources.",
       "canonical": "non-artificial-intelligence/stardog/syllabus.json"
+    },
+    "google-adk": {
+      "title": "Google ADK",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/10-google-adk.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Google%20ADK.md",
+      "canonical": "artificial-intelligence/google-adk/syllabus.json"
+    },
+    "keras": {
+      "title": "Keras",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/02-keras.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Keras.md",
+      "canonical": "artificial-intelligence/keras/syllabus.json"
+    },
+    "langgraph": {
+      "title": "LangGraph",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/05-langgraph.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/LangGraph.md",
+      "canonical": "artificial-intelligence/langgraph/syllabus.json"
+    },
+    "llamaindex": {
+      "title": "LlamaIndex",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/06-llamaindex.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/LlamaIndex.md",
+      "canonical": "artificial-intelligence/llamaindex/syllabus.json"
+    },
+    "microsoft-agent-framework": {
+      "title": "Microsoft Agent Framework",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/08-microsoft-agent-framework.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Microsoft%20Agent%20Framework.md",
+      "canonical": "artificial-intelligence/microsoft-agent-framework/syllabus.json"
+    },
+    "ollama": {
+      "title": "Ollama",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/13-ollama.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Ollama.md",
+      "canonical": "artificial-intelligence/ollama/syllabus.json"
+    },
+    "opencv": {
+      "title": "OpenCV",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/18-opencv.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/OpenCV.md",
+      "canonical": "artificial-intelligence/opencv/syllabus.json"
+    },
+    "plotly": {
+      "title": "Plotly",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/26-plotly.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Plotly.md",
+      "canonical": "artificial-intelligence/plotly/syllabus.json"
+    },
+    "scipy-mini": {
+      "title": "SciPy Mini",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/23-scipy.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/SciPy.md",
+      "canonical": "artificial-intelligence/scipy-mini/syllabus.json"
+    },
+    "scikit-learn": {
+      "title": "Scikit-learn",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/01-scikit-learn.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Scikit-learn.md",
+      "canonical": "artificial-intelligence/scikit-learn/syllabus.json"
+    },
+    "seaborn": {
+      "title": "Seaborn",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/25-seaborn.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/Seaborn.md",
+      "canonical": "artificial-intelligence/seaborn/syllabus.json"
+    },
+    "xgboost": {
+      "title": "XGBoost",
+      "domain": "artificial-intelligence",
+      "category": "AI Frameworks & Developer Tools",
+      "cover": "templates/ai-framework-thumbnail-catalog/cards/04-xgboost.svg",
+      "source": "https://github.com/sabareeshrao/AST-Syllabus/blob/7fa7fb6ffe38a9e7f057af68e6cfa91d49d7fa6f/Frameworks%2C%20Libraries%20%26%20Developer%20Tools/AST%20Syllabus/XGBoost.md",
+      "canonical": "artificial-intelligence/xgboost/syllabus.json"
     }
   }
 }
