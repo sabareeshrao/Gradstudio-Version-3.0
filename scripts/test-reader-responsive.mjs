@@ -106,6 +106,8 @@ try {
   }
   document.getElementById('result').textContent='GS_RESPONSIVE_PASS '+results.join('; ');
  })().catch(e=>{document.getElementById('result').textContent='GS_RESPONSIVE_FAIL '+e.message});
+ // Keep the embedded fixture payload out of Chrome's serialized test result.
+ document.currentScript?.remove();
  </script>`);
  const browser=process.env.CHROME_BIN||'google-chrome';
  const result=spawnSync(browser,['--headless','--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--user-data-dir='+join(dir,'chrome-profile'),'--allow-file-access-from-files','--virtual-time-budget=25000','--dump-dom',pathToFileURL(test).href],{encoding:'utf8',timeout:90000,maxBuffer:32*1024*1024});
