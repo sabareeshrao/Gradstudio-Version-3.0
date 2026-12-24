@@ -308,10 +308,7 @@ body { overflow-x:clip!important; }
 :is(.gs-lesson-article,.cge-answer) [data-d-component="box"]:has(> :is(p[data-d-component="text"],[data-d-component="caption"],[data-d-component="box"] p[data-d-component="text"])) {
  height:auto!important; block-size:auto!important; max-height:none!important; max-block-size:none!important;
 }
-/* Let adjacent diagram labels share a row without retaining captured pixel widths. */
-:is(.gs-lesson-article,.cge-answer) :is([data-d-component="row"],[data-d-component="box"][data-d-direction="row"]) {
- height:auto!important; block-size:auto!important; max-height:none!important; max-block-size:none!important;
-}
+/* Keep wider exported diagrams scrollable on narrow screens. */
 @media (max-width:1024px), (hover:none) and (pointer:coarse) {
  :is(.gs-lesson-article,.cge-answer) :is([data-d-component="row"],[data-d-component="box"][data-d-direction="row"]):has(> :is([data-d-component="box"],[data-d-component="text"])):not(:has(pre,[data-code-block="true"],button,input)) {
   min-inline-size:0!important; max-inline-size:100%!important; overflow-x:auto!important; scrollbar-width:thin;
@@ -322,15 +319,6 @@ body { overflow-x:clip!important; }
 }
 :is(.gs-lesson-article,.cge-answer) [data-d-component="box"][data-d-direction="row"] > [data-d-component="box"] > p[data-d-component="text"] {
  flex:0 0 auto!important; min-block-size:min-content!important; white-space:normal!important;
-}
-:is(.gs-lesson-article,.cge-answer) [data-d-component="list-item"],
-:is(.gs-lesson-article,.cge-answer) [data-d-component="list-item"] :is([data-d-component="label"],[data-d-list-item-content],.label,div:has(> [data-d-component="label"])) {
- height:auto!important; block-size:auto!important; max-height:none!important; max-block-size:none!important;
- min-block-size:min-content!important;
-}
-:is(.gs-lesson-article,.cge-answer) [data-d-component="list-item"] :is([data-d-component="label"],div:has(> [data-d-component="label"])),
-:is(.gs-lesson-article,.cge-answer) [data-d-component="grid"]:has(> [data-d-component="grid-item"] > [data-d-component="box"] > [data-d-component="caption"]) {
- grid-template-rows:none!important; grid-auto-rows:auto!important;
 }
 :is(.gs-lesson-article,.cge-answer) :is(hr,[data-d-component="divider"],[data-d-component="table"]) {
  min-inline-size:0!important; max-inline-size:100%!important; box-sizing:border-box!important;
@@ -403,10 +391,10 @@ async function apply(doc,lesson){
  improveDiagramAccessibility(doc);
  if(!doc?.body||!lesson)return false;
  const h=[...doc.querySelectorAll("main h1,article h1,body h1")].find(n=>!n.closest("svg,nav,aside,template")&&clean(n.textContent));if(!h)return false;
- if(h.getAttribute("data-gs-header-clean")==="v14")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v15")return true;
  const verified=lesson.id&&lesson.title&&lesson.subject&&lesson.sectionTitle;
  const all=verified?{}:await registry();
- if(h.getAttribute("data-gs-header-clean")==="v14")return true;
+ if(h.getAttribute("data-gs-header-clean")==="v15")return true;
  const r=verified?lesson:match(all,lesson);if(!r)return false;
  const original=clean(h.textContent);
  if(!verified&&!all[lesson.id]&&!norm(original).includes(norm(r.title))&&idClean(original.match(idRe)?.[0])!==r.id)return false;
@@ -416,7 +404,7 @@ async function apply(doc,lesson){
  stripLessonBadges(doc,h);
  h.textContent=r.title.replace(/\s*[—–-]\s*Recreating the idea\s*$/i,"")+" — Recreating the idea";
  h.setAttribute("data-gs-lesson-title","true");
- h.setAttribute("data-gs-header-clean","v14");
+ h.setAttribute("data-gs-header-clean","v15");
  const flow={position:"static",float:"none",flex:"0 0 auto",height:"auto","min-height":"0","max-height":"none","block-size":"auto","min-block-size":"0","max-block-size":"none",overflow:"visible","min-width":"0","max-width":"100%"};
  style(h,{...flow,display:"block",width:"auto","white-space":"normal","overflow-wrap":"anywhere","word-break":"normal","font-family":"system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif","font-size":"clamp(23px,5vw,34px)","font-weight":"650","line-height":"1.25","letter-spacing":"-.025em",margin:"0 0 12px",padding:"0",background:"transparent"});
  // Saved snapshots can fix the title-only wrapper to the old height.
